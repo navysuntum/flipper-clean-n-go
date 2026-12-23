@@ -1,6 +1,6 @@
 # flipper-clean-n-go
 
-Cleaned-up, organized, and Flipper-ready collection of files from [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) and other community repos.
+Cleaned-up, organized, and Flipper-ready collection of files from community repos.
 
 This project filters out everything unnecessary and keeps **only files in formats your Flipper Zero can open**, properly sorted into the correct folder structure — so you can just **copy and go**.
 
@@ -57,16 +57,15 @@ The files come from many authors and are **not tested one by one**. Some BadUSB 
 
 ## Why
 
-The [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) repository is an amazing playground full of experiments, tools, and community creations — but it’s also huge and full of content that doesn’t always belong directly on the device.  
-**flipper-clean-n-go** exists to make it _simple_ — only the files you need, from several repos in one place, ready to use.
+The Flipper Zero community creates a huge amount of great content — but it’s spread across many repos and mixed with files that don’t belong directly on the device.  
+**flipper-clean-n-go** exists to make it _simple_ — only the files you need, in one place, ready to use.
 
 ## Credits
 
 All content belongs to its original authors, and their license terms apply.
 
-- **Main source:** [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper)
-- **BadUSB:** [AbeNaws/Flipper-Zero-BadUsb-Scripts](https://github.com/AbeNaws/Flipper-Zero-BadUsb-Scripts), [aleff-github/my-flipper-shits](https://github.com/aleff-github/my-flipper-shits), [atomiczsec/My-Payloads](https://github.com/atomiczsec/My-Payloads), [FalsePhilosopher/badusb](https://github.com/FalsePhilosopher/badusb), [FalsePhilosopher/BadUSB-Playground](https://github.com/FalsePhilosopher/BadUSB-Playground), [grugnoymeme/flipperzero-badUSB](https://github.com/grugnoymeme/flipperzero-badUSB), [hak5peaks/iOS-Payloads](https://github.com/hak5peaks/iOS-Payloads), [I-Am-Jakoby/Flipper-Zero-BadUSB](https://github.com/I-Am-Jakoby/Flipper-Zero-BadUSB), [Kavitate/FlipperZeroBadUSB](https://github.com/Kavitate/FlipperZeroBadUSB), [nocomp/Flipper_Zero_Badusb_hack5_payloads](https://github.com/nocomp/Flipper_Zero_Badusb_hack5_payloads), [ooovenenoso/BadUSB-GPT](https://github.com/ooovenenoso/BadUSB-GPT), [ooovenenoso/CounterCrowdStrike](https://github.com/ooovenenoso/CounterCrowdStrike)
-- **Infrared:** [logickworkshop/Flipper-IRDB](https://github.com/logickworkshop/Flipper-IRDB), [evilpete/flipper_toolbox](https://github.com/evilpete/flipper_toolbox)
-- **NFC:** [Gioman101/FlipperAmiibo](https://github.com/Gioman101/FlipperAmiibo), [w0lfzk1n/Flipper-Zero-NFC-Trolls](https://github.com/w0lfzk1n/Flipper-Zero-NFC-Trolls), [evilpete/flipper_toolbox](https://github.com/evilpete/flipper_toolbox)
-- **Sub-GHz:** [jimilinuxguy/customer-assistance-buttons-sdr](https://github.com/jimilinuxguy/customer-assistance-buttons-sdr), [evilpete/flipper_toolbox](https://github.com/evilpete/flipper_toolbox)
+- **BadUSB:** [AbeNaws/Flipper-Zero-BadUsb-Scripts](https://github.com/AbeNaws/Flipper-Zero-BadUsb-Scripts), [aleff-github/my-flipper-shits](https://github.com/aleff-github/my-flipper-shits), [atomiczsec/My-Payloads](https://github.com/atomiczsec/My-Payloads), [FalsePhilosopher/badusb](https://github.com/FalsePhilosopher/badusb), [FalsePhilosopher/BadUSB-Playground](https://github.com/FalsePhilosopher/BadUSB-Playground), [grugnoymeme/flipperzero-badUSB](https://github.com/grugnoymeme/flipperzero-badUSB), [hak5peaks/iOS-Payloads](https://github.com/hak5peaks/iOS-Payloads), [I-Am-Jakoby/Flipper-Zero-BadUSB](https://github.com/I-Am-Jakoby/Flipper-Zero-BadUSB), [Kavitate/FlipperZeroBadUSB](https://github.com/Kavitate/FlipperZeroBadUSB), [nocomp/Flipper_Zero_Badusb_hack5_payloads](https://github.com/nocomp/Flipper_Zero_Badusb_hack5_payloads), [ooovenenoso/BadUSB-GPT](https://github.com/ooovenenoso/BadUSB-GPT), [ooovenenoso/CounterCrowdStrike](https://github.com/ooovenenoso/CounterCrowdStrike), [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper)
+- **Infrared:** [logickworkshop/Flipper-IRDB](https://github.com/logickworkshop/Flipper-IRDB), [evilpete/flipper_toolbox](https://github.com/evilpete/flipper_toolbox), [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper)
+- **NFC:** [Gioman101/FlipperAmiibo](https://github.com/Gioman101/FlipperAmiibo), [w0lfzk1n/Flipper-Zero-NFC-Trolls](https://github.com/w0lfzk1n/Flipper-Zero-NFC-Trolls), [evilpete/flipper_toolbox](https://github.com/evilpete/flipper_toolbox), [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper)
+- **Sub-GHz:** [jimilinuxguy/customer-assistance-buttons-sdr](https://github.com/jimilinuxguy/customer-assistance-buttons-sdr), [evilpete/flipper_toolbox](https://github.com/evilpete/flipper_toolbox), [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper)
 - Cleanup & structure: [navysuntum](https://github.com/navysuntum)
