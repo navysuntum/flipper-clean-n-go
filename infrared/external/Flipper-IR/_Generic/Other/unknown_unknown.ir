@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: A8 DE 00 00
+command: 01 FE 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: A8 DE 00 00
+command: FF 00 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: A8 DE 00 00
+command: 0A F5 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: A8 DE 00 00
+command: 0D F2 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: A8 DE 00 00
+command: 14 EB 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: A8 DE 00 00
+command: 08 F7 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: A8 DE 00 00
+command: 16 E9 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: A8 DE 00 00
+command: 00 FF 00 00

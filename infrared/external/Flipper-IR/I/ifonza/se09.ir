@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: raw
+frequency: 38319
+duty_cycle: 0.330000
+data: 8925 2267 547 95851 8923 2265 548 95844 8924 2265 548 95846 8924 2264 548 95841 8927 2264 548 95845 8924 2264 548 95843 8923 2264 548 95838 8923 2264 548 95841 8923 2264 548 95839 8919 2263 548 95829 8921 2263 547 95827 8921 2260 548 95823 8921 2259 547 95821 8921 2261 547 95825 8920 2264 547 95825 8921 2264 547 95830 8921 2264 547 95832 8921 2264 547 95830 8924 2264 547 95831 8921 2264 548 95830 8920 2264 547 95828 8920 2264 547 95824 8919 2264 547 95824 8920 2264 547 95825 8920 2264 547 95823 8919 2264 547 95818 8922 2264 547 95822 8919 2264 547 95825 8920 2265 547 95825 8919 2265 547 95825 8920 2266 547 95822 8919 2266 547 95823 8920 2265 547 95827 8920 2265 547 95824 8919 2265 547 95822 8917 2266 547 95818 8920 2266 547 95818 8917 2266 547 95819 8917 2266 548 95824 8918 2266 547 95824 8919 2266 547 95825 8916 2266 547 200000
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: AE 51 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: AF 50 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: AD 52 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 9F 60 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 9D 62 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 9A 65 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 9C 63 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 9E 61 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 7F 80 00 00

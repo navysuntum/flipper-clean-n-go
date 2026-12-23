@@ -1,0 +1,242 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 25 FE 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 17 0C 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 1A 09 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 1A 09 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 15 0E 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 0B 18 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 0A 19 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 09 1A 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 08 1B 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 07 1C 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 06 1D 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 05 1E 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 04 1F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 03 20 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 02 21 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 10 13 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 01 22 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 17 0C 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 0F 14 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 0C 17 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 16 0D 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 0E 15 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 1C 07 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 1A 09 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 15 0E 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 17 0C 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 19 0A 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 1A 09 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 18 0B 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 16 0D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 01 22 00 00
+#
+name: Equalizer_bass_up
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 22 01 00 00
+#
+name: Equalizer_treble_up
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 21 02 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 23 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 27 FC 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 11 12 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 24 FF 00 00
+#
+name: Input_vcr
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 28 FB 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 29 FA 00 00
+#
+name: Inputtuner
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 25 FE 00 00

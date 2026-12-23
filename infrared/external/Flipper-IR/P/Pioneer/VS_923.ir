@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 12 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0A 00 00 00
+#
+name: Menu
+type: raw
+frequency: 40084
+duty_cycle: 0.330000
+data: 154 3072 224 826 170 902 122 1995 496 576 496 1594 517 1600 522 550 522 1595 522 550 522 1595 522 550 522 1595 522 544 517 549 517 1600 522 550 522 1595 522 27120 8501 4288 522 1595 522 550 522 1595 522 550 522 550 522 1595 517 549 517 1600 522 544 522 1595 522 550 522 1595 522 1595 522 550 522 1595 522 544 522 544 522 1595 522 550 522 1595 522 550 522 550 522 1595 522 1595 522 1595 522 550 522 1595 522 550 522 1595 522 1595 544 549 522 550 522 27094 8496 4261 522 1595 522 550 522 1595 522 550 522 550 522 1595 522 550 522 1595 517 549 517 1600 522 550 522 1595 522 1595 522 550 522 1595 517 549 522 576 496 1621 501 571 373 128 501 1115 469 1648 394 678 149 1968 250 822 26 2118 74 87142 21 2096 122 1995 197 875 1072 1045 250 822 48 2069 320 1797 421 651 320 752 149 123 272 200000
+#
+name: Home
+type: raw
+frequency: 41174
+duty_cycle: 0.330000
+data: 784 12016 522 1595 522 571 464 1621 522 550 522 576 448 1642 522 576 474 1616 522 544 522 1595 522 550 522 1595 522 1595 522 576 496 1594 522 544 522 1595 522 1595 522 576 496 1594 522 1595 517 576 496 576 272 1824 522 571 293 773 101 2016 320 773 74 3094 122 1995 74 200000
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5D 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 81 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 82 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 84 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 83 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 80 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 1C 00 00 00
+#
+name: Input_1_DVD
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 85 00 00 00
+#
+name: Input_bd
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5C 00 00 00
+#
+name: Input_radio
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 47 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0C 00 00 00
+#
+name: Source_Back
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 56 00 00 00
+#
+name: Source_next
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 55 00 00 00

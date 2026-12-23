@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Movie_Lights_DOWN
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 00 00 00 00
+#
+name: Movie_Lights_UP
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 03 00 00 00

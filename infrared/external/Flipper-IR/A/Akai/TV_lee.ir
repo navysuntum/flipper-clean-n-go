@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 4D B2 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 48 B7 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 46 B9 00 00

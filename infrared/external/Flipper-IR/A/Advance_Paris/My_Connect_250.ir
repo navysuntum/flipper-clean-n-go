@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 96 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 91 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 93 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 97 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8F 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 95 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9B 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: D2 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8E 00 00 00
+#
+name: Dab
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 88 00 00 00
+#
+name: Dim
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8A 00 00 00
+#
+name: Next
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: D0 00 00 00
+#
+name: Preset_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8B 00 00 00
+#
+name: Preset_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 87 00 00 00

@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: CH1_HIFI
+type: raw
+frequency: 23660
+duty_cycle: 0.330000
+data: 640 10624 11184 85296 8992 2261 549 95968 8981 2267 549 200000
+#
+name: CH4_A_V
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 11 EE 00 00

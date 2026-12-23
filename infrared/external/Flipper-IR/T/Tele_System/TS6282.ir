@@ -1,0 +1,308 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: AA 55 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: A5 5A 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: A5 5A 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: F9 06 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: F8 07 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: BB 44 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: E6 19 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: EE 11 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: F3 0C 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: B8 47 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: EF 10 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: EA 15 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: A8 57 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: B3 4C 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: E7 18 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: A6 59 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: B2 4D 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: F7 08 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: AE 51 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: AD 52 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: AC 53 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: EB 14 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: A5 5A 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: F2 0D 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: B1 4E 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: E8 17 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: B5 4A 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: B0 4F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: F4 0B 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: BA 45 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: E9 16 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: E9 16 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: A7 58 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: B4 4B 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: B7 48 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: B6 49 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: B9 46 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: F0 0F 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: F0 0F 00 00
+#
+name: VCR
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: F8 07 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: AC 53 00 00
+#
+name: Favorite
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: F2 0D 00 00
+#
+name: File
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: EB 14 00 00
+#
+name: Freeze
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: A5 5A 00 00
+#
+name: Skip
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: B4 4B 00 00
+#
+name: Skip_back
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: B6 49 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: B4 4B 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: AD 52 00 00
+#
+name: Teletext
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: AE 51 00 00
+#
+name: Time_shift
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: F7 08 00 00
+#
+name: Tv_radio
+type: parsed
+protocol: NECext
+address: E9 DE 00 00
+command: ED 12 00 00

@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: B_l_u_e
+type: parsed
+protocol: NECext
+address: 86 73 00 00
+command: E2 1D 00 00
+#
+name: C
+type: raw
+frequency: 21886
+duty_cycle: 0.330000
+data: 7813 2274 518 95766 8924 2270 548 95818 8926 2269 547 95792 8927 2268 548 95860 8934 2270 548 95875 8930 2270 548 95847 8931 2270 548 95904 8939 2271 549 95906 8936 2271 548 95901 8938 2271 548 200000
+#
+name: e_x_i_t
+type: raw
+frequency: 38199
+duty_cycle: 0.330000
+data: 8953 2273 542 95844 8925 2270 548 95802 8928 2270 548 95846 8923 2273 549 95872 8935 2274 548 95860 8932 2273 548 95834 8933 2272 548 95868 8928 2273 548 95860 8930 2272 548 200000
+#
+name: N_a_v_i_g_a_t_e_d_o_w_n
+type: parsed
+protocol: NECext
+address: 86 73 00 00
+command: 90 6F 00 00
+#
+name: N_a_v_i_g_a_t_e_u_p
+type: parsed
+protocol: NECext
+address: 86 73 00 00
+command: E0 1F 00 00
+#
+name: P_o_w_e_r_o_f_f
+type: parsed
+protocol: NECext
+address: 86 73 00 00
+command: 98 67 00 00
+#
+name: P_o_w_e_r_o_n
+type: parsed
+protocol: NECext
+address: 86 73 00 00
+command: 03 FC 00 00
+#
+name: Y_e_l_l_o_w
+type: raw
+frequency: 20793
+duty_cycle: 0.330000
+data: 5290 5324 451 95952 8437 2277 536 95980 8865 2278 549 96002 7617 2278 507 96011 7712 2280 507 96029 8937 2277 549 200000

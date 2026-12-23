@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 96 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 95 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 94 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 93 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 92 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 91 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 90 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: D1 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 82 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: D5 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 80 00 00 00
+#
+name: AM_FM
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 8F 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 88 00 00 00
+#
+name: Input_tape_1
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 8A 00 00 00
+#
+name: Input_tape_2
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 8B 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 89 00 00 00
+#
+name: Input_Video_Aux
+type: raw
+frequency: 22979
+duty_cycle: 0.330000
+data: 7398 4518 398 593 442 1719 442 593 443 1719 444 1719 506 593 492 593 522 593 522 1719 507 593 523 1719 463 593 463 593 448 1719 449 1719 450 1719 450 593 451 593 450 1718 451 592 523 592 523 592 508 592 481 1718 494 1718 495 1718 509 592 508 1718 522 1718 523 1718 522 1718 522 592 509 40017 8941 2284 512 96223 8933 2283 523 96222 8941 2283 515 96226 8841 2286 523 200000
+#
+name: Shift_8-14
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 8E 00 00 00
+#
+name: Tuning_down
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 8D 00 00 00
+#
+name: Tuning_up
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 8C 00 00 00

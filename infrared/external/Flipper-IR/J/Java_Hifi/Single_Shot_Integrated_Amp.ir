@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: FF FF 00 00
+command: 03 FC 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: FF FF 00 00
+command: 07 F8 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: FF FF 00 00
+command: 0C F3 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: FF FF 00 00
+command: 15 EA 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: FF FF 00 00
+command: 19 E6 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: FF FF 00 00
+command: 47 B8 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: FF FF 00 00
+command: 45 BA 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 36068
+duty_cycle: 0.330000
+data: 3813 9701 549 1712 549 1712 549 1717 549 1712 549 1717 549 1712 544 1717 549 1717 549 1712 544 1717 549 1717 549 1712 544 1717 549 1717 549 1712 544 1717 549 1712 549 581 549 581 544 1717 549 1712 549 581 549 581 544 586 549 581 490 1771 549 1717 549 581 544 586 549 1712 549 1712 544 1717 549 30517 2341 133 2474 6310 549 96149 437 10821 176 200000
+#
+name: Power
+type: parsed
+protocol: NECext
+address: FF FF 00 00
+command: 1A E5 00 00

@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: EC 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: F5 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: F4 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: F3 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: F2 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: F1 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: F0 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: D4 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: D5 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: D3 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: D0 00 00 00
+#
+name: Connect
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: D8 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: E8 00 00 00
+#
+name: Input_next_work
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: E9 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: EB 00 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: EC 00 00 00
+#
+name: Wps
+type: parsed
+protocol: NEC
+address: 79 00 00 00
+command: D9 00 00 00

@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0E F1 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 10 EF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0B F4 00 00
+#
+name: Power
+type: raw
+frequency: 37802
+duty_cycle: 0.330000
+data: 9045 2288 554 96560 9045 2288 554 96560

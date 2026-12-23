@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: raw
+frequency: 26770
+duty_cycle: 0.330000
+data: 7471 4498 519 560 470 1678 503 560 486 560 466 1678 503 560 492 1678 429 1678 503 560 487 560 503 1678 503 560 503 1678 487 560 487 560 470 560 493 1678 472 1678 488 1678 446 1678 504 560 504 560 487 560 487 1678 504 560 503 560 503 560 487 560 503 1678 504 1678 520 1678 520 560 473 200000
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: D2 1C 00 00
+command: 5C A3 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 90 6F 00 00
+#
+name: Volume_down
+type: raw
+frequency: 38271
+duty_cycle: 0.330000
+data: 8910 4495 551 558 551 1676 550 558 551 558 551 1676 551 558 551 1676 550 1676 550 1676 551 558 551 558 551 558 551 1676 551 558 550 558 551 558 551 1676 551 1676 551 558 551 558 1116 558 551 558 550 558 550 558 550 558 550 1676 550 1676 551 1676 550 1676 539 1676 551 1676 551 42283 8943 4494 551 558 550 1676 550 558 540 558 550 1676 550 558 551 1676 551 1676 550 1676 551 557 550 558 551 558 551 1676 550 558 551 558 551 558 551 1676 550 1676 551 558 551 558 551 558 551 558 550 558 551 558 551 558 551 557 551 1676 551 1676 540 1676 550 1676 551 1676 540 1676 551 200000
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 05 FA 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 02 FD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: D2 12 00 00
+command: 53 AC 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: D2 12 00 00
+command: 54 AB 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 83 7C 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 85 7A 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 97 68 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 84 7B 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 82 7D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 12 00 00
+command: CB 34 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 9F 60 00 00
+#
+name: Input_bd
+type: parsed
+protocol: NECext
+address: D2 12 00 00
+command: 8C 73 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 53 0E 00 00
+#
+name: Input_cbl
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 0E F1 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 09 F6 00 00
+#
+name: Input_game
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 0D F2 00 00
+#
+name: Input_net
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 87 78 00 00
+#
+name: Input_pc
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 9C 63 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 0A F5 00 00
+#
+name: Input_strm_box
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 0C F3 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 0B F4 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 48 B7 00 00

@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 2B 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 6F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 6B 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 03 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 03 00 00
+#
+name: Damping
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 1B 00 00
+#
+name: Direct
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 17 00 00
+#
+name: Eq
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 2F 00 00
+#
+name: Ref
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 33 00 00

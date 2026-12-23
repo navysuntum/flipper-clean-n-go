@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 02 00 00 00
+#
+name: CCT_On_Off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 13 00 00 00
+#
+name: ColdWhite
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: Dim_+
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 01 00 00 00
+#
+name: Dim_-
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 36 00 00 00
+#
+name: Fan_+
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: Fan_-
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: Fan_On_Off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: RGB_On_Off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: RGB_Wechsel
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 14 00 00 00
+#
+name: Timer_1h_Off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 21 00 00 00
+#
+name: Timer_2h_Off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 22 00 00 00
+#
+name: Warmwhite
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 20 00 00 00

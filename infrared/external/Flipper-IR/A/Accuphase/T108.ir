@@ -1,0 +1,176 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 9E 61 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 91 6E 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 95 6A 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 99 66 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 9D 62 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 90 6F 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 94 6B 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 98 67 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 9C 63 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: D4 2B 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: DA 25 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: D0 2F 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: D4 2B 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: D0 2F 00 00
+#
+name: 10
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 9A 65 00 00
+#
+name: 11
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 96 69 00 00
+#
+name: 12
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 92 6D 00 00
+#
+name: 13
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 9F 60 00 00
+#
+name: 14
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 9B 64 00 00
+#
+name: 15
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 97 68 00 00
+#
+name: 16
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 93 6C 00 00
+#
+name: Down
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: D4 2B 00 00
+#
+name: Filter
+type: raw
+frequency: 38266
+duty_cycle: 0.330000
+data: 8954 4518 516 598 538 592 532 1702 532 598 532 572 532 593 496 200000
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: DC 23 00 00
+#
+name: Meter
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: D9 26 00 00
+#
+name: Mono
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: D6 29 00 00
+#
+name: Muting
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: DA 25 00 00
+#
+name: SELECTIVITY
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: DD 22 00 00
+#
+name: Up
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: D0 2F 00 00

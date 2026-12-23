@@ -1,0 +1,200 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 24 DB 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 50 AF 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 70 8F 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 70 8F 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 70 8F 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 50 AF 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 50 AF 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 6E 91 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 4F B0 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 4F B0 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 70 8F 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 50 AF 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 15 EA 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 70 8F 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 16 E9 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 4F B0 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 6D 92 00 00
+#
+name: Bass_down
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 47 B8 00 00
+#
+name: Bass_up
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 48 B7 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 6B 94 00 00
+#
+name: Input_hdmi_arc
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 2A D5 00 00
+#
+name: Input_hdmi_in
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 2F D0 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 6C 93 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 6C 93 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 24 DB 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 2C D3 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 5E A1 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 2D D2 00 00
+#
+name: Night
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 7A 85 00 00
+#
+name: Surround
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 1A E5 00 00
+#
+name: Treble_down
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 43 BC 00 00
+#
+name: Treble_up
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 41 BE 00 00
+#
+name: Tv
+type: parsed
+protocol: NECext
+address: D9 14 00 00
+command: 2E D1 00 00

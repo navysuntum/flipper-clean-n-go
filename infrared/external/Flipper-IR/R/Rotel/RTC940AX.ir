@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 1F 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 67 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 63 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 5F 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 57 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 53 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 4F 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 4B 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 47 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 43 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 3F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 7B 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 77 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 7F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 03 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 03 00 00
+#
+name: Am_Fm_Toggle
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 0F 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 1F 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 1B 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 0A F5 00 00
+#
+name: Input_tape1
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 13 00 00
+#
+name: Input_tape2
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 23 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 17 00 00

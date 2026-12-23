@@ -1,0 +1,248 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 65 9A 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6F 90 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6F 90 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 73 8C 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 77 88 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6B 94 00 00
+#
+name: 0
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 173 4825 126 4877 126 4873 126 64876 198 4799 126 4872 203 4800 228 4770 203 4795 203 4799 203 4795 203 93000
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 70 8F 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6F 90 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6E 91 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6D 92 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 7A 85 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 7B 84 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 69 96 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 7C 83 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 60 9F 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 60 9F 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 77 88 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 77 88 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6D 92 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6C 93 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6B 94 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6A 95 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 69 96 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 61 9E 00 00
+#
+name: Power_Toggle
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 61 9E 00 00
+#
+name: Settings
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 67 98 00 00
+#
+name: Angle
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 7F 80 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 79 86 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 64 9B 00 00
+#
+name: Page_down
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 75 8A 00 00
+#
+name: Page_up
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 71 8E 00 00
+#
+name: Photo
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 62 9D 00 00
+#
+name: Quick_Jump
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 78 87 00 00
+#
+name: Quick_Jump-
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 76 89 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 7E 81 00 00
+#
+name: Skip
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 74 8B 00 00
+#
+name: Slide_show
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 68 97 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 7D 82 00 00
+#
+name: Video
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 63 9C 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 66 99 00 00

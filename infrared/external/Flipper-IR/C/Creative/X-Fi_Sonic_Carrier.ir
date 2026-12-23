@@ -1,0 +1,416 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 14 EB 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 1F E0 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 09 F6 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 09 F6 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 05 FA 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 20 DF 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 26 D9 00 00
+#
+name: E
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 2C D3 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 30 CF 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 31 CE 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 29 D6 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 28 D7 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 2B D4 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 2A D5 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 07 F8 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 04 FB 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 01 FE 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 0C F3 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 03 FC 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 0A F5 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 21 DE 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 1E E1 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 20 DF 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 20 DF 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 23 DC 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 25 DA 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 26 D9 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 24 DB 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 22 DD 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 08 F7 00 00
+#
+name: A
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 28 D7 00 00
+#
+name: B
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 29 D6 00 00
+#
+name: Bass_up
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 0F F0 00 00
+#
+name: Bluetooth_headphone
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 1D E2 00 00
+#
+name: Bt-_headphone
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 1D E2 00 00
+#
+name: C
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 2A D5 00 00
+#
+name: D
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 2B D4 00 00
+#
+name: F
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 2C D3 00 00
+#
+name: Hdmi_tv_arc
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 36 C9 00 00
+#
+name: Hdmi-in_1
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 32 CD 00 00
+#
+name: Hdmi-in2
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 33 CC 00 00
+#
+name: Hdmi-in3
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 34 CB 00 00
+#
+name: Hdmi-in4
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 35 CA 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 1C E3 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 10 EF 00 00
+#
+name: Input_line
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 0E F1 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 11 EE 00 00
+#
+name: Input_sd
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 14 EB 00 00
+#
+name: Input_wi-fi
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 0D F2 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 12 ED 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 15 EA 00 00
+#
+name: Lineout
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 1B E4 00 00
+#
+name: Mic
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 17 E8 00 00
+#
+name: Mouse_mode
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 2E D1 00 00
+#
+name: Optical_in1
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 3D C2 00 00
+#
+name: Optical_in2
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 3E C1 00 00
+#
+name: Reverb
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 18 E7 00 00
+#
+name: Reverb_-
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 19 E6 00 00
+#
+name: Sbx
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 16 E9 00 00
+#
+name: Sd_card1
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 37 C8 00 00
+#
+name: Sd_card2
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 38 C7 00 00
+#
+name: Sd_card3
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 39 C6 00 00
+#
+name: Sd_card4
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 3A C5 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 0B F4 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 06 F9 00 00
+#
+name: Speaker_out
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 1A E5 00 00
+#
+name: Usb1
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 3B C4 00 00
+#
+name: Usb2
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 3C C3 00 00
+#
+name: X-fi
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 2F D0 00 00

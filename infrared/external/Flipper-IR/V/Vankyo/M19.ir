@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9A 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 93 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 93 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A4 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A4 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9E 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9A 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9C 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 88 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 95 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8C 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 91 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A4 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A4 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9A 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 99 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9E 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9B 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 95 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A8 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A8 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 97 00 00 00

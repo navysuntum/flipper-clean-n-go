@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 5F A0 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 50 AF 00 00
+#
+name: Dauerlicht
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 3A C5 00 00
+#
+name: HELLIGKEIT_-
+type: raw
+frequency: 38449
+duty_cycle: 0.330000
+data: 597 581 554 1707 554 1707 554 1707 554 1707 554 1707 554 1712 554 582 554 1707 554 38448 8997 2288 554 107211 549 200000
+#
+name: Hellogkeit_+
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 4A B5 00 00
+#
+name: Timer_2_Stunde
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 3F C0 00 00
+#
+name: Timer_4_Stunden
+type: raw
+frequency: 37778
+duty_cycle: 0.330000
+data: 634 1654 528 581 554 582 554 1707 554 1712 554 1707 549 1712 554 1712 554 582 554 1707 549 581 554 576 554 576 554 582 554 582 554 582 554 1707 554 582 554 1707 554 1712 554 38688 8997 2288 554 200000
+#
+name: Timer_6_Stunden
+type: raw
+frequency: 38928
+duty_cycle: 0.330000
+data: 581 1717 544 1712 554 582 554 1712 554 582 554 582 554 1707 549 1712 554 1707 554 1712 554 582 554 582 554 1707 549 581 554 582 554 1707 554 582 554 1712 554 582 554 1712 554 582 554 1707 554 576 554 582 554 1707 554 582 554 1712 554 582 554 1707 554 582 554 1712 554 1707 554 38886 9008 2282 549 200000
+#
+name: Timer_8_Stunden
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 2C D3 00 00

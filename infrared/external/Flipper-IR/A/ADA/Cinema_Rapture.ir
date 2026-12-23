@@ -1,0 +1,422 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: FC 03 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: FF 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: FF 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: EF 10 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: EF 10 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: FF 00 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: F0 0F 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: F9 06 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: F8 07 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: F7 08 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: F6 09 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: F5 0A 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: F4 0B 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: F3 0C 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: F2 0D 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: F1 0E 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 03 FC 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 02 FD 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: FC 03 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 01 FE 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 04 FB 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: FB 04 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 00 FF 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: EE 11 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: EF 10 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: EF 10 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: FC 03 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: FE 01 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: FF 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: FD 02 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: FB 04 00 00
+#
+name: 10
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: FA 05 00 00
+#
+name: BassADown
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 1C E3 00 00
+#
+name: BassAUp
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 1B E4 00 00
+#
+name: BassBDown
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 1E E1 00 00
+#
+name: BassBUp
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 1D E2 00 00
+#
+name: Direct2_0
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 3E C1 00 00
+#
+name: Direct7_1
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 65 9A 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 19 E6 00 00
+#
+name: Input_prev
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 1A E5 00 00
+#
+name: Input1
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 05 FA 00 00
+#
+name: Input10
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 0E F1 00 00
+#
+name: Input11
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 0F F0 00 00
+#
+name: Input12
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 10 EF 00 00
+#
+name: Input13
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 11 EE 00 00
+#
+name: Input14
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 12 ED 00 00
+#
+name: Input15
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 13 EC 00 00
+#
+name: Input16
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 14 EB 00 00
+#
+name: Input17
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 15 EA 00 00
+#
+name: Input18
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 16 E9 00 00
+#
+name: Input19
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 17 E8 00 00
+#
+name: Input2
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 06 F9 00 00
+#
+name: Input20
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 18 E7 00 00
+#
+name: Input3
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 07 F8 00 00
+#
+name: Input4
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 08 F7 00 00
+#
+name: Input5
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 09 F6 00 00
+#
+name: Input6
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 0A F5 00 00
+#
+name: Input7
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 0B F4 00 00
+#
+name: Input8
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 0C F3 00 00
+#
+name: Input9
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 0D F2 00 00
+#
+name: Loudness
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 3B C4 00 00
+#
+name: Mode_down
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 3D C2 00 00
+#
+name: Mode_up
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 3C C3 00 00
+#
+name: Mono
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 40 BF 00 00
+#
+name: PEQ
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: C9 36 00 00
+#
+name: Stereo
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 3F C0 00 00
+#
+name: TrebADown
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 20 DF 00 00
+#
+name: TrebAUp
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 1F E0 00 00
+#
+name: TrebBDown
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 22 DD 00 00
+#
+name: TrebBUp
+type: parsed
+protocol: NECext
+address: AD A0 00 00
+command: 21 DE 00 00

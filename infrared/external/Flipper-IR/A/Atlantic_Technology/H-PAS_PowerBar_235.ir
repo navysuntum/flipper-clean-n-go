@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0A F5 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 18 E7 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 03 FC 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 68 97 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 48 B7 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: A8 57 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 00 FF 00 00
+#
+name: 2c_mode
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: E2 1D 00 00
+#
+name: 3c_mode
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 92 6D 00 00
+#
+name: 5c_mode
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: A2 5D 00 00
+#
+name: 5e_mode
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 62 9D 00 00
+#
+name: Bass_down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 82 7D 00 00
+#
+name: Bass_up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 02 FD 00 00
+#
+name: Input_s1
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0A F5 00 00
+#
+name: Input_s2
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: D2 2D 00 00
+#
+name: Input_s3
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 32 CD 00 00
+#
+name: Input_s4
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 72 8D 00 00
+#
+name: Input_s5
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: F2 0D 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: AA 55 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 04 FB 00 00
+#
+name: Speech
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 01 FE 00 00
+#
+name: Treble_down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: F8 07 00 00
+#
+name: Treble_up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 78 87 00 00

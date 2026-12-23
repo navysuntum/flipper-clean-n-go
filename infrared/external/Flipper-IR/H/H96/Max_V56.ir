@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: raw
+frequency: 37711
+duty_cycle: 0.330000
+data: 570 582 554 576 549 581 549 1701 512 1685 554 1680 549 1685 549 1685 554 1680 549 1685 549 1685 554 576 554 1680 528 576 549 576 549 1685 549 581 549 581 549 581 549 1685 554 576 554 1680 549 1685 549 576 549 1685 549 1685 538 1686 554 576 549 39707 8933 2261 554 95808
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 87 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 83 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 73 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 27 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 40 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 39 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 13 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 37 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 38 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 81 00 00 00
+#
+name: Mouse_Click
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 48 00 00 00

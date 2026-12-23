@@ -1,0 +1,278 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C7 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C5 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C5 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C5 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 96 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: D4 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: D3 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: D2 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: D1 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: D0 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 86 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 93 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 88 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 98 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C5 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C7 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 92 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C6 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8C 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 88 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C7 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C9 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C5 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C8 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C6 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 81 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 81 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C3 00 00 00
+#
+name: 3d
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 93 00 00 00
+#
+name: Aspect
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 98 00 00 00
+#
+name: Brightnessmode
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 96 00 00 00
+#
+name: Freeze
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8B 00 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 86 00 00 00
+#
+name: Input_vga
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: D0 00 00 00
+#
+name: Input_video
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: D1 00 00 00
+#
+name: Keystone_down
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 84 00 00 00
+#
+name: Keystone_up
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 85 00 00 00
+#
+name: L
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: CB 00 00 00
+#
+name: Page_down
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C1 00 00 00
+#
+name: Page_up
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C2 00 00 00
+#
+name: R
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: CC 00 00 00
+#
+name: Re_Sync
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C4 00 00 00
+#
+name: User1
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: D2 00 00 00
+#
+name: User2
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: D3 00 00 00
+#
+name: User3
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: D4 00 00 00

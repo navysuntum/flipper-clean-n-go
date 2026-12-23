@@ -1,0 +1,374 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 16 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: A4 00 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 1E E1 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 1A E5 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 1D E2 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: B2 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: B1 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: EC 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: EB 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: EA 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: E9 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: E8 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: E7 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: E6 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: E5 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 7F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 7E 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 18 E7 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 17 E8 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 1B E4 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 84 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 7E 00 00 00
+#
+name: Audio_sel
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: C3 00 00 00
+#
+name: Display
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: C2 00 00 00
+#
+name: Input_am
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 55 2A 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 15 00 00 00
+#
+name: Input_dtv_cbl
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 54 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: C1 00 00 00
+#
+name: Input_dvr
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 13 00 00 00
+#
+name: Input_fm
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 58 27 00 00
+#
+name: Input_md_cdr
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: C9 00 00 00
+#
+name: Input_multi_chin
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 87 00 00 00
+#
+name: Input_sirius
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 81 FE 00 00
+#
+name: Input_v-aux_dock
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 55 00 00 00
+#
+name: Input_vcr
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 0F 00 00 00
+#
+name: Input_xm
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: B4 00 00 00
+#
+name: Inputtuner
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 16 00 00 00
+#
+name: Ipod_display
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 15 EA 00 00
+#
+name: Ipod_down
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 14 EB 00 00
+#
+name: Ipod_enter
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 11 EE 00 00
+#
+name: Ipod_left
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 10 EF 00 00
+#
+name: Ipod_menu
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 0F F0 00 00
+#
+name: Ipod_right
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 12 ED 00 00
+#
+name: Ipod_up
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 0E F1 00 00
+#
+name: Level
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 86 00 00 00
+#
+name: Power_off-all
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1E 00 00 00
+#
+name: Power_on-all
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1D 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 1C E3 00 00

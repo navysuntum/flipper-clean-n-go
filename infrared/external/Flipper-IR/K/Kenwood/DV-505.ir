@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: B6 0C 00 00
+command: 17 E8 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: B6 0C 00 00
+command: 13 EC 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: B6 0C 00 00
+command: 16 E9 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: B6 0C 00 00
+command: C2 3D 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: B6 0C 00 00
+command: D7 28 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 37589
+duty_cycle: 0.330000
+data: 612 12886 13508 21340 47 1073 1130 1115 175 2049 484 652 431 1809 564 1702 538 571 559 571 532 1702 559 571 538 592 532 41073 8986 2256 532 96214 8980 2257 532 96214 8980 2257 538 96208 8980 2262 532 96220 8975 2267 516 96214 8980 2257 532 96198 8991 2257 538 96198 8986 2262 538 96198 8986 2256 532 96214 8980 2257 522 200000
+#
+name: Ok
+type: raw
+frequency: 38079
+duty_cycle: 0.330000
+data: 8938 4523 532 572 564 1702 538 1702 559 571 532 1708 554 1675 559 571 559 1681 564 566 559 571 538 1702 559 1675 559 571 564 566 532 572 564 566 559 1675 564 1702 527 593 532 572 564 1702 532 572 559 1707 538 1702 298 832 111 993 58 51707 8959 2257 559 96214 8954 2256 559 96214 8954 2256 559 96214 8954 2256 554 96214 8954 2256 559 96214 8959 2257 559 96225 8943 2257 564 96209 8959 2257 559 96214 8954 2272 533 200000
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: B6 0C 00 00
+command: D8 27 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: B6 0C 00 00
+command: D6 29 00 00

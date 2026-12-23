@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 1F F8 00 00
+command: 40 BF 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 1F F8 00 00
+command: 86 79 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 1F F8 00 00
+command: 39 C6 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 1F F8 00 00
+command: 14 EB 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 1F F8 00 00
+command: 58 A7 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 1F F8 00 00
+command: 80 7F 00 00
+#
+name: Rear
+type: parsed
+protocol: NECext
+address: 1F F8 00 00
+command: 1B E4 00 00
+#
+name: Rear_volume_down
+type: parsed
+protocol: NECext
+address: 1F F8 00 00
+command: 91 6E 00 00
+#
+name: Rear_volume_up
+type: parsed
+protocol: NECext
+address: 1F F8 00 00
+command: 49 B6 00 00
+#
+name: Stereo
+type: parsed
+protocol: NECext
+address: 1F F8 00 00
+command: 96 69 00 00

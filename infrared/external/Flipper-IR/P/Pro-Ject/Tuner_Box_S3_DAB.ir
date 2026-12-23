@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 4E 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 4D 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 4C 00 00 00
+#
+name: Forward
+type: raw
+frequency: 38447
+duty_cycle: 0.330000
+data: 8911 2278 543 95670 8916 2262 554 95670 8916 2262 549 200000
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 18 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1F 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 42 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 19 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 41 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 10 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 13 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 14 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1E 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 15 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 12 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0B 00 00 00
+#
+name: Add_Favorit
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1D 00 00 00
+#
+name: Choose_Favorit
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 17 00 00 00
+#
+name: Equalizer
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 11 00 00 00

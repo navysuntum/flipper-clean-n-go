@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 13 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 0C 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 1C 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 0D 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 1B 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 1B 00 00 00
+#
+name: Am_Fm
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 0F 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 20 00 00 00
+#
+name: Input_tape
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: A0 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 0B 00 00 00
+#
+name: Input_video1
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 0A 00 00 00
+#
+name: Input_video2
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 09 00 00 00
+#
+name: Input_video3
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: E0 00 00 00
+#
+name: Preset_next
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 12 00 00 00
+#
+name: Presets
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 11 00 00 00

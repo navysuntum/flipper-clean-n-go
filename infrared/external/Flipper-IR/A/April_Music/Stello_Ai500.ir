@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 18 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 43 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 13 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 47 00 00 00
+#
+name: Input_bal
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 44 00 00 00
+#
+name: Input_bypass
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 4B 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 45 00 00 00
+#
+name: Input_digital
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 49 00 00 00
+#
+name: Input_ipod
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 4A 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 46 00 00 00

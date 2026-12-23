@@ -1,0 +1,182 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 17 E8 00 00
+#
+name: Play
+type: raw
+frequency: 20202
+duty_cycle: 0.330000
+data: 8118 2285 479 95988 8606 2282 503 95987 8136 2281 536 95987 8835 2280 550 95987 8942 2280 550 95987 8930 2280 550 95987 8942 2280 550 95987 8942 2280 550 95987 8942 2279 550 200000
+#
+name: Pause
+type: raw
+frequency: 20338
+duty_cycle: 0.330000
+data: 295 10394 196 95990 7780 2284 452 95989 7552 2283 440 95989 7355 2282 421 95989 7430 2282 487 95989 8348 2281 506 95989 8318 2281 550 95988 8717 2281 509 95988 8692 2281 537 95988 8846 2281 537 200000
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 55 AA 00 00
+#
+name: 9
+type: raw
+frequency: 43556
+duty_cycle: 0.330000
+data: 7806 2282 504 95988 8943 2280 550 95988 8942 2280 550 95987 8932 2279 550 95987 8942 2278 550 95987 8942 2278 550 95987 8942 2278 550 95987 8934 2278 550 95987 8942 2278 550 95987 8934 2278 550 95987 8928 2278 550 95987 8928 2278 550 95987 8942 2278 543 95986 8935 2278 550 200000
+#
+name: 8
+type: raw
+frequency: 21545
+duty_cycle: 0.330000
+data: 7844 2284 453 95989 8410 2281 507 95988 8507 2281 522 95988 8620 2281 522 95989 8523 2281 550 95989 8696 2281 523 95989 8755 2281 550 95989 8861 2281 537 95989 8613 2281 550 200000
+#
+name: 7
+type: raw
+frequency: 20238
+duty_cycle: 0.330000
+data: 3014 2285 485 95990 7380 2282 464 95987 8942 2280 550 95987 8942 2280 550 95987 8931 2279 550 95987 8942 2279 550 95987 8921 2279 550 95988 8920 2279 550 95988 8920 2280 550 95988 8905 2280 550 200000
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 5E A1 00 00
+#
+name: 5
+type: raw
+frequency: 20286
+duty_cycle: 0.330000
+data: 5373 2285 485 95991 7898 2284 460 95991 7593 2283 442 95990 7396 2282 438 95990 7550 2282 503 95990 8096 2282 489 95990 8439 2281 536 95990 8488 2281 507 200000
+#
+name: 4
+type: raw
+frequency: 21169
+duty_cycle: 0.330000
+data: 7983 2284 463 95990 7199 2282 454 95988 8595 2281 550 95988 8929 2280 550 95988 8942 2280 550 95988 8942 2280 550 95989 8942 2281 550 200000
+#
+name: 3
+type: raw
+frequency: 20408
+duty_cycle: 0.330000
+data: 245 10500 147 96043 7519 2283 436 95988 8168 2281 521 95988 8660 2281 508 95988 8509 2281 537 95989 8236 2281 536 95989 8613 2281 508 95989 8581 2281 523 95989 8433 2281 550 200000
+#
+name: 2
+type: raw
+frequency: 20361
+duty_cycle: 0.330000
+data: 442 9842 196 95991 7455 2283 435 95989 8517 2281 522 95988 8942 2280 550 95988 8941 2280 550 95988 8942 2280 550 95988 8943 2280 550 95988 8942 2280 550 95990 7511 2283 442 200000
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 5B A4 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 1C E3 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 10 EF 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 11 EE 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 18 E7 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 50 AF 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 58 A7 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 5F A0 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 5D A2 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 1A E5 00 00
+#
+name: Arrow_down
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 14 EB 00 00
+#
+name: Arrow_right
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 1E E1 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 12 ED 00 00
+#
+name: Arrow_left
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 16 E9 00 00
+#
+name: Arrow_up
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 0E F1 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 57 A8 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: Vod
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 5C A3 00 00

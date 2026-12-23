@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: raw
+frequency: 38192
+duty_cycle: 0.330000
+data: 165 108000 757 8245 266 1979 288 96592 4485 4523 528 1717 528 200000
+#
+name: Play_pause
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 4F 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 06 00 00 00
+#
+name: Volume_down
+type: raw
+frequency: 37932
+duty_cycle: 0.330000
+data: 165 107973 58 108032 4474 4523 528 1712 522 200000
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 17 00 00 00
+#
+name: Home
+type: raw
+frequency: 39046
+duty_cycle: 0.330000
+data: 2805 6240 522 592 528 592 522 1718 528 1712 522 598 528 1712 522 598 528 592 528 592 522 598 528 1712 522 1718 528 592 528 1717 528 592 528 592 522 598 528 1712 522 598 528 1712 522 598 528 592 528 592 522 1718 528 1712 522 598 528 1712 528 597 522 1718 528 1712 522 1718 528 592 522 46992 4490 4518 544 1696 544 96314 4485 4523 544 1696 549 96309 4490 4518 544 1696 544 200000
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1E 00 00 00
+#
+name: Function
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 8A 00 00 00
+#
+name: OK_Google
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 55 00 00 00
+#
+name: Sound_Effect
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 2F 00 00 00

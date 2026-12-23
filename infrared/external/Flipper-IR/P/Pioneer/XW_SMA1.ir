@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 99 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 0B 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 0A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 1C 00 00 00

@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: raw
+frequency: 37850
+duty_cycle: 0.330000
+data: 8992 2266 549 96379 9002 2267 549 96384
+#
+name: Channel_up
+type: raw
+frequency: 37880
+duty_cycle: 0.330000
+data: 602 96368 8997 2267 549 96357 8997 2272 554 96363 9002 2267 554 96347 9002 2267 549 96363 8992 2266 554 96347 8997 2267 549 96352 8997 2267 554 96347 8997 2267 549 96352 9002 2267 549 96357 9002 2267 554 96368 9002 2267 549 96368 9002 2267 549 96373 9002 2267 549 96368 8954 2267 554 96358 9002 2267 554 96363 8997 2267 549 96373 8997 2272 554 96358 8997 2272 554 96352 8997 2272 554 96363 554 96374 9002 2267 554 96379 390 447 390 447 390 447 390 447
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 07 F8 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 04 FB 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 16 E9 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 18 E7 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 14 EB 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 17 E8 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 15 EA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 43 BC 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 44 BB 00 00
+#
+name: Recent
+type: raw
+frequency: 37871
+duty_cycle: 0.330000
+data: 8997 2267 554 96374 8997 2272 549 96368
+#
+name: Setup
+type: raw
+frequency: 37888
+duty_cycle: 0.330000
+data: 2352 4538 533 576 549 576 549 581 554 576 554 576 554 576 554 576 554 576 554 1702 549 1707 554 1702 549 1707 554 1702 549 1707 554 576 554 1702 549 576 549 1707 554 1702 549 1707 554 576 554 576 554 1702 549 576 549 1707 554 576 554 576 554 576 549 1707 554 1702 554 576 549 1701 554 40992 9002 2267 554 96368

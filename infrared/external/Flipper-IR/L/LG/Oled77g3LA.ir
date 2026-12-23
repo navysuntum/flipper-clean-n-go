@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 43 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 7C 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 28 00 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 38066
+duty_cycle: 0.330000
+data: 8958 4499 551 569 551 569 551 1703 551 569 552 569 552 569 552 569 551 569 551 1703 1124 569 551 1703 551 1703 551 1703 551 1703 551 1703 551 1703 551 569 551 569 552 569 551 569 551 569 551 1703 551 569 551 569 551 1703 552 1704 551 1703 551 1703 551 1703 551 569 551 1704 551 40028 8958 2258 551 200000
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 06 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 44 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 07 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 40 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00

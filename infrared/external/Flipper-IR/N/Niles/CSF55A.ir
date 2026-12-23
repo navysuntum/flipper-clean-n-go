@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1E 00 00 00
+#
+name: Power_Toggle
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1E 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0E 00 00 00
+#
+name: Volume_Center_Down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 08 00 00 00
+#
+name: Volume_Left_Down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 07 00 00 00
+#
+name: Volume_Right_Down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 09 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: Volume_Center_Up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 05 00 00 00
+#
+name: Volume_Left_Up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: Volume_Right_Up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Wide_mode
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0C 00 00 00

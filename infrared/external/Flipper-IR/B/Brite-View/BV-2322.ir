@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: A1 00 00 00
+#
+name: Channel
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: A3 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 05 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 05 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: A4 00 00 00
+#
+name: Wide
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: A2 00 00 00

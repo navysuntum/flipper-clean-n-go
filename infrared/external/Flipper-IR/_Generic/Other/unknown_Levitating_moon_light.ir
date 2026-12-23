@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: raw
+frequency: 37787
+duty_cycle: 0.330000
+data: 6166 7286 366 756 556 569 556 568 556 568 557 568 558 568 557 568 556 567 556 1675 557 1677 556 1677 556 1676 552 567 556 1675 555 1675 555 1674 555 566 555 1674 555 565 555 565 555 565 555 565 555 565 555 565 555 1674 555 565 555 1673 555 1673 555 1673 555 1673 555 1672 555 1673 555 40916 9007 2252 555 200000
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 03 FC 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 06 F9 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 05 FA 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 04 FB 00 00
+#
+name: Brighter
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 00 FF 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 01 FE 00 00
+#
+name: Fade
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 13 EC 00 00
+#
+name: Flash
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0B F4 00 00
+#
+name: Light_blue
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0A F5 00 00
+#
+name: Light_green
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 09 F6 00 00
+#
+name: light_red
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 08 F7 00 00
+#
+name: lighter_blue
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0E F1 00 00
+#
+name: lighter_green
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 09 F6 00 00
+#
+name: lighter_red
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0C F3 00 00
+#
+name: lightest_blue
+type: raw
+frequency: 37909
+duty_cycle: 0.330000
+data: 8995 4500 555 567 555 568 555 568 555 568 555 568 555 569 556 569 555 569 556 1678 556 1679 556 1680 154 186503 8998 2253 554 200000
+#
+name: lightest_green
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 15 EA 00 00
+#
+name: lightest_red
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 14 EB 00 00
+#
+name: Smooth
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 17 E8 00 00
+#
+name: Strobe
+type: raw
+frequency: 29197
+duty_cycle: 0.330000
+data: 274 102 118 571 556 1679 556 1677 555 1676 555 1675 554 1675 555 1675 554 1674 555 566 554 565 554 565 554 565 554 565 554 565 554 565 554 565 554 1674 554 1674 554 1674 554 1673 554 40936 8999 2254 554 96137 8997 2255 555 200000
+#
+name: v_light_blue
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 12 ED 00 00
+#
+name: v_light_green
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 12 ED 00 00
+#
+name: v_light_red
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 10 EF 00 00
+#
+name: White
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 07 F8 00 00

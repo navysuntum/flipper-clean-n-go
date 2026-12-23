@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 56 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 55 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 54 00 00 00
+#
+name: Red
+type: raw
+frequency: 37557
+duty_cycle: 0.330000
+data: 9082 2272 554 96875 9018 2272 560 96869
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 0A 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 43 00 00 00
+#
+name: Reverse
+type: raw
+frequency: 38326
+duty_cycle: 0.330000
+data: 9072 4538 554 1718 538 582 560 576 554 582 554 1712 560 1706 554 582 554 582 560 576 554 1712 554 1712 554 1712 560 576 533 581 554 1712 560 1706 554 1707 554 582 554 582 560 1706 554 576 554 582 181 955 26 166464
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 06 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 47 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 04 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 46 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 00 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 01 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 4D 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 4A 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 48 00 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 35580
+duty_cycle: 0.330000
+data: 634 40112 2442 8816 560 96906
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 44 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 1E 00 00 00
+#
+name: Next
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 4B 00 00 00
+#
+name: Previous
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 08 00 00 00
+#
+name: Setting
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 5D 00 00 00

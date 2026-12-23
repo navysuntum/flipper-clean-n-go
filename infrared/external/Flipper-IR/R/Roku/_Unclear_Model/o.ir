@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 55 AA 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 4C B3 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 34 CB 00 00
+#
+name: Volume_down
+type: raw
+frequency: 39133
+duty_cycle: 0.330000
+data: 629 12923 160 944 101 2144 213 917 149 2096 288 837 213 2037 421 1829 501 1749 554 1696 549 1696 549 1696 549 576 554 571 549 576 554 1696 554 1696 554 571 549 576 554 571 549 576 554 1696 549 576 554 576 554 1691 549 1696 549 1696 554 1696 554 1696 554 571 549 1696 549 1696 554 571 554 37824 9002 4518 554 571 549 1696 549 576 554 1696 549 576 554 1696 554 1696 554 1696 554 1696 549 1696 549 1696 554 576 554 571 554 576 549 1696 549 1696 549 576 554 571 554 576 549 576 554 1696 554 571 549 576 554 1696 554 1696 554 1696 549 1696 549 1696 554 576 554 1696 554 1696 549 571 554 37819 2165 11349 208 917 128 2122 154 971 80 2170 101 1024 53 2197 80 2170 53 2192 48 2197 53 2197 53 2197 26 200000
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 20 DF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 8F 70 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 03 FC 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 66 99 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 33 CC 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 2D D2 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 2A D5 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 1E E1 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 19 E6 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 17 E8 00 00

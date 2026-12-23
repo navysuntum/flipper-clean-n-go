@@ -1,0 +1,176 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 0F 00 00 00
+#
+name: Info
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 11 00 00 00
+#
+name: Play
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 07 00 00 00
+#
+name: Pause
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 07 00 00 00
+#
+name: Stop
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 1D 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 1B 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 15 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 60 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 01 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 16 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 20 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 1D 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 1F 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 1F 00 00 00
+#
+name: Brightness
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 12 00 00 00
+#
+name: Color
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 13 00 00 00
+#
+name: Dsc
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 1A 00 00 00
+#
+name: Fm_mode
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 0E 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 0F 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 07 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 17 00 00 00
+#
+name: Intro_Rep
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 0D 00 00 00
+#
+name: Nap
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 0A 00 00 00
+#
+name: Pty
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 14 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 1C 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 0B 00 00 00
+#
+name: Snooze
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 02 00 00 00
+#
+name: Ubs
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 19 00 00 00
+#
+name: Wec
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 09 00 00 00

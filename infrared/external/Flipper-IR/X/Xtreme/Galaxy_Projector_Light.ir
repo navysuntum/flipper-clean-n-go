@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0A 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 04 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 02 00 00 00
+#
+name: Ball_Colors
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 44 00 00 00
+#
+name: Flash
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 06 00 00 00
+#
+name: Nebula_Brightness_+_-
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 48 00 00 00
+#
+name: Nebula_Colors
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 05 00 00 00
+#
+name: Nebula_On_Off
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 09 00 00 00
+#
+name: Nebula_Rotation_+_-
+type: raw
+frequency: 21052
+duty_cycle: 0.330000
+data: 95 107015 7791 2264 533 95386 8891 2260 546 95380 7945 2263 546 200000
+#
+name: Power_On_Off
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 00 00 00 00
+#
+name: Stars_On_Off
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 01 00 00 00

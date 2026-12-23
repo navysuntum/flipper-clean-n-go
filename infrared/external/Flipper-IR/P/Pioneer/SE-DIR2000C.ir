@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Bass
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Bilingual
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Dolby_Headphone
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Dolby_plii
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00

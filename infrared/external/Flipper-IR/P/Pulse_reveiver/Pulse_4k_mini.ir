@@ -1,0 +1,224 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C7 38 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D4 2B 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 87 78 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C4 3B 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8B 74 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8A 75 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C8 37 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8F 70 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8E 71 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CC 33 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 93 6C 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 92 6D 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D5 2A 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D8 27 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C6 39 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: A5 5A 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: B8 47 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 9C 63 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: AC 53 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: A1 5E 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 95 6A 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C5 3A 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D2 2D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C1 3E 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CE 31 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 99 66 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CA 35 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DC 23 00 00
+#
+name: Aufnahme
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 80 7F 00 00
+#
+name: blau
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 84 7B 00 00
+#
+name: EPG
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D6 29 00 00
+#
+name: gelb
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C3 3C 00 00
+#
+name: gr_n
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C2 3D 00 00
+#
+name: Pulse_4K_Sprachwahl
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C3 3C 00 00
+#
+name: Pvr
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 82 7D 00 00
+#
+name: Rot
+type: raw
+frequency: 38249
+duty_cycle: 0.330000
+data: 319 13169 13498 35243 154 1712 532 1713 532 588 532 40038 8970 2262 522 200000
+#
+name: Teletext
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: A9 56 00 00

@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: FE 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: F6 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: BC 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: E2 00 00 00
+#
+name: Bass_treble
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: DD 00 00 00
+#
+name: BT_Connect
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: DB 00 00 00
+#
+name: BT_Connect_1
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: FD 00 00 00
+#
+name: louder
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: FA 00 00 00
+#
+name: Quieter
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: B8 00 00 00
+#
+name: radio_1
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: FB 00 00 00
+#
+name: Radio_2
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: BB 00 00 00
+#
+name: Radio_3
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: EB 00 00 00
+#
+name: Radio_4
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: E0 00 00 00
+#
+name: Radio_5
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: ED 00 00 00
+#
+name: Radio_6
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: DF 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: FD 00 00 00

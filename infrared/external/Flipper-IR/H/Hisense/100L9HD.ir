@@ -1,0 +1,314 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 12 ED 00 00
+#
+name: Info
+type: raw
+frequency: 22471
+duty_cycle: 0.330000
+data: 445 574 433 573 501 573 489 572 535 572 536 572 550 571 550 571 550 1675 550 1675 550 1674 550 1674 550 1674 550 1674 550 569 550 1673 550 569 550 569 550 1673 550 1673 550 568 550 568 550 568 550 568 550 1673 550 1673 550 568 550 568 550 1673 550 1673 550 1673 550 1673 550 41387 8959 2277 550 97041 8955 2277 550 200000
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 5C A3 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 3A C5 00 00
+#
+name: 0
+type: raw
+frequency: 43138
+duty_cycle: 0.330000
+data: 7812 2282 535 97094 8959 2277 550 96200 8959 2278 550 200000
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 09 F6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 08 F7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 07 F8 00 00
+#
+name: 6
+type: raw
+frequency: 20408
+duty_cycle: 0.330000
+data: 49 576 481 1679 446 1678 439 1678 460 1677 504 1677 519 1677 550 572 520 1677 521 572 535 1677 535 1677 521 572 520 572 520 572 505 572 520 572 520 1677 503 573 503 573 487 1677 486 1677 446 1678 502 1678 441 1678 466 150328 8959 2277 550 96225 8959 2276 550 200000
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 05 FA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 04 FB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 03 FC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 02 FD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 01 FE 00 00
+#
+name: Blue
+type: raw
+frequency: 20408
+duty_cycle: 0.330000
+data: 147 10992 488 576 490 576 490 576 488 576 488 576 488 576 486 576 485 576 485 1680 479 1680 478 1680 475 1680 477 1680 473 1680 469 575 472 1680 467 1680 467 575 466 1680 465 575 465 1680 463 575 464 1679 462 575 468 575 465 1679 462 575 463 1680 463 575 465 1680 465 575 467 1680 467 150330 8959 2279 550 200000
+#
+name: Yellow
+type: raw
+frequency: 38169
+duty_cycle: 0.330000
+data: 8960 4516 550 571 550 571 550 571 550 571 537 571 537 572 536 572 536 572 550 1677 535 1677 519 1678 482 1678 435 1679 447 1679 460 575 469 1680 482 576 441 576 147 200000
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 53 AC 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 52 AD 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: CA 35 00 00
+#
+name: Channel_down
+type: raw
+frequency: 38211
+duty_cycle: 0.330000
+data: 8924 4514 550 569 550 569 550 569 550 569 550 570 550 570 550 570 550 570 550 1674 550 1675 550 1675 550 1675 550 1675 550 1676 550 571 550 1677 550 1677 455 1678 442 574 461 1681 97 200000
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 43 BC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 0E F1 00 00
+#
+name: Channel_up
+type: raw
+frequency: 20408
+duty_cycle: 0.330000
+data: 49 576 485 575 468 1679 436 573 454 1677 504 572 535 1676 550 571 550 1676 550 1675 550 571 550 1675 550 41389 8959 2278 550 200000
+#
+name: Volume_up
+type: raw
+frequency: 38173
+duty_cycle: 0.330000
+data: 8959 2278 550 97067 8959 2277 550 96225 8954 2277 550 200000
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 14 EB 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 20 DF 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 48 B7 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 17 E8 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 18 E7 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 15 EA 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 19 E6 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 16 E9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 0D F2 00 00
+#
+name: Canal+
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 6C 93 00 00
+#
+name: Ch_list
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 21 DE 00 00
+#
+name: Deezer
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 66 99 00 00
+#
+name: Disney+
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 6A 95 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 7C 00 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 7D 00 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 7E 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 1D 00 00 00
+#
+name: Microphone
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: D5 2A 00 00
+#
+name: mototov_TV
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: A7 58 00 00
+#
+name: NBA_League_Pass
+type: parsed
+protocol: NECext
+address: 00 BA 00 00
+command: 01 FE 00 00
+#
+name: Netflix
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 2D D2 00 00
+#
+name: Prime_video
+type: raw
+frequency: 38212
+duty_cycle: 0.330000
+data: 8950 4515 550 569 1117 569 550 569 550 569 550 569 550 569 550 569 541 1674 550 1674 550 1674 550 1674 550 1674 550 1674 550 569 550 1674 550 1674 550 1674 550 569 550 1674 550 1674 550 1674 550 569 550 1674 550 569 550 569 550 1674 550 569 550 569 550 569 550 1674 550 569 550 41363 8950 2279 541 200000
+#
+name: Rakuten_tv
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: D9 26 00 00
+#
+name: RMC_Sport
+type: parsed
+protocol: NECext
+address: 00 BA 00 00
+command: 26 D9 00 00
+#
+name: SALTO
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 6D 92 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 1F E0 00 00
+#
+name: VIDAA_TV
+type: parsed
+protocol: NECext
+address: 00 BA 00 00
+command: 23 DC 00 00
+#
+name: Youtube
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: AA 55 00 00

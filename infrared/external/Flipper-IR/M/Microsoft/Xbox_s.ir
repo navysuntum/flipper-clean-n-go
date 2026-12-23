@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 68 97 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 67 98 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 66 99 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 65 9A 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 14 EB 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 70 8F 00 00
+#
+name: Reverse
+type: raw
+frequency: 38617
+duty_cycle: 0.330000
+data: 544 576 544 576 544 576 544 1749 522 1734 544 581 549 1728 544 1738 544 1733 549 576 549 1733 549 576 544 1733 549 576 549 576 549 587 522 576 549 1728 544 576 544 1733 549 576 549 1733 544 1733 544 1733 549 43189 8837 2315 549 96469 8848 2320 549 96411 8842 2315 549 96437 8842 2315 544 96341 8837 2315 549 96213 8832 2309 549 96213 8816 2309 544 96133 8821 2315 544 96128 8826 2310 544 96149 8821 2315 522 96075 8816 2309 544 96053 8810 2304 544 203946
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 13 EC 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 11 EE 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 0E F1 00 00
+#
+name: Channel_up
+type: raw
+frequency: 38949
+duty_cycle: 0.330000
+data: 1200 1045 517 576 544 1733 544 581 544 581 544 1733 544 576 544 576 549 576 549 1728 544 576 549 1733 544 1733 544 576 544 1728 544 1728 544 1733 528 187285 8837 4613 528 576 549 576 544 576 544 576 549 576 544 576 544 576 549 1728 544 576 549 576 544 576 544 1728 544 1728 538 576 544 1733 544 1733 544 576 544 1728 549 571 544 576 549 1728 544 576 544 576 544 576 544 1733 538 576 549 1728 544 1733 549 576 544 1728 544 1728 544 1733 544 187024
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 10 EF 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 6F 90 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 64 9B 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 23 DC 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 1F E0 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 21 DE 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 22 DD 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 20 DF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 1E E1 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 64 9B 00 00

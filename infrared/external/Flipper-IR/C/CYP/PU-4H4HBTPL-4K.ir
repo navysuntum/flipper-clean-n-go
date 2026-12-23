@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 40 AF 00 00
+command: 0E F1 00 00
+#
+name: Ch1
+type: parsed
+protocol: NECext
+address: 40 AF 00 00
+command: 01 FE 00 00
+#
+name: CH2
+type: parsed
+protocol: NECext
+address: 40 AF 00 00
+command: 03 FC 00 00
+#
+name: CH3
+type: parsed
+protocol: NECext
+address: 40 AF 00 00
+command: 02 FD 00 00
+#
+name: CH4
+type: parsed
+protocol: NECext
+address: 40 AF 00 00
+command: 19 E6 00 00

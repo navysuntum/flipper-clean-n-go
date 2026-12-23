@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 17 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 16 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 10 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 18 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 11 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 1C 00 00 00
+#
+name: Audio
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 1E 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 44 00 00 00
+#
+name: Side_a
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 4D 00 00 00
+#
+name: Side_b
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 4E 00 00 00

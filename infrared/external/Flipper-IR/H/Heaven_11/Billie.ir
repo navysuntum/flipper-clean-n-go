@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 90 51 00 00
+command: 0D F2 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 90 51 00 00
+command: 0E F1 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 90 51 00 00
+command: 0C F3 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 90 51 00 00
+command: 0E F1 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 90 51 00 00
+command: 11 EE 00 00
+#
+name: Dark_Mode
+type: parsed
+protocol: NECext
+address: 90 51 00 00
+command: 14 EB 00 00
+#
+name: Eversolo_Dac_10
+type: parsed
+protocol: NECext
+address: 90 51 00 00
+command: A1 5E 00 00
+#
+name: Favorite_2
+type: parsed
+protocol: NECext
+address: 90 51 00 00
+command: B2 4D 00 00
+#
+name: Favorite_3
+type: parsed
+protocol: NECext
+address: 90 51 00 00
+command: C3 3C 00 00
+#
+name: Input_left
+type: parsed
+protocol: NECext
+address: 90 51 00 00
+command: 62 9D 00 00
+#
+name: Input_right
+type: parsed
+protocol: NECext
+address: 90 51 00 00
+command: 61 9E 00 00
+#
+name: Mute_Sub_PreOut
+type: raw
+frequency: 27272
+duty_cycle: 0.330000
+data: 220 5660 2606 4504 557 571 557 571 556 570 556 570 557 1705 556 570 556 570 556 1705 556 1705 556 570 556 570 556 570 556 1705 546 570 556 1705 556 570 556 1705 556 1705 556 570 556 570 556 1705 556 570 556 570 556 570 556 570 556 570 556 1705 556 1705 556 570 547 1705 556 1705 556 1705 555 43084 8998 2259 555 96395 8994 2257 555 200000
+#
+name: Settings
+type: parsed
+protocol: NECext
+address: 90 51 00 00
+command: 12 ED 00 00
+#
+name: Turn_on
+type: parsed
+protocol: NECext
+address: 90 51 00 00
+command: 11 EE 00 00

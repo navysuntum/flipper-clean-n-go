@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: raw
+frequency: 20710
+duty_cycle: 0.330000
+data: 338 13070 503 568 502 1699 490 567 488 561 439 567 481 564 459 566 453 1697 467 565 448 565 443 559 519 563 504 1699 522 1696 537 1692 551 567 551 1693 551 1696 550 564 550 565 539 557 551 561 550 563 540 563 550 561 550 563 551 1698 550 1689 550 1697 550 1695 550 1695 551 1693 550 43784 8966 2271 550 96638 8951 2269 550 200000
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 82 70 00 00
+command: 33 CC 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 82 70 00 00
+command: 32 CD 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 82 70 00 00
+command: 31 CE 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 82 70 00 00
+command: 30 CF 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 82 70 00 00
+command: 05 FA 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 82 70 00 00
+command: 08 F7 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 82 70 00 00
+command: 02 FD 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 82 70 00 00
+command: 09 F6 00 00
+#
+name: A
+type: parsed
+protocol: NECext
+address: 82 70 00 00
+command: 12 ED 00 00

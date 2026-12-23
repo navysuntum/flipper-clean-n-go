@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A1 5E 00 00
+#
+name: Volume_down_1
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A1 5E 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: AA 55 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A2 5D 00 00
+#
+name: Volume_up_1
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A2 5D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A0 5F 00 00
+#
+name: Analog
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A6 59 00 00
+#
+name: Bass_Down
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: B0 4F 00 00
+#
+name: Bass_Up
+type: raw
+frequency: 37921
+duty_cycle: 0.330000
+data: 559 10715 20 96892 1626 123 271 9254 384 200000
+#
+name: Bass_treble
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: AB 54 00 00
+#
+name: Coax
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A3 5C 00 00
+#
+name: Eq
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: AC 53 00 00
+#
+name: Optical
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A4 5B 00 00
+#
+name: Treble_Down
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: B2 4D 00 00
+#
+name: Treble_Up
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: B1 4E 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A5 5A 00 00

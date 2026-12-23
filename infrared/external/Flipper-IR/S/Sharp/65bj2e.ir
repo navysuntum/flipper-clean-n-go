@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 5C A3 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 5F A0 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 50 AF 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 1F E0 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 1E E1 00 00
+#
+name: Power
+type: raw
+frequency: 38898
+duty_cycle: 0.330000
+data: 608 13002 554 582 448 688 389 747 368 768 341 795 288 848 304 821 314 827 341 1931 501 1771 549 1723 549 1723 554 1718 554 1718 549 1723 549 587 554 582 549 1723 554 582 554 1718 549 587 554 582 554 587 549 587 554 1718 554 582 554 1718 554 582 554 1718 549 1723 554 1718 554 1718 554 40736 2992 1749 4320 2298 549 96299 9056 2298 554 200000
+#
+name: Aus
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 0A F5 00 00

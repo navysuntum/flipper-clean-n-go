@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 02 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0A 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4D 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 17 00 00 00
+#
+name: 6
+type: raw
+frequency: 21868
+duty_cycle: 0.330000
+data: 3018 10007 466 1713 462 577 468 578 472 578 477 578 479 578 482 605 434 657 386 710 386 1846 471 1713 466 1713 465 1713 463 1713 461 1713 461 1713 414 1713 462 1713 461 577 468 1713 464 1713 464 578 471 578 477 578 480 578 433 631 385 1820 474 578 480 578 387 1820 474 1714 468 1714 466 39697 3067 7738 335 96654 3492 7235 431 96511 6493 3668 454 96480 7789 2267 445 200000
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 58 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4C 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 12 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0F 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4E 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 5B 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 40 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 5A 00 00 00
+#
+name: 10
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1D 00 00 00
+#
+name: Down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 16 00 00 00
+#
+name: Left
+type: raw
+frequency: 20689
+duty_cycle: 0.330000
+data: 145 2110 336 737 288 763 337 737 385 684 482 604 479 578 476 578 473 578 470 1713 450 1712 468 1712 471 1712 436 1711 496 1711 481 1711 435 1711 537 1711 507 1711 506 575 489 575 489 575 504 1711 476 575 553 575 489 575 488 575 472 1711 537 1711 523 1711 506 575 506 1711 553 39692 7672 2266 488 96463 8219 2265 538 96462 8246 2266 526 200000
+#
+name: Menue
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0D 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 5A 00 00 00
+#
+name: Preset
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 06 00 00 00
+#
+name: Right
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 15 00 00 00
+#
+name: Select
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 55 00 00 00
+#
+name: Up
+type: raw
+frequency: 21067
+duty_cycle: 0.330000
+data: 712 107477 7681 2480 445 96512 6309 4039 458 200000

@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 00 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 12 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 15 00 00 00
+#
+name: Input_analogue
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 00 00 00 00
+#
+name: Input_coaxial1
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 01 00 00 00
+#
+name: Input_coaxial2
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 02 00 00 00
+#
+name: Input_coaxial3
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 03 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 10 00 00 00
+#
+name: Input_optical1
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 04 00 00 00
+#
+name: Input_optical2
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 05 00 00 00
+#
+name: Input_optical3
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 06 00 00 00
+#
+name: Input_previous
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 11 00 00 00
+#
+name: Input_USB
+type: parsed
+protocol: SIRC
+address: 14 00 00 00
+command: 07 00 00 00

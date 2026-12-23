@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 1E E1 00 00
+#
+name: Input_1
+type: raw
+frequency: 38429
+duty_cycle: 0.330000
+data: 8959 4518 559 571 559 1670 554 1675 559 571 559 566 559 566 559 571 559 1675 559 1670 559 1675 559 571 559 1675 559 566 559 1675 554 1670 559 566 559 571 559 1675 559 566 559 566 559 566 559 571 559 571 559 598 528 200000
+#
+name: Input_2
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 06 F9 00 00
+#
+name: Input_3
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 08 F7 00 00
+#
+name: Input_4
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 04 FB 00 00

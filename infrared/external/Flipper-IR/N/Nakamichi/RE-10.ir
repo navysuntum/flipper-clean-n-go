@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 5D A2 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 10 EF 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 0C F3 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 5C A3 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 05 FA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 04 FB 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 04 FB 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 0A F5 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 03 FC 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 00 FF 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 08 F7 00 00
+#
+name: Input_Vcr_1
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 0B F4 00 00
+#
+name: Input_Vcr_2
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 07 F8 00 00
+#
+name: Input_video
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 01 FE 00 00
+#
+name: InputTape_Monitor
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 12 ED 00 00
+#
+name: Seek_down
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 5F A0 00 00
+#
+name: Seek_up
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 5E A1 00 00
+#
+name: Select_am
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 59 A6 00 00
+#
+name: Select_fm
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 58 A7 00 00
+#
+name: Surr_dolby_digital
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 40 BF 00 00
+#
+name: Surr_dts
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 0F F0 00 00
+#
+name: Surr_pro_logic
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 41 BE 00 00
+#
+name: Surround_hall
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 55 AA 00 00
+#
+name: Surround_natural
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 54 AB 00 00
+#
+name: Volume_mute
+type: parsed
+protocol: NECext
+address: 82 5D 00 00
+command: 0C F3 00 00

@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1C 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1C 00 00 00
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0B 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 08 00 00 00
+#
+name: Green
+type: raw
+frequency: 38290
+duty_cycle: 0.330000
+data: 532 492 474 619 532 593 532 1702 532 593 532 1702 532 1729 532 1702 532 1702 548 1676 559 1702 532 566 559 571 554 576 538 1696 554 576 532 572 559 1702 532 566 559 1702 538 1712 538 1680 559 571 554 1675 559 1702 532 566 559 1702 532 39910 8943 2251 559 96043 8943 2251 549 200000
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4B 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 17 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 55 00 00 00
+#
+name: Reverse
+type: raw
+frequency: 38365
+duty_cycle: 0.330000
+data: 8959 4491 554 576 532 1702 554 571 532 572 559 571 559 571 532 566 559 566 554 1680 559 571 554 1680 559 1702 532 1697 554 1680 559 1702 532 1702 554 1707 532 1697 532 1702 522 598 532 166796 8964 2257 517 200000
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 18 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 12 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0E 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 46 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 11 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 5F 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 19 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 18 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 17 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 14 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 57 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 46 00 00 00
+#
+name: Eject
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 05 00 00 00

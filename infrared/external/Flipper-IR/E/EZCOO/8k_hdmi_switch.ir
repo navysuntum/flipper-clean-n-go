@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: raw
+frequency: 38686
+duty_cycle: 0.330000
+data: 8996 4513 559 566 554 566 559 566 559 571 559 571 559 571 559 571 559 1697 559 1697 554 1702 84 150 26 200000
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: Channel_down
+type: raw
+frequency: 37802
+duty_cycle: 0.330000
+data: 9002 2278 559 95606 9002 2278 564 100273 95 6491 21 200000
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00

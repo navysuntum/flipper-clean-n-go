@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 0E 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 38920
+duty_cycle: 0.330000
+data: 581 1680 544 565 549 565 549 565 554 566 549 1685 554 560 549 1680 549 565 554 1680 554 1680 554 1686 522 1680 554 566 549 38901 8928 4496 549 565 549 1680 528 565 554 566 549 1685 549 565 549 1680 554 1680 549 1680 549 565 554 1680 549 1685 554 560 549 1685 528 1685 549 565 554 1680 554 566 549 1685 549 565 549 565 554 566 549 565 549 1680 549 565 554 1680 533 565 549 1685 549 1685 549 1680 549 1680 549 565 554 38896
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 97 68 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 32052
+duty_cycle: 0.330000
+data: 581 1680 549 565 554 1680 554 1680 549 565 549 565 554 566 549 1685 549 565 549 565 554 560 549 565 560 1674 544 1680 554 1680 554 566 549 1680 549 1680 549 1680 549 1680 549 565 554 38896 8922 4496 554 566 549 1680 549 565 554 566 549 1685 549 565 549 1680 544 1680 554 1680 549 565 549 1680 549 1680 549 565 549 1685 549 1680 549 565 554 566 560 554 528 1680 549 565 549 571 549 565 554 566 549 1685 549 1685 549 1685 549 565 549 1680 549 1680 533 1696 544 1680 554 566 549 38891
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 82 7D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: CB 34 00 00

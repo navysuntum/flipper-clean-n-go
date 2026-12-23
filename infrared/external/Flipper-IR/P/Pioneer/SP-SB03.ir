@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 04 FB 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0F F0 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 06 F9 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 1A E5 00 00
+#
+name: Mute
+type: raw
+frequency: 38034
+duty_cycle: 0.330000
+data: 8992 2272 522 96347 8949 2272 528 96341 8965 2272 549 208560
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 1D E2 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 12 ED 00 00
+#
+name: Movie_eq
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0C F3 00 00
+#
+name: Music_eq
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 07 F8 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 14 EB 00 00
+#
+name: Voice_EQ
+type: raw
+frequency: 38031
+duty_cycle: 0.330000
+data: 282 13259 506 608 522 608 522 582 522 608 522 608 528 581 528 608 528 608 528 1717 522 1718 517 1744 528 1717 528 608 522 1718 522 1718 522 1744 528 1717 528 1712 522 608 522 608 522 1712 528 608 528 581 528 608 522 608 522 582 522 1744 528 1717 528 608 528 1712 522 1718 522 1744 528 41146 8960 2298 528 96346

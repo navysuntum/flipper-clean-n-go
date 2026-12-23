@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 1D 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0D 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 12 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0A 00 00 00
+#
+name: Led
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0C 00 00 00
+#
+name: Phase
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 16 00 00 00
+#
+name: Pure_Satellite
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 1E 00 00 00
+#
+name: Sub_Filter_+
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 19 00 00 00
+#
+name: Sub_Filter_-
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0E 00 00 00
+#
+name: Sub_Vol_+
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 1C 00 00 00
+#
+name: Sub_Vol_-
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 1F 00 00 00

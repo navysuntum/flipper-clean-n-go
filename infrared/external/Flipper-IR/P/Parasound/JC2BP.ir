@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 55 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 01 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 05 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 1F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 5B 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 19 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 05 00 00 00
+#
+name: Bypass_assign_b
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 5C 00 00 00
+#
+name: Bypass_assign_p
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 5F 00 00 00
+#
+name: Input1
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 55 00 00 00
+#
+name: Input2
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 56 00 00 00
+#
+name: Input3
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 57 00 00 00
+#
+name: Input4
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 58 00 00 00
+#
+name: Input5
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 59 00 00 00
+#
+name: Input6
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 5A 00 00 00
+#
+name: Polarity_invert
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 5E 00 00 00
+#
+name: Polarity_normal
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 5D 00 00 00
+#
+name: Trigger_off
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 02 00 00 00
+#
+name: Trigger_on
+type: parsed
+protocol: NEC
+address: 07 00 00 00
+command: 03 00 00 00

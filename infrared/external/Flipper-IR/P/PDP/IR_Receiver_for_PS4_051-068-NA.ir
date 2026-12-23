@@ -1,0 +1,260 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 17 E8 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 77 88 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 7A 85 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 7B 84 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 56 A9 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 6B 94 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 40 BF 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 49 B6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 48 B7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 47 B8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 46 B9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 45 BA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 44 BB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 43 BC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 42 BD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 41 BE 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 76 89 00 00
+#
+name: Pop-up_menu
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 52 AD 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 6D 92 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 6F 90 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 05 FA 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 6E 91 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 6C 93 00 00
+#
+name: Button
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 4A B5 00 00
+#
+name: -
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 4A B5 00 00
+#
+name: Circle
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 66 99 00 00
+#
+name: Cross
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 69 96 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 15 EA 00 00
+#
+name: Fast_Foward
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 78 87 00 00
+#
+name: L1
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 1A E5 00 00
+#
+name: L2
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 1B E4 00 00
+#
+name: L3
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 1C E3 00 00
+#
+name: Next
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 79 86 00 00
+#
+name: Options
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 73 8C 00 00
+#
+name: Previous
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 75 8A 00 00
+#
+name: Ps
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 3A C5 00 00
+#
+name: R1
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 1D E2 00 00
+#
+name: R2
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 1E E1 00 00
+#
+name: R3
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 1F E0 00 00
+#
+name: Share
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 71 8E 00 00
+#
+name: Square
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 6A 95 00 00
+#
+name: Top_menu
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 51 AE 00 00
+#
+name: Triangle
+type: parsed
+protocol: NECext
+address: 78 78 00 00
+command: 65 9A 00 00

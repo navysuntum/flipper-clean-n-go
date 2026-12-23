@@ -1,0 +1,278 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 13 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 77 00 00 00
+command: F1 97 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 76 20 00 00
+command: F1 57 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 76 20 00 00
+command: F1 57 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 76 20 00 00
+command: F1 6B 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 77 00 00 00
+command: F1 8B 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 79 C0 00 00
+command: F0 2B 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 79 C0 00 00
+command: F0 27 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 79 C0 00 00
+command: F0 23 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 79 C0 00 00
+command: F0 1F 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 79 C0 00 00
+command: F0 1B 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 79 C0 00 00
+command: F0 17 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 79 C0 00 00
+command: F0 13 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 79 C0 00 00
+command: F0 0F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 79 C0 00 00
+command: F0 0B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 79 C0 00 00
+command: F0 07 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 77 00 00 00
+command: F1 9F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 4B 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 4F 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 77 00 00 00
+command: F1 9B 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 47 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 77 00 00 00
+command: F1 87 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 77 00 00 00
+command: F1 97 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 77 00 00 00
+command: F1 9B 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 77 00 00 00
+command: F1 8B 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 77 00 00 00
+command: F1 9F 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 77 00 00 00
+command: F1 93 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 03 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 03 00 00
+#
+name: Disc_1
+type: parsed
+protocol: NECext
+address: 76 20 00 00
+command: F1 47 00 00
+#
+name: Disc_2
+type: parsed
+protocol: NECext
+address: 76 20 00 00
+command: F1 4B 00 00
+#
+name: Disc_3
+type: parsed
+protocol: NECext
+address: 76 20 00 00
+command: F1 4F 00 00
+#
+name: Disc_skip
+type: parsed
+protocol: NECext
+address: 76 20 00 00
+command: F1 5B 00 00
+#
+name: Dolby_pro_logic
+type: parsed
+protocol: NECext
+address: 6F 00 00 00
+command: F2 73 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 13 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 77 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 1B 00 00
+#
+name: Input_Tape_Deck
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 07 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 0F 00 00
+#
+name: Input_Video_1_DAT
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 1F 00 00
+#
+name: Input_video2
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 17 00 00
+#
+name: Input_video2_aux
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 23 00 00
+#
+name: Input_video3
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 37 00 00
+#
+name: Random
+type: parsed
+protocol: NECext
+address: 76 20 00 00
+command: F1 4F 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 76 20 00 00
+command: F1 6F 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 79 C0 00 00
+command: F0 17 00 00

@@ -1,0 +1,218 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 09 00 00 00
+#
+name: 9
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 08 00 00 00
+#
+name: 8
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 07 00 00 00
+#
+name: 7
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 06 00 00 00
+#
+name: 6
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 00 00 00 00
+#
+name: Forward
+type: raw
+frequency: 41326
+duty_cycle: 0.330000
+data: 2394 619 570 619 576 618 1173 619 570 624 1168 624 1168 624 570 624 570 624 1168 624 570 624 1168 624 1168 624 1168 624 570 624 570 624 1168 624 570 624 570 624 1168 624 570 13163 2362 619 570 619 570 619 1168 618 570 619 1168 618 1168 618 570 619 570 619 1168 618 570 619 1168 624 1168 624 1168 624 570 624 570 624 1168 624 570 624 570 624 1168 624 570 13168 2362 624 570 624 570 624 1168 624 570 624 1168 624 1168 618 570 619 570 619 1168 618 570 619 1168 618 1168 618 1168 618 570 619 570 619 1168 624 570 624 570 624 1168 624 570 13168 2362 624 570 624 570 624 1168 624 570 624 1168 624 1168 624 570 624 570 624 1168 624 570 624 1168 624 1168 618 1168 618 570 619 570 619 1168 618 570 619 570 619 1168 618 570 13163 2357 624 570 624 570 624 1168 624 570 624 1168 624 1168 624 570 624 570 624 1168 624 570 624 1168 624 1168 624 1168 624 570 624 570 624 1168 624 570 624 570 624 1168 624 570 13163 2362 619 570 619 570 619 1168 618 570 619 1168 618 1168 618 570 619 565 624 1162 624 570 624 1168 624 1168 624 1168 624 570 624 570 624 1168 624 570 624 570 624 1168 624 570 200000
+#
+name: Play_pause
+type: raw
+frequency: 38295
+duty_cycle: 0.330000
+data: 160 1621 469 725 1141 624 1120 672 1168 624 570 624 570 624 1168 624 570 624 570 624 1168 624 570 200000
+#
+name: Reverse
+type: raw
+frequency: 41287
+duty_cycle: 0.330000
+data: 2373 624 1168 618 1168 618 570 619 570 619 1168 618 1168 618 570 619 570 619 1168 618 570 619 1168 618 1173 619 1168 624 570 624 570 624 1168 624 570 624 570 624 1168 624 570 12571 2362 624 1168 624 1168 624 570 624 570 624 1168 624 1168 624 570 624 570 624 1168 624 570 619 1168 618 1168 618 1168 618 570 619 570 619 1168 618 570 619 570 619 1168 618 576 12565 2362 624 1168 624 1168 624 570 624 570 624 1168 624 1168 624 570 624 570 624 1168 624 570 624 1168 624 1168 618 1168 618 570 619 570 619 1168 618 570 619 570 619 1168 618 570 12566 2362 624 1168 624 1168 624 570 624 570 624 1168 624 1168 624 570 624 570 624 1168 624 570 624 1168 624 1168 624 1168 624 570 624 570 624 1168 618 570 619 570 619 1168 618 570 12566 2357 624 1162 624 1168 624 570 624 570 624 1168 624 1168 624 570 624 570 624 1168 624 570 624 1168 624 1168 624 1168 624 570 624 570 624 1168 624 570 624 570 624 1168 624 570 12566 2362 619 1168 618 1168 618 576 618 570 624 1162 624 1168 624 570 624 570 624 1168 624 570 624 1168 624 1168 624 1168 624 570 624 570 624 1168 624 570 624 570 624 1168 624 570 200000
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 60 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 75 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 33 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 65 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 34 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 74 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 15 00 00 00
+#
+name: Ant
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 2A 00 00 00
+#
+name: audio_effect
+type: parsed
+protocol: SIRC15
+address: A4 00 00 00
+command: 1F 00 00 00
+#
+name: Display
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 3A 00 00 00
+#
+name: Enter
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 0B 00 00 00
+#
+name: Headphones
+type: parsed
+protocol: SIRC15
+address: A4 00 00 00
+command: 11 00 00 00
+#
+name: Jump
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 3B 00 00 00
+#
+name: Picture_in_Picture
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 5B 00 00 00
+#
+name: Picture_mode
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 64 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 36 00 00 00
+#
+name: Swap
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 5F 00 00 00
+#
+name: Tv_video
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 25 00 00 00

@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 91 6E 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 90 6F 00 00

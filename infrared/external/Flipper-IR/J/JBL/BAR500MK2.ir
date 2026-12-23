@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C8 37 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C1 3E 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C7 38 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 84 74 00 00
+command: FF 00 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: EC 13 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: BA 45 00 00
+#
+name: Dolby
+type: raw
+frequency: 38494
+duty_cycle: 0.330000
+data: 1055 12251 543 545 554 550 559 545 554 550 559 545 559 545 554 550 559 1675 538 544 559 545 554 550 559 545 554 1659 559 1654 559 1654 554 550 559 1654 559 545 554 1659 559 1675 538 544 554 1659 559 545 554 1659 559 545 554 1654 554 550 559 545 554 1659 559 545 554 1654 559 545 554 44470 8879 2219 544 200000
+#
+name: Hdmi
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: F2 0D 00 00
+#
+name: Tv
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: B9 46 00 00

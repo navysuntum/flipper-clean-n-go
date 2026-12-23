@@ -1,0 +1,314 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 9E 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 9F 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 98 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: E
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: -
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 9A 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 9B 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Channel
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 98 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Angle
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Audio
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Chp_time
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Condition_memory
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Disc_side
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Eject
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Greater_10
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Guide_vocal
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Key_control_b
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Key_control
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Last_memory
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Melody
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Play_back_control
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Program
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Repeat_a-b
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Title
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Vocal_partner
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00

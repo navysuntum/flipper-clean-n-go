@@ -1,0 +1,170 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 61 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 63 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 71 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 72 00 00 00
+#
+name: Play_pause
+type: raw
+frequency: 37484
+duty_cycle: 0.330000
+data: 538 91 639 9963 559 96614 1258 9990 544 200000
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 01 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 00 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 02 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0B 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 7C 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 41 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 06 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 44 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 07 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38135
+duty_cycle: 0.330000
+data: 106 992 559 1707 559 1707 559 571 564 1702 559 1702 559 1707 564 1702 559 1702 559 571 559 571 564 566 559 571 559 571 564 566 559 1707 564 566 559 1707 564 1702 559 1702 554 1707 564 1702 564 1702 559 571 564 1702 559 40038 8986 2262 564 96614 8986 2262 564 96614 8986 2256 554 96614 8986 2256 559 64854 8980 4502 559 571 564 566 559 1707 559 571 559 571 559 571 559 571 559 571 564 1718 548 1708 559 571 559 1702 559 1707 564 1702 559 1702 559 1707 559 571 559 571 564 572 559 571 559 587 548 572 559 1707 564 566 559 1707 564 1702 559 1702 559 1707 559 1707 564 1702 559 577 548 1702 549 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00
+#
+name: apple
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 18 00 00 00
+#
+name: Binge
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 15 00 00 00
+#
+name: Disney
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 11 00 00 00
+#
+name: Disney_1
+type: raw
+frequency: 38042
+duty_cycle: 0.330000
+data: 8986 4502 559 571 564 566 559 1707 559 571 559 571 559 571 559 582 554 571 564 1713 548 1708 559 571 559 1702 559 1707 564 1702 559 1702 559 1707 559 1718 548 572 559 571 559 513 17629184 116 4325473 6488171 0 0 0 0 0 0 0 0 0 0 0 0 0 28311552 38058 8980 4513 548 572 559 571 559 1707 559 571 559 571 564 566 559 571 559 571 564 1702 559 1702 559 571 559 1702 559 1718 543 1707 564 1702 559 1707 559 571 559 571 564 566 559 1707 564 566 559 1707 559 571 559 571 559 1702 554 1707 559 1707 564 572 559 1707 564 566 559 1707 564 1702 559 40038 8986 2262 559 96619 8986 2262 559 96619 8980 2262 564 96609 8991 2257 564 96625 8975 2257 559 96614 8986 2256 564 205041 756 10502 42 97115 8986 2256 559 96614 8986 2272 548 96598 8991 2262 554 200000
+#
+name: Hdmi1
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 16 00 00 00
+#
+name: Hdmi3
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 17 00 00 00
+#
+name: Netflix
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 56 00 00 00
+#
+name: PRIME
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5C 00 00 00
+#
+name: Settings
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 43 00 00 00
+#
+name: Youtube
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 13 00 00 00

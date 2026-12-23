@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 2_C_h_a_n_n_e_l
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 41 00 00 00
+#
+name: A_F_D
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 42 00 00 00
+#
+name: M_o_v_i_e
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 43 00 00 00
+#
+name: M_u_s_i_c
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 49 00 00 00
+#
+name: M_u_t_e
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: P_h_o_n_o
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 20 00 00 00
+#
+name: P_o_w_e_r
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: P_r_e_S_e_t_F_M
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 10 00 00 00
+#
+name: T_e_s_t_T_o_n_e
+type: raw
+frequency: 40353
+duty_cycle: 0.330000
+data: 52 2918 58 1142 303 1494 180 1020 180 1622 180 1020 570 619 1183 619 580 620 580 614 580 620 580 614 1183 619 1178 619 580 620 1183 21222 2362 619 580 620 1183 614 580 620 1183 614 580 620 580 614 1178 619 580 614 580 620 580 620 580 620 1183 619 1183 614 580 614 1183 21531 2367 619 580 620 1178 619 580 620 1183 619 580 620 580 620 1183 619 580 620 586 614 580 620 580 614 1183 619 1178 619 580 614 1173 200000
+#
+name: T_u_n_e_r
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 21 00 00 00
+#
+name: T_V
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 23 00 00 00
+#
+name: V_o_l_u_m_e_d_o_w_m
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: V_o_l_u_m_e_u_p
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00

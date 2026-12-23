@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 06 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 03 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 03 00 00 00
+#
+name: input_component_1
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 06 00 00 00
+#
+name: Input_component_2
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0A 00 00 00
+#
+name: Input_dvi
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 08 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 02 00 00 00
+#
+name: Input_s-video
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 05 00 00 00
+#
+name: Input_vga
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 09 00 00 00
+#
+name: Input_video
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 04 00 00 00

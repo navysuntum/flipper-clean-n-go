@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 69 00 00 00
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 10 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 77 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Back
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2372 627 1170 627 570 627 1170 627 1170 627 1170 627 1170 627 1170 627 570 627 570 627 570 627 570 627 1170 627 570 627 570 627 570 627 1170 627 595 627 570 627 570 627 570 13826 2370 627 1170 627 570 627 1170 627 1170 627 1170 627 1170 627 1170 627 570 627 570 627 570 627 570 627 1170 627 570 627 570 627 570 627 1170 627 570 627 570 627 570 627 570 13826
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7B 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7A 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00

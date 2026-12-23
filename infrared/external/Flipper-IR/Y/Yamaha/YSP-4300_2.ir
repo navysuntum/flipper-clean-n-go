@@ -1,0 +1,332 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: raw
+frequency: 38497
+duty_cycle: 0.330000
+data: 3711 123 84 9489 532 577 532 577 532 577 532 1697 527 1697 527 1702 527 1697 527 577 527 1702 527 1702 532 1702 532 614 532 572 532 572 532 572 532 1697 527 577 527 1702 527 1702 527 1702 532 577 532 577 532 1702 532 577 532 1702 532 577 532 588 516 577 532 1697 532 1697 554 550 532 1697 532 40433 8948 2246 527 96539 8948 2246 522 200000
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1E 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C0 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8F 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9E 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C1 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8E 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CC 00 00 00
+#
+name: Analog
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D1 00 00 00
+#
+name: Aux
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DE 00 00 00
+#
+name: beam
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C7 00 00 00
+#
+name: Ch_level
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 48 00 00 00
+#
+name: Eco
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 30 00 00 00
+#
+name: Enhancer
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CB 00 00 00
+#
+name: Entmnt_Cinema_DSP
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DB 00 00 00
+#
+name: Fm
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4B 00 00 00
+#
+name: Fm_memory
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: B2 00 00 00
+#
+name: FM_Preset
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1C 00 00 00
+#
+name: FM_Preset_1
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1B 00 00 00
+#
+name: FM_Tuning
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: A9 00 00 00
+#
+name: FM_Tuning_1
+type: raw
+frequency: 38571
+duty_cycle: 0.330000
+data: 399 1750 527 577 527 577 527 577 532 572 532 1697 527 593 511 1702 527 577 532 1697 532 572 532 1697 527 577 527 1702 548 1681 554 550 527 1702 548 556 527 1702 538 555 548 1681 554 550 548 40417 8948 2246 548 96534 8948 2246 522 200000
+#
+name: hdmi_1
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4A 00 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D0 00 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 2A 00 00 00
+#
+name: HDMI_4
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 41 00 00 00
+#
+name: iPod_Control
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 15 EA 00 00
+#
+name: Movie_Cinema_DSP
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D9 00 00 00
+#
+name: Music_Cinema_DSP
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DA 00 00 00
+#
+name: Off_Cinema_DSP
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9B 00 00 00
+#
+name: Optical
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 49 00 00 00
+#
+name: Option
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 2B 00 00 00
+#
+name: Remote_Repeater
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 39 00 00 00
+#
+name: Setup
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9D 00 00 00
+#
+name: Stereo
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 50 00 00 00
+#
+name: Subwoofer_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4D 00 00 00
+#
+name: Subwoofer_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4C 00 00 00
+#
+name: Surround
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: B4 00 00 00
+#
+name: System_Memory_1
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 21 00 00 00
+#
+name: System_Memory_2
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 22 00 00 00
+#
+name: System_Memory_3
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 23 00 00 00
+#
+name: Target
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C5 00 00 00
+#
+name: Tv_input
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DF 00 00 00
+#
+name: Univolume
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8A 00 00 00
+#
+name: Usb
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: BC 00 00 00
+#
+name: YIT
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 29 00 00 00
+#
+name: Button
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 18 E7 00 00
+#
+name: Button_1
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 17 E8 00 00
+#
+name: Button_2
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 1C E3 00 00
+#
+name: Button_3
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 1B E4 00 00
+#
+name: Button_4
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 1A E5 00 00
+#
+name: Button_5
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 1D E2 00 00
+#
+name: Button_6
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 1E E1 00 00

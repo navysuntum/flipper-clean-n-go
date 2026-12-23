@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: D4 2B 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 77 88 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 6D 92 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 79 86 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 60 9F 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 6A 95 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 61 9E 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 08 F7 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 66 99 00 00
+#
+name: Dsp-news
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: A2 5D 00 00
+#
+name: Dsp-standard
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: A3 5C 00 00
+#
+name: Dsp-theater
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: A0 5F 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: D4 2B 00 00
+#
+name: Source1
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 79 86 00 00
+#
+name: Source2
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 6D 92 00 00
+#
+name: Source3
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 77 88 00 00

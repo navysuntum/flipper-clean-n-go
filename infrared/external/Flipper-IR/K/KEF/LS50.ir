@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 02 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 18 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 18 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 3A 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 38 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: A0 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 48 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 60 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 40 00 00 00
+#
+name: Bluetooth_pairing
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 98 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 2A 00 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: E0 00 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 88 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0A 00 00 00
+#
+name: Input_wi-fi
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 30 00 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 02 00 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1A 00 00 00
+#
+name: Next_source
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 58 00 00 00
+#
+name: Previous_source
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: D0 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 58 00 00 00
+#
+name: Unmute
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4A 00 00 00

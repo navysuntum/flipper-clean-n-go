@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 84 7B 00 00
+#
+name: Bildschirm_ein_aus
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 83 7C 00 00
+#
+name: Kuhl-_Luftbefeuchtermodus
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 87 78 00 00
+#
+name: Schwingfuntion
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 80 7F 00 00
+#
+name: Timer
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 82 7D 00 00
+#
+name: Windgeschwindigkeit
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 86 79 00 00
+#
+name: Windmodus
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 85 7A 00 00

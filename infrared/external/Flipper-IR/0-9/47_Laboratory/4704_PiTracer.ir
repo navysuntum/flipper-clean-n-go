@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: CC 33 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 06 F9 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 06 F9 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 04 FB 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 03 FC 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 02 FD 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9A 65 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9C 63 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9B 64 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 04 FB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9D 62 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9D 62 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: DF 20 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: CC 33 00 00
+#
+name: Next_disc
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 08 F7 00 00
+#
+name: Next_track
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 01 FE 00 00
+#
+name: Previous_disc
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 91 6E 00 00
+#
+name: Previous_track
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 00 FF 00 00
+#
+name: Random
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 19 E6 00 00
+#
+name: Random2
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: D4 2B 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: CC 33 00 00
+#
+name: Surround_off
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: D7 28 00 00
+#
+name: Surround_on
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 00 FF 00 00
+#
+name: Track
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 95 6A 00 00

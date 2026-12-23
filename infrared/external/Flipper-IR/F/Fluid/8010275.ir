@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 03 FC 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 01 FE 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 02 FD 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 04 FB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 00 FF 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 00 FF 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 03 FC 00 00
+#
+name: Input_rca
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 09 F6 00 00
+#
+name: Mode_movie
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 05 FA 00 00
+#
+name: Mode_music
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 0A F5 00 00
+#
+name: Vss
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 08 F7 00 00

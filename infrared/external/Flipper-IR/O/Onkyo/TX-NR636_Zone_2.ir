@@ -1,0 +1,170 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 47 B8 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: D2 12 00 00
+command: 47 B8 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 04 FB 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 41 BE 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 05 FA 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 40 BF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 02 FD 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 12 00 00
+command: CB 34 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: D2 12 00 00
+command: CB 34 00 00
+#
+name: Input_am
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 47 B8 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 9F 60 00 00
+#
+name: Input_bd_dvd
+type: parsed
+protocol: NECext
+address: D2 12 00 00
+command: 8C 73 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 53 0E 00 00
+#
+name: Input_cbl_sat
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 0E F1 00 00
+#
+name: Input_fm
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 46 B9 00 00
+#
+name: Input_game
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 0D F2 00 00
+#
+name: Input_Internet_Radio
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 89 76 00 00
+#
+name: Input_music_server
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 88 77 00 00
+#
+name: Input_net
+type: parsed
+protocol: NECext
+address: D2 14 00 00
+command: 87 78 00 00
+#
+name: Input_pc
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 9C 63 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 0A F5 00 00
+#
+name: Input_stb_dvr
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 0F F0 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 0B F4 00 00
+#
+name: Input_tv_cd
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 09 F6 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NECext
+address: D2 13 00 00
+command: 9E 61 00 00
+#
+name: Preset_next
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 00 FF 00 00
+#
+name: Preset_Prev
+type: parsed
+protocol: NECext
+address: D2 11 00 00
+command: 01 FE 00 00

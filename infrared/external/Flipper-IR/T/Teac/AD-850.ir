@@ -1,0 +1,194 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 0D F2 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 0D F2 00 00
+#
+name: CD_open_close
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 42 BD 00 00
+#
+name: Cd_pause
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 01 FE 00 00
+#
+name: Cd_play
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 02 FD 00 00
+#
+name: CD_skip_back_rew
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 06 F9 00 00
+#
+name: CD_skip_forward_ff
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 05 FA 00 00
+#
+name: CD_Stop
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 00 FF 00 00
+#
+name: Clear
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 0C F3 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 11 EE 00 00
+#
+name: Folder_down
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 10 EF 00 00
+#
+name: Folder_up
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 0F F0 00 00
+#
+name: Program
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 0B F4 00 00
+#
+name: Rec_Level_+
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 40 BF 00 00
+#
+name: Rec_Level_-
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 41 BE 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 08 F7 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 07 F8 00 00
+#
+name: Source
+type: raw
+frequency: 37541
+duty_cycle: 0.330000
+data: 8980 4534 554 555 559 561 559 561 559 555 554 566 559 561 554 555 554 1680 559 555 559 1675 559 1675 559 561 559 1686 543 1681 559 587 506 608 292 1942 532 582 324 1916 399 1841 372 742 164 972 1146 4427 52 4422 111 2123 266 1968 212 2017 111 44235 255 10982 554 96496 8991 2267 559 96454 9007 2267 559 96470 8996 2268 559 96470 9002 2267 548 96449 9002 2267 559 96459 8996 2262 559 96486 8975 2267 549 200000
+#
+name: Tape_Counter_Reset
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 1B E4 00 00
+#
+name: Tape_Forward
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 18 E7 00 00
+#
+name: Tape_pause
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 13 EC 00 00
+#
+name: Tape_play
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 16 E9 00 00
+#
+name: Tape_Record
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 14 EB 00 00
+#
+name: Tape_Rewind
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 19 E6 00 00
+#
+name: Tape_stop
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 12 ED 00 00
+#
+name: Usb_Erase
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 0E F1 00 00
+#
+name: Usb_pause
+type: raw
+frequency: 38153
+duty_cycle: 0.330000
+data: 31 1062 532 588 532 1676 559 1675 559 1675 559 43793 8996 2268 559 96459 8996 2268 559 96459 9007 2267 549 200000
+#
+name: Usb_play
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 1D E2 00 00
+#
+name: Usb_record
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 1F E0 00 00
+#
+name: USB_skip_back_rew
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 04 FB 00 00
+#
+name: USB_skip_forward_ff
+type: parsed
+protocol: NECext
+address: 80 36 00 00
+command: 03 FC 00 00
+#
+name: Usb_stop
+type: raw
+frequency: 38265
+duty_cycle: 0.330000
+data: 532 1676 559 1675 559 43793 8991 2278 543 96454 9002 2267 544 200000

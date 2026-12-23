@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Mode
+type: raw
+frequency: 37465
+duty_cycle: 0.330000
+data: 570 1654 2234 0 58 1088 570 1686 570 40171 9172 2268 560 200000
+#
+name: Oscillate
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00
+#
+name: Speed
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00

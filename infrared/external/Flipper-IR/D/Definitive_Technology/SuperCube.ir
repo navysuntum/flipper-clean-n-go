@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: D1 2E 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 82 7D 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: D5 2A 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 80 7F 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: CA 35 00 00
+#
+name: Eq
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 4C B3 00 00
+#
+name: Lp_down
+type: raw
+frequency: 37431
+duty_cycle: 0.330000
+data: 538 1670 2218 -1104 1124 1110 31 1089 31 1083 111 2123 538 1691 538 582 532 582 532 588 538 1702 522 1696 538 1696 538 582 532 582 532 1697 532 1697 538 1696 532 582 532 588 538 42336 8996 2273 538 95744 8986 2272 538 95670 8986 2267 532 95633 8991 2273 538 95600 8996 2278 522 95632 8991 2273 532 95681 8996 2273 538 95808 9012 2278 528 200000
+#
+name: Lp_up
+type: raw
+frequency: 33059
+duty_cycle: 0.330000
+data: 4991 8587 527 587 538 1702 538 582 538 1702 538 587 538 587 538 582 538 582 538 582 538 1702 532 1702 532 582 538 1702 538 587 538 1702 532 588 538 1696 538 587 351 1889 378 747 218 902 159 961 138 2112 148 2076 132 988 84 2156 111 1009 63 2177 84 2156 58 2182 58 1062 31 1089 31 42987 15 11318 11343 85323 9034 2283 538 96139 9039 2283 538 96139 9034 2283 538 96134 9028 2278 538 96134 9028 2284 538 96139 9023 2278 538 96118 9034 2283 528 200000
+#
+name: Night_Mode
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: DF 20 00 00
+#
+name: Phase
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: C7 38 00 00

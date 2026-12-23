@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 8A 00 00 00
+#
+name: Forward
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 07 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 4F 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 06 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 16 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 17 00 00 00
+#
+name: Menu
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 8A 00 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 38341
+duty_cycle: 0.330000
+data: 1866 7152 527 587 538 587 538 1712 538 1712 532 588 538 1712 538 587 538 587 538 582 538 587 538 1712 554 1696 548 566 559 1691 554 571 559 566 559 1691 554 1696 559 566 559 566 554 566 554 1696 559 566 559 1691 548 566 559 566 559 1691 554 1691 559 1691 559 566 554 1691 559 566 559 47099 4495 4523 554 1696 559 96619 4500 4524 559 1691 538 200000
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 07 00 00 00
+#
+name: Ok
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 4F 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 06 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 4E 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1E 00 00 00
+#
+name: Optical
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: B6 00 00 00
+#
+name: Sound_Effect
+type: raw
+frequency: 38133
+duty_cycle: 0.330000
+data: 559 539 52 2188 538 1712 538 47120 4495 4529 559 1691 544 200000

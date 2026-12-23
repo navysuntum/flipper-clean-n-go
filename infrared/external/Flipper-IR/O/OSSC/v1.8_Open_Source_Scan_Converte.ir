@@ -1,0 +1,218 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 93 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 9C 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 9B 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 9A 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 99 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 98 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 97 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 96 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 95 00 00 00
+#
+name: 1
+type: raw
+frequency: 38980
+duty_cycle: 0.330000
+data: 8748 4664 486 551 541 581 541 1697 512 1731 471 1697 471 1731 471 1697 456 581 469 1730 470 1697 456 581 454 583 541 581 541 583 512 581 468 1697 470 583 483 581 457 1697 925 1728 470 551 541 581 541 1729 527 1730 498 1696 512 581 469 1699 470 581 470 1698 471 1697 471 581 470 40238 7805 2201 474 200000
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B7 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B8 00 00 00
+#
+name: AV1_RGBS
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 94 00 00 00
+#
+name: AV1_RGsB
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 97 00 00 00
+#
+name: AV1_YPbPr
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 9A 00 00 00
+#
+name: AV2_RGsB
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 98 00 00 00
+#
+name: AV2_YPbPr
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 95 00 00 00
+#
+name: AV3_RGBHV
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 96 00 00 00
+#
+name: AV3_RGBS
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 99 00 00 00
+#
+name: AV3_RGsB
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 9C 00 00 00
+#
+name: AV3_YPbPr
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 93 00 00 00
+#
+name: LCD_Backlight_Toggle_On_Off
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 80 00 00 00
+#
+name: Line_Mult_Mode
+type: parsed
+protocol: NEC
+address: 38 00 00 00
+command: 13 00 00 00
+#
+name: Menu_Toggle_On_Off
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B2 00 00 00
+#
+name: Next
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B4 00 00 00
+#
+name: Previous
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B3 00 00 00
+#
+name: Profile_Load
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 9D 00 00 00
+#
+name: Sample_Phase_+
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Sample_Phase_-
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Scanline_Interval_+
+type: parsed
+protocol: NEC
+address: 38 00 00 00
+command: 0A 00 00 00
+#
+name: Scanline_Interval_-
+type: parsed
+protocol: NEC
+address: 38 00 00 00
+command: 0B 00 00 00
+#
+name: Scanline_Mode
+type: parsed
+protocol: NEC
+address: 38 00 00 00
+command: 0A 00 00 00
+#
+name: Scanline_Type
+type: parsed
+protocol: NEC
+address: 38 00 00 00
+command: 18 00 00 00
+#
+name: Source_Info
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: A6 00 00 00
+#
+name: Value_+
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B6 00 00 00
+#
+name: Value_-
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B5 00 00 00

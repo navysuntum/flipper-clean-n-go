@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 0F 00 00 00
+#
+name: Guide
+type: parsed
+protocol: SIRC15
+address: A4 00 00 00
+command: 5B 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 0F 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: 1A 00 00 00
+command: 75 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 60 00 00 00
+#
+name: Back
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 23 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 75 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 33 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 65 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 34 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 74 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 15 00 00 00

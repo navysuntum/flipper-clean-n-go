@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: projecteur_-_dock_usb-c
+type: raw
+frequency: 36320
+duty_cycle: 0.330000
+data: 682 12800 250 891 1141 7851 181 2069 314 1936 389 1861 469 1781 528 1722 549 1701 554 1696 549 576 368 762 208 917 154 2096 528 602 288 837 181 944 133 997 101 1024 106 2150 528 1728 549 576 394 1856 549 1701 554 1702 549 1701 549 1701 549 200000
+#
+name: projecteur_-_PC
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: projecteur_-_shield
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00
+#
+name: tele_-_dock_usb-u
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: tele_-_PC
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: tele_-_shield
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1E 00 00 00

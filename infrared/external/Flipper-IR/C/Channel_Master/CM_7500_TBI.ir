@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 0F 0F 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 10 FE 00 00
+#
+name: Dvr
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 07 8F 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 34 BC 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 1D 2E 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 1A 5E 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 04 BF 00 00
+#
+name: Volumedown
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 13 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 03 CF 00 00
+#
+name: Volumeup
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 09 6F 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 30 FC 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 13 CE 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 15 AE 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 16 9E 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 14 BE 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 12 DE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 01 EF 00 00
+#
+name: CC
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 08 7F 00 00
+#
+name: Volumemute
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 14 00 00 00

@@ -1,0 +1,230 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4A 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4E 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C1 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C1 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C0 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C0 00 00 00
+#
+name: Exit_1
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C0 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: A9 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9C 00 00 00
+#
+name: Channel
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: AA 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1E 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 2B 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C1 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C0 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C0 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8F 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9E 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C1 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9F 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8E 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CC 00 00 00
+#
+name: Fm
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4B 00 00 00
+#
+name: Input_analog
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DE 00 00 00
+#
+name: Input_dock
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: BC 00 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4A 00 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D0 00 00 00
+#
+name: Input_hdmi3
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 2A 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DF 00 00 00
+#
+name: Memory
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: B2 00 00 00
+#
+name: Presetnext
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1B 00 00 00
+#
+name: Presetprevious
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1C 00 00 00
+#
+name: Setup
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9D 00 00 00
+#
+name: Stereo_mode
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9B 00 00 00
+#
+name: Sub_woofer_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4D 00 00 00
+#
+name: Sub_woofer_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4C 00 00 00
+#
+name: Surround_mode
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C6 00 00 00
+#
+name: Uni_volume
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8A 00 00 00

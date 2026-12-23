@@ -1,0 +1,206 @@
+Filetype: IR signals file
+Version: 1
+#
+name: BT_-_Down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: BT_-_On
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: BT_-_Up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Game
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 08 00 00 00
+#
+name: Google_TV
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 07 00 00 00
+#
+name: iPads_Switch
+type: raw
+frequency: 38822
+duty_cycle: 0.330000
+data: 4655 8737 554 555 554 555 554 555 559 555 554 555 554 555 548 556 554 1675 554 1670 554 1670 554 1670 554 1670 554 1670 554 1664 554 1670 559 555 548 1670 554 555 554 555 559 1665 554 555 554 555 554 555 554 560 554 555 554 1670 559 1665 554 555 554 1670 548 1670 554 1670 554 1670 559 40075 1146 10016 309 200000
+#
+name: Logitech_-_Matrix_1
+type: parsed
+protocol: NECext
+address: 02 A0 00 00
+command: 8C 73 00 00
+#
+name: Logitech_-_Optic
+type: parsed
+protocol: NECext
+address: 02 A0 00 00
+command: 0C F3 00 00
+#
+name: Logitech_Mute
+type: parsed
+protocol: NECext
+address: 02 A0 00 00
+command: EA 15 00 00
+#
+name: Logitech_Vol_+
+type: parsed
+protocol: NECext
+address: 02 A0 00 00
+command: AA 55 00 00
+#
+name: Logitech_Vol_-
+type: parsed
+protocol: NECext
+address: 02 A0 00 00
+command: 6A 95 00 00
+#
+name: MacMini
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: MacMini_M4_2nd
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1B 00 00 00
+#
+name: Optic_-_Desk_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: Optic_-_Desk_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Optic_-_Matrix_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: Optic_-_Optic_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Optic_1_-_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5D 00 00 00
+#
+name: Optic_1_-_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1E 00 00 00
+#
+name: Optic_1_-_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: Optic_1_-_Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 17 00 00 00
+#
+name: PC_Yellow_or_Work_Cyan
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1E 00 00 00
+#
+name: Sonos_Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00
+#
+name: SONOS_Unmute
+type: parsed
+protocol: NECext
+address: 80 D9 00 00
+command: 8C 73 00 00
+#
+name: Sonos_Vol_+
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 02 00 00 00
+#
+name: Sonos_Vol_-
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Three_-_Fire_Max
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: Three_-_XBox
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: TV_-_Game
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: CE 00 00 00
+#
+name: TV_-_Matrix_1
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: E9 00 00 00
+#
+name: TV_-_Matrix_2
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: DA 00 00 00
+#
+name: Two_-_Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: Virgin
+type: raw
+frequency: 38668
+duty_cycle: 0.330000
+data: 2276 11116 554 560 554 555 554 555 559 555 554 555 554 555 554 555 554 1675 554 1664 554 1670 554 1664 554 1670 559 1665 554 1670 559 1670 548 566 543 1670 554 555 554 1670 554 555 554 555 554 555 554 555 554 560 554 555 559 1665 554 555 554 1670 554 1680 538 1670 554 1670 554 1670 554 40091 1402 9760 266 96059 63 11089 100 96209 1503 9654 554 95739 1983 9179 548 95750 1802 9366 559 95761 1007 10145 292 96006 1172 10006 404 95889 1108 10044 346 95968 874 10283 218 96096 826 10331 164 96150 4874 6283 554 95766 7316 3841 538 200000
+#
+name: XBox_-_Home
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 64 9B 00 00

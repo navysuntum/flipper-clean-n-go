@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: +_Bright
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: 100
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: 15
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00
+#
+name: 30
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1E 00 00 00
+#
+name: 45
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 05 00 00 00
+#
+name: 50
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: 60
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: Bright
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: Cancel
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0C 00 00 00
+#
+name: Off
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1D 00 00 00
+#
+name: On
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1C 00 00 00
+#
+name: P_W
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0A 00 00 00

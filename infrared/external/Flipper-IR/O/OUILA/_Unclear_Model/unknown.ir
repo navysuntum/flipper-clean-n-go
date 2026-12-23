@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: +_chaud
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 81 7E 00 00
+#
+name: +_froid
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 80 7F 00 00
+#
+name: 1_2
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 83 7C 00 00
+#
+name: Allumer
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DC 23 00 00
+#
+name: Augmenter_la_luminosit
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 85 7A 00 00
+#
+name: Diminuer_luminosit
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 86 79 00 00
+#
+name: clairage_max
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 82 7D 00 00
+#
+name: Eteindre
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 98 67 00 00
+#
+name: Minuterie
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 87 78 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CE 31 00 00
+#
+name: Mode_nocturne
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 88 77 00 00
+#
+name: RAZ_minuterie
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 9C 63 00 00

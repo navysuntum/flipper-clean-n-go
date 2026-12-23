@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 2F D0 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: A0 5F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 20 DF 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 20 DF 00 00
+#
+name: Auto
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 23 DC 00 00
+#
+name: Decode
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 2D D2 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 22 DD 00 00
+#
+name: Input_prev
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 2C D3 00 00

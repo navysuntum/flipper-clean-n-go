@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: HDMI_1_-_BluRay_DVD
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: HDMI_2_-_VHS
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00

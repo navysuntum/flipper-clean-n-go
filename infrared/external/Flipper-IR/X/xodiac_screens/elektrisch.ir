@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 16_9
+type: raw
+frequency: 36427
+duty_cycle: 0.330000
+data: 880 917 858 918 1749
+#
+name: 21_9
+type: raw
+frequency: 36489
+duty_cycle: 0.330000
+data: 880 917 1744 917 858 918 864 1813

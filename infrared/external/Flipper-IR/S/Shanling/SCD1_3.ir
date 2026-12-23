@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 07 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 1A 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 1E 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 12 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 01 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 1B 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 1F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 0A 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 08 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 09 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 1C 00 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 41107
+duty_cycle: 0.330000
+data: 2367 11041 554 1680 426 694 138 7712 32 200000
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 02 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 12 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 01 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 03 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 0C 00 00 00
+#
+name: Amp
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: DAC
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 0F 00 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 07 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 1E 00 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 1C 00 00 00
+#
+name: Stop_Open
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 1A 00 00 00

@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 14 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 43 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 45 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 12 00 00 00
+#
+name: Quick
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 63 00 00 00

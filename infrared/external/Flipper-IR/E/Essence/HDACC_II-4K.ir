@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: C2 3D 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 90 6F 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 90 6F 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 90 6F 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 90 6F 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 99 66 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: C2 3D 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 9C 63 00 00
+#
+name: Input_hdmi3
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: D8 27 00 00
+#
+name: Input_hdmi4
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 87 78 00 00
+#
+name: Input_line
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 97 68 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 98 67 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 84 7B 00 00

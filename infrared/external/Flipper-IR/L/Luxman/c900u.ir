@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 12 ED 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 17 E8 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 0C F3 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 11 EE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 16 E9 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 12 ED 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 10 EF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 11 EE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 00 FF 00 00
+#
+name: BAL_INVERT
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 0A F5 00 00
+#
+name: BAL1
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 06 F9 00 00
+#
+name: Bal2
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 07 F8 00 00
+#
+name: Bal3
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 1D E2 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 0B F4 00 00
+#
+name: Enter
+type: raw
+frequency: 29616
+duty_cycle: 0.330000
+data: 404 13068 138 992 36 2230 116 988 31 1099 31 1099 26 1094 31 1073 31 2230 58 96 164 812 68 2172 164 97 271 1723 271 97 378 358 218 912 111 2129 372 97 479 1307 506 1734 559 571 452 678 324 97 431 278 298 96 404 305 319 1942 532 598 511 598 511 619 399 97 506 1227 559 1707 538 1702 559 1702 532 598 527 1702 532 1734 538 1702 522 200000
+#
+name: External_Pre
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 20 DF 00 00
+#
+name: Line_Straight
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 0F F0 00 00
+#
+name: Output_Mode
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 09 F6 00 00
+#
+name: Preset
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 15 EA 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 82 E6 00 00
+command: 24 DB 00 00

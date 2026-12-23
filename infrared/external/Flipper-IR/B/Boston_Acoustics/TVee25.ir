@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 94 00 00 00
+command: 0B 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 94 00 00 00
+command: 42 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 94 00 00 00
+command: 43 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 94 00 00 00
+command: 41 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 94 00 00 00
+command: 02 00 00 00
+#
+name: Day_light
+type: parsed
+protocol: NEC
+address: 94 00 00 00
+command: 1C 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 94 00 00 00
+command: 0B 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: 94 00 00 00
+command: 03 00 00 00
+#
+name: Listening_mode
+type: parsed
+protocol: NEC
+address: 94 00 00 00
+command: 4D 00 00 00

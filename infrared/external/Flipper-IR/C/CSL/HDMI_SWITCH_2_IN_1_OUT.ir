@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00
+#
+name: HDMI_AUTOMATISCH
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1F 00 00 00
+#
+name: HDMI_Magenta_TV
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: HDMI_PlayStation
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00

@@ -1,0 +1,218 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 16 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 14 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 0F 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 0F 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 2E 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 02 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 14 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 14 00 00 00
+#
+name: Channel
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 11 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 11 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 0E 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 0F 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 14 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 12 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 0F 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 10 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 11 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 02 00 00 00
+#
+name: 16_9
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 46 00 00 00
+#
+name: 3d_format
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 54 00 00 00
+#
+name: 4_3
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 47 00 00 00
+#
+name: Brightness
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 41 00 00 00
+#
+name: Contrast
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 42 00 00 00
+#
+name: Gamma
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 43 00 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 16 00 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 30 00 00 00
+#
+name: Input_vga1
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 1B 00 00 00
+#
+name: Input_vga2
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 1E 00 00 00
+#
+name: Input_video
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 1C 00 00 00
+#
+name: Lamp
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 45 00 00 00
+#
+name: Lbx
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 48 00 00 00
+#
+name: Lr
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 54 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 05 00 00 00
+#
+name: Native
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 49 00 00 00
+#
+name: Re-sync
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 12 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 10 00 00 00

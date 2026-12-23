@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DA 25 00 00
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DC 23 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: F1 0E 00 00
+#
+name: Channel_down
+type: raw
+frequency: 38184
+duty_cycle: 0.330000
+data: 9056 4528 549 1707 549 576 549 576 549 576 549 576 549 576 549 576 469 661 314 1942 442 683 181 2075 261 1995 208 2048 101 2155 53 2203 26 2261 549 96139 8970 2262 549 96139 8981 2261 549 96144 8981 2261 549 96155 8981 2261 549 96123 8970 2262 544 96138 8976 2261 549 96139 8981 2261 549 96133 8976 2261 544 96128
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 85 7A 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 98 67 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 9C 63 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D2 2D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C1 3E 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CE 31 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 99 66 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CA 35 00 00

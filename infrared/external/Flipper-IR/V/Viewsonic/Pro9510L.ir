@@ -1,0 +1,266 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 58 A7 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0C F3 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 15 EA 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 15 EA 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 28 D7 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 15 EA 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0C F3 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 83 7C 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 14 EB 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0B F4 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 82 7D 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 30 CF 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 28 D7 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0C F3 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0F F0 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 15 EA 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0E F1 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0B F4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 17 E8 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 17 E8 00 00
+#
+name: Audio_Mode
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 9E 61 00 00
+#
+name: Auto_sync
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 08 F7 00 00
+#
+name: Blank
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 07 F8 00 00
+#
+name: Color_mode
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 10 EF 00 00
+#
+name: Eco_Mode
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 2B D4 00 00
+#
+name: Help
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 21 DE 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 58 A7 00 00
+#
+name: Input_video
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 9F 60 00 00
+#
+name: InputVga
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 41 BE 00 00
+#
+name: Keystone_down
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0C F3 00 00
+#
+name: Keystone_left
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0E F1 00 00
+#
+name: Keystone_right
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0F F0 00 00
+#
+name: Keystone_up
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0B F4 00 00
+#
+name: Lock
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 57 A8 00 00
+#
+name: Magnify
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 32 CD 00 00
+#
+name: Mouse
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 31 CE 00 00
+#
+name: Mouse_Left_Key
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 36 C9 00 00
+#
+name: Mouse_Right_Key
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 37 C8 00 00
+#
+name: MyButton
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: AB 54 00 00
+#
+name: Page_down
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 06 F9 00 00
+#
+name: Page_up
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 05 FA 00 00
+#
+name: Pattern
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 55 AA 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 40 BF 00 00
+#
+name: Timer
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 27 D8 00 00

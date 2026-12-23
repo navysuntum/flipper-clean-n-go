@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Angle
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Audio
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Chapter_next
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 9C 00 00 00
+#
+name: Chapter_Previous
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 9D 00 00 00
+#
+name: Chapter_Time
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Clear
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00

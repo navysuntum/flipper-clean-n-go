@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Dvr
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 02 FD 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 14 EB 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 10 EF 00 00
+#
+name: Green
+type: raw
+frequency: 22384
+duty_cycle: 0.330000
+data: 2189 4566 556 577 556 576 556 576 556 576 556 576 556 575 556 575 556 575 556 1691 556 1691 556 1691 556 1691 556 574 556 1690 556 1690 556 1690 556 573 552 573 556 1689 556 1689 556 573 556 572 555 572 556 572 556 1689 556 1689 556 572 556 572 556 1689 556 1689 556 1689 556 1689 556 41444 9058 2271 556 97073 9056 2270 556 97041 9055 2270 555 200000
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 08 F7 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 01 FE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 00 FF 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 03 FC 00 00

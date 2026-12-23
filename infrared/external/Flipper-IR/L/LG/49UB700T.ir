@@ -1,0 +1,608 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0B 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: B0 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: B0 00 00 00
+#
+name: Record
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: BD 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: B1 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 19 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 18 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 17 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 16 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 15 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 14 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 13 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 12 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 11 00 00 00
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 61 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 63 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 71 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 72 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 71 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 72 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 01 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 00 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 02 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 43 00 00 00
+#
+name: Submenu
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 45 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 28 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 28 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 41 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 06 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 44 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 07 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 40 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00
+#
+name: -_--
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 23 00 00 00
+#
+name: 10
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 3A 00 00
+#
+name: 11
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 3B 00 00
+#
+name: 12
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 3C 00 00
+#
+name: 3d
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: DC 00 00 00
+#
+name: Bs
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 00 00 00
+#
+name: Bs1
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 01 00 00
+#
+name: Bs10
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 0A 00 00
+#
+name: Bs11
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 0B 00 00
+#
+name: Bs12
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 0C 00 00
+#
+name: Bs2
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 02 00 00
+#
+name: Bs3
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 03 00 00
+#
+name: Bs4
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 04 00 00
+#
+name: Bs5
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 05 00 00
+#
+name: Bs6
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 06 00 00
+#
+name: Bs7
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 07 00 00
+#
+name: Bs8
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 08 00 00
+#
+name: Bs9
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 09 00 00
+#
+name: Changeinput
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0B 00 00 00
+#
+name: Changesound
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0A 00 00 00
+#
+name: Clear
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0E 00 00 00
+#
+name: Confirm
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 2D 00 00 00
+#
+name: Cs
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 10 00 00
+#
+name: Cs_2
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 20 00 00
+#
+name: Cs1
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 11 00 00
+#
+name: Cs10
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 1A 00 00
+#
+name: Cs11
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 1B 00 00
+#
+name: Cs12
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 1C 00 00
+#
+name: Cs2
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 12 00 00
+#
+name: Cs2_1
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 21 00 00
+#
+name: Cs2_10
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 2A 00 00
+#
+name: Cs2_11
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 2B 00 00
+#
+name: Cs2_12
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 2C 00 00
+#
+name: Cs2_2
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 22 00 00
+#
+name: Cs2_3
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 23 00 00
+#
+name: Cs2_4
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: DB 00 00 00
+#
+name: Cs2_5
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 25 00 00
+#
+name: Cs2_6
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 26 00 00
+#
+name: Cs2_7
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 27 00 00
+#
+name: Cs2_8
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 28 00 00
+#
+name: Cs2_9
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 29 00 00
+#
+name: Cs3
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 13 00 00
+#
+name: Cs4
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 14 00 00
+#
+name: Cs5
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 15 00 00
+#
+name: Cs6
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 16 00 00
+#
+name: Cs7
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 17 00 00
+#
+name: Cs8
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 18 00 00
+#
+name: Cs9
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 19 00 00
+#
+name: Dlinkeddata
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 9F 00 00 00
+#
+name: Inputthreedigit
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 23 00 00 00
+#
+name: Llc_1
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 31 00 00
+#
+name: Llc_10
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 3A 00 00
+#
+name: Llc_11
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 3B 00 00
+#
+name: Llc_12
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 3C 00 00
+#
+name: Llc_2
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 32 00 00
+#
+name: Llc_3
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 33 00 00
+#
+name: Llc_4
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 34 00 00
+#
+name: Llc_5
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 35 00 00
+#
+name: Llc_6
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 36 00 00
+#
+name: Llc_7
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 37 00 00
+#
+name: Llc_8
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 38 00 00
+#
+name: Llc_9
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 39 00 00
+#
+name: Program_list
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: AB 00 00 00
+#
+name: Screen_size
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 79 00 00 00
+#
+name: Terrestrial_digital
+type: parsed
+protocol: NECext
+address: 04 FB 00 00
+command: DB 30 00 00
+#
+name: Title
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 90 00 00 00

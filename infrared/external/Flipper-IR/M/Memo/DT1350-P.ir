@@ -1,0 +1,170 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 60 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 68 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 61 00 00 00
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 64 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 65 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 68 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 60 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 62 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 68 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 63 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 57 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 56 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 55 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 54 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 57 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 59 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 5A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 56 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 4A 00 00 00
+#
+name: Display
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 4C 00 00 00
+#
+name: Dvd_eject
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 4B 00 00 00
+#
+name: Skip_back
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 65 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 64 00 00 00
+#
+name: Top_menu
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 52 00 00 00
+#
+name: Vcr_eject
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 88 00 00 00
+#
+name: Vcr_menu
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 53 00 00 00
+#
+name: Vcr_dvd
+type: raw
+frequency: 38155
+duty_cycle: 0.330000
+data: 8911 4501 524 1699 524 581 524 581 524 581 524 1699 524 1699 524 1699 524 581 524 581 524 1699 524 1699 524 1699 524 581 524 581 524 581 516 1699 524 1699 524 581 524 581 524 1699 1067 1699 524 1699 517 581 523 581 524 1699 524 1699 524 581 524 1699 524 581 524 581 524 1698 524 39903 8911 4500 518 1698 524 581 524 581 524 581 524 1698 524 1698 524 1698 524 581 524 581 524 1698 524 1698 524 1698 524 581 524 581 524 581 524 1698 524 1698 524 581 524 581 524 1698 524 581 524 1698 524 1698 524 581 524 581 524 1698 524 1698 524 581 524 1698 524 581 524 581 524 1698 524 200000

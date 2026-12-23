@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 16 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 15 00 00 00
+#
+name: Green
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 14 00 00 00
+#
+name: Red
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 6C 00 00 00
+#
+name: Forward
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 48 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 47 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 45 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 10 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0F 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 07 00 00 00
+#
+name: Home
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 79 00 00 00
+#
+name: Back
+type: raw
+frequency: 38356
+duty_cycle: 0.330000
+data: 4406 4494 547 1709 547 1709 533 1709 518 603 547 603 491 604 427 604 434 608 441 1710 448 1711 456 1711 464 606 471 606 476 606 481 606 485 610 978 633 343 633 294 1712 484 1711 480 606 484 1712 477 610 480 1711 472 1710 468 1710 464 605 467 605 467 1709 460 605 461 1710 455 47131 234 983 246 400 219 706 246 196226 234 980 260 398 234 704 260 196326 219 983 245 401 218 707 260 395436 173 983 218 402 175 707 219 200000
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 61 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 65 00 00 00
+#
+name: Ok
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 68 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 62 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 60 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: E6 00 00 00
+#
+name: Source
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 01 00 00 00

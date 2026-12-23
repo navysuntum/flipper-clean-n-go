@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: N_e_x_t
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 08 00 00 00

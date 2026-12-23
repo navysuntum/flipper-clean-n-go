@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 5D 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 58 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0C 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1C 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 01 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 02 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1F 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 03 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 00 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0A 00 00 00
+#
+name: MENU_MAIN
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0D 00 00 00

@@ -1,0 +1,8 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 88 77 00 00

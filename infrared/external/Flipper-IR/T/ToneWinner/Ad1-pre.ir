@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 6F 00 00
+command: CE 31 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 6F 00 00
+command: D7 28 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 6F 00 00
+command: CA 35 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 6F 00 00
+command: DF 20 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: 00 6F 00 00
+command: CB 34 00 00
+#
+name: Cd
+type: parsed
+protocol: NECext
+address: 00 6F 00 00
+command: D3 2C 00 00
+#
+name: Co1
+type: parsed
+protocol: NECext
+address: 00 6F 00 00
+command: DA 25 00 00
+#
+name: Co2
+type: parsed
+protocol: NECext
+address: 00 6F 00 00
+command: D6 29 00 00
+#
+name: Dim
+type: parsed
+protocol: NECext
+address: 00 6F 00 00
+command: DB 24 00 00
+#
+name: MM_MC
+type: parsed
+protocol: NECext
+address: 00 6F 00 00
+command: CF 30 00 00
+#
+name: OPT1
+type: parsed
+protocol: NECext
+address: 00 6F 00 00
+command: C7 38 00 00
+#
+name: OPT2
+type: parsed
+protocol: NECext
+address: 00 6F 00 00
+command: C6 39 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 00 6F 00 00
+command: D2 2D 00 00
+#
+name: Xlr
+type: parsed
+protocol: NECext
+address: 00 6F 00 00
+command: DE 21 00 00

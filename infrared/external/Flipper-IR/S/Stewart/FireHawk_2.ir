@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Screen_down
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: 3F 40 00 00
+#
+name: Screen_up
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: 40 3F 00 00

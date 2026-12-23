@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 16 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 15 00 00 00
+#
+name: Green
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 14 00 00 00
+#
+name: Red
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 6C 00 00 00
+#
+name: Forward
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 48 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 47 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 45 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 10 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0F 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 07 00 00 00
+#
+name: Menu
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 1A 00 00 00
+#
+name: Home
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 79 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 61 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 62 00 00 00
+#
+name: Ok
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 68 00 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 38438
+duty_cycle: 0.330000
+data: 522 566 559 566 564 561 564 566 559 571 559 1702 559 1702 559 1702 559 566 559 566 559 566 559 571 559 566 559 1702 559 566 559 1718 548 566 559 566 559 1702 559 1702 559 566 559 566 559 1702 559 566 559 1702 559 1702 559 566 559 566 554 1702 559 46470 4468 4513 559 1713 543 1702 559 1702 559 566 559 566 559 566 559 566 559 571 559 1702 559 1702 559 1702 559 566 559 571 559 571 554 566 559 566 564 1697 559 566 559 1702 559 571 559 566 559 1702 564 1697 559 566 559 566 559 1707 543 566 559 1702 564 1697 559 566 559 566 559 1697 549 200000
+#
+name: Navigate_up
+type: raw
+frequency: 38498
+duty_cycle: 0.330000
+data: 4463 4523 543 1702 559 1697 559 1702 564 566 559 571 559 566 559 566 559 566 559 1702 559 1702 554 1702 559 566 559 566 559 566 559 566 559 571 559 566 559 566 559 566 559 566 559 571 559 1702 559 1702 559 566 570 1702 548 1697 426 1835 106 200000
+#
+name: Power
+type: raw
+frequency: 38499
+duty_cycle: 0.330000
+data: 506 1723 559 1702 559 1702 559 566 559 566 559 566 559 571 559 566 559 1702 559 1702 559 1702 559 566 559 566 559 571 559 566 559 566 559 566 559 1697 559 566 559 566 559 593 532 566 559 566 559 566 559 1702 564 566 559 1702 559 1702 559 1702 559 1702 559 1702 559 1702 538 200000

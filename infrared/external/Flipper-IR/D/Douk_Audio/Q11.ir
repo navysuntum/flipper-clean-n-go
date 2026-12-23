@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: FA 05 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: F5 0A 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: A8 57 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: E9 16 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: AC 53 00 00
+#
+name: Input_Coaxial
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: EF 10 00 00
+#
+name: Input_Optical
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: EB 14 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: BC 43 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: DB 24 00 00

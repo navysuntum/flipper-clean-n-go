@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 32 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 39 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 38 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 33 00 00 00
+#
+name: Disc_skip
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 3E 00 00 00
+#
+name: fast_fwd
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 34 00 00 00
+#
+name: Next_track
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 31 00 00 00
+#
+name: Previous_track
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 30 00 00 00

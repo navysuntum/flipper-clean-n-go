@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: CC 1D 00 00
+command: 11 EE 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: CC 1D 00 00
+command: 40 BF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: CC 1D 00 00
+command: 4C B3 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: CC 1D 00 00
+command: 44 BB 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 38007
+duty_cycle: 0.330000
+data: 559 1681 79 15702 26 2235 218 2054 378 1931 522 571 298 1974 564 1708 559 1707 559 39777 8959 2305 516 96492 8954 2294 538 96491 8980 2241 554 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: CC 1D 00 00
+command: 07 F8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: CC 1D 00 00
+command: 00 FF 00 00

@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 2A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 6B 00 00 00
+#
+name: power_+
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1A 00 00 00
+#
+name: Power_-
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 6A 00 00 00
+#
+name: Swing
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 7A 00 00 00
+#
+name: Timer_+
+type: raw
+frequency: 38227
+duty_cycle: 0.330000
+data: 7268 118 7396 -1236 522 587 538 587 538 587 538 587 538 587 532 588 532 588 532 593 538 1712 532 1713 532 1718 532 1718 538 1723 522 1712 532 1713 532 1718 532 1718 538 1712 538 587 538 1712 532 1713 532 1729 527 587 538 587 532 588 532 593 532 1718 538 587 538 587 538 587 538 1712 532 1713 532 40449 9023 2267 528 200000
+#
+name: Timer_-
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1B 00 00 00
+#
+name: Wifi
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9A 00 00 00

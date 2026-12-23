@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0C 00 00 00
+#
+name: Horizontale_swing
+type: raw
+frequency: 34482
+duty_cycle: 0.330000
+data: 29 13908 85 1081 274 832 519 583 469 583 525 583 579 1691 579 583 579 586 564 1690 578 1689 578 1689 577 1688 577 1687 577 579 577 1687 576 1690 577 578 576 578 576 578 576 578 576 1686 576 578 576 578 576 581 576 1686 576 1685 576 1685 575 1685 575 577 575 1685 575 1684 575 1685 575 39604 9354 2244 575 95677 9351 2243 575 95675 9348 2243 574 95679 9346 2243 574 95678 9346 2244 574 95683 9353 2247 575 200000
+#
+name: Nachtstand
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 02 00 00 00
+#
+name: Natuurlijke_modus
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 00 00 00 00
+#
+name: Snelheid_verhogen
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0F 00 00 00
+#
+name: Snelheid_verlagen
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 16 00 00 00
+#
+name: Timer_verhogen
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 06 00 00 00
+#
+name: Timer_verlagen
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 07 00 00 00
+#
+name: Verticale_swing
+type: raw
+frequency: 31446
+duty_cycle: 0.330000
+data: 159 13693 523 583 550 583 542 583 551 583 578 583 578 1690 578 582 577 585 577 1690 577 1690 577 1689 577 1689 576 1689 577 581 576 1689 576 1693 576 581 576 581 576 1689 576 581 576 1689 576 581 576 581 576 584 576 1689 576 1689 576 580 575 1689 575 580 575 1688 575 1688 575 1689 575 39612 9319 2250 574 200000

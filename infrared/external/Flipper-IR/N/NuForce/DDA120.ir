@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 12 ED 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 03 FC 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 01 FE 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 05 FA 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 02 FD 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 19 E6 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 01 FE 00 00

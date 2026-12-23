@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 54 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 32 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 56 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 31 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 6D 00 00 00
+#
+name: Bass
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 6B 00 00 00
+#
+name: Dim
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 6A 00 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 55 00 00 00
+#
+name: Input_line
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 53 00 00 00
+#
+name: Inputaux
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 54 00 00 00
+#
+name: Mode_games
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 27 00 00 00
+#
+name: Mode_movie
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 1A 00 00 00
+#
+name: Mode_music
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 1B 00 00 00
+#
+name: Mode_news
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 26 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 6C 00 00 00

@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1F 00 00 00
+#
+name: Aux
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 17 00 00 00
+#
+name: Cd
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 15 00 00 00

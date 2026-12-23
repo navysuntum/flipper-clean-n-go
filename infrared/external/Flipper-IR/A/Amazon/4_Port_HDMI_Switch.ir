@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 09 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 07 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00
+#
+name: Auto
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1E 00 00 00
+#
+name: Enter
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0E 00 00 00
+#
+name: Pip
+type: raw
+frequency: 36493
+duty_cycle: 0.330000
+data: 580 13377 580 572 586 576 586 571 586 571 586 571 586 571 586 571 586 1680 586 1691 570 1680 586 1680 586 1680 586 1680 586 1680 586 1680 586 571 586 571 580 572 586 1675 580 1676 580 577 586 571 586 571 586 571 586 1680 586 1680 586 571 586 571 586 1675 586 1675 586 1691 575 1675 586 39904 9434 2256 586 96192 9444 2257 576 200000
+#
+name: Sel
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00

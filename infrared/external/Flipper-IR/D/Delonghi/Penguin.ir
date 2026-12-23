@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 6D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 6B 00 00 00
+#
+name: Fan_speed_down
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 6A 00 00 00
+#
+name: Fan_speed_up
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 6C 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 66 00 00 00
+#
+name: Temp_down
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 68 00 00 00
+#
+name: Temp_up
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 65 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 69 00 00 00

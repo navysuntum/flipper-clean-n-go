@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 21 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 1B 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 08 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 08 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 06 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 06 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 08 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 1B 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 00 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 05 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 19 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 04 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 01 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 06 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 06 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 1B 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 09 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 08 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 07 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 05 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 12 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 12 00 00 00

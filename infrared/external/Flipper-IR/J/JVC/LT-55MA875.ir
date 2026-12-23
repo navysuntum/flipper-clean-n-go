@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: 70 8F 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: D8 27 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: 9B 64 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: 9B 64 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: D4 2B 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: D4 2B 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: 9B 64 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: 83 7C 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: 80 7F 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: 79 86 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: 86 79 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: 8E 71 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: C3 3C 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: 9B 64 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: D4 2B 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: D8 27 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: 9F 60 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: 9B 64 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: 97 68 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: 92 6D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: D7 28 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 01 DF 00 00
+command: D7 28 00 00

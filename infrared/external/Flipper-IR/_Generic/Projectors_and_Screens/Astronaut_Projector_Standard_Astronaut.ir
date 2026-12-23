@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: +_Helligkeit
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: -_Helligkeit
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: Langsamer
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Laser_On_OFF
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: FF 00 00 00
+#
+name: Nebel_Modus
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: Schneller
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 43 00 00 00

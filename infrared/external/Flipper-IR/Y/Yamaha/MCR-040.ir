@@ -1,0 +1,224 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 0A 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 02 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 02 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 01 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C1 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 03 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 02 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 04 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: A9 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9C 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: AA 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1E 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 02 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 03 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C1 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 04 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9F 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 0F 00 00 00
+#
+name: Folderdown
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 28 00 00 00
+#
+name: Folderup
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 27 00 00 00
+#
+name: Inputcd
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4A 00 00 00
+#
+name: InputPod
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D0 00 00 00
+#
+name: InputPorttable
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DF 00 00 00
+#
+name: Inputtuner
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4B 00 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 29 00 00 00
+#
+name: iPodScrollDown
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8F 00 00 00
+#
+name: iPodScrollUp
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8E 00 00 00
+#
+name: Memory
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: B2 00 00 00
+#
+name: Presetnext
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1B 00 00 00
+#
+name: Presetprev
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1C 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 0C 00 00 00
+#
+name: Setup
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9D 00 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 07 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4F 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: A0 00 00 00

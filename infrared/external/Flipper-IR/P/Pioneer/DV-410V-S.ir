@@ -1,0 +1,170 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 9E 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 9F 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 98 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Angle
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Audio
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Cd
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 4C 00 00 00
+#
+name: Clear
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Display
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: DVD_USB
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Next
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 9C 00 00 00
+#
+name: Open_Close
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Play_mode
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Prev
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 9D 00 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Surround
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Top_menu
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Zoom
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00

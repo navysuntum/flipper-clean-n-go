@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 21 DE 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 16 E9 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 16 E9 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 16 E9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 17 E8 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 16 E9 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 15 EA 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 13 EC 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 12 ED 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 7D 82 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 7C 83 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 3D C2 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 33 CC 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 21 DE 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 11 EE 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 11 EE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 05 FA 00 00
+#
+name: Alarm1
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 32 CD 00 00
+#
+name: Alarm2
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 52 AD 00 00
+#
+name: Folder_down
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 12 ED 00 00
+#
+name: Folder_up
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 13 EC 00 00
+#
+name: Nap
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: DE 21 00 00
+#
+name: Pair
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 11 EE 00 00
+#
+name: Play_mode
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 14 EB 00 00
+#
+name: Repeat_a-b
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 11 EE 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: 20 DF 00 00
+#
+name: Tone
+type: parsed
+protocol: NECext
+address: DA 01 00 00
+command: D4 2B 00 00

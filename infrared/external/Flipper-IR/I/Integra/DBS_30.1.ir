@@ -1,0 +1,290 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 06 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 1B 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 1F 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 1C 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 4B 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 17 00 00
+#
+name: --
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 4B 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 16 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 15 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 14 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 13 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 12 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 11 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 10 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 0F 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 0E 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 8C 73 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 99 66 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 C8 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 C9 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 C7 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 C6 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 0C 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 0D 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 1E 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 51 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 50 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 4F 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 08 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 09 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 09 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 51 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 53 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 08 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 52 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 50 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 04 00 00
+#
+name: Angle
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 07 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 55 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 05 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 58 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 44 00 00
+#
+name: Repeat_A-B
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 45 00 00
+#
+name: Resolution
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 DD 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 4D 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 1D 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 54 00 00
+#
+name: Top_menu
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 4E 00 00

@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 08 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 1A 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 0A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 0C 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 14 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 0E 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 15 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 12 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 11 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 10 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 0D 00 00 00
+#
+name: Power
+type: raw
+frequency: 39067
+duty_cycle: 0.330000
+data: 976 12544 544 1690 554 1686 554 576 549 1685 549 1685 549 1691 549 581 554 576 549 581 554 576 549 1685 549 581 549 581 554 576 549 1685 549 1685 554 582 549 581 554 576 549 581 549 581 554 576 549 581 549 581 554 1686 549 1691 549 1685 549 1685 554 1686 554 1686 549 1691 549 1685 549 40091 8976 2261 549 200000
+#
+name: 3d
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 02 00 00 00
+#
+name: focus_+
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 0B 00 00 00
+#
+name: focus_-
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 0F 00 00 00
+#
+name: Hdmi
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 15 00 00 00
+#
+name: Settings
+type: parsed
+protocol: NEC
+address: 3B 00 00 00
+command: 16 00 00 00

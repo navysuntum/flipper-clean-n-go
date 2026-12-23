@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 1A 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Pip_ch-
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 41 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 19 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 0A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 1A 00 00 00
+#
+name: Angle
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Audio
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Band
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 12 00 00 00
+#
+name: Caption
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Esc
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 12 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 19 00 00 00
+#
+name: Next
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Pip_ch+
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 40 00 00 00
+#
+name: Previous
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00
+#
+name: Top_menu
+type: parsed
+protocol: NEC
+address: AD 00 00 00
+command: 99 00 00 00

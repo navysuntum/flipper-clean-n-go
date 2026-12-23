@@ -1,0 +1,176 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 3B 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 43 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 57 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 5F 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 53 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 6B 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 2B 00 00
+#
+name: -
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 7F 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 27 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 23 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 1F 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 1B 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 17 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 13 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 0F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 0B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 07 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 47 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 4B 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 07 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 03 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 07 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 7F 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 3B 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 0F 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 7F 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 13 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 37 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 7F 00 00 00
+command: F0 03 00 00

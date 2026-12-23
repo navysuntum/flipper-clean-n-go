@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 44 BB 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 11 EE 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 66 99 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 22 DD 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 20689
+duty_cycle: 0.330000
+data: 290 13067 414 616 374 616 416 616 421 616 420 616 414 616 412 1752 406 630 407 1752 411 615 386 1751 407 615 408 1751 404 615 405 1751 413 630 402 615 385 615 384 1750 373 1751 388 615 432 614 372 1750 397 1764 396 1750 396 1750 422 615 396 614 396 1749 397 1750 447 615 446 629 478 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: AA 55 00 00
+#
+name: C
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 99 66 00 00

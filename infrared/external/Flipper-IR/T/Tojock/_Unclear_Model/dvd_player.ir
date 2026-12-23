@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 07 F8 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 47 B8 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 09 F6 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 40 BF 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 46 B9 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 03 FC 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 13 EC 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 12 ED 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 38439
+duty_cycle: 0.330000
+data: 58 5552 212 2022 346 1894 442 1787 559 571 399 1835 559 1681 559 1681 559 37574 2996 8257 548 96006 1466 9782 165 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 57 A8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 45 BA 00 00
+#
+name: Open
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 04 FB 00 00
+#
+name: Titel
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 14 EB 00 00

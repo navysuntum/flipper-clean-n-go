@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 14 00 00 00
+#
+name: Output_1_Input_1
+type: raw
+frequency: 37856
+duty_cycle: 0.330000
+data: 624 3872 80 2133 181 2053 154 2080 234 2027 256 1978 389 1845 389 1872 464 634 368 1866 554 576 522 608 496 634 416 688 522 608 522 603 522 1712 522 582 554 1712 522 1712 522 1712 528 39866
+#
+name: Output_1_Input_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 12 00 00 00
+#
+name: Output_1_Input_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: Output_1_Input_4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Output_2_Input_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: Output_2_Input_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: Output_2_Input_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: Output_2_Input_4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 03 00 00 00
+#
+name: Output_3_Input_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+name: Output_3_Input_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: Output_3_Input_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0F 00 00 00
+#
+name: Output_3_Input_4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 51 00 00 00
+#
+name: Output_4_Input_1
+type: raw
+frequency: 36002
+duty_cycle: 0.330000
+data: 8965 4528 528 602 522 608 469 629 362 768 288 842 234 870 208 922 154 976 128 2106 368 1866 368 1893 304 1925 261 1973 208 2053 128 2106 101 2133 53 2208 2261 62843 8933 2267 528 96000
+#
+name: Output_4_Input_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 52 00 00 00
+#
+name: Output_4_Input_3
+type: raw
+frequency: 39558
+duty_cycle: 0.330000
+data: 1253 12240 538 582 522 608 368 762 336 768 309 821 288 842 314 790 288 842 282 1952 522 1712 554 1707 522 1712 522 1712 554 1712 522 1712 522 1712 554 1718 490 608 522 582 442 688 394 736 336 762 362 768 362 768 368 736 368 1866 549 1712 522 1712 522 1707 549 1712 501 1712 522 1712 549 39867 1274 9926 522 96006
+#
+name: Output_4_Input_4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00

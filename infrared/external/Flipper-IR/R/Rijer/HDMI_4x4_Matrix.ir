@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 68 00 00 00
+#
+name: 1x1_matrix
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 5F 00 00 00
+#
+name: 2x2_matrix
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 5D 00 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 52 00 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 54 00 00 00
+#
+name: HDMI_3
+type: raw
+frequency: 37954
+duty_cycle: 0.330000
+data: 8958 4522 553 1681 546 570 553 570 553 570 553 570 553 570 553 570 553 571 553 571 553 1684 553 1685 553 1685 553 1685 553 1686 509 1686 508 1686 443 1687 433 574 444 575 456 575 465 1689 453 576 473 1689 465 576 336 709 243 1954 381 1769 333 1795 286 736 97 2087 242 842 49 2140 145 256875 8945 2259 553 96471 8950 2256 552 96474 8956 2255 552 96472 8956 2255 552 96470 8955 2255 552 96465 8954 2255 553 96460 8953 2255 552 96458 8952 2254 552 96457 8955 2255 553 96469 8954 2253 553 96467 8955 2251 552 96471 8955 2253 552 200000
+#
+name: HDMI_4
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 55 00 00 00

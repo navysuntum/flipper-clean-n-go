@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: D7 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: D6 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: D8 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: D8 00 00 00
+#
+name: Output_B_Mute
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 33 00 00 00
+#
+name: Output_a_input1
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 26 00 00 00
+#
+name: Output_a_input2
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 27 00 00 00
+#
+name: Output_A_Mute
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 23 00 00 00
+#
+name: Output_A_Mute_Off
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 25 00 00 00
+#
+name: Output_A_Mute_On
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 24 00 00 00
+#
+name: Output_A_Vol20_Down
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 22 00 00 00
+#
+name: Output_A_Volume_Down
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 21 00 00 00
+#
+name: Output_A_volume_Up
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 20 00 00 00
+#
+name: Output_b_input1
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 36 00 00 00
+#
+name: Output_b_input2
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 37 00 00 00
+#
+name: Output_B_Mute_Off
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 35 00 00 00
+#
+name: Output_B_Mute_On
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 34 00 00 00
+#
+name: Output_B_Vol20_Down
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 32 00 00 00
+#
+name: Output_B_Volume_Down
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 31 00 00 00
+#
+name: Output_B_Volume_Up
+type: parsed
+protocol: Samsung32
+address: 82 00 00 00
+command: 30 00 00 00

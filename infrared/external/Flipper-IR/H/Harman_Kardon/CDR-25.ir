@@ -1,0 +1,242 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 65 9A 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 22 DD 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 23 DC 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 60 9F 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 21 DE 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 2F D0 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 30 CF 00 00
+#
+name: --
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 2F D0 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 39 C6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 38 C7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 37 C8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 36 C9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 35 CA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 34 CB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 33 CC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 32 CD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 31 CE 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 79 86 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 78 87 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 26 D9 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 27 D8 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 3F C0 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 3E C1 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 2F D0 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 21 DE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 78 87 00 00
+#
+name: Cdp_Select
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 28 D7 00 00
+#
+name: Cdr_Select
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 29 D6 00 00
+#
+name: Continue
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: A4 5B 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 20 DF 00 00
+#
+name: Input_select
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 65 9A 00 00
+#
+name: Intro_scan
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 2D D2 00 00
+#
+name: Next_track
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 24 DB 00 00
+#
+name: Previous_track
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 25 DA 00 00
+#
+name: Program
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 2E D1 00 00
+#
+name: Random
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 6D 92 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 2A D5 00 00
+#
+name: Time
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 3C C3 00 00
+#
+name: Track_Direct
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 6A 95 00 00
+#
+name: Track_Increment
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 68 97 00 00

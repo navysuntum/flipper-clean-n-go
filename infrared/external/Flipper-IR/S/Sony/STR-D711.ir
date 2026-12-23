@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 2F 00 00 00
+#
+name: PowerOn
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 2F 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 7B 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 13 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 12 00 00 00
+#
+name: Sony_audio_for_music
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 2F 00 00 00

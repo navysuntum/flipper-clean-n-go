@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 00 7F 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 06 79 00 00
+#
+name: Forward
+type: raw
+frequency: 34566
+duty_cycle: 0.330000
+data: 394 1878 512 1717 528 597 528 592 528 592 528 592 528 1717 549 571 549 571 549 571 549 1696 549 1707 533 1696 549 1696 549 571 549 39925 8944 2261 554 96112
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 82 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 86 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B3 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B6 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B8 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B5 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B4 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00

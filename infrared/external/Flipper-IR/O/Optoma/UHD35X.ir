@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 2E 00 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 02 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 52 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 0E 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 14 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 12 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 0F 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 10 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 11 00 00 00
+#
+name: Aspect_ratio
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 64 00 00 00
+#
+name: Brightness
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 41 00 00 00
+#
+name: Contrast
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 42 00 00 00
+#
+name: Db
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 44 00 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 16 00 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 30 00 00 00
+#
+name: Keystone
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 07 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 05 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 10 00 00 00

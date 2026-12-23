@@ -1,0 +1,518 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Input_1
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0B 00 00 00
+#
+name: Play
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Pause
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Record
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Stop
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Exit
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Guide
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: 0
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: 9
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: 8
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: 7
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: 6
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: 5
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: 4
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: 3
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: 2
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: 1
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Blue
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Yellow
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Green
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Red
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Fast_forward
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 6B 00 00 00
+#
+name: Rewind
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Channel_down
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Channel_down_1
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 01 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Volume_down
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Mute
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Mute_1
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 00 00 00 00
+#
+name: Channel_up_1
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Volume_up
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Volume_up_1
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 02 00 00 00
+#
+name: Menu
+type: raw
+frequency: 20295
+duty_cycle: 0.330000
+data: 542 4517 478 572 509 572 496 1702 523 571 523 571 523 570 523 570 523 570 524 1700 523 1700 523 569 523 1700 523 1700 523 1700 523 1699 523 1699 523 1699 523 1699 523 569 523 568 523 568 523 568 523 1699 523 568 523 568 523 568 523 1699 523 1699 523 1699 523 1699 523 568 517 1699 523 40533 8930 2251 523 96197 8884 2252 523 96197 8930 2252 523 96195 8931 2250 523 96194 8929 2249 523 96194 8930 2249 523 96194 8930 2249 523 96194 8933 2249 523 200000
+#
+name: Menu_1
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4A 00 00 00
+#
+name: Homepage
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 04 00 00 00
+#
+name: Back_1
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 57 00 00 00
+#
+name: Navigate_down_1
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 59 00 00 00
+#
+name: Navigate_right_1
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Ok
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Ok_1
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_left_1
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 56 00 00 00
+#
+name: Navigate_up_1
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00
+#
+name: Power_1
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Button
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Button_1
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: -_--
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: 3d
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Apply
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Caption
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: D_emp
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Display
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Energy_save
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Enter
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Favor
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Favorite
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Hisense_ai
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Last
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Livetv
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Microphone+
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Microphone-
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Net
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Next
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Picture
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Previous
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Radio
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Reverberation
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Set
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Sleep
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Sound
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Sound_channel
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Soundtrack_language
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Still
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Television
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Timing_look_back
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Tv
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Zoom
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null

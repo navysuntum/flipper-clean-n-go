@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 10 00 00 00
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 4B 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 38 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 34 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 33 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Channel
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 53 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 53 00 00 00
+#
+name: Back
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2374 625 1171 625 571 625 1171 625 1171 625 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 1171 625 596 625 571 625 571 625 1171 625 571 625 571 625 571 625 571 13825 2371 625 1171 625 571 625 1171 625 1171 625 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 596 625 571 625 571 625 571 13825
+#
+name: Arrowdown
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7B 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7A 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00

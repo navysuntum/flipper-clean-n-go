@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 3D C2 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 3C C3 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 3B C4 00 00
+#
+name: Red
+type: raw
+frequency: 38089
+duty_cycle: 0.330000
+data: 138 960 559 566 559 1702 559 571 564 1697 580 556 554 571 559 571 559 1702 559 1697 559 40145 8964 2252 559 96225 8964 2252 549 200000
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 34 CB 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 32 CD 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 31 CE 00 00
+#
+name: Channel_down
+type: raw
+frequency: 38193
+duty_cycle: 0.330000
+data: 532 1702 559 571 559 571 564 566 559 566 559 571 559 571 559 571 559 1702 559 566 559 1702 559 1702 559 1697 559 1702 559 1702 564 1697 559 1702 559 571 559 571 559 571 564 561 559 566 559 566 559 1702 559 571 559 1697 559 1697 559 1702 559 1702 559 1697 559 1702 559 571 559 40145 8964 2252 559 96219 8964 2268 548 96220 8964 2252 559 96219 8964 2252 549 200000
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 80 7F 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 98 67 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 82 7D 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D2 2D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C1 3E 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CE 31 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 99 66 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CA 35 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DA 25 00 00
+#
+name: Guide_Tv
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 38 C7 00 00
+#
+name: Param_tres
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 94 6B 00 00
+#
+name: Play_Jeux
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DE 21 00 00
+#
+name: Txt
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 22 DD 00 00

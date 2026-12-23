@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0A F5 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 05 FA 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 04 FB 00 00
+#
+name: Dimmer_-
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 01 FE 00 00
+#
+name: DIMMER_+
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 00 FF 00 00
+#
+name: FX_-_Candle
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0B F4 00 00
+#
+name: FX_-_Magenta
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 16 E9 00 00
+#
+name: FX_-_Rainbow
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 13 EC 00 00
+#
+name: FX_-_Red_Blue
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 17 E8 00 00
+#
+name: FX_-_Violet
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0E F1 00 00
+#
+name: LED_OFF
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 02 FD 00 00
+#
+name: LED_ON
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0F F0 00 00
+#
+name: White
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0F F0 00 00

@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: F2 0D 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: BA 45 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: B9 46 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C8 37 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C1 3E 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C7 38 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 84 74 00 00
+command: FF 00 00 00
+#
+name: Bass_Up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: EC 13 00 00
+#
+name: Rear_up
+type: raw
+frequency: 17086
+duty_cycle: 0.330000
+data: 3829 2235 549 95493 8832 2234 549 95493 8853 2235 528 95493 8853 2235 549 95493 8869 2229 549 95493 8853 2235 544 95488 8853 2235 549 95493 8853 2235 549 95483 8848 2234 549 95488 8869 2235 549 95499 8858 2235 549 95493 8853 2235 549 95499 8853 2235 544 95504 8858 2235 549 95504 8858 2235 549 95499 8853 2229 549 95499 8853 2235 538 95504 69 11029 69 95941 8853 2235 549 95520 96069 11072 107141

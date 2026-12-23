@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: CA B5 00 00
+#
+name: Volume+
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00
+#
+name: AI
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 13 00 00 00
+#
+name: Hdmi
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 1F 60 00 00
+#
+name: hoch
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: links
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: rechts
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: runter
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: Scene_Film
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 00 7F 00 00
+#
+name: Scene_Musik
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 03 7C 00 00
+#
+name: SUR_DECODE
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8D 00 00 00
+#
+name: Volume-
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: zur_ck
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00

@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 24 00 00 00
+#
+name: Play_pause
+type: raw
+frequency: 36557
+duty_cycle: 0.330000
+data: 479 1697 527 1697 532 40940 8954 2246 532 96428 2015 106326 208 200000
+#
+name: Reverse
+type: raw
+frequency: 38594
+duty_cycle: 0.330000
+data: 8938 4507 532 566 532 566 527 571 532 566 532 566 532 566 532 572 532 566 532 1697 532 1708 516 1697 532 1697 532 1697 532 1697 532 1697 532 1697 532 1697 532 566 532 566 532 566 532 572 522 1696 532 572 532 566 532 566 532 1692 532 1697 532 1697 527 1697 532 566 517 200000
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 6B 00 00 00
+#
+name: Volume_down
+type: raw
+frequency: 34787
+duty_cycle: 0.330000
+data: 1530 49723 42 2171 378 91 479 150 324 774 244 1985 479 619 506 592 506 1723 506 566 532 566 532 1697 532 40950 8943 2251 532 312774 8916 2252 522 200000
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0A 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 6A 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 6C 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1A 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 54 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1E 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0E 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 11 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0B 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 33 00 00 00

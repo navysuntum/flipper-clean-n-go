@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: 1_hour_Timer
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 10 00 00 00
+#
+name: 100
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 05 00 00 00
+#
+name: 2_hour_Timer
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 11 00 00 00
+#
+name: Bright
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00
+#
+name: clear_timer
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 13 00 00 00
+#
+name: Cool
+type: raw
+frequency: 38254
+duty_cycle: 0.330000
+data: 9018 4512 554 582 554 582 549 581 549 581 554 582 554 582 544 581 549 1691 549 1691 554 1686 549 1691 554 1686 549 1685 549 1691 554 1686 549 581 533 581 261 1979 549 581 234 294 26 582 442 688 549 581 554 582 554 582 549 1691 554 582 554 1686 549 1691 554 1686 501 1717 368 1872 549 1691 394 39974 8981 2272 549 96101 8965 2272 554 96086 282 3430 602 1851 48 794 53 133 128 3909 368 186 554 311334
+#
+name: Dim
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1E 00 00 00
+#
+name: Nightlight
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 08 00 00 00
+#
+name: Relax
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: Warm
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: work
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00

@@ -1,0 +1,236 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 0A F5 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 49 B6 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 06 F9 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 41 BE 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 42 BD 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 46 B9 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 4A B5 00 00
+#
+name: 6
+type: raw
+frequency: 23464
+duty_cycle: 0.330000
+data: 7458 4516 481 571 496 571 523 571 524 571 523 571 524 571 523 570 524 570 524 570 523 1700 523 1700 524 1700 523 569 523 1699 523 1699 523 568 523 1699 523 1699 523 568 524 568 523 568 523 568 523 1698 524 568 523 568 523 568 523 1698 523 1698 523 1698 523 1698 523 567 523 1698 523 200000
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 47 B8 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 4B B4 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 01 FE 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 05 FA 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 09 F6 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 1A E5 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 14 EB 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 18 E7 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 1C E3 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 40 BF 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 0A F5 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 4C B3 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 0D F2 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 0B F4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 5C A3 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 4F B0 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 00 FF 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 03 FC 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 59 A6 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 49 B6 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 48 B7 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 40 BF 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 0A F5 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 4C B3 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 44 BB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 0C F3 00 00
+#
+name: EPG
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 06 F9 00 00
+#
+name: Netflix
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 21 DE 00 00
+#
+name: Opt
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 5D A2 00 00
+#
+name: Tv
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 55 AA 00 00
+#
+name: Youtube
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 22 DD 00 00

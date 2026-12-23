@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 4A B5 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 58 A7 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 53 AC 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 5A A5 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 57 A8 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 56 A9 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 55 AA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 04 FB 00 00
+#
+name: BT_Pair_Scan
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 51 AE 00 00
+#
+name: Eq
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 4B B4 00 00
+#
+name: Fav
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 47 B8 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 59 A6 00 00

@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 3E C1 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 3D C2 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 3D C2 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 31 CE 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 2E D1 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 2D D2 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 2C D3 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 2A D5 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 29 D6 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 28 D7 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 26 D9 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 25 DA 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 3D C2 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 20 DF 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 20 DF 00 00
+#
+name: Disc
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 34 CB 00 00
+#
+name: Down
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 39 C6 00 00
+#
+name: Enter
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 30 CF 00 00
+#
+name: Left
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 37 C8 00 00
+#
+name: Main_Menu
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 36 C9 00 00
+#
+name: Next_disc
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 3A C5 00 00
+#
+name: Next_track
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 3F C0 00 00
+#
+name: Previous_disc
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 3A C5 00 00
+#
+name: Previous_track
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 3C C3 00 00
+#
+name: Right
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 38 C7 00 00
+#
+name: Up
+type: parsed
+protocol: NECext
+address: 81 F0 00 00
+command: 35 CA 00 00

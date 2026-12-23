@@ -1,0 +1,8 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 39 00 00 00

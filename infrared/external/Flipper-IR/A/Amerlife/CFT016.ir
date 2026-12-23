@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_down
+type: raw
+frequency: 39042
+duty_cycle: 0.330000
+data: 8970 4512 549 1696 549 1701 549 581 549 1701 554 576 549 1701 549 576 549 1701 549 1701 549 581 549 1701 554 1696 549 576 549 576 549 1701 549 1701 549 581 549 581 549 1701 549 581 421 1829 314 1936 154 200000
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: A3 5C 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: A7 58 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: A1 5E 00 00
+#
+name: Color
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: A9 56 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: C1 3E 00 00
+#
+name: Temperature
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: C3 3C 00 00
+#
+name: Timer
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: B6 49 00 00

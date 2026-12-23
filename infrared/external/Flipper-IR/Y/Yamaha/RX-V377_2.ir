@@ -1,0 +1,338 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 27 58 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 68 97 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 27 58 00 00
+#
+name: E
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 72 0D 00 00
+#
+name: 0
+type: raw
+frequency: 25860
+duty_cycle: 0.330000
+data: 7463 4480 503 571 462 1673 467 572 443 1673 431 1673 463 1673 437 1673 444 572 423 1674 424 572 460 1674 444 572 437 572 440 573 442 573 443 1674 444 1674 428 1674 446 1674 464 573 448 573 452 573 454 1675 442 573 452 573 456 573 458 573 459 1675 446 1675 446 1675 446 573 458 573 462 40837 801 10099 240 200000
+#
+name: -
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 55 00 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 65 1A 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 5F 20 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 5C 23 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 59 26 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 56 29 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 53 2C 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 50 2F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4D 32 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4A 35 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 53 2C 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 50 2F 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4D 32 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 47 38 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6D 92 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 67 98 00 00
+#
+name: Reverse
+type: raw
+frequency: 21113
+duty_cycle: 0.330000
+data: 521 11541 447 1674 440 1674 465 1674 430 1674 454 1674 463 1674 444 1674 470 572 435 1674 467 572 460 572 434 572 434 572 434 572 434 572 458 572 439 572 432 572 431 1673 467 1673 488 571 446 1673 489 1673 534 571 533 1672 520 1672 493 571 491 571 491 1672 549 570 521 570 520 1672 549 39739 8425 2249 549 95698 8164 2249 549 95697 8864 2248 549 200000
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 64 1B 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Channel_up
+type: raw
+frequency: 21186
+duty_cycle: 0.330000
+data: 236 13064 283 1808 192 1913 193 1939 144 1965 144 1965 193 1939 286 1834 239 733 49 2070 240 785 49 969 344 969 49 2070 334 627 194 811 146 864 147 864 97 1965 428 1676 472 574 338 627 242 1807 473 1676 467 1675 465 1675 464 574 430 574 385 574 382 40835 7858 2252 420 95699 8011 2252 402 95699 7423 2249 521 95697 8235 2249 535 200000
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 84 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00
+#
+name: Audio_TV
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 65 1A 00 00
+#
+name: Aux
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 55 00 00 00
+#
+name: av1_TV
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 53 2C 00 00
+#
+name: Av2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 56 29 00 00
+#
+name: Av3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 59 26 00 00
+#
+name: Av4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 5C 23 00 00
+#
+name: Av5
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 5F 20 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: BD C2 00 00
+#
+name: Enhancer
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 94 00 00 00
+#
+name: Fm
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 58 27 00 00
+#
+name: hdmi1_xbox
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 47 38 00 00
+#
+name: Hdmi2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4A 35 00 00
+#
+name: HDMI3_Roku
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4D 32 00 00
+#
+name: hdmi4_nintendo
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 50 2F 00 00
+#
+name: Movie
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 88 00 00 00
+#
+name: Music
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 89 00 00 00
+#
+name: Straight
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 56 00 00 00
+#
+name: Surround_mode
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8D 00 00 00
+#
+name: Tune_Down
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 64 1B 00 00
+#
+name: Tune_Up
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 61 1E 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 72 0D 00 00

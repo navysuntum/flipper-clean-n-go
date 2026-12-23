@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: CB 34 00 00
+#
+name: Bd_dvd
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00
+#
+name: Cbl_sat
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: Down_Nav
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0D 00 00 00
+#
+name: Game_input
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: Left_Nav
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 08 00 00 00
+#
+name: Right_Nav
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 07 00 00 00
+#
+name: Stb_dvr
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: Up_Nav
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0B 00 00 00

@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 89 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: D1 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 82 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: D5 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 80 00 00 00
+#
+name: Balance_right
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: DA 00 00 00
+#
+name: Balanceleft
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: D9 00 00 00
+#
+name: External_processor
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: DB 00 00 00
+#
+name: Input_aux1
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 8B 00 00 00
+#
+name: Input_aux2
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 84 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 88 00 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 8A 00 00 00
+#
+name: Inputtuner
+type: parsed
+protocol: NEC
+address: 1A 00 00 00
+command: 89 00 00 00

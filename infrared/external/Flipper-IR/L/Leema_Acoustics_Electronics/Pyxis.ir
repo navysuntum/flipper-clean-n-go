@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 12 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 15 00 00 00
+#
+name: AV_Direct
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 05 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 11 00 00 00
+#
+name: Input_previous
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 10 00 00 00

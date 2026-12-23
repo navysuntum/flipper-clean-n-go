@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 59 A6 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 30 CF 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 1F E0 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 20 DF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 1E E1 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 00 FF 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: A3 5C 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 0A F5 00 00
+#
+name: Delay
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 4D B2 00 00
+#
+name: Height
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: A2 5D 00 00
+#
+name: Sound
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 7B 84 00 00
+#
+name: Surround
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: A4 5B 00 00
+#
+name: Treble
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: A9 56 00 00
+#
+name: Tv
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 84 7B 00 00
+#
+name: Voice
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 8D 72 00 00

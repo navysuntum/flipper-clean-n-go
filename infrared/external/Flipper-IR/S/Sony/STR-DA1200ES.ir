@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 7D 00 00 00
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Exit
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2370 629 1167 629 567 629 1167 629 1167 629 1167 629 1167 629 1167 629 567 629 567 629 567 629 567 629 1192 629 567 629 567 629 567 629 1167 629 567 629 567 629 567 629 567 13829 2367 629 1167 629 567 629 1167 629 1167 629 1167 629 1167 629 1167 629 567 629 567 629 567 629 567 629 1167 629 567 629 567 629 567 629 1192 629 567 629 567 629 567 629 567 13829
+#
+name: Power_off
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2E 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Channel
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7B 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7A 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: Amp_menu
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 77 00 00 00
+#
+name: Input_bd
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 16 00 00 00
+#
+name: Input_dm_port
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 30 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 7D 00 00 00
+#
+name: Input_sat
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 03 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 6A 00 00 00
+#
+name: Level_mode
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 68 00 00 00
+#
+name: Sound_field
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 6E 00 00 00

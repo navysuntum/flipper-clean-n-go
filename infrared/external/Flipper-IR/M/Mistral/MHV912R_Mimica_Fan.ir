@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 97 00 00 00
+#
+name: Power_1
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 97 00 00 00
+#
+name: 3D_OSC
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 80 00 00 00
+#
+name: OSC_Horizontal
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 92 00 00 00
+#
+name: OSC_Vertical
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 93 00 00 00
+#
+name: Speed_down
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 8F 00 00 00
+#
+name: Speed_up
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 96 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 82 00 00 00

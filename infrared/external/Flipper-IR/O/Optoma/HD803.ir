@@ -1,0 +1,218 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 25 DA 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 14 EB 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 12 ED 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 12 ED 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 12 ED 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 14 EB 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 10 EF 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 15 EA 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 14 EB 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 13 EC 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 12 ED 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 11 EE 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 10 EF 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 00 FF 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 00 FF 00 00
+#
+name: Brightness
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 01 FE 00 00
+#
+name: Brite_Mode
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 07 F8 00 00
+#
+name: Contrast
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 03 FC 00 00
+#
+name: Edge_Mask
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 36 C9 00 00
+#
+name: Focus
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 06 F9 00 00
+#
+name: Gamma
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 05 FA 00 00
+#
+name: Image_AI
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 04 FB 00 00
+#
+name: Image_Shift_Down
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 08 F7 00 00
+#
+name: Image_Shift_Up
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 09 F6 00 00
+#
+name: Input_component
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 25 DA 00 00
+#
+name: Input_dvi
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 30 CF 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 28 D7 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 29 D6 00 00
+#
+name: Input_svideo
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 26 D9 00 00
+#
+name: Input_video
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 27 D8 00 00
+#
+name: Letter_box
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 24 DB 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 34 CB 00 00
+#
+name: Native
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 39 C6 00 00
+#
+name: Overscan
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 35 CA 00 00
+#
+name: Screen_16_9
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 37 C8 00 00
+#
+name: Screen_4_3
+type: parsed
+protocol: NECext
+address: 00 02 00 00
+command: 22 DD 00 00

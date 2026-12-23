@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_1
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 44 00 00 00
+#
+name: Channel_2
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 43 00 00 00
+#
+name: Channel_3
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 07 00 00 00
+#
+name: Channel_4
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 09 00 00 00

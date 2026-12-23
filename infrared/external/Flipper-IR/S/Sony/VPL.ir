@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 15 00 00 00
+#
+name: APPLE_TV
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00
+#
+name: Nintendo_Switch
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: Playstation
+type: raw
+frequency: 38200
+duty_cycle: 0.330000
+data: 52 13446 170 955 111 2150 148 961 138 982 111 2139 138 982 138 2112 196 2054 218 2032 191 934 170 2080 218 2032 196 924 164 2086 218 2032 244 881 164 961 164 2086 191 2059 218 2032 244 881 164 956 164 961 164 956 138 2112 196 929 164 961 170 955 138 2112 218 2032 218 2032 218 2032 191 39195 154 11115 52 96790 122 11142 63 96790 1770 176 84 9233 532 96310 9012 2252 532 96316 9012 2252 522 200000

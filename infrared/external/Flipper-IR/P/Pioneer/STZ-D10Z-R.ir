@@ -1,0 +1,200 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A0 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 75 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 75 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 73 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 73 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 74 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 92 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A0 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 0B 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A0 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 0A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 72 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 73 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 73 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A0 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A0 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 74 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A0 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A0 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A9 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A9 00 00 00
+#
+name: 8Skip_Back
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A0 00 00 00
+#
+name: 8Skip_Forward
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A0 00 00 00
+#
+name: Cue_Call
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A9 00 00 00
+#
+name: Function
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 99 00 00 00
+#
+name: Mode_Battle
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A9 00 00 00
+#
+name: Mode_DjMix
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A9 00 00 00
+#
+name: Mode_Exit
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 41 00 00 00
+#
+name: Mode_Rhythm
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A9 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 91 00 00 00
+#
+name: Tempo_down
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A0 00 00 00
+#
+name: Tempo_up
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A0 00 00 00
+#
+name: Tools
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: A9 00 00 00

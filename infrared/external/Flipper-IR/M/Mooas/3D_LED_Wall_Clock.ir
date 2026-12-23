@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38165
+duty_cycle: 0.330000
+data: 624 1680 538 1696 544 576 544 576 544 576 544 1701 549 1696 549 1696 549 576 544 576 549 1696 544 1696 544 1696 544 39472 8906 2272 549 95547 8912 2266 544 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: Clear
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4A 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: S_S
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 52 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00

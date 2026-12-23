@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: EA 15 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 1F E0 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 1F E0 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 1F E0 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 61 9E 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: BD 42 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 60 9F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 12 ED 00 00
+#
+name: 3d
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 71 8E 00 00
+#
+name: Bass_down
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 63 9C 00 00
+#
+name: Bass_up
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 62 9D 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 70 8F 00 00
+#
+name: Cinema_mode
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 72 8D 00 00
+#
+name: Eq
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 71 8E 00 00
+#
+name: Game
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 74 8B 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: EA 15 00 00
+#
+name: Movie_mode
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 72 8D 00 00
+#
+name: Music_mode
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 73 8C 00 00
+#
+name: Tuner
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: EA 15 00 00

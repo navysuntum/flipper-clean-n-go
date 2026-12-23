@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 51 00 00 00
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: 2C 00 00 00
+command: 12 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 12 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 15 00 00 00
+#
+name: Power_Toggle
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 15 00 00 00
+#
+name: Input_line1
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 51 00 00 00
+#
+name: Input_line2
+type: parsed
+protocol: SIRC15
+address: 2C 00 00 00
+command: 08 00 00 00
+#
+name: Input_line3
+type: parsed
+protocol: SIRC15
+address: 2C 00 00 00
+command: 09 00 00 00
+#
+name: Input_line4
+type: parsed
+protocol: SIRC15
+address: 2C 00 00 00
+command: 0A 00 00 00
+#
+name: Input_line5
+type: parsed
+protocol: SIRC15
+address: 2C 00 00 00
+command: 0B 00 00 00

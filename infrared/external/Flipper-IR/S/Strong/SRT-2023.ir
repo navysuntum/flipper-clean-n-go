@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 51 AE 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 55 AA 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 55 AA 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 19 E6 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 19 E6 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 55 AA 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 55 AA 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 51 AE 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 0B F4 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 59 A6 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 48 B7 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 58 A7 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 19 E6 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 19 E6 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 51 AE 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 15 EA 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 55 AA 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 54 AB 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 59 A6 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 00 FF 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 00 FF 00 00
+#
+name: Mouse
+type: parsed
+protocol: NECext
+address: 06 FE 00 00
+command: 40 BF 00 00

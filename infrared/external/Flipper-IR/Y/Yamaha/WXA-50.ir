@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6D 92 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 99 E6 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6C 93 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00
+#
+name: Aux
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 55 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: BE C1 00 00
+#
+name: Mc_link
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: D5 AB 00 00
+#
+name: Net
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 3F C0 00 00
+#
+name: Opt
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 65 1A 00 00
+#
+name: Pandora
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 85 FB 00 00
+#
+name: Rhapsody
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 75 0B 00 00
+#
+name: Sirius_xm
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 81 FF 00 00
+#
+name: Spotify
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 8D F3 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 72 0D 00 00

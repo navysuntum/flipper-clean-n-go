@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 3B C4 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 3A C5 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 31 CE 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 30 CF 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 2F D0 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 2E D1 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 2D D2 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 2C D3 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 2B D4 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 2A D5 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 29 D6 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 40 BF 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 3C C3 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 3F C0 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 1B E4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 41 BE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 1A E5 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 47 B8 00 00

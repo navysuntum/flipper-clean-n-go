@@ -1,0 +1,386 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Output1Input1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 80 00 00 00
+#
+name: Output1Input2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 82 00 00 00
+#
+name: Output1Input3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 84 00 00 00
+#
+name: Output1Input4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 86 00 00 00
+#
+name: Output1Input5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 88 00 00 00
+#
+name: Output1Input6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8A 00 00 00
+#
+name: Output1Input7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8C 00 00 00
+#
+name: Output1Input8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8E 00 00 00
+#
+name: Output2Input1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 90 00 00 00
+#
+name: Output2Input2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 92 00 00 00
+#
+name: Output2Input3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 94 00 00 00
+#
+name: Output2Input4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 96 00 00 00
+#
+name: Output2Input5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 98 00 00 00
+#
+name: Output2Input6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9A 00 00 00
+#
+name: Output2Input7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9C 00 00 00
+#
+name: Output2Input8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9E 00 00 00
+#
+name: Output3Input1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A0 00 00 00
+#
+name: Output3Input2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A2 00 00 00
+#
+name: Output3Input3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A4 00 00 00
+#
+name: Output3Input4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A6 00 00 00
+#
+name: Output3Input5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A8 00 00 00
+#
+name: Output3Input6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: AA 00 00 00
+#
+name: Output3Input7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: AC 00 00 00
+#
+name: Output3Input8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: AE 00 00 00
+#
+name: Output4Input1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: B0 00 00 00
+#
+name: Output4Input2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: B2 00 00 00
+#
+name: Output4Input3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: B4 00 00 00
+#
+name: Output4Input4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: B6 00 00 00
+#
+name: Output4Input5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: B8 00 00 00
+#
+name: Output4Input6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: BA 00 00 00
+#
+name: Output4Input7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: BC 00 00 00
+#
+name: Output4Input8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: BE 00 00 00
+#
+name: Output5Input1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C0 00 00 00
+#
+name: Output5Input2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C2 00 00 00
+#
+name: Output5Input3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C4 00 00 00
+#
+name: Output5Input4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C6 00 00 00
+#
+name: Output5Input5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C8 00 00 00
+#
+name: Output5Input6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: CA 00 00 00
+#
+name: Output5Input7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: CC 00 00 00
+#
+name: Output5Input8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: CE 00 00 00
+#
+name: Output6Input1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: D0 00 00 00
+#
+name: Output6Input2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: D2 00 00 00
+#
+name: Output6Input3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: D4 00 00 00
+#
+name: Output6Input4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: D6 00 00 00
+#
+name: Output6Input5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: D8 00 00 00
+#
+name: Output6Input6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: DA 00 00 00
+#
+name: Output6Input7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: DC 00 00 00
+#
+name: Output6Input8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: DE 00 00 00
+#
+name: Output7Input1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: E0 00 00 00
+#
+name: Output7Input2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: E2 00 00 00
+#
+name: Output7Input3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: E4 00 00 00
+#
+name: Output7Input4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: E6 00 00 00
+#
+name: Output7Input5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: E8 00 00 00
+#
+name: Output7Input6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: EA 00 00 00
+#
+name: Output7Input7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: EC 00 00 00
+#
+name: Output7Input8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: EE 00 00 00
+#
+name: Output8Input1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: F0 00 00 00
+#
+name: Output8Input2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: F2 00 00 00
+#
+name: Output8Input3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: F4 00 00 00
+#
+name: Output8Input4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: F6 00 00 00
+#
+name: Output8Input5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: F8 00 00 00
+#
+name: Output8Input6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: FA 00 00 00
+#
+name: Output8Input7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: FC 00 00 00
+#
+name: Output8Input8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: FE 00 00 00

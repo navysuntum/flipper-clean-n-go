@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: 88 77 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: A6 59 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: A6 59 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: A6 59 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: A6 59 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: 85 7A 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: A6 59 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: D6 29 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: D5 2A 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: D5 2A 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: D4 2B 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: D4 2B 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: 87 78 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: D5 2A 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: D7 28 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: A6 59 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: D6 29 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: D4 2B 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: C0 3F 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: C0 3F 00 00
+#
+name: Skip
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: D7 28 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: D7 28 00 00
+#
+name: Thumbs_Down
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: B7 48 00 00
+#
+name: Thumbs_up
+type: parsed
+protocol: NECext
+address: 30 1D 00 00
+command: B8 47 00 00

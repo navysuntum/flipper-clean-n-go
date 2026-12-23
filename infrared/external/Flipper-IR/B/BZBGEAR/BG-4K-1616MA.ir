@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8F 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 89 00 00 00
+#
+name: 5
+type: raw
+frequency: 21413
+duty_cycle: 0.330000
+data: 467 579 463 578 451 578 452 1715 518 1715 554 576 476 1714 525 576 539 1713 554 1713 554 1713 553 575 553 39771 8991 2268 554 200000
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8B 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 85 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 86 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 87 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A8 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 88 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9A 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 99 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9E 00 00 00
+#
+name: Ok_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9E 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9B 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 95 00 00 00
+#
+name: All
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 84 00 00 00
+#
+name: In
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A4 00 00 00
+#
+name: Out
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 91 00 00 00
+#
+name: P1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 90 00 00 00
+#
+name: P2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 83 00 00 00
+#
+name: Button
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 94 00 00 00

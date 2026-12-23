@@ -1,0 +1,356 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 60 9F 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 11 EE 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 14 EB 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 3D C2 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 2E D1 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 2C D3 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 2A D5 00 00
+#
+name: Forward
+type: raw
+frequency: 38053
+duty_cycle: 0.330000
+data: 1520 133 1573 3819 1941 4528 522 592 522 1707 522 1712 522 592 522 592 522 592 522 592 522 598 522 1712 522 1712 522 1712 528 592 522 1712 522 592 522 1707 522 592 522 1712 528 1706 528 1706 522 592 522 1712 528 592 522 592 528 592 522 592 522 592 522 592 522 1707 522 592 528 1706 528 1706 522 1707 522 256555 8960 2261 522 95936 8965 2261 522 95931 8965 2261 528 95930 8960 2266 528 95930 8965 2267 522 95936 8965 2261 522 95931 8960 2266 522 95936 8965 2267 522 95936 8965 2261 522 95936 8960 2261 528 95930 8965 2267 522 95936 8965 2261 522 95931 8960 2266 528 95930 8965 2267 522 95936 8965 2261 522 95931 8960 2266 528 95930 8965 2267 522 95936 8965 2261 522 95931 8938 2288 528 95930 8960 2266 528 95930 8965 2267 522 95936 8965 2261 522 95931 8938 2288 522 95936 8938 2288 522 95936 8938 2288 522 95936 8938 2288 522 95936 8960 2266 528 95930 8960 2266 522 95936 8965 2267 522 95936 8965 2267 522 200000
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 12 ED 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 13 EC 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 52 AD 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 5E A1 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 51 AE 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 50 AF 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 1C E3 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 1E E1 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 0C F3 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 0D F2 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 1A E5 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 0E F1 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 0A F5 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 10 EF 00 00
+#
+name: 0_Leerzeichen
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 09 F6 00 00
+#
+name: 1_QZ
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 00 FF 00 00
+#
+name: 2-_ABC
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 01 FE 00 00
+#
+name: 3+_DEF
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 02 FD 00 00
+#
+name: 4_GHI
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 03 FC 00 00
+#
+name: 5_JKL
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 04 FB 00 00
+#
+name: 6_MNO
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 05 FA 00 00
+#
+name: 7_PRS
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 06 F9 00 00
+#
+name: 8_TUV
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 07 F8 00 00
+#
+name: 9_WXY
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 08 F7 00 00
+#
+name: ---
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 15 EA 00 00
+#
+name: AdMyPL
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 64 9B 00 00
+#
+name: Bookmark
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 42 BD 00 00
+#
+name: Cap_Num
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 1B E4 00 00
+#
+name: Clock
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 0F F0 00 00
+#
+name: E_Q
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 2B D4 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 61 9E 00 00
+#
+name: Favorite
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 43 BC 00 00
+#
+name: i-Service
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 1D E2 00 00
+#
+name: Lyrics
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 2D D2 00 00
+#
+name: MyPL
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 65 9A 00 00
+#
+name: Now_playing
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 4D B2 00 00
+#
+name: Playlist
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 4B B4 00 00
+#
+name: Preset_E_Q
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 45 BA 00 00
+#
+name: Radio
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 5D A2 00 00
+#
+name: Rec
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 4A B5 00 00
+#
+name: Rip
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 19 E6 00 00
+#
+name: Screen
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 0B F4 00 00
+#
+name: Search
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 4C B3 00 00
+#
+name: Seek_+15
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 16 E9 00 00
+#
+name: Seek_-15
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 1F E0 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 40 BF 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 44 BB 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 48 B7 00 00
+#
+name: Sort
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 18 E7 00 00
+#
+name: Tag_edit
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 46 B9 00 00
+#
+name: Text_Art
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 6E 91 00 00

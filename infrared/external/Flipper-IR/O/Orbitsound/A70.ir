@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 5F 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 5F 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 5F 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 17 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 5B 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4F 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 03 00 00 00
+#
+name: Bass_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0B 00 00 00
+#
+name: Bass_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4B 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 57 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 43 00 00 00
+#
+name: Treble_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 07 00 00 00
+#
+name: Treble_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 47 00 00 00

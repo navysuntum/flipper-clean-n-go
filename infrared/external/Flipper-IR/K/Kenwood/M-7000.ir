@@ -1,0 +1,182 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 49 B6 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 51 AE 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 48 B7 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 46 B9 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 45 BA 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 44 BB 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 43 BC 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 42 BD 00 00
+#
+name: 4
+type: raw
+frequency: 37837
+duty_cycle: 0.330000
+data: 506 325259 2933 8336 368 96938 8997 2277 554 96752 9002 2272 554 200000
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 09 F6 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 07 F8 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 06 F9 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 50 AF 00 00
+#
+name: Play_pause
+type: raw
+frequency: 37961
+duty_cycle: 0.330000
+data: 9018 2272 554 96768 8986 2278 554 96779 8997 2272 549 96779 8997 2277 554 96768 8997 2272 554 96763 8997 2272 549 96768 8997 2272 554 200000
+#
+name: Reverse
+type: raw
+frequency: 37909
+duty_cycle: 0.330000
+data: 9024 2277 549 96763 8992 2277 554 96763 8997 2272 554 96768 8997 2277 554 96768 8997 2272 554 200000
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 4B B4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 58 A7 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 54 AB 00 00
+#
+name: Menu
+type: raw
+frequency: 35670
+duty_cycle: 0.330000
+data: 9034 4486 554 1707 186 982 1168 307578 8997 2277 554 200000
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 4A B5 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 10353
+duty_cycle: 0.330000
+data: 634 534 1088 26 53 1061 133 1008 394 747 554 582 549 587 554 587 554 587 554 1707 544 586 554 587 554 587 554 582 554 582 549 1712 554 1707 554 1707 554 587 554 1707 554 587 554 1707 554 587 554 587 554 582 554 582 554 1707 554 582 554 1707 554 587 554 1707 549 46843 8997 2272 549 96757 8997 2272 554 313926 1136 10133 133 97200 97333 200000
+#
+name: Ok
+type: raw
+frequency: 15411
+duty_cycle: 0.330000
+data: 97413 11189 7984 133 400 314 133 2272 549 96768 8997 2272 554 96747 8997 2277 554 96747 8997 2272 549 96757 8997 2272 549 96757 8997 2272 554 96752 8997 2272 554 200000
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 55 AA 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38017
+duty_cycle: 0.330000
+data: 1040 10266 474 96864 3200 186 106 7776 522 96800 8992 2277 554 200000
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 04 FB 00 00
+#
+name: Alarm
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 5B A4 00 00
+#
+name: Equalizer
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 52 AD 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 59 A6 00 00
+#
+name: Prog
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 47 B8 00 00
+#
+name: SHUFFLE_REPEAT
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 5C A3 00 00

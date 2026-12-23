@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 2C D3 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 2B D4 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 2A D5 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 1E E1 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0F 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 1F E0 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 07 00 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 41 BE 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 38311
+duty_cycle: 0.330000
+data: 560 1690 549 571 544 576 549 571 549 571 544 1696 549 571 549 571 549 571 544 1690 549 1691 549 1691 549 1701 533 47771 8954 2278 538 96955
+#
+name: Navigate_right
+type: raw
+frequency: 30000
+duty_cycle: 0.330000
+data: 416 752 421 699 469 624 522 624 496 602 549 571 549 571 549 1691 544 576 549 1712 522 571 544 576 549 571 549 1691 549 576 549 571 549 571 549 576 549 1691 549 1691 549 1691 549 571 549 1701 528 1690 544 1690 544 47770 581 216933 5568 128 80 128 208 261 469 4411 528 314448
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0D F2 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 10 EF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0B F4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0A F5 00 00

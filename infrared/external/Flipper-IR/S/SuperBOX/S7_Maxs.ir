@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 20 DF 00 00
+#
+name: 9
+type: raw
+frequency: 38102
+duty_cycle: 0.330000
+data: 266 1755 506 46406 8975 2278 532 96225 8970 2283 559 96225 8970 2283 522 200000
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 08 F7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 07 F8 00 00
+#
+name: 6
+type: raw
+frequency: 38396
+duty_cycle: 0.330000
+data: 8991 4550 522 598 564 566 559 566 559 598 532 598 559 566 559 1702 559 593 532 598 532 598 564 566 559 593 532 625 532 572 559 1702 559 571 559 593 532 1729 564 1697 559 571 559 598 538 592 532 598 559 571 564 1724 532 598 559 582 548 1697 559 1702 554 200000
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 05 FA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 04 FB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 03 FC 00 00
+#
+name: 2
+type: raw
+frequency: 11508
+duty_cycle: 0.330000
+data: 8911 4545 527 593 532 598 559 571 564 593 532 593 559 571 559 1702 559 598 532 598 538 592 559 571 559 598 538 592 532 593 559 1713 548 566 559 598 532 1729 559 566 559 571 559 598 532 593 532 593 559 571 559 63414 8975 2278 559 96225 8970 2278 532 96305 96847 11115 8970 2283 522 200000
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 01 FE 00 00
+#
+name: VOL-
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 1C E3 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 1A E5 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 42 BD 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0E F1 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 11 EE 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0D F2 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 10 EF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0B F4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 4D B2 00 00
+#
+name: Button
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0F F0 00 00
+#
+name: Delete
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 12 ED 00 00
+#
+name: Key_Board
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0C F3 00 00
+#
+name: Mic
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 66 99 00 00
+#
+name: Pointer
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 45 BA 00 00
+#
+name: Setting
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 13 EC 00 00
+#
+name: Vol_+
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 15 EA 00 00

@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 43 00 00 00
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 13 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 33 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 33 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 33 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 30 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 13 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 13 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 11 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 13 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 10 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 12 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 15 00 00 00
+#
+name: Input_AudioIn
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 43 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 44 00 00 00
+#
+name: Input_ipod
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 46 00 00 00
+#
+name: Mega_Bass
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 3F 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 31 00 00 00

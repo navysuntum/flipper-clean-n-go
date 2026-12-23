@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 80 7F 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 98 67 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 1A E5 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 13 EC 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 0E F1 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 4C B3 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 4E B1 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 4F B0 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 4B B4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 98 67 00 00

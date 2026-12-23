@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 41 00 00 00
+#
+name: PowerOn
+type: raw
+frequency: 40433
+duty_cycle: 0.330000
+data: 576 12938 554 582 469 661 416 714 357 768 368 768 368 768 368 762 362 768 394 1851 554 1691 549 1691 549 1691 554 1691 549 1691 554 1691 549 1691 549 581 474 662 368 768 288 842 234 896 181 949 154 2091 288 842 101 2139 154 2091 74 2166 26 200000
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 49 00 00 00
+#
+name: Yellow
+type: raw
+frequency: 39104
+duty_cycle: 0.330000
+data: 9018 4518 549 581 554 582 554 582 549 581 549 581 554 582 554 582 549 581 549 1691 554 1691 549 1691 549 1691 554 1686 549 1691 549 1691 554 1686 549 581 554 582 554 1691 549 581 549 1691 549 587 389 1851 362 768 154 2091 154 2086 48 200000
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 58 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 14 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+name: Channel_down
+type: raw
+frequency: 38667
+duty_cycle: 0.330000
+data: 3274 10272 554 582 549 581 549 581 554 582 554 582 554 582 549 587 549 581 549 1691 554 1691 554 1686 549 1691 554 1691 549 1691 554 1691 554 1691 549 581 549 1691 554 582 554 582 549 1691 554 582 554 582 549 581 549 1691 554 582 554 1686 549 1691 554 582 554 1686 549 1691 554 1691 554 39824 8997 2272 549 96144 8992 2266 549 96133 8997 2267 549 200000
+#
+name: Volume_down
+type: raw
+frequency: 38501
+duty_cycle: 0.330000
+data: 954 10342 442 96182 309 10949 80 204474 549 10709 549 200000
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1D 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 13 00 00 00
+#
+name: Volume_up
+type: raw
+frequency: 36803
+duty_cycle: 0.330000
+data: 634 96080 8965 2272 549 96155 8997 2272 554 200000
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Home
+type: raw
+frequency: 40891
+duty_cycle: 0.330000
+data: 165 1003 26 1104 21 1109 21 1109 26 1110 26 1110 48 1082 48 1082 53 2192 288 1952 362 1878 421 1824 442 1798 448 1797 469 1771 501 1744 522 1718 522 1718 522 1718 549 581 394 1851 549 581 416 714 341 795 314 822 314 816 314 816 309 1931 549 587 416 1824 528 1717 469 1771 416 200000
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5D 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5C 00 00 00

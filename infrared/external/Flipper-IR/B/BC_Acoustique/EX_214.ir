@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 01 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 4C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 44 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 16 00 00 00
+#
+name: Digital1
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 05 00 00 00
+#
+name: Digital2
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 04 00 00 00
+#
+name: Line1
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 11 00 00 00
+#
+name: Line2
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 10 00 00 00
+#
+name: Line3
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 42 00 00 00
+#
+name: Loudnes
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 55 00 00 00
+#
+name: Mp3
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 46 00 00 00
+#
+name: Phono
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 08 00 00 00
+#
+name: Usb
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 4A 00 00 00
+#
+name: Wireless
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 47 00 00 00

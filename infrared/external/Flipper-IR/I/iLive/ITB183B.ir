@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 17 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 02 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 08 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 14 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0C 00 00 00
+#
+name: Bass_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 01 00 00 00
+#
+name: Bass_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0B 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 17 00 00 00
+#
+name: Input_line
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0F 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0A 00 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 16 00 00 00
+#
+name: Mode_movie
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 09 00 00 00
+#
+name: Mode_music
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 07 00 00 00
+#
+name: Mode_talk
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 06 00 00 00
+#
+name: Treble_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 00 00 00 00
+#
+name: Treble_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 10 00 00 00

@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: F3 0C 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: F3 0C 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: F3 0C 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: F3 0C 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: F3 0C 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: F3 0C 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: F3 0C 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: F3 0C 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: F3 0C 00 00
+#
+name: Hdmi
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: F3 0C 00 00
+#
+name: Source_search
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: F3 0C 00 00
+#
+name: Split
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: F3 0C 00 00

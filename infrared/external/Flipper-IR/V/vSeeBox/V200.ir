@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: B_a_c_k
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 1C E3 00 00
+#
+name: B_l_u_e
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 74 8B 00 00
+#
+name: C_h_a_n_n_e_l_d_o_w_n
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 52 AD 00 00
+#
+name: C_h_a_n_n_e_l_u_p
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 51 AE 00 00
+#
+name: G_r_e_e_n
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 73 8C 00 00
+#
+name: H_o_m_e
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 0C F3 00 00
+#
+name: L_i_v_e_T_V
+type: raw
+frequency: 38231
+duty_cycle: 0.330000
+data: 9018 4523 532 1729 559 571 559 598 538 1728 532 598 554 566 559 593 532 598 532 1729 559 1702 564 1697 559 598 532 1729 532 1729 559 1702 239 284411 8970 2283 528 200000
+#
+name: M_e_n_u
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 1A E5 00 00
+#
+name: M_o_v_i_e_s
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 09 F6 00 00
+#
+name: M_u_t_e
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 0D F2 00 00
+#
+name: N_a_v_i_g_a_t_e_d_o_w_n
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 01 FE 00 00
+#
+name: N_a_v_i_g_a_t_e_l_e_f_t
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 03 FC 00 00
+#
+name: N_a_v_i_g_a_t_e_r_i_g_h_t
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 02 FD 00 00
+#
+name: N_a_v_i_g_a_t_e_u_p
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 00 FF 00 00
+#
+name: O_k
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 1F E0 00 00
+#
+name: P_o_w_e_r
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 0A F5 00 00
+#
+name: R_e_d
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 86 79 00 00
+#
+name: V_o_l_u_m_e_d_o_w_m
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 5D A2 00 00
+#
+name: V_o_l_u_m_e_u_p
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 58 A7 00 00
+#
+name: Y_e_l_l_o_w
+type: parsed
+protocol: NECext
+address: 09 F7 00 00
+command: 72 8D 00 00

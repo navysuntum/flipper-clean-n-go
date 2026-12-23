@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 91 6E 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 90 6F 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 5F A0 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 5D A2 00 00
+#
+name: 2d_3d
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 23 DC 00 00
+#
+name: Aspect
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 8A 75 00 00
+#
+name: Color_mode
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 8F 70 00 00
+#
+name: Down
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B2 4D 00 00
+#
+name: Ext
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 84 7B 00 00
+#
+name: Frame_int
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 83 7C 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 73 8C 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 77 88 00 00
+#
+name: Hdmi_Link
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 56 A9 00 00
+#
+name: Left
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B3 4C 00 00
+#
+name: Okay
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 85 7A 00 00
+#
+name: Right
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B1 4E 00 00
+#
+name: Up
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B0 4F 00 00
+#
+name: User
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9F 60 00 00

@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 00 00 00 00
+#
+name: Record
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 05 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 03 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 05 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 04 00 00 00
+#
+name: Counter_reset
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 0F 00 00 00
+#
+name: Display_On_Off
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 0E 00 00 00
+#
+name: IPSS
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 0A 00 00 00
+#
+name: Stop_Eject
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 02 00 00 00
+#
+name: Tape_Source
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 0D 00 00 00

@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 02 FD 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 03 FC 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 06 F9 00 00
+#
+name: Yellow
+type: raw
+frequency: 40307
+duty_cycle: 0.330000
+data: 521 40590 8931 2269 548 95811 8935 2266 548 95870 8935 2266 548 200000
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 05 FA 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 04 FB 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 13 EC 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 15 EA 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 13 EC 00 00
+#
+name: Volume_up
+type: raw
+frequency: 38391
+duty_cycle: 0.330000
+data: 547 567 548 567 547 566 548 566 548 565 547 564 548 564 548 564 548 1690 547 1690 548 1690 547 1690 548 563 548 1691 548 1691 548 1691 548 563 548 563 548 1691 548 563 548 1691 548 563 548 563 548 563 548 1691 548 1691 548 563 548 1691 548 563 548 1691 548 1691 547 1690 548 40582 8925 2268 548 95806 8930 2266 548 200000
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 01 FE 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 11 EE 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 10 EF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 00 FF 00 00
+#
+name: 1H
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 16 E9 00 00
+#
+name: 2h
+type: raw
+frequency: 24886
+duty_cycle: 0.330000
+data: 442 1695 548 568 548 567 548 567 548 566 547 566 548 566 547 1692 547 565 548 1692 548 1692 548 1692 548 40554 8928 2267 548 95836 8932 2269 548 200000
+#
+name: Dunkelblau
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0A F5 00 00
+#
+name: Dunkelgr_n
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0D F2 00 00
+#
+name: Lila
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0E F1 00 00
+#
+name: Night
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0B F4 00 00
+#
+name: Orange
+type: raw
+frequency: 22959
+duty_cycle: 0.330000
+data: 392 10779 495 95873 8938 2268 548 95898 8936 2267 548 200000
+#
+name: Rosa
+type: raw
+frequency: 34582
+duty_cycle: 0.330000
+data: 7634 2270 548 95712 8926 2268 548 95774 8921 2270 548 95773 8929 2270 548 95805 8921 2271 548 95819 8922 2272 549 200000
+#
+name: White
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 07 F8 00 00

@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 8A 75 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 8D 72 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: B2 4D 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: B2 4D 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: B2 4D 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 8D 72 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 8D 72 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: DC 23 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 84 7B 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 84 7B 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: B2 4D 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 8D 72 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 8E 71 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: B2 4D 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: BB 44 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 84 7B 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 87 78 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 8A 75 00 00
+#
+name: Input_coax
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 89 76 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: B5 4A 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: C8 37 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 86 79 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: B4 4B 00 00

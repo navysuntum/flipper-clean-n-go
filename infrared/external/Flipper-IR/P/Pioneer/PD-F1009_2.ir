@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 18 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 16 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 09 00 00 00
+#
+name: 8
+type: raw
+frequency: 24532
+duty_cycle: 0.330000
+data: 6848 4285 402 547 403 1600 402 547 402 547 402 547 402 1600 401 547 401 1600 455 1600 469 547 459 1600 524 1600 524 1600 524 546 524 1600 524 546 524 546 524 546 524 546 524 1600 524 546 524 546 524 546 524 546 496 1600 524 1600 524 1600 524 546 524 1600 510 1600 524 1599 524 1599 524 25262 8431 4283 524 545 524 1599 524 545 512 545 524 545 524 1599 524 545 524 1599 524 1599 524 545 524 1599 524 1599 524 1599 524 545 524 1599 524 545 524 545 524 545 524 545 524 1599 524 545 512 545 512 545 524 545 524 1599 524 1599 524 1599 524 545 524 1599 524 1599 524 1599 524 1599 524 25278 8442 4284 524 546 511 1599 524 546 524 546 497 546 524 1599 524 546 524 1600 524 1600 524 546 510 1600 524 1600 524 1600 524 546 524 1600 524 546 524 546 524 546 524 546 524 1600 524 546 524 546 524 547 524 547 495 1600 524 1600 524 1600 524 547 489 1600 464 1600 495 1600 475 1600 440 25263 6892 4285 409 547 410 1601 410 547 412 547 413 547 413 1601 413 547 414 1601 415 1601 415 547 416 1601 416 1601 417 1601 418 548 419 1601 419 548 421 548 422 548 422 548 423 1601 421 548 422 548 423 548 423 548 424 1601 422 1601 421 1601 420 548 422 1601 420 1601 419 1601 419 1601 419 25280 7077 4285 411 547 412 1601 411 547 412 547 412 547 412 1601 411 547 412 1601 411 1601 411 547 411 1601 411 1601 410 1601 410 547 411 1601 410 547 411 547 411 547 411 547 411 1601 410 547 411 547 411 547 411 547 411 1601 410 1601 409 1601 409 547 410 1601 409 1601 408 1601 408 1601 408 200000
+#
+name: 7
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 07 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 06 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 05 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 04 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 03 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 02 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 01 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 0E 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 17 00 00 00
+#
+name: Reverse
+type: raw
+frequency: 40033
+duty_cycle: 0.330000
+data: 8468 4281 524 543 524 1597 524 544 524 543 515 543 524 1597 524 544 524 1597 524 1597 524 543 524 1597 524 1597 524 1597 524 543 524 1597 524 543 524 1597 524 1597 524 1597 524 1597 524 543 524 543 524 543 524 543 524 544 524 543 524 543 1064 1597 524 1597 524 1597 524 1597 524 25259 8469 4281 524 543 524 1597 524 543 524 543 524 543 524 1597 524 543 524 1597 524 1597 524 543 524 1597 524 1597 524 1597 524 544 524 1597 524 544 515 1597 524 1597 524 1597 524 1597 524 544 524 544 524 544 524 544 524 544 524 544 524 544 524 544 524 1597 524 1598 524 1598 524 1598 524 200000
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: C1 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 1D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 1C 00 00 00
+#
+name: Disc
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 41 00 00 00
+#
+name: Display
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 43 00 00 00
+#
+name: Last_track
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 11 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: C1 00 00 00
+#
+name: Next_track
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 10 00 00 00
+#
+name: Previous
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: C6 00 00 00
+#
+name: Random
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 4A 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 0C 00 00 00
+#
+name: Track
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 40 00 00 00

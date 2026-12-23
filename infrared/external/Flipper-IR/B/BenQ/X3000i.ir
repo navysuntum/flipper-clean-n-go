@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 83 7C 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 14 EB 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 82 7D 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 0F F0 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 92 6D 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 85 7A 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 0C F3 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 0E F1 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 15 EA 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 34327
+duty_cycle: 0.330000
+data: 9008 4549 522 603 522 603 522 603 522 603 522 603 522 603 522 603 522 608 522 603 522 608 522 608 522 608 522 1739 522 1739 522 608 522 608 394 1894 2288 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 0B F4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 02 FD 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 04 FB 00 00

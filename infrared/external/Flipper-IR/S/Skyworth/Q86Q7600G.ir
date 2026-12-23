@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Red
+type: parsed
+protocol: Samsung32
+address: 0E 00 00 00
+command: 0F 00 00 00
+#
+name: Home
+type: parsed
+protocol: Samsung32
+address: 0E 00 00 00
+command: 78 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 0E 00 00 00
+command: 64 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: 0E 00 00 00
+command: 43 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 0E 00 00 00
+command: 45 00 00 00
+#
+name: Ok
+type: parsed
+protocol: Samsung32
+address: 0E 00 00 00
+command: 46 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 0E 00 00 00
+command: 44 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: Samsung32
+address: 0E 00 00 00
+command: 42 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 0E 00 00 00
+command: 0C 00 00 00

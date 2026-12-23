@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 20 9F 00 00
+command: 1A E5 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 20 9F 00 00
+command: 1A E5 00 00
+#
+name: Volume_dowm
+type: raw
+frequency: 36405
+duty_cycle: 0.330000
+data: 906 928 874 928 869 928 1770 934 869 933 869 933 874 928 874 1830 1765 928 869 928 869 1835 869 99680 864 928 874 928 874 928 1776 928 869 928 869 933 869 933 869 1835 1776 928 874 928 869 1829 869 200000
+#
+name: Mute
+type: raw
+frequency: 36035
+duty_cycle: 0.330000
+data: 928 933 1776 1829 1776 928 869 928 869 928 869 933 869 933 869 1835 874 928 1776 928 874 200000
+#
+name: Volume_up
+type: raw
+frequency: 36131
+duty_cycle: 0.330000
+data: 922 934 1776 1829 1754 928 869 933 869 933 869 933 869 1835 1776 928 874 928 869 928 869 200000

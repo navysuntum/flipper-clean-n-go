@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 95 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 94 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9C 00 00 00
+#
+name: Fan
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 96 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9D 00 00 00
+#
+name: Night_Mode
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9B 00 00 00
+#
+name: Oscilate
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 92 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9F 00 00 00

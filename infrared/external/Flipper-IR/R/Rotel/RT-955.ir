@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 51 AE 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 50 AF 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 4F B0 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 4E B1 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 4D B2 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 4C B3 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 4B B4 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 4A B5 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 49 B6 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 48 B7 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 45 BA 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 44 BB 00 00
+#
+name: Af
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 5A A5 00 00
+#
+name: Ant_ab
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 5E A1 00 00
+#
+name: Antatt
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 5F A0 00 00
+#
+name: Auto_tuning
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 53 AC 00 00
+#
+name: Band
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 43 BC 00 00
+#
+name: Fm_if_narrow
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 57 A8 00 00
+#
+name: Fm_mono
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 46 B9 00 00
+#
+name: Frequency_direct
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 52 AD 00 00
+#
+name: Less_light
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 58 A7 00 00
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 47 B8 00 00
+#
+name: Preset_scan
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 54 AB 00 00
+#
+name: Pty
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 59 A6 00 00
+#
+name: Ta
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 5C A3 00 00
+#
+name: Tp
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 5B A4 00 00
+#
+name: Tune_preset
+type: parsed
+protocol: NECext
+address: 83 11 00 00
+command: 5D A2 00 00

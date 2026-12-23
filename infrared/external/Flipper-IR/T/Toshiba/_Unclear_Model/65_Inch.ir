@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 4B 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 4A 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 49 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 48 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 6B 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 67 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 6C 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1E 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 10 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1B 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 14 00 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 40 BE 00 00
+command: 34 CB 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 64 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1D 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 40 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 21 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 42 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 19 00 00 00
+#
+name: Power
+type: raw
+frequency: 40256
+duty_cycle: 0.330000
+data: 416 13114 277 869 53 7824 154 998 21 2203 213 2037 314 1936 368 1888 341 1909 357 1888 448 677 208 2042 474 656 261 1989 448 677 288 864 160 2069 474 651 261 864 261 864 208 2042 544 576 368 1882 549 1701 554 576 554 1696 554 1696 554 1691 554 40075 1056 10229 234 200000

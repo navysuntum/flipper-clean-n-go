@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 16 00 00 00
+#
+name: Yellow
+type: raw
+frequency: 40794
+duty_cycle: 0.330000
+data: 565 613 1162 624 1168 629 1168 629 1173 624 1173 629 570 630 570 630 570 630 570 624 1168 629 1173 624 570 635 560 20320 2362 624 570 624 570 624 1173 624 1168 629 1173 624 1173 624 1168 629 570 630 570 630 570 630 570 656 1130 624 1173 629 570 630 570 20331
+#
+name: Green
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 03 00 00 00
+#
+name: Red
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 25 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 34 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 33 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 77 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 53 00 00 00
+#
+name: Back
+type: raw
+frequency: 40985
+duty_cycle: 0.330000
+data: 309 635 544 624 570 624 570 624 1168 629 570 630 576 624 576 624 1173 624 570 624 570 624 570 630 570 13739 2341 624 1168 629 570 630 1173 624 1168 629 1173 624 1168 629 1168 629 576 624 570 624 570 624 570 624 1168 629 576 624 576 624 576 624 1168 629 570 630 570 630 576 640 522 13728
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7B 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7A 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: APPLE_TV
+type: raw
+frequency: 36335
+duty_cycle: 0.330000
+data: 160 656 1136 624 576 624 1173 624 570 624 570 624 1168 629 570 630 570 630 570 630 570 630 570 630 1168 629 1173 624 570 624 565 21525 2336 624 1168 629 570 630 1168 629 576 624 576 624 1173 624 570 624 570 624 570 624 570 624 576 629 1152 624 693 128 48 928 448 122 570 54 570 21542 522 9670 10192 24490
+#
+name: Hdmi_out
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 37 00 00 00
+#
+name: Nvidia
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 16 00 00 00
+#
+name: PS5
+type: raw
+frequency: 37395
+duty_cycle: 0.330000
+data: 869 128 74 1947 474 726 522 678 970 150 48 624 1093 704 1168 629 1162 624 1168 629 570 630 570 630 570 630 570 630 1168 629 1173 624 570 624 570 20320 2357 629 570 630 570 624 1168 629 1168 629 1173 624 1168 629 1168 629 576 624 576 624 576 624 576 624 1173 624 1168 629 570 630 570 20326
+#
+name: Sky
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 03 00 00 00
+#
+name: Watch
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 6E 00 00 00

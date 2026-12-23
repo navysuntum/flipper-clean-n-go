@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Amutetx_0_off
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 4E 00 00 00
+#
+name: Amutetx0on
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 4D 00 00 00
+#
+name: Amutetx1off
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 66 00 00 00
+#
+name: Amutetx1on
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 65 00 00 00
+#
+name: Arc_force_arc
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 0D 00 00 00
+#
+name: Arc_force_auto
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 0C 00 00 00
+#
+name: Arc_force_hdmi
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 0E 00 00 00
+#
+name: Archbr_off
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 3E 00 00 00
+#
+name: Archbr_on
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 3D 00 00 00

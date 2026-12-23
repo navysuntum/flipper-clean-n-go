@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 24 DB 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 44 BB 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 44 BB 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 31 CE 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 4E B1 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 32 CD 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 44 BB 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 44 BB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 12 ED 00 00
+#
+name: Balance_right
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 56 A9 00 00
+#
+name: Balanceleft
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 1E E1 00 00
+#
+name: Bass_down
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 47 B8 00 00
+#
+name: Bass_up
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 48 B7 00 00
+#
+name: Input_bt
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 26 D9 00 00
+#
+name: Input_hdmi_arc
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 2A D5 00 00
+#
+name: Input_hdmi_in
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 2D D2 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 28 D7 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 24 DB 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 2C D3 00 00
+#
+name: Sound_mode
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 15 EA 00 00
+#
+name: Surround
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 1A E5 00 00
+#
+name: Treble_down
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 43 BC 00 00
+#
+name: Treble_up
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 41 BE 00 00

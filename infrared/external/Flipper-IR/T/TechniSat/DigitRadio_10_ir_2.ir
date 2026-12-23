@@ -1,0 +1,194 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: B0 4F 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 99 66 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 98 67 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 97 68 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 96 69 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 95 6A 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 94 6B 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 93 6C 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 92 6D 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 91 6E 00 00
+#
+name: -_-
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: AF 50 00 00
+#
+name: B_a_c_k
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 84 7B 00 00
+#
+name: C_h_a_n_n_e_l_d_o_w_n
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: AC 53 00 00
+#
+name: C_h_a_n_n_e_l_u_p
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: AD 52 00 00
+#
+name: E_Q
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: AB 54 00 00
+#
+name: F_a_v
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: AE 51 00 00
+#
+name: F_o_r_w_a_r_d
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 82 7D 00 00
+#
+name: I_n_f_o
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 89 76 00 00
+#
+name: M_e_n_u
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: A6 59 00 00
+#
+name: M_o_d_e
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 9E 61 00 00
+#
+name: M_u_t_e
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: A8 57 00 00
+#
+name: N_a_v_i_g_a_t_e_d_o_w_n
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 8B 74 00 00
+#
+name: N_a_v_i_g_a_t_e_l_e_f_t
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 8C 73 00 00
+#
+name: N_a_v_i_g_a_t_e_r_i_g_h_t
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 8D 72 00 00
+#
+name: N_a_v_i_g_a_t_e_u_p
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 8A 75 00 00
+#
+name: O_k
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 8E 71 00 00
+#
+name: P_l_a_y_P_a_u_s_e
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 81 7E 00 00
+#
+name: P_o_w_e_r_o_f_f
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: A5 5A 00 00
+#
+name: P_o_w_e_r_o_n
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: A5 5A 00 00
+#
+name: R_e_v_e_r_s_e
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 80 7F 00 00
+#
+name: S_c_a_n
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: A0 5F 00 00
+#
+name: S_t_o_p
+type: parsed
+protocol: NECext
+address: 23 4A 00 00
+command: 83 7C 00 00

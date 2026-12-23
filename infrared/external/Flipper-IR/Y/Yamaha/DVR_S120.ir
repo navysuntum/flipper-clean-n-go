@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1E 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 0F 00 00 00

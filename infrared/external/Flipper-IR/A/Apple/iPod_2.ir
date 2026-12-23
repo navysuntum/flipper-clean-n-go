@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 07 6F 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 04 6F 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 08 6F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0D 6F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0B 6F 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 02 6F 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0D 6F 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 07 6F 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 04 6F 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 08 6F 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0B 6F 00 00

@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3B 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3B 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3B 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 2C 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 2C 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3B 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3A 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 2D 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 2C 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 2A 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 2A 00 00
+#
+name: Bass_MX
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 5B 00 00
+#
+name: Eq
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3D 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3C 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3D 00 00
+#
+name: Input_opt
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 5C 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 4E 00 00
+#
+name: InputeARC
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3E 00 00
+#
+name: Surround
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 5D 00 00

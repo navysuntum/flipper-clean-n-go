@@ -1,0 +1,302 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 19 00 00 00
+#
+name: Record
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1D 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 18 00 00 00
+#
+name: 0
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 09 00 00 00
+#
+name: 9
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 08 00 00 00
+#
+name: 8
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 07 00 00 00
+#
+name: 7
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 06 00 00 00
+#
+name: 6
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 00 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1C 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1B 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 4D 00 00 00
+#
+name: Arrow_down
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 43 00 00 00
+#
+name: Arrow_right
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 61 00 00 00
+#
+name: Arrow_left
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 62 00 00 00
+#
+name: Arrow_up
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 42 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 15 00 00 00
+#
+name: Tv_power
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 15 00 00 00
+#
+name: -_-_-
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 0A 00 00 00
+#
+name: Counter_reset
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 46 00 00 00
+#
+name: Display
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 5A 00 00 00
+#
+name: Eject
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 16 00 00 00
+#
+name: Execute
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 51 00 00 00
+#
+name: Frame
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 30 00 00 00
+#
+name: Frame_1
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 31 00 00 00
+#
+name: Input_select
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 4F 00 00 00
+#
+name: program_+
+type: raw
+frequency: 40251
+duty_cycle: 0.330000
+data: 586 555 95 1089 180 1014 303 1489 479 715 484 716 484 289 132 193 84 614 1183 614 586 614 1183 614 586 25798 2362 614 580 614 580 614 586 614 580 614 1178 614 580 614 580 614 1183 614 1183 614 580 614 1183 614 580 25793 2367 614 580 614 580 614 586 614 580 614 1183 609 580 614 580 614 1183 614 1183 614 580 614 1183 614 570 200000
+#
+name: Program_-
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 11 00 00 00
+#
+name: Quick_Timer
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 52 00 00 00
+#
+name: Search
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 28 00 00 00
+#
+name: Search_1
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 29 00 00 00
+#
+name: Slow_+
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 3D 00 00 00
+#
+name: Slow_-
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 3E 00 00 00
+#
+name: Switching_TV_VIDEO
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 25 00 00 00
+#
+name: Timer_clear
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 63 00 00 00
+#
+name: Tracking_Auto_Manual
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 27 00 00 00
+#
+name: Tracking_Normal_Still
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 45 00 00 00
+#
+name: Tracking_Slow_Adjust
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 44 00 00 00
+#
+name: TV_Display
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 38 00 00 00
+#
+name: TV_Program_DOWN
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: TV_Program_UP
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: TV_Skip
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 5D 00 00 00
+#
+name: TV_Volume_Down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 13 00 00 00
+#
+name: TV_Volume_Up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 12 00 00 00
+#
+name: X2
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 14 00 00 00

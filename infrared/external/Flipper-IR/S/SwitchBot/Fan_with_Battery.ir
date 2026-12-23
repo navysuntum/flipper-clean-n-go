@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: A5 00 00 00
+#
+name: Fan_speed_down
+type: raw
+frequency: 38869
+duty_cycle: 0.330000
+data: 1455 11867 47 1062 58 2187 58 1056 58 2182 58 1056 52 2198 42 1062 52 2188 84 2161 111 1009 84 2156 106 1008 84 2156 132 982 84 2156 58 1056 31 2209 52 1073 42 2187 52 1062 52 2188 84 1036 58 2187 84 1036 58 1062 58 2182 106 1008 84 2156 132 982 79 2171 68 1036 58 2187 84 37169 3956 99660 3956 99644 3956 99617 3962 99648 3956 99660 3962 99654 3956 99633 3956 99649 3946 200000
+#
+name: Fan_speed_up
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 0A 00 00 00
+#
+name: Light
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 05 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 56 00 00 00
+#
+name: Oscillate_-_Left_Right
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 66 00 00 00
+#
+name: Oscillate_-_Up_Down
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 5A 00 00 00
+#
+name: Sleep_timer
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 65 00 00 00

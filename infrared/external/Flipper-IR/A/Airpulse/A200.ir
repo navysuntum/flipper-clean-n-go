@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 1C E3 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 18 E7 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 19 E6 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 0C F3 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 14 EB 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 0D F2 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 0C F3 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 10 EF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 08 F7 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 00 FF 00 00
+#
+name: BAL_AUX
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 18 E7 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 1C E3 00 00
+#
+name: Opt_cox
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 19 E6 00 00

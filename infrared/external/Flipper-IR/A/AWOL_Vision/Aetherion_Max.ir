@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: E6 19 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: E5 1A 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 0B F4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 1B E4 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 0A F5 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 5A A5 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 5B A4 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 5C A3 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 27 D8 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 25 DA 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 28 D7 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 24 DB 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 26 D9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 1A E5 00 00
+#
+name: AI_Box
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: DA 25 00 00
+#
+name: disnesy
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: DE 21 00 00
+#
+name: Google_assistant
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: E1 1E 00 00
+#
+name: Hdmi1
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: E7 18 00 00
+#
+name: Hdmi2
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: E8 17 00 00
+#
+name: Hdmi3
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: E9 16 00 00
+#
+name: Input_selection
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 12 ED 00 00
+#
+name: Live_Tv
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: E2 1D 00 00
+#
+name: Netflix
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: DC 23 00 00
+#
+name: Prime_video
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: DD 22 00 00
+#
+name: Select_Profile
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: D8 27 00 00
+#
+name: Youtube
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: DB 24 00 00

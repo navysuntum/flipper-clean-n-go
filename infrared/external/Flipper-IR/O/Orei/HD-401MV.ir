@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 00 00 00 00
+#
+name: 1_+_3
+type: raw
+frequency: 37437
+duty_cycle: 0.330000
+data: 9140 4534 570 571 570 571 31 1115 548 598 575 566 570 571 570 571 570 587 554 1702 570 1707 570 1707 570 1702 570 1702 570 1702 570 1707 570 1702 570 1702 564 572 570 571 570 1707 570 571 575 566 570 571 570 566 570 566 570 1702 570 1702 570 566 570 1702 570 1718 559 1702 570 1707 570 39856 9183 2278 570 96379 9146 2283 564 96358 9156 2284 570 96368 9178 2283 570 96384 9140 2278 570 96363 9178 2283 565 200000
+#
+name: Audio_+
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1A 00 00 00
+#
+name: Full_screen
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 04 00 00 00
+#
+name: Mode_+
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0A 00 00 00
+#
+name: Osd
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 01 00 00 00
+#
+name: Quad
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: Resolution
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 02 00 00 00
+#
+name: Side_by_side
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: SOURCE_+
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: Source_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: Source_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 11 00 00 00
+#
+name: Source_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 12 00 00 00
+#
+name: Source_4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 14 00 00 00

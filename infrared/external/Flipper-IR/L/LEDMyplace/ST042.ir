@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 02 FD 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 03 FC 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 06 F9 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 05 FA 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 04 FB 00 00
+#
+name: Brightness_down
+type: raw
+frequency: 37829
+duty_cycle: 0.330000
+data: 645 523 522 582 560 586 560 586 560 586 560 586 560 586 560 586 565 1701 565 1701 560 1706 560 1706 560 586 560 1701 560 1701 560 1701 560 1701 560 586 560 586 560 586 560 586 560 586 560 586 565 587 560 586 565 1701 560 1701 560 1706 560 1706 565 1701 565 1701 560 1706 560 200000
+#
+name: Brightness_Up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 00 FF 00 00
+#
+name: Fade
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 13 EC 00 00
+#
+name: Flash
+type: raw
+frequency: 31466
+duty_cycle: 0.330000
+data: 634 10747 11301 85525 9056 2272 554 96283 9066 2267 554 96267 9061 2272 554 96262 9061 2272 554 96267 9061 2272 554 96299 9066 2272 554 200000
+#
+name: Smooth
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 17 E8 00 00
+#
+name: Strobe
+type: raw
+frequency: 37747
+duty_cycle: 0.330000
+data: 581 96571 9077 2277 560 96581 9098 2278 554 96592 9098 2278 554 96603 9098 2283 554 96598 9104 2277 560 96592 9104 2277 560 96581 9104 2277 554 96582 9104 2277 560 96592 9109 2277 560 96597 9109 2277 560 96592 9104 2277 560 96586 9104 2277 554 200000
+#
+name: White
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 07 F8 00 00

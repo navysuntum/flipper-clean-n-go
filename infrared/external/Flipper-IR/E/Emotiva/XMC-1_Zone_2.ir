@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C8 37 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 27 D8 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 26 D9 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C0 3F 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 28 D7 00 00
+#
+name: Mute_off
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 2A D5 00 00
+#
+name: Mute_on
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 29 D6 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C4 3B 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: CC 33 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: CC 33 00 00
+#
+name: Input_aes_ebu
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 31 CE 00 00
+#
+name: Input_Analog_Bal
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 3A C5 00 00
+#
+name: Input_Analog_Front
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 39 C6 00 00
+#
+name: Input_Analog_Reo
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 38 C7 00 00
+#
+name: Input_analog1
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 3F C0 00 00
+#
+name: Input_analog2
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 3E C1 00 00
+#
+name: Input_analog3
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 3D C2 00 00
+#
+name: Input_Analog7_1
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 3C C3 00 00
+#
+name: Input_coaxial1
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 34 CB 00 00
+#
+name: Input_coaxial2
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 33 CC 00 00
+#
+name: Input_coaxial3
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 32 CD 00 00
+#
+name: Input_Direct_Main
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 35 CA 00 00
+#
+name: Input_optical1
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 30 CF 00 00
+#
+name: Input_optical2
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 2F D0 00 00
+#
+name: Input_optical3
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 2E D1 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 2B D4 00 00

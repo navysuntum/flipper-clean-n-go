@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 41 59 00 00
+command: 40 BF 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 41 59 00 00
+command: 4C B3 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 41 59 00 00
+command: 50 AF 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 41 59 00 00
+command: 44 BB 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 41 59 00 00
+command: 51 AE 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 41 59 00 00
+command: 4D B2 00 00
+#
+name: Fan_off
+type: parsed
+protocol: NECext
+address: 41 59 00 00
+command: 05 FA 00 00
+#
+name: Led_color
+type: parsed
+protocol: NECext
+address: 41 59 00 00
+command: 45 BA 00 00
+#
+name: LED+
+type: parsed
+protocol: NECext
+address: 41 59 00 00
+command: 0D F2 00 00
+#
+name: LED-
+type: parsed
+protocol: NECext
+address: 41 59 00 00
+command: 01 FE 00 00
+#
+name: LED_OFF
+type: parsed
+protocol: NECext
+address: 41 59 00 00
+command: 0A F5 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 41 59 00 00
+command: 41 BE 00 00

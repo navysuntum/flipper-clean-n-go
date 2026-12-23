@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Menu
+type: raw
+frequency: 38200
+duty_cycle: 0.330000
+data: 8997 2261 522 99216 8906 2262 522 99200 8944 2261 528 99194 8965 2261 528 99205 8965 2261 528 99194 8965 2261 528 99194 8965 2261 522 99200 8965 2261 522 99200 8965 2261 528 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00

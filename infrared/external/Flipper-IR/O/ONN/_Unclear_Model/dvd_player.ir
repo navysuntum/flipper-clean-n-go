@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Play_pause
+type: raw
+frequency: 21747
+duty_cycle: 0.330000
+data: 6464 544
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 56 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 01 00 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 37910
+duty_cycle: 0.330000
+data: 8960 2266 549 95989 8986 2262 549 95979
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 02 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 00 00 00 00
+#
+name: Eject
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4B 00 00 00

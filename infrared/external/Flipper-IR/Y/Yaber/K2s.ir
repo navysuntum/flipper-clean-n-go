@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: BE 61 00 00
+command: 33 CC 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: BE 61 00 00
+command: 5E A1 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: BE 61 00 00
+command: 47 B8 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: BE 61 00 00
+command: 29 D6 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: BE 61 00 00
+command: B9 46 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: BE 61 00 00
+command: 7C 83 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: BE 61 00 00
+command: 7D 82 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: BE 61 00 00
+command: 1E E1 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 31662
+duty_cycle: 0.330000
+data: 608 538 1066 27 1093 27 21 2197 309 811 288 837 394 731 528 597 549 1717 506 38694
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: BE 61 00 00
+command: 7A 85 00 00
+#
+name: Power
+type: raw
+frequency: 38526
+duty_cycle: 0.330000
+data: 80 2128 506 1696 554 571 549 1696 554 1696 549 1696 549 576 549 576 554 571 549 576 549 1696 533 571 549 576 549 576 554 1696 549 1696 554 38678 8928 2250 554 96144
+#
+name: Autofocus
+type: parsed
+protocol: NECext
+address: BE 61 00 00
+command: DB 24 00 00
+#
+name: Focus_down
+type: parsed
+protocol: NECext
+address: BE 61 00 00
+command: A6 59 00 00
+#
+name: Focus_up
+type: parsed
+protocol: NECext
+address: BE 61 00 00
+command: A5 5A 00 00

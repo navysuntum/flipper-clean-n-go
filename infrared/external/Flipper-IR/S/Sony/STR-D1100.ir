@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 2F 00 00 00
+#
+name: PowerOn
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 15 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1A 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 19 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1B 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 12 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 79 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 7B 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 7A 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 78 00 00 00
+#
+name: Cd
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 25 00 00 00
+#
+name: Hdmi1
+type: parsed
+protocol: SIRC20
+address: 10 04 00 00
+command: 10 00 00 00
+#
+name: Hdmi2
+type: parsed
+protocol: SIRC20
+address: 10 04 00 00
+command: 11 00 00 00
+#
+name: Hdmi3
+type: parsed
+protocol: SIRC20
+address: 10 04 00 00
+command: 12 00 00 00

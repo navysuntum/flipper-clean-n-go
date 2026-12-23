@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 26 21 00 00
+command: DB 67 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 26 21 00 00
+command: DB 3F 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 26 21 00 00
+command: DB 63 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 26 21 00 00
+command: DB 43 00 00
+#
+name: Balance_left
+type: parsed
+protocol: NECext
+address: 26 21 00 00
+command: DB 5F 00 00
+#
+name: Balance_right
+type: parsed
+protocol: NECext
+address: 26 21 00 00
+command: DB 53 00 00
+#
+name: Input_Aux1_Ph
+type: parsed
+protocol: NECext
+address: 26 21 00 00
+command: DB 67 00 00
+#
+name: Input_aux2
+type: parsed
+protocol: NECext
+address: 26 21 00 00
+command: DB 77 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 26 21 00 00
+command: DB 7B 00 00
+#
+name: Input_epl1
+type: parsed
+protocol: NECext
+address: 26 21 00 00
+command: DB 6F 00 00
+#
+name: Input_epl2
+type: parsed
+protocol: NECext
+address: 26 21 00 00
+command: DB 4F 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 26 21 00 00
+command: DB 4B 00 00
+#
+name: Input_video
+type: parsed
+protocol: NECext
+address: 26 21 00 00
+command: DB 7F 00 00

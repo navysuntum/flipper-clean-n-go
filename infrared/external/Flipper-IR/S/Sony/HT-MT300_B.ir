@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 69 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 31 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 30 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2374 626 1171 626 1171 626 571 626 571 626 1171 626 1171 626 1171 626 571 626 571 626 571 626 571 626 1171 626 571 626 571 626 571 626 1171 626 571 626 571 626 571 626 571 14430 2372 626 1171 626 1171 626 571 626 571 626 1171 626 1171 626 1171 626 571 626 571 626 571 626 571 626 1171 626 571 626 571 626 571 626 1171 626 571 626 571 626 571 626 571 14430 2372 626 1171 626 1171 626 571 626 571 626 1171 626 1171 626 1171 626 571 626 571 626 571 626 571 626 1171 626 571 626 571 626 571 626 1171 626 571 626 571 626 571 626 571 999999
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00

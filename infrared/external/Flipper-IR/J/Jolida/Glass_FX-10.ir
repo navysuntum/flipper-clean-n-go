@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 0A F5 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 09 F6 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 08 F7 00 00
+#
+name: Channel_down
+type: raw
+frequency: 29890
+duty_cycle: 0.330000
+data: 608 1664 26 1083 133 1003 261 843 522 608 528 1712 522 1744 528 1712 528 608 522 1718 528 608 394 1846 128 2112 26 1110 1136 200000
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 04 FB 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 11 EE 00 00
+#
+name: Channel_up
+type: raw
+frequency: 17964
+duty_cycle: 0.330000
+data: 629 170464 1002 10208 11210 85531 8992 2266 544 200000
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 06 F9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 12 ED 00 00

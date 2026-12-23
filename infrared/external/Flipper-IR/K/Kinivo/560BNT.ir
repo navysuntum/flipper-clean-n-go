@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Arc
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: Auto
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00
+#
+name: Down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 07 00 00 00
+#
+name: Input_1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: Input_2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: Input_3
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: Input_4
+type: raw
+frequency: 38806
+duty_cycle: 0.330000
+data: 7104 6490 554 582 554 587 554 582 549 587 554 582 549 587 554 582 554 1723 554 1723 554 1723 549 1723 549 1728 554 1723 554 1723 554 1723 549 587 554 582 549 587 554 1723 554 587 554 582 554 587 554 582 549 587 554 1723 549 1723 554 582 554 1723 554 1723 554 1723 554 1723 554 1723 549 39835 7450 3846 554 200000
+#
+name: Input_5
+type: raw
+frequency: 38671
+duty_cycle: 0.330000
+data: 3802 9750 554 582 554 587 554 582 554 582 554 587 554 582 549 587 554 1723 554 1723 554 1723 554 1723 554 1723 554 1723 554 1723 554 1723 554 582 554 582 554 1723 554 1723 554 582 554 582 554 587 554 582 549 587 554 1723 554 587 554 582 554 1723 554 1723 554 1723 549 1723 554 1723 554 39835 9018 2278 554 96758 9024 2277 554 200000
+#
+name: Memory
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1E 00 00 00
+#
+name: Up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 09 00 00 00

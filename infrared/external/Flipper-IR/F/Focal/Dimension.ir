@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 0A 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 04 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 03 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 0D 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 09 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 05 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 00 00 00 00
+#
+name: Bass
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 14 00 00 00
+#
+name: Input_digital
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 08 00 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 06 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 02 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 07 00 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 0A 00 00 00
+#
+name: Light
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 16 00 00 00
+#
+name: Night
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 15 00 00 00
+#
+name: Sync
+type: parsed
+protocol: NEC
+address: 9E 00 00 00
+command: 11 00 00 00

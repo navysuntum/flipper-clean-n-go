@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 1C 00 00 00
+#
+name: Power_1
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 1C 00 00 00

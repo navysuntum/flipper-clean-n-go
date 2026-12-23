@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 36 C9 00 00
+#
+name: Play_pause
+type: raw
+frequency: 36791
+duty_cycle: 0.330000
+data: 768 12773 261 891 21 2192 144 1013 1157 6720 101 3269 106 2139 181 2059 181 2059 208 949 48 2165 234 923 80 1050 48 2165 288 842 128 2117 368 1872 469 661 314 816 261 1979 528 1717 528 602 506 1712 522 608 528 602 522 1718 522 1718 522 41350
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 35 CA 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 23 DC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 21 DE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 22 DD 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 20 DF 00 00
+#
+name: BASS_+
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 37 C8 00 00
+#
+name: BASS_-
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 38 C7 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 29 D6 00 00
+#
+name: DIMMER_+
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 3B C4 00 00
+#
+name: DIMMER_-
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 3C C3 00 00
+#
+name: Eq
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 3D C2 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 24 DB 00 00
+#
+name: Surround
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 31 CE 00 00

@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: D1 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: D1 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: D1 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: D1 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: D1 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: D1 00 00 00
+#
+name: Home
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: D1 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: D1 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: D1 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: D1 00 00 00
+#
+name: Ok
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: D1 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: D1 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38722
+duty_cycle: 0.330000
+data: 1162 1200 399 598 404 908 399 2411 399 913 399 598 404 908 399 1809 404 593 399 1803 399 2699 399 2411 404 86348 250 992 271 411 271 699 261 200000
+#
+name: Power
+type: raw
+frequency: 38775
+duty_cycle: 0.330000
+data: 1178 1200 404 593 399 913 404 2406 399 913 399 593 399 1515 399 1819 388 2406 399 593 399 2411 399 1201 399 87713 1172 1201 399 614 383 907 399 2411 404 908 399 598 404 1516 404 1804 399 2411 404 593 399 2411 404 1196 399 87323 1172 1201 404 593 399 913 404 2406 399 913 399 593 399 1515 399 1809 394 2406 399 598 404 2406 399 1201 389 200000
+#
+name: 123
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: D1 00 00 00

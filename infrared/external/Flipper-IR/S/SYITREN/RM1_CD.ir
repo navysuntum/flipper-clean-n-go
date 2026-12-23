@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 34 AB 00 00
+command: 84 7B 00 00
+#
+name: Play_pause
+type: raw
+frequency: 20833
+duty_cycle: 0.330000
+data: 48 9110 479 1715 471 578 478 1740 443 1793 139 103 142 576 428 576 452 1715 472 1713 468 576 491 1713 491 574 539 1712 499 574 552 1709 552 573 540 1710 552 1710 552 574 551 573 540 573 552 573 552 1710 551 1710 552 574 552 574 552 1711 507 1712 436 1713 446 200000
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 34 AB 00 00
+command: 91 6E 00 00
+#
+name: M_Eastereggs
+type: parsed
+protocol: NECext
+address: 34 AB 00 00
+command: 96 69 00 00
+#
+name: Power_Ein_Aus
+type: parsed
+protocol: NECext
+address: 34 AB 00 00
+command: 93 6C 00 00
+#
+name: Vol_+
+type: parsed
+protocol: NECext
+address: 34 AB 00 00
+command: 99 66 00 00
+#
+name: Vol_-
+type: parsed
+protocol: NECext
+address: 34 AB 00 00
+command: 9E 61 00 00
+#
+name: Vor
+type: parsed
+protocol: NECext
+address: 34 AB 00 00
+command: 85 7A 00 00
+#
+name: zur_ck
+type: raw
+frequency: 19417
+duty_cycle: 0.330000
+data: 1030 4513 443 576 442 576 440 1712 416 576 458 1712 444 1711 472 575 472 575 504 1711 474 1711 505 575 446 1711 504 575 405 1711 425 576 441 1712 459 1711 435 1712 437 1712 439 576 442 576 444 576 446 576 447 1712 445 576 447 577 447 576 936 1712 438 1712 434 1711 448 576 458 39694 8969 2259 552 96462 8970 2262 551 96456 8968 2261 552 96451 8968 2256 552 200000

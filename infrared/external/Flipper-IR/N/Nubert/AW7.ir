@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: raw
+frequency: 31250
+duty_cycle: 0.330000
+data: 32 1071 168 913 458 570 440 596 500 569 542 568 530 595 530 568 556 1701 530 1701 529 1701 555 1701 529 567 555 1700 521 1700 529 1700 555 1700 529 1700 529 593 529 1700 529 593 529 566 555 566 529 593 529 566 555 566 529 1700 555 566 529 1700 555 1700 529 1700 529 1700 555 41065 8938 2279 528 96197 8939 2279 528 96194 8939 2279 528 96197 8937 2279 528 96202 8940 2280 529 96203 8941 2281 529 96202 8940 2281 529 96200 8930 2281 529 96204 8942 2282 530 96204 8246 2283 530 96201 8860 2282 530 96197 8913 2282 530 200000
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 07 F8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 18 E7 00 00
+#
+name: Auto_on
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 19 E6 00 00
+#
+name: Freg_Sat_down
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 08 F7 00 00
+#
+name: Freg_Sat_up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 08 F7 00 00
+#
+name: Freg_Sub_down
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0A F5 00 00
+#
+name: Freq_Sub_up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 06 F9 00 00
+#
+name: Low_on
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 1A E5 00 00
+#
+name: Phase_Down
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 05 FA 00 00
+#
+name: Phase_Up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 09 F6 00 00
+#
+name: Presets_1
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 10 EF 00 00
+#
+name: Presets_2
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 11 EE 00 00
+#
+name: Presets_3
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 12 ED 00 00
+#
+name: Presets_4
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 13 EC 00 00
+#
+name: Soft_on
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 1B E4 00 00

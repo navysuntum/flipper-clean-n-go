@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 10 EF 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 2B D4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 1D E2 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 21 DE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 1C E3 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 1C E3 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 10 EF 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 29 D6 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 24 DB 00 00
+#
+name: Input_hdmi_arc
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 12 ED 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 25 DA 00 00

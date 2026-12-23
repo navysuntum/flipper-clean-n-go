@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 19 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 18 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1C 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1B 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 11 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 19 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 4D 00 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 41000
+duty_cycle: 0.330000
+data: 250 112 84 700 1188 588 602 24603 149 200000
+#
+name: Navigate_right
+type: raw
+frequency: 40127
+duty_cycle: 0.330000
+data: 479 4310 4799 -3605 52 1142 106 1088 127 139 276 620 383 1409 778 118 84 113 79 614 1204 588 1204 593 607 587 1199 593 607 24545 2394 592 1199 593 607 587 602 592 607 587 602 592 1204 604 1194 587 1204 593 1204 588 602 592 1204 588 607 24534 2394 592 1204 588 602 624 575 587 602 587 607 587 1204 593 1204 588 1199 593 1204 588 607 587 1204 588 607 72507 1199 587 607 587 602 592 607 587 607 587 1204 593 1204 588 1204 588 1199 603 591 587 1204 588 607 24577 2388 598 1204 588 602 592 607 587 602 592 607 587 1199 593 1194 587 1204 588 1199 593 607 587 1204 588 607 24571 2394 592 1204 593 607 587 602 587 607 587 607 587 1204 588 1199 593 1204 588 1204 588 602 587 1204 588 592 200000
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 62 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 42 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 15 00 00 00

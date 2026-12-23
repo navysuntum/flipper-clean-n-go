@@ -1,0 +1,260 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 79 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 2F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 2E 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 0D 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 0D 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 12 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 79 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 7B 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 7A 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 15 00 00 00
+#
+name: Bass_boost
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 31 00 00 00
+#
+name: Cursor_mode
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 77 00 00 00
+#
+name: Equalizer
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 2C 00 00 00
+#
+name: Input_5_1ch
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 72 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 1D 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 25 00 00 00
+#
+name: Input_dat
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 46 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 7D 00 00 00
+#
+name: Input_ld
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 6B 00 00 00
+#
+name: Input_md_tape
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 69 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 20 00 00 00
+#
+name: Input_tape
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 23 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 21 00 00 00
+#
+name: Input_tv_sat
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 6A 00 00 00
+#
+name: Input_video1
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 22 00 00 00
+#
+name: Input_video2
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 1E 00 00 00
+#
+name: Input_video3
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 42 00 00 00
+#
+name: Mode_down
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 37 00 00 00
+#
+name: Mode_up
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 36 00 00 00
+#
+name: Preset_shift
+type: parsed
+protocol: SIRC
+address: 0D 00 00 00
+command: 33 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 60 00 00 00
+#
+name: Surround_genre
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 7C 00 00 00
+#
+name: Surround_mode
+type: parsed
+protocol: SIRC15
+address: 24 00 00 00
+command: 60 00 00 00
+#
+name: Surround_Toggle
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 3F 00 00 00
+#
+name: Test_tone
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 4A 00 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 55 00 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 54 00 00 00
+#
+name: Volume_rear_down
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 4F 00 00 00
+#
+name: Volume_rear_up
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 4E 00 00 00

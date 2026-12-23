@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4A 00 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 33314
+duty_cycle: 0.330000
+data: 629 10528 11077 84853 8880 2245 549 95403 8885 2240 544 95402 8890 2240 549 95408 8890 2240 549 95408 8890 2246 549 95408 8890 2246 549 95408 8890 2246 549 95413 8890 2246 549 200000
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9B 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 27 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 55 00 00 00
+#
+name: Move_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: Move_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 34 00 00 00
+#
+name: oscillate_Up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: Osculate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 68 00 00 00
+#
+name: Speed_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4A 00 00 00
+#
+name: Speed_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 27 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 13 00 00 00

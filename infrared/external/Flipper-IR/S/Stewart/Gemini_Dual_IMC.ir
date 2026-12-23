@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 23 DC 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 24 DB 00 00
+#
+name: Right_Down
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 2A D5 00 00
+#
+name: Rightup
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 29 D6 00 00
+#
+name: Screen_stop
+type: parsed
+protocol: NECext
+address: 82 13 00 00
+command: 2B D4 00 00

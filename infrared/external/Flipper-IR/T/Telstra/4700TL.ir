@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: 55 AA 00 00
+#
+name: Play_pause
+type: raw
+frequency: 39060
+duty_cycle: 0.330000
+data: 554 598 522 1718 522 598 528 1712 522 598 522 1718 522 1718 522 1718 522 592 522 1723 506 598 528 597 522 598 522 598 528 1712 522 1718 522 598 522 592 522 1712 522 1718 522 598 522 592 522 1712 517 1717 522 1718 522 1718 522 598 522 598 522 1718 522 1718 522 598 522 598 522 40278 8901 4533 522 592 522 1718 522 598 522 1718 522 592 522 1723 506 1712 522 1718 522 598 522 1718 522 598 522 598 522 598 522 592 522 1712 522 1718 522 603 522 603 517 1717 522 1718 522 598 522 598 522 1718 522 1718 522 1718 522 1718 522 598 522 598 522 1718 522 1718 522 598 522 598 522 40278
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: 34 CB 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: 61 9E 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: 03 FC 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: 66 99 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: 33 CC 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: 2D D2 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: AA 55 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: 1E E1 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: 19 E6 00 00
+#
+name: Foxtel
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: E4 1B 00 00
+#
+name: Live_Tv
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: 62 9D 00 00
+#
+name: Netflix
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: 4B B4 00 00
+#
+name: Tv_guide
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: 63 9C 00 00

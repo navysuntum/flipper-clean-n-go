@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 02 03 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 06 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 06 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 06 00 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 02 02 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 02 01 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 02 05 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 02 04 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 1A 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 1B 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 03 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 05 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 04 00 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 06 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 06 00 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 01 01 00 00

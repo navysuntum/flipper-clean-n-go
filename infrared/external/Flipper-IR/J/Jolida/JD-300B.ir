@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 0F F0 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 0D F2 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 11 EE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 0E F1 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 0A F5 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 0A F5 00 00
+#
+name: Input_Aux_Ph
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 0F F0 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 10 EF 00 00
+#
+name: Input_tape1
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 13 EC 00 00
+#
+name: Input_tape2
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 17 E8 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 14 EB 00 00
+#
+name: Input_video
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 00 FF 00 00

@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0C 00 00 00
+#
+name: Hor_Oscillatie
+type: raw
+frequency: 38440
+duty_cycle: 0.330000
+data: 1253 12261 549 592 528 592 549 592 549 592 549 592 549 1701 549 592 549 592 549 1701 549 1701 549 1701 549 1701 549 1701 528 592 549 1696 549 1701 549 592 549 592 442 699 389 752 336 1914 549 592 421 725 389 757 389 1861 549 1701 538 1702 549 1696 549 592 549 1701 554 1696 549 1701 549 39472 8981 2261 549 94688
+#
+name: Nachtmodus
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 02 00 00 00
+#
+name: Natuurlijke_wind
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 00 00 00 00
+#
+name: Timer_+
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 06 00 00 00
+#
+name: Timer_-
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 07 00 00 00
+#
+name: Vemtilatie_+
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0F 00 00 00
+#
+name: Ventilatie_-
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 16 00 00 00
+#
+name: Vert_Oscillatie
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 14 00 00 00

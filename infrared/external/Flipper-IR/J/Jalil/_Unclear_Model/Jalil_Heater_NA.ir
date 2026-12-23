@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: A1 5E 00 00
+#
+name: Brightness
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: A7 58 00 00
+#
+name: Color
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: B4 4B 00 00
+#
+name: Duration
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: B6 49 00 00
+#
+name: Level
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: A9 56 00 00
+#
+name: Temperature
+type: raw
+frequency: 38153
+duty_cycle: 0.330000
+data: 9018 4518 554 1691 554 1691 554 582 554 1691 554 582 554 1691 554 582 554 1691 554 1691 554 582 554 1691 554 1691 554 582 554 582 554 1691 554 1691 554 1691 554 1691 554 582 554 582 554 582 554 1691 549 581 234 2011 26 1110 1136 157504 9018 2272 554 76416 9018 4518 554 1691 549 1691 549 581 549 1691 549 581 549 1691 554 582 554 1691 554 1691 554 582 554 1691 554 1691 554 582 549 581 549 1691 549 1691 554 1686 554 1691 554 582 554 582 554 582 554 1691 554 582 549 1691 549 581 554 582 554 1691 554 1691 554 1691 554 582 554 1691 554 582 549 200000

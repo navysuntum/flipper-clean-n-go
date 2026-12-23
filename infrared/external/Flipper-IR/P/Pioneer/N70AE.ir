@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Home_media
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Music_server
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: NET_STREAM
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Network
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: USB_FRONT
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: USB_REAR
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00

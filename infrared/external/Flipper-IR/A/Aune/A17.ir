@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 0A 00 00 00
+command: 08 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 0A 00 00 00
+command: 0F 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 0A 00 00 00
+command: 04 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 0A 00 00 00
+command: 00 00 00 00
+#
+name: Gain_+
+type: parsed
+protocol: NEC
+address: 0A 00 00 00
+command: 07 00 00 00
+#
+name: Gain_-
+type: parsed
+protocol: NEC
+address: 0A 00 00 00
+command: 0B 00 00 00

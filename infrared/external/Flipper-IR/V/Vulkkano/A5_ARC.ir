@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 9A 65 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 9F 60 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 9B 64 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 9E 61 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 7F 80 00 00
+#
+name: Input_arc
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: A9 56 00 00
+#
+name: Input_bt
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: CD 32 00 00
+#
+name: Input_line
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: AB 54 00 00
+#
+name: Input_opt
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: A8 57 00 00
+#
+name: Input_USB
+type: raw
+frequency: 38556
+duty_cycle: 0.330000
+data: 106 1056 154 2080 549 581 554 1712 554 1707 554 1707 549 581 554 582 554 1707 549 1712 554 1712 554 576 549 581 554 582 554 1707 549 1712 554 582 554 576 554 41995 9040 2288 554 96246 9040 2288 554 200000

@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 4E B1 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 41 BE 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 5D A2 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 48 B7 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 40 BF 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 49 B6 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 5F A0 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 50 AF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 1E E1 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 57 A8 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 8A 75 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 6D 92 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 56 A9 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 58 A7 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 5A A5 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 5B A4 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 5E A1 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 0A F5 00 00
+#
+name: Button
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 6B 94 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 53 AC 00 00

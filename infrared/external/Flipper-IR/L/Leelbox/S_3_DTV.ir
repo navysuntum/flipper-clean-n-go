@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: B_l_u_e
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 03 FC 00 00
+#
+name: C_C
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 0D F2 00 00
+#
+name: C_h_a_n_n_e_l_d_o_w_n
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 16 E9 00 00
+#
+name: C_h_a_n_n_e_l_u_p
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 06 F9 00 00
+#
+name: E_P_G
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 1A E5 00 00
+#
+name: e_x_i_t
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 05 FA 00 00
+#
+name: F_a_v
+type: raw
+frequency: 38109
+duty_cycle: 0.330000
+data: 527 577 559 571 559 571 559 577 559 577 564 598 532 572 559 571 559 1718 559 1718 564 1713 559 1713 559 1713 559 1713 559 577 559 1718 564 582 548 1713 559 571 559 1718 559 1718 564 572 559 571 559 571 559 1718 559 577 564 1713 559 571 559 587 548 1718 559 1718 564 1713 559 40966 9007 2273 564 96865 9007 2273 564 96870 9002 2272 564 96865 9002 2272 559 96865 9002 2272 559 96865 9007 2273 559 96870 8996 2273 559 96875 9002 2288 533 200000
+#
+name: F_o_r_w_a_r_d
+type: raw
+frequency: 38215
+duty_cycle: 0.330000
+data: 543 1681 260 2006 532 1761 543 1707 559 577 559 1718 559 577 559 571 559 571 559 1718 559 577 564 572 559 1713 559 577 559 1718 564 1724 548 1713 559 571 559 1718 559 1718 564 572 559 1713 559 40961 9012 2273 549 200000
+#
+name: G_O_T_O
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 1A E5 00 00
+#
+name: G_r_e_e_n
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 40 BF 00 00
+#
+name: I_n_f_o
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 4D B2 00 00
+#
+name: M_e_n_u
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 45 BA 00 00
+#
+name: N_a_v_i_g_a_t_e_d_o_w_n
+type: raw
+frequency: 37739
+duty_cycle: 0.330000
+data: 58 108480 436 108257 2308 8966 559 96854 9007 2278 554 96859 7002 4272 549 200000
+#
+name: N_a_v_i_g_a_t_e_u_p
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 06 F9 00 00
+#
+name: O_k
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 1A E5 00 00
+#
+name: P_l_a_y_P_a_u_s_e
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 46 B9 00 00
+#
+name: P_o_w_e_r
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 59 A6 00 00
+#
+name: R_e_d
+type: raw
+frequency: 38122
+duty_cycle: 0.330000
+data: 8991 2278 559 96870 9002 2272 559 96865 9002 2272 559 96870 9002 2272 564 96865 276 108433 783 10507 117 200000
+#
+name: R_e_v_e_r_s_e
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 4A B5 00 00
+#
+name: T_i_m_e_r
+type: raw
+frequency: 38068
+duty_cycle: 0.330000
+data: 5300 8241 554 571 559 571 559 571 559 577 506 630 404 732 271 865 218 939 111 2134 399 1878 452 1825 458 1830 495 1766 538 1739 564 572 559 1713 559 571 559 1713 559 577 559 1718 559 1718 564 572 559 571 559 571 554 1718 559 577 559 1718 564 572 559 571 559 1713 559 1713 559 1718 559 40966 9002 2272 559 96854 9007 2267 559 96859 9002 2272 564 96860 383 10918 63 97318 4559 6742 543 96859 3887 7387 559 96859 1812 9468 548 96870 3258 8016 564 96892 58 200000
+#
+name: V_o_l_u_m_e_d_o_w_m
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 5A A5 00 00
+#
+name: V_o_l_u_m_e_u_p
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 1B E4 00 00
+#
+name: Y_e_l_l_o_w
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 00 FF 00 00

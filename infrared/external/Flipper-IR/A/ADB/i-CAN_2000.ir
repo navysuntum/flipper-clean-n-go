@@ -1,0 +1,224 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 67 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 37 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 5B 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 5B 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 53 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 2F 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 03 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 27 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 23 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 1F 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 1B 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 17 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 13 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 0F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 0B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 07 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 6F 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 53 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 7B 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 63 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 3F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 47 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 6B 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 3B 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 43 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 2B 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 7F 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 73 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 4B 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 5B 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 57 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 77 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 33 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 33 00 00
+#
+name: Input_radio
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 67 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 4F 00 00
+#
+name: Option
+type: parsed
+protocol: NECext
+address: 08 E0 00 00
+command: FE 7B 00 00

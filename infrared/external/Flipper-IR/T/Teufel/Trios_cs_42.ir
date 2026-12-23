@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 08 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1E 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 17 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 07 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 46 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 02 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 42 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 43 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 18 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1D 00 00 00
+#
+name: AUX_OPT
+type: raw
+frequency: 39235
+duty_cycle: 0.330000
+data: 164 13270 191 934 159 2097 175 934 132 988 132 993 164 961 191 934 186 944 138 2107 111 1009 111 2134 106 2139 111 2134 132 2124 95 2134 111 2139 84 1041 84 2161 84 1041 111 1014 84 2166 84 1041 79 1041 84 1046 84 2166 84 1041 58 2203 95 2134 84 1041 111 2134 84 2161 84 2166 111 40182 52 11100 20 96609 8938 2208 522 200000
+#
+name: Bt
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 11 00 00 00
+#
+name: Hdmi
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 13 00 00 00
+#
+name: Lip_sync
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4A 00 00 00
+#
+name: Movie
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0F 00 00 00
+#
+name: Music
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0D 00 00 00
+#
+name: Night
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4F 00 00 00
+#
+name: Pure
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4B 00 00 00
+#
+name: Sub_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 46 00 00 00
+#
+name: Sub_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 18 00 00 00
+#
+name: Surr
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0E 00 00 00
+#
+name: Tv
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 06 00 00 00
+#
+name: Voice
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 09 00 00 00
+#
+name: Wide
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 16 00 00 00

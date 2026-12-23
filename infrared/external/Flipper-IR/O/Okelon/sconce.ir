@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00
+#
+name: Brightness_down
+type: raw
+frequency: 37976
+duty_cycle: 0.330000
+data: 1460 66577 68047 -27797 9023 2283 559 96321 9018 2283 564 96257 9012 2278 559 96214 9007 2283 559 96198 9007 2289 538 200000
+#
+name: Brightness_Up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: Rgb
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 43 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: Whites
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00

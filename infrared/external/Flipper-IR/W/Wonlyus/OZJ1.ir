@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: In_1_to_Out_1
+type: raw
+frequency: 38183
+duty_cycle: 0.330000
+data: 9040 2272 522 96059 8933 2272 549 96048 8954 2267 549 96048 8954 2267 549 96053 8960 2266 554 96048 8954 2267 544 96042 8954 2272 549 96048 8954 2267 549 96048 8954 2267 554 96038 8954 2272 554 259046
+#
+name: In_1_To_Out_2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 07 00 00 00
+#
+name: In_2_To_Out_1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: In_2_To_Out_2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 09 00 00 00
+#
+name: In_3_To_Out_1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: In_3_To_Out_2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0A 00 00 00
+#
+name: In_4_To_Out_1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: In_4_To_Out_2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1F 00 00 00

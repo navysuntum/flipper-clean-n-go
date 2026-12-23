@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 14 EB 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 17 E8 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 17 E8 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 11 EE 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 17 E8 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 1A E5 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 06 F9 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 1F E0 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 09 F6 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 04 FB 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 07 F8 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 03 FC 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 01 FE 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 09 F6 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 1E E1 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 06 F9 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 05 FA 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 03 FC 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 0F F0 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 0F F0 00 00
+#
+name: Advance
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 0C F3 00 00
+#
+name: Ntsc_pal
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 13 EC 00 00
+#
+name: Replay
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 18 E7 00 00
+#
+name: Storage
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 16 E9 00 00
+#
+name: Zoom_in
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 1B E4 00 00
+#
+name: Zoom_out
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 08 F7 00 00

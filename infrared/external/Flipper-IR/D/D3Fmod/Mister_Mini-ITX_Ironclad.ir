@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 43 00 00 00
+#
+name: Ok
+type: raw
+frequency: 26687
+duty_cycle: 0.330000
+data: 11274 2224 47 1099 58 1099 58 1094 58 1110 47 1094 31 1121 31 1131 20 1121 31 2198 58 2171 58 2171 58 2171 58 2171 58 2171 31 2209 20 2193 31 1121 31 1121 31 2198 31 1126 31 1121 31 1121 31 2198 36 1121 31 2198 31 2209 26 1126 15 2198 31 2198 31 2198 31 1121 1162 1067 36 39884 52 11212 47 96267 42 11222 85 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00

@@ -1,0 +1,176 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 1B 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 1F 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: D2 1F 00 00
+command: 00 1C 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 80 7F 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 81 7E 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 53 AC 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C0 3F 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 54 AB 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 97 68 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 84 7B 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 82 7D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: CB 34 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: Bd_dvd
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00
+#
+name: Cbl_sat
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: Game
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: Net
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 87 78 00 00
+#
+name: Pc
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9C 63 00 00
+#
+name: Phono
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0A F5 00 00
+#
+name: Port
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 8A 75 00 00
+#
+name: Tuner
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: Tv_cd
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 9E 61 00 00
+#
+name: Vcr_dvr
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00

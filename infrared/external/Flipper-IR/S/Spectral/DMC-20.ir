@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 99 66 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 8D 72 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 98 67 00 00
+#
+name: Balance_left
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 8F 70 00 00
+#
+name: Balance_right
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 8E 71 00 00
+#
+name: Input1
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 80 7F 00 00
+#
+name: Input2
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 81 7E 00 00
+#
+name: Input3
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 82 7D 00 00
+#
+name: Input4
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 83 7C 00 00
+#
+name: Input5
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 88 77 00 00
+#
+name: Input6
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 89 76 00 00
+#
+name: Mono
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 8B 74 00 00
+#
+name: Rate
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 9B 64 00 00
+#
+name: Reset
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 90 6F 00 00
+#
+name: Tape
+type: parsed
+protocol: NECext
+address: 01 B3 00 00
+command: 8A 75 00 00

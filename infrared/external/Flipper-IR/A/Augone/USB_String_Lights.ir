@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: Brighter
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5A 00 00 00
+#
+name: Chasing_Flash
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: Combination
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: Dimmer
+type: raw
+frequency: 37852
+duty_cycle: 0.330000
+data: 9035 2254 555 96146 9037 2253 555 96145 9037 2253 555 200000
+#
+name: In_waves
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 43 00 00 00
+#
+name: Sequential
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: Slo_glo
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Slow_Fade
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: Steady_on
+type: raw
+frequency: 37700
+duty_cycle: 0.330000
+data: 8992 2253 555 96132 9047 2251 555 96125 9017 2250 553 200000
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00
+#
+name: Twinkle_Flash
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00

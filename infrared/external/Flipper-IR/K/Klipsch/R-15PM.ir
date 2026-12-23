@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 09 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1E 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1E 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1E 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 07 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0D 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1C 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0A 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 5C 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 00 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 01 00 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 48 00 00 00
+#
+name: Led
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 08 00 00 00
+#
+name: Reset
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 03 00 00 00
+#
+name: Sub_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 04 00 00 00
+#
+name: Sub_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0C 00 00 00

@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 12 ED 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 1A E5 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 13 EC 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 13 EC 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 13 EC 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 51 AE 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 1A E5 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 18 E7 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 16 E9 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 13 EC 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 1A E5 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 50 AF 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 13 EC 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 51 AE 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 16 E9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 40 BF 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 40 BF 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 1C E3 00 00
+#
+name: Dialog
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 4A B5 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 12 ED 00 00
+#
+name: Input_Opt_Aux
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 19 E6 00 00
+#
+name: Input_Tv_Arc_Usb
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 10 EF 00 00
+#
+name: Reset
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 3A C5 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 50 AF 00 00
+#
+name: Surround
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 2A D5 00 00
+#
+name: Treble
+type: parsed
+protocol: NECext
+address: BF A4 00 00
+command: 1C E3 00 00

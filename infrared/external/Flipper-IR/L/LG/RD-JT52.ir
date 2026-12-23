@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 08 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 0A 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 22 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 20 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 0A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 18 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 18 00 00 00
+#
+name: Auto
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 2B 00 00 00
+#
+name: Blank
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 2A 00 00 00
+#
+name: Freeze
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 28 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 08 00 00 00
+#
+name: Input_rgb
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 0B F4 00 00
+#
+name: Input_svideo
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Input_video
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 0D 00 00 00
+#
+name: Input_ypbpr
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Keystone+
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 45 00 00 00
+#
+name: Keystone-
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 40 00 00 00
+#
+name: Preset
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 42 00 00 00
+#
+name: Source_Pip
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 10 00 00 00

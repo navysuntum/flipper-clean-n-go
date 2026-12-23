@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 64 9B 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 63 9C 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 84 7B 00 00
+#
+name: Home
+type: raw
+frequency: 38777
+duty_cycle: 0.330000
+data: 8927 4475 554 555 548 550 554 550 452 1772 292 812 101 200000
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 4C B3 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 85 7A 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 81 7E 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 4D B2 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 83 7C 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 82 7D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 87 78 00 00
+#
+name: HDMI_DVI_Eingang
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 4A B5 00 00

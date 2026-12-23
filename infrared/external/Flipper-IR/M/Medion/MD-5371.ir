@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 30 E1 00 00
+command: D9 3F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 30 E1 00 00
+command: D9 03 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 30 E1 00 00
+command: D9 73 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 30 E1 00 00
+command: D9 07 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 30 E1 00 00
+command: D9 77 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 30 E1 00 00
+command: D9 77 00 00
+#
+name: Am_Fm_Toggle
+type: parsed
+protocol: NECext
+address: 30 E1 00 00
+command: D9 47 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 30 E1 00 00
+command: D9 3F 00 00
+#
+name: Next_track
+type: parsed
+protocol: NECext
+address: 30 E1 00 00
+command: D9 37 00 00
+#
+name: Previous_track
+type: parsed
+protocol: NECext
+address: 30 E1 00 00
+command: D9 33 00 00

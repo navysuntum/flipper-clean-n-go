@@ -1,0 +1,176 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 1A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 19 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 18 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 23 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 31 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 4D 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 43 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 61 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 0B 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 62 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 42 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 15 00 00 00
+#
+name: Counter_reset
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 46 00 00 00
+#
+name: Execute
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 51 00 00 00
+#
+name: Frame
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 30 00 00 00
+#
+name: Frame_1
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 31 00 00 00
+#
+name: High_Speed_Rewind
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 7D 00 00 00
+#
+name: Index
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 53 00 00 00
+#
+name: Index_erase
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 49 00 00 00
+#
+name: Index_mark
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 48 00 00 00
+#
+name: Input_select
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 4F 00 00 00
+#
+name: Rec
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 1D 00 00 00
+#
+name: Rec_mode
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 58 00 00 00
+#
+name: Search
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 28 00 00 00
+#
+name: Search_1
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 29 00 00 00
+#
+name: Slow_+
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 3D 00 00 00
+#
+name: Slow_-
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 3E 00 00 00
+#
+name: Timer_Rec_Clear
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 63 00 00 00
+#
+name: Timer_Rec_On_Off
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 65 00 00 00

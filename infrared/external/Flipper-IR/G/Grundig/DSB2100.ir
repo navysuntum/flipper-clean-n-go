@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: raw
+frequency: 37987
+duty_cycle: 0.330000
+data: 559 323387 42 11211 31 96694 8991 2262 559 96171 8991 2262 559 96161 8991 2262 559 96166 8991 2273 538 200000
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 44 BB 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 45 BA 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 31 CE 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 6C 93 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 32 CD 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 12 ED 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 24 DB 00 00
+#
+name: Bass+
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 48 B7 00 00
+#
+name: Bass-
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 47 B8 00 00
+#
+name: Bt
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 26 D9 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 5D A2 00 00
+#
+name: Hdmi_arc
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 2A D5 00 00
+#
+name: HDMI1_2
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 2D D2 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 39 C6 00 00
+#
+name: Music
+type: raw
+frequency: 33630
+duty_cycle: 0.330000
+data: 8991 4507 559 1681 559 1681 564 1681 564 1681 564 1692 548 572 559 1681 559 1681 559 571 559 1681 564 1681 564 572 559 571 559 1681 559 571 559 1681 564 1681 564 1681 564 572 559 1681 559 1681 559 1681 559 571 564 572 564 572 564 572 559 1681 559 571 559 571 559 571 559 1681 191 147158 2127 9126 554 96182 1418 9840 90 96667 4980 124 5114 1040 559 96187 2207 9046 378 96363 2340 8913 559 96182 5220 92 31 5905 559 96171 218 11046 10 200000
+#
+name: Opt
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 28 D7 00 00
+#
+name: Sport
+type: raw
+frequency: 37942
+duty_cycle: 0.330000
+data: 2671 2262 559 96187 8996 2257 559 96182 8996 2257 559 96171 8996 2262 559 96182 8986 2262 564 96166 8996 2262 559 96166 8991 2262 559 96150 8991 2262 554 200000
+#
+name: Treble+
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 41 BE 00 00
+#
+name: Treble-
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 43 BC 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 2C D3 00 00
+#
+name: Voice
+type: parsed
+protocol: NECext
+address: DF A6 00 00
+command: 53 AC 00 00

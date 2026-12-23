@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 2A D5 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 2B D4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 1D E2 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 86 FF 00 00
+command: 21 DE 00 00
+#
+name: Power
+type: raw
+frequency: 30915
+duty_cycle: 0.330000
+data: 11424 4528 666 587 666 1718 666 1712 661 587 661 587 666 582 661 587 661 1717 666 1718 666 1712 661 1717 666 1718 661 1717 666 1712 661 1717 661 1717 661 587 661 587 666 1712 661 1717 661 1717 661 587 661 587 666 582 661 1717 661 1717 661 587 661 587 666 582 661 1717 661 1717 661 1717 661 36901 1984 11648 661 200000

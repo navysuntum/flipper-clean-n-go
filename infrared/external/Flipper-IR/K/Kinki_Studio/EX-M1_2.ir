@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 02 FC 00 00
+command: E8 17 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 02 FC 00 00
+command: EC 13 00 00
+#
+name: Mute
+type: raw
+frequency: 37742
+duty_cycle: 0.330000
+data: 608 1637 485 1685 528 592 490 1686 522 582 522 582 528 581 522 1686 528 1712 522 1686 522 1686 528 576 522 1712 501 1712 522 1686 522 582 528 576 528 576 522 42118
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 02 FC 00 00
+command: F6 09 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 02 FC 00 00
+command: FA 05 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 02 FC 00 00
+command: FD 02 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 FC 00 00
+command: F1 0E 00 00
+#
+name: Ht_bypass
+type: parsed
+protocol: NECext
+address: 02 FC 00 00
+command: F3 0C 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 02 FC 00 00
+command: EB 14 00 00

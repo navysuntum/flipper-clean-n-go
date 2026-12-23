@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 14 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 10 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 4E 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0C 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 53 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 10 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 11 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1C 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 08 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 14 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1C 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 59 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 59 00 00 00
+#
+name: Eject
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1B 00 00 00
+#
+name: Skip
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 57 00 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 00 00 00 00

@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 6C 68 00 00
+command: CD 32 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 6C 68 00 00
+command: CD 32 00 00

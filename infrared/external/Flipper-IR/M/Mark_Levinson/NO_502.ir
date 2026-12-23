@@ -1,0 +1,176 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 8A 75 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 8C 73 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 8C 73 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 8C 73 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 8A 75 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 81 7E 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 90 6F 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 8B 74 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 82 7D 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 8F 70 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 8A 75 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 89 76 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 8C 73 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 88 77 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 8B 74 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 85 7A 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 85 7A 00 00
+#
+name: Activity_Down
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 83 7C 00 00
+#
+name: Activity_Up
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 84 7B 00 00
+#
+name: Audio_Profile
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 94 6B 00 00
+#
+name: F1
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 91 6E 00 00
+#
+name: F2
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 92 6D 00 00
+#
+name: F3
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 93 6C 00 00
+#
+name: Preview
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 96 69 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 8D 72 00 00
+#
+name: Surround_down
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 86 79 00 00
+#
+name: Surround_up
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 87 78 00 00
+#
+name: Video_Profile
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 95 6A 00 00
+#
+name: Zone
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: A0 5F 00 00

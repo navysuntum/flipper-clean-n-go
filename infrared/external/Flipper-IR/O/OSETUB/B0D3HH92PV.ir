@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: Hdmi1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Hdmi2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1B 00 00 00
+#
+name: Hdmi3
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0A 00 00 00
+#
+name: Hdmi4
+type: raw
+frequency: 39236
+duty_cycle: 0.330000
+data: 7792 5802 544 581 554 582 554 576 549 581 554 582 549 581 549 581 554 1712 549 1717 554 1712 549 1717 554 1712 549 1717 554 1712 549 1717 554 582 549 1717 554 1718 549 1717 554 1712 549 1717 528 602 288 842 186 950 128 1002 101 1029 80 1050 74 1056 53 1083 48 2218 288 1978 368 1898 394 40022 1552 9760 554 200000
+#
+name: Hdmi5
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0C 00 00 00
+#
+name: Hdmi6
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: Hdmi7
+type: raw
+frequency: 39429
+duty_cycle: 0.330000
+data: 1482 12112 544 581 554 582 549 581 549 581 549 581 554 582 549 581 549 1717 554 1712 554 1712 549 1717 549 1717 554 1712 554 1712 549 1712 549 581 549 581 549 1712 554 1712 554 1712 554 576 549 581 549 581 554 582 549 1712 549 581 549 581 554 582 549 1712 549 1712 549 1717 549 1712 549 39819 2602 8699 549 200000

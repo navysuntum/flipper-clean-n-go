@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 6H_timer
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 06 00 00 00
+#
+name: 8H_timer
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0A 00 00 00
+#
+name: All
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0E 00 00 00
+#
+name: Bright
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 16 00 00 00
+#
+name: Chasing_flash
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0C 00 00 00
+#
+name: Combination
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 04 00 00 00
+#
+name: Dim
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 14 00 00 00
+#
+name: In_Wave
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 05 00 00 00
+#
+name: Off
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 02 00 00 00
+#
+name: On
+type: raw
+frequency: 38256
+duty_cycle: 0.330000
+data: 559 550 1119 1137 351 1915 554 1707 559 1702 559 1702 554 1702 559 571 559 571 559 571 559 571 559 566 559 571 564 566 559 571 559 1707 559 1707 559 1707 559 1718 543 1707 559 1707 559 1707 559 1707 559 255777 8980 2257 559 96267 8975 2257 549 200000
+#
+name: Sequential
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 08 00 00 00
+#
+name: Slo_glo
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 09 00 00 00
+#
+name: Slow_Fade
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0D 00 00 00
+#
+name: Steady_on
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 11 00 00 00
+#
+name: Timer_Off
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 01 00 00 00
+#
+name: Twinkle_flash
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 10 00 00 00

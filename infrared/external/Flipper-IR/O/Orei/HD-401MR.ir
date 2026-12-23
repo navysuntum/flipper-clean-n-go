@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: DE 00 00 00
+#
+name: Fullscreen
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 55 00 00 00
+#
+name: Inputaudio1
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: C8 00 00 00
+#
+name: Inputaudio2
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: C0 00 00 00
+#
+name: Inputaudio3
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 99 00 00 00
+#
+name: Inputaudio4
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: C6 00 00 00
+#
+name: Quadscreen
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: DF 00 00 00
+#
+name: Resolution
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: DB 00 00 00
+#
+name: Splitsceen
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: CC 00 00 00
+#
+name: Subscreen
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 9F 00 00 00

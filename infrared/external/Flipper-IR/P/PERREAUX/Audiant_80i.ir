@@ -1,0 +1,248 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 20 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 29 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 28 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 27 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 26 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 25 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 24 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 23 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 22 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 21 00 00 00
+#
+name: Forward
+type: raw
+frequency: 38350
+duty_cycle: 0.330000
+data: 8826 2224 527 94998 8842 2219 527 94998 8836 2220 517 200000
+#
+name: Play_pause
+type: raw
+frequency: 38335
+duty_cycle: 0.330000
+data: 8826 2219 532 94993 8836 2220 532 94993 8836 2225 532 94993 8836 2225 522 200000
+#
+name: Reverse
+type: raw
+frequency: 38345
+duty_cycle: 0.330000
+data: 8826 2219 527 94998 8836 2225 532 94993 8842 2235 511 94998 8836 2220 532 94993 8836 2225 532 94998 8836 2230 522 94998 8836 2225 522 200000
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0E 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0C 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 09 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0A 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 08 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 14 00 00 00
+#
+name: Back
+type: raw
+frequency: 38196
+duty_cycle: 0.330000
+data: 8831 4443 516 577 527 582 527 582 532 577 532 1676 532 577 527 582 532 588 527 1681 527 1681 532 1681 532 1692 522 576 527 1681 527 1681 527 1713 500 1708 372 63798 8842 2224 532 94774 8836 2225 517 200000
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 15 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 12 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 11 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 10 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38206
+duty_cycle: 0.330000
+data: 500 582 532 582 532 577 527 582 527 1681 527 582 532 582 532 588 532 1681 532 1681 532 1681 532 1686 527 577 532 1676 527 1681 527 1691 532 1676 532 577 527 1681 527 1681 527 582 532 582 532 577 554 566 522 576 532 1676 532 577 527 582 532 1681 532 1681 532 1708 288 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 00 00 00 00
+#
+name: -_--
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 2A 00 00 00
+#
+name: Aux
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 03 00 00 00
+#
+name: CD_off
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 2F 00 00 00
+#
+name: Coax
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 05 00 00 00
+#
+name: Disc
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 02 00 00 00
+#
+name: Dsp
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 16 00 00 00
+#
+name: Ht
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 04 00 00 00
+#
+name: NET_off
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 40 00 00 00
+#
+name: OPT1
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 06 00 00 00
+#
+name: OPT2
+type: raw
+frequency: 38327
+duty_cycle: 0.330000
+data: 474 94928 8836 2225 532 94929 8836 2220 532 94929 8836 2220 527 94934 8831 2225 522 94928 8836 2225 532 94929 8836 2225 522 200000
+#
+name: Phono
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 01 00 00 00
+#
+name: Prog
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 32 00 00 00
+#
+name: RND
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 31 00 00 00
+#
+name: Rpt
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 30 00 00 00
+#
+name: UDB
+type: raw
+frequency: 38293
+duty_cycle: 0.330000
+data: 8820 2225 532 94940 8836 2220 527 94939 8836 2225 532 94940 8836 2220 527 94939 8836 2225 532 94945 8831 2219 527 94939 8836 2225 532 94940 8836 2220 527 94929 8842 2224 532 94940 8836 2220 527 94939 8836 2225 522 200000

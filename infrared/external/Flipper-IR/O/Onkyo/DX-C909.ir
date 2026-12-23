@@ -1,0 +1,194 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 1B E4 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 1C E3 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 0E F1 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 0D F2 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 0C F3 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 1A E5 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 19 E6 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 18 E7 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 13 EC 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 12 ED 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 11 EE 00 00
+#
+name: 1
+type: raw
+frequency: 20304
+duty_cycle: 0.330000
+data: 197 843 395 684 440 631 436 605 433 605 428 606 471 1715 457 605 455 604 452 578 450 1739 438 1713 431 1713 468 1738 495 576 478 1738 480 1712 496 1712 482 41188 8806 2292 526 96414 8000 2293 511 200000
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 00 FF 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 1F E0 00 00
+#
+name: Reverse
+type: raw
+frequency: 20408
+duty_cycle: 0.330000
+data: 539 4540 525 601 526 1711 525 600 526 574 525 1693 553 573 525 1692 553 1709 525 577 553 572 551 1691 553 1708 525 576 553 1708 525 576 552 571 552 1690 547 571 551 575 525 575 547 571 551 575 525 575 547 571 552 575 525 1707 552 1689 547 1706 525 1706 552 1688 547 1706 525 1706 552 41160 8948 4533 525 574 547 1705 525 574 547 569 551 1688 547 569 552 1688 547 1706 525 574 547 569 552 1688 547 1706 525 574 547 1706 525 574 547 570 552 1688 547 570 552 574 525 575 547 570 552 574 525 575 547 570 552 575 525 1707 552 1689 547 1707 525 1707 552 1690 547 1707 525 1708 552 365861 8942 4534 525 575 547 1706 525 575 547 570 552 1689 547 570 552 1688 547 1706 525 574 547 570 552 1688 547 1706 525 574 547 1705 525 574 547 569 552 1688 547 569 552 573 525 574 547 569 552 573 525 573 547 569 552 573 525 1705 552 1687 547 1705 525 1705 552 1687 547 1705 525 1705 552 41159 8949 4531 525 572 547 1704 525 572 547 568 552 1686 547 568 552 1686 547 1704 525 572 547 568 552 1686 547 1704 525 572 547 1704 525 572 547 568 552 1686 547 568 552 572 525 572 547 568 552 572 525 573 547 568 552 572 525 1704 552 1687 547 1705 525 1705 552 1687 547 1705 525 1705 552 41161 8948 4534 525 575 547 1706 525 574 547 570 552 1689 547 570 552 1689 547 1706 525 574 547 570 552 1688 547 1706 522 574 547 1706 525 574 547 570 551 1688 547 570 552 574 525 574 547 570 552 574 525 574 547 570 552 574 525 1706 552 1688 547 1706 525 1706 552 1688 547 1706 525 1706 552 200000
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 03 FC 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 02 FD 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 5F A0 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 1D E2 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 1B E4 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 1E E1 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 5C A3 00 00
+#
+name: +10
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 0F F0 00 00
+#
+name: Clear
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 08 F7 00 00
+#
+name: Disc_Skip_Next
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 5C A3 00 00
+#
+name: Disk_Skip_Previous
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 5F A0 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 0A F5 00 00
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 09 F6 00 00
+#
+name: open_tray
+type: raw
+frequency: 37993
+duty_cycle: 0.330000
+data: 8949 2292 525 96409 8974 2264 525 96407 8975 2263 525 96407 8974 2264 525 200000
+#
+name: Peak_search
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 5D A2 00 00
+#
+name: Random
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 46 B9 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: D2 2C 00 00
+command: 06 F9 00 00

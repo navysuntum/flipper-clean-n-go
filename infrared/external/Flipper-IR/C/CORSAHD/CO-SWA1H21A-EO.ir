@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: Apple_TV_4K
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: Down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 09 00 00 00
+#
+name: HDMI_3
+type: raw
+frequency: 38029
+duty_cycle: 0.330000
+data: 8993 4525 552 569 552 569 552 569 552 570 552 570 552 570 552 570 552 1703 552 1704 552 1703 552 1703 552 1703 552 1703 553 1703 552 1703 552 570 552 570 552 1704 552 571 553 571 553 571 1113 571 553 571 553 1704 553 571 553 1705 553 1704 552 1704 553 1704 553 1704 553 1704 553 39831 8961 2285 553 200000
+#
+name: HDMI_4
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: UHD_Bluray
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: Up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00

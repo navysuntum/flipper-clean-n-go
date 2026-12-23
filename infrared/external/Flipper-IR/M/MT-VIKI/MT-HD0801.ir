@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: E
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4A 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5A 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: Channel_up
+type: raw
+frequency: 23605
+duty_cycle: 0.330000
+data: 1398 9603 511 310659 8908 2262 525 95747 8907 2260 525 95737 8906 2259 525 95750 8906 2261 525 95745 8906 2262 525 95756 8907 2262 525 95747 8909 2261 525 95747 8908 2259 525 95752 8909 2258 525 95763 8908 2258 525 95754 8906 2257 525 95742 8908 2255 525 95745 8905 2255 525 95741 8907 2254 525 95738 8907 2254 524 95740 8907 2254 524 95734 8906 2254 525 95732 8916 2254 525 95749 8906 2254 525 95752 8917 2254 525 95760 8898 2254 524 95758 8908 2254 525 95754 8908 2254 525 95745 8908 2254 525 95749 8899 2254 525 95751 8896 2254 525 95743 8909 2254 525 95748 8907 2254 525 95752 8909 2258 525 95753 8909 2264 525 95774 7927 2267 526 95774 1140 9867 369 95880 512 10634 94 203663 232 10949 140 107280 142 203623 47 11162 47 200000
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00
+#
+name: Button
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 42 00 00 00

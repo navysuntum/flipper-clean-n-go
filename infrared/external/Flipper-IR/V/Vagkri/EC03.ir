@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Cool
+type: parsed
+protocol: NECext
+address: 0C E3 00 00
+command: 11 EE 00 00
+#
+name: ON_OFF
+type: parsed
+protocol: NECext
+address: 0C E3 00 00
+command: 1C E3 00 00
+#
+name: Speed_down
+type: parsed
+protocol: NECext
+address: 0C E3 00 00
+command: 18 E7 00 00
+#
+name: Speed_up
+type: parsed
+protocol: NECext
+address: 0C E3 00 00
+command: 19 E6 00 00
+#
+name: Swing
+type: parsed
+protocol: NECext
+address: 0C E3 00 00
+command: 1D E2 00 00
+#
+name: Timer
+type: parsed
+protocol: NECext
+address: 0C E3 00 00
+command: 16 E9 00 00

@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: raw
+frequency: 37897
+duty_cycle: 0.330000
+data: 543 561 559 1691 564 561 559 1686 564 1686 559 1686 559 1691 564 561 559 1702 554 560 564 1686 559 561 559 566 564 561 559 566 564 1686 564 561 559 561 559 1691 564 561 564 561 564 561 559 587 543 1691 564 1686 564 1692 564 561 564 1686 559 1691 564 1686 564 1686 564 561 564 39756 8964 2262 564 96230 8959 2262 559 96241 8959 2262 564 96230 8959 2262 559 96235 8964 2257 564 96220 8964 2262 559 96235 8959 2262 564 96230 8959 2262 559 96235 8959 2257 564 96230 8959 2262 564 96230 8959 2262 559 96241 8954 2256 564 96230 8959 2262 564 96236 8959 2257 559 96235 8959 2262 564 96236 8964 2257 559 96235 8959 2262 564 96230 8959 2262 559 96241 8948 2262 559 96235 8959 2262 564 96220 8964 2262 554 200000
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: A4 DB 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 60 9F 00 00
+#
+name: Red
+type: raw
+frequency: 37897
+duty_cycle: 0.330000
+data: 8954 2267 559 96230 8959 2262 559 96235 8959 2262 564 96230 8959 2262 564 96225 8959 2262 564 96230 8959 2273 548 96225 8964 2262 559 96235 8959 2262 564 96230 8959 2262 564 96230 8959 2262 559 96241 8948 2262 559 96230 8964 2262 564 96230 8959 2262 559 96235 8959 2262 564 96236 8954 2262 559 96235 8959 2262 564 96230 8959 2262 554 200000
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: CB B4 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: CA B5 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: A0 DF 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 37884
+duty_cycle: 0.330000
+data: 8954 2262 559 96235 8959 2262 564 96230 8959 2262 559 96235 8959 2262 564 96230 8959 2262 559 96235 8959 2262 564 96230 8959 2262 559 96235 8959 2262 564 96230 8959 2262 564 96246 8943 2262 564 96214 8970 2256 564 96230 8959 2262 559 96235 8959 2257 564 96230 8959 2262 564 96236 8959 2257 564 96230 8959 2262 559 96230 8959 2262 559 96230 8959 2262 559 96235 8959 2262 554 200000
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00
+#
+name: AV1-BD
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 53 2C 00 00
+#
+name: AV3-ROKU
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 59 26 00 00

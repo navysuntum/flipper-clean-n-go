@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 9
+type: raw
+frequency: 39431
+duty_cycle: 0.330000
+data: 7712 5797 282 816 181 2048 154 2070 128 970 74 1024 80 1018 48 1050 53 2176 48 2176 48 2176 53 2176 26 2203 48 1050 26 1078 21 1077 26 1072 48 1050 74 2155 128 970 181 2048 522 1707 522 1702 522 1702 517 581 522 1702 522 576 522 1702 522 576 522 1707 522 1702 522 1702 522 582 522 39536 8928 2250 517 200000
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 79 76 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 78 77 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 60 6F 00 00
+#
+name: 5
+type: raw
+frequency: 37221
+duty_cycle: 0.330000
+data: 602 491 1013 1173 101 2123 181 923 208 890 442 656 517 581 522 1702 522 1702 522 1707 522 1702 522 1702 522 576 522 576 522 576 522 582 522 1702 517 1707 522 1707 522 1702 522 1707 522 576 522 1707 522 576 522 582 522 576 522 576 517 581 522 1702 522 576 522 1702 517 581 522 41787 8917 2256 522 200000
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 5E 51 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 5D 52 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 5C 53 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 5B 54 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 47 48 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 54 5B 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 55 5A 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 53 5C 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 42 4D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 50 5F 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 51 5E 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 41 4E 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 58 57 00 00
+#
+name: 10
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 7B 74 00 00

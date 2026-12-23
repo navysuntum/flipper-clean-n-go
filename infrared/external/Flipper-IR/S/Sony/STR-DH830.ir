@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 2E 00 00 00
+#
+name: Back
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2352 624 1168 618 570 619 1162 624 1162 624 1162 624 1168 618 1168 618 565 624 570 619 570 619 565 624 1168 618 570 619 570 619 570 619 1162 619 565 624 570 619 565 624 570 13776 2357 619 1162 624 565 624 1168 618 1168 618 1162 619 1162 619 1162 624 570 619 570 624 570 619 570 619 1162 619 570 619 570 619 565 624 1168 624 554 619 565 624 570 619 565 13792
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7B 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7A 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: DD_DVD
+type: raw
+frequency: 40067
+duty_cycle: 0.330000
+data: 2357 624 570 619 1162 619 1162 619 570 619 1168 618 565 624 570 619 570 619 570 619 570 619 565 624 1168 618 570 619 565 624 570 619 1162 619 565 624 1168 618 570 619 570 14982 2357 624 570 619 1168 618 1162 619 565 624 1168 618 570 619 570 619 570 619 565 624 570 619 565 624 1162 624 570 619 565 624 570 619 1162 619 565 624 1168 618 570 619 565 14976
+#
+name: Game
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 7C 00 00 00
+#
+name: Gui_mode
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 53 00 00 00
+#
+name: Gui_mode_1
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 53 00 00 00
+#
+name: Gui_mode_2
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 53 00 00 00
+#
+name: Sa-cd_cd
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 25 00 00 00
+#
+name: sat_catv
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 03 00 00 00
+#
+name: Sound_field
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 6E 00 00 00
+#
+name: Sound_field_1
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 6E 00 00 00
+#
+name: Sound_field_2
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 6E 00 00 00
+#
+name: Tuner
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 21 00 00 00
+#
+name: Tv
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 6A 00 00 00
+#
+name: Usb
+type: raw
+frequency: 40114
+duty_cycle: 0.330000
+data: 2357 619 1162 619 1162 619 1162 624 570 619 1168 618 565 624 570 619 570 624 570 619 570 619 565 624 1168 618 570 619 565 624 570 619 1162 619 565 624 1168 618 570 624 570 14379 2357 619 1162 624 1162 624 1162 624 570 619 1162 624 570 619 570 619 565 624 570 619 565 624 570 619 1162 619 565 624 570 619 565 624 1162 624 570 619 1162 619 565 624 570 14374
+#
+name: VIDEO_1
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 22 00 00 00
+#
+name: Video_2
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 1E 00 00 00

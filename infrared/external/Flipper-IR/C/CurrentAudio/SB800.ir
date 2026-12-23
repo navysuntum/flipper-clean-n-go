@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 10 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 83 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 82 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 82 00 00 00
+#
+name: Bass_Down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 80 00 00 00
+#
+name: Bass_Up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 81 00 00 00
+#
+name: Input_audio
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 10 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0C 00 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 84 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 48 00 00 00
+#
+name: Match
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 4E 00 00 00
+#
+name: Movie
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0F 00 00 00
+#
+name: Music
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 55 00 00 00
+#
+name: Night
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0E 00 00 00
+#
+name: Treble_Down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 85 00 00 00
+#
+name: Treble_Up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 4C 00 00 00

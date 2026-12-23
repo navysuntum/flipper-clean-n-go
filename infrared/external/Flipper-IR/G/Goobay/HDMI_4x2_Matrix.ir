@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Output_A1_TV
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 00 FF 00 00
+#
+name: Output_A2
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 04 FB 00 00
+#
+name: Output_A3
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 08 F7 00 00
+#
+name: Output_A4
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 0C F3 00 00
+#
+name: Output_B1
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 02 FD 00 00
+#
+name: Output_B2
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 06 F9 00 00
+#
+name: Output_B3
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 0A F5 00 00
+#
+name: Output_B4_Beamer
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 0E F1 00 00

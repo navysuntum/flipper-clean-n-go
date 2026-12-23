@@ -1,0 +1,248 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: 50 00 00 00
+command: 7D 00 00 00
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: 50 00 00 00
+command: 4B 00 00 00
+#
+name: Info_1
+type: parsed
+protocol: SIRC15
+address: 50 00 00 00
+command: 4B 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC15
+address: D0 00 00 00
+command: 02 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC15
+address: D0 00 00 00
+command: 01 00 00 00
+#
+name: Record
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2371 629 568 629 568 629 1168 629 1168 629 1168 629 1168 629 1168 629 568 629 568 629 568 629 568 629 1168 629 568 629 568 629 568 629 568 629 1168 629 568 629 568 629 568 14433 2368 629 568 629 568 629 1168 629 1168 629 1168 629 1168 629 1168 629 568 629 568 629 568 629 568 629 1168 629 568 629 568 629 568 629 568 629 1168 629 568 629 568 629 568 14433
+#
+name: Stop
+type: parsed
+protocol: SIRC15
+address: D0 00 00 00
+command: 00 00 00 00
+#
+name: E
+type: parsed
+protocol: SIRC15
+address: 50 00 00 00
+command: 6A 00 00 00
+#
+name: 0
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 09 00 00 00
+#
+name: -
+type: parsed
+protocol: SIRC15
+address: 50 00 00 00
+command: 21 00 00 00
+#
+name: 9
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 08 00 00 00
+#
+name: 8
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 07 00 00 00
+#
+name: 7
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 06 00 00 00
+#
+name: 6
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 00 00 00 00
+#
+name: Blue
+type: parsed
+protocol: SIRC20
+address: 10 06 00 00
+command: 04 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: SIRC20
+address: 10 06 00 00
+command: 07 00 00 00
+#
+name: Green
+type: parsed
+protocol: SIRC20
+address: 10 06 00 00
+command: 06 00 00 00
+#
+name: Red
+type: parsed
+protocol: SIRC20
+address: 10 06 00 00
+command: 05 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 31 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 30 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 33 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 50 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 50 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 34 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 50 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 1A 00 00 00
+#
+name: Menu_1
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 1A 00 00 00
+#
+name: Home
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2373 626 571 626 571 626 1171 626 1171 626 1171 626 1171 626 1171 626 571 651 571 626 571 626 571 626 1171 626 571 626 571 626 571 626 571 626 1171 626 571 626 571 626 571 14425 2371 626 571 626 571 626 1171 626 1171 626 1171 626 1171 626 1171 626 571 626 571 626 571 626 571 626 1171 651 571 626 571 626 571 626 571 626 1171 626 571 626 571 626 571 14425
+#
+name: Home_1
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2373 626 571 626 571 626 1171 626 1171 626 1171 626 1171 626 1171 626 571 651 571 626 571 626 571 626 1171 626 571 626 571 626 571 626 571 626 1171 626 571 626 571 626 571 14425 2371 626 571 626 571 626 1171 626 1171 626 1171 626 1171 626 1171 626 571 626 571 626 571 626 571 626 1171 651 571 626 571 626 571 626 571 626 1171 626 571 626 571 626 571 14425
+#
+name: Back
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2371 629 1168 629 567 629 1167 629 1168 629 1168 629 1168 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 630 567 629 567 629 567 629 1167 629 567 629 567 629 567 13833 2368 629 1167 629 567 629 1167 629 1168 629 1167 630 1167 629 1167 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 13834
+#
+name: Navigate_down
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2371 629 1168 629 567 629 567 629 1168 629 1168 629 1168 629 1167 629 567 629 567 629 568 629 567 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 14434 2368 629 1168 629 567 629 567 629 1168 629 1168 629 1167 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 14434
+#
+name: Navigate_right
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2371 629 1168 629 1168 629 567 629 1168 629 1168 629 1167 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 13833 2368 629 1168 629 1168 629 567 629 1168 629 1168 629 1168 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 13833
+#
+name: Ok
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2371 629 567 629 567 629 1168 629 1168 629 1168 629 1168 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 14434 2368 629 567 629 567 629 1168 629 1168 629 1167 630 1167 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 630 567 629 1168 629 567 629 567 629 567 14434
+#
+name: Navigate_left
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2371 629 567 629 1167 629 567 629 1168 629 1168 629 1168 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 14434 2368 629 567 629 1168 629 567 629 1168 629 1168 629 1168 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 629 567 629 567 629 1168 629 567 629 567 630 567 14433
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 50 00 00 00
+command: 15 00 00 00

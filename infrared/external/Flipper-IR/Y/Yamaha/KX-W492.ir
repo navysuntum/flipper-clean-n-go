@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 00 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 03 00 00 00
+#
+name: Record
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 04 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 03 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 02 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 01 00 00 00
+#
+name: DirectionA
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 07 00 00 00
+#
+name: DirectionB
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 40 00 00 00

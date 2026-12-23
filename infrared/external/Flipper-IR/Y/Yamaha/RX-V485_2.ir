@@ -1,0 +1,242 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 68 97 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 67 98 00 00
+#
+name: Stop
+type: raw
+frequency: 38425
+duty_cycle: 0.330000
+data: 527 1681 554 1686 559 561 559 1681 554 560 554 560 548 1686 559 39915 8938 2251 554 95958 8932 2268 543 95953 8932 2257 544 200000
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C3 BC 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C2 BD 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C1 BE 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C0 BF 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Mute_1
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 66 99 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: BE C1 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 60 9F 00 00
+#
+name: Enter
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: FM_DAB
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 16 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6D 92 00 00
+#
+name: Input_down
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 23 5C 00 00
+#
+name: Input_up
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 1F 60 00 00
+#
+name: Nav_Down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: Nav_left
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: Nav_right
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: Nav_Up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: Net
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 3F C0 00 00
+#
+name: Option
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 6B 14 00 00
+#
+name: Pop_Up_Menu
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: A4 DB 00 00
+#
+name: PRESET_BACK
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5E 21 00 00
+#
+name: Preset_Forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5B 24 00 00
+#
+name: Program_back
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 59 00 00 00
+#
+name: Program_Forward
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 58 00 00 00
+#
+name: Setup
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 84 00 00 00
+#
+name: Switch_Input
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 23 5C 00 00
+#
+name: Top_menu
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: A0 DF 00 00
+#
+name: Tuning_Back
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6A 95 00 00
+#
+name: Tuning_Forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6B 94 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 72 0D 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6C 93 00 00

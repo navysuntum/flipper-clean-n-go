@@ -1,0 +1,290 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 1D 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 32 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 39 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 38 00 00 00
+#
+name: 0
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 20 00 00 00
+#
+name: 9
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 08 00 00 00
+#
+name: 8
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 07 00 00 00
+#
+name: 7
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 06 00 00 00
+#
+name: 6
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 00 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 2F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 15 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 21 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 20 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 30 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 13 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 12 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 38 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 15 00 00 00
+#
+name: Delay
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 44 00 00 00
+#
+name: Disc_skip
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 3E 00 00 00
+#
+name: Equalizer_bass_down
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 5D 00 00 00
+#
+name: Equalizer_bass_up
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 5C 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 1D 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 25 00 00 00
+#
+name: Input_dat
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 46 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 20 00 00 00
+#
+name: Input_tape
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 23 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 21 00 00 00
+#
+name: Input_video1_md
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 22 00 00 00
+#
+name: Input_video2
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 1E 00 00 00
+#
+name: Input_video3
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 42 00 00 00
+#
+name: Record_tape
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 2D 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 31 00 00 00
+#
+name: Surround_mode
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 46 00 00 00
+#
+name: Surround_Toggle
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 3F 00 00 00
+#
+name: Ttone
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 4A 00 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 55 00 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 54 00 00 00
+#
+name: Volume_front_down
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 13 00 00 00
+#
+name: Volume_front_up
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 12 00 00 00
+#
+name: Volume_rear_down
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 43 00 00 00
+#
+name: Volume_rear_up
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 42 00 00 00

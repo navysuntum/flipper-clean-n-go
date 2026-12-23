@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1F 00 00 00
+#
+name: 1_OUT_A
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 02 00 00 00
+#
+name: 1_OUT_B
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0E 00 00 00
+#
+name: 2_OUT_A
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0D 00 00 00
+#
+name: 2_OUT_B
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0C 00 00 00
+#
+name: 3_OUT_A
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0A 00 00 00
+#
+name: 3_OUT_B
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0F 00 00 00
+#
+name: 4_OUT_A
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 12 00 00 00
+#
+name: 4_OUT_B
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 09 00 00 00
+#
+name: 5_OUT_A
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: 5_OUT_B
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 05 00 00 00
+#
+name: 6_OUT_A
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: 6_OUT_B
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 01 00 00 00
+#
+name: A-b
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 04 00 00 00
+#
+name: Arc
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 5C 00 00 00
+#
+name: Enter
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1E 00 00 00
+#
+name: Out_A
+type: raw
+frequency: 37610
+duty_cycle: 0.330000
+data: 9082 2262 538 96166 9092 2262 538 96182 9082 2262 538 96166 9087 2267 543 96177 9082 2262 538 96176 9082 2267 538 96176 9082 2267 538 96176 9087 2262 538 96176 9087 2267 538 96176 9087 2262 538 96182 9082 2267 538 96182 9087 2262 538 96182 9082 2262 538 96176 9082 2262 538 96176 9082 2262 554 96166 9082 2262 538 96176 9076 2268 543 96182 9076 2262 538 96182 9082 2262 538 96182 9076 2278 516 96193 9066 2262 538 96176 9076 2268 538 96182 9076 2268 543 96182 9076 2262 528 200000
+#
+name: Out_B
+type: raw
+frequency: 37622
+duty_cycle: 0.330000
+data: 543 10811 15 96678 175 11174 111 312742 9066 2299 522 96192 9050 2288 538 96182 9060 2284 538 96182 9060 2284 538 96187 9055 2289 538 96182 9060 2300 522 96182 9060 2284 538 96182 9060 2284 538 96182 9060 2284 538 96182 9055 2283 543 96177 9060 2294 527 96182 9055 2283 538 96187 9050 2283 538 96187 9055 2283 538 96187 9050 2288 538 96187 9071 2273 532 96182 9055 2283 538 96182 9055 2283 528 200000
+#
+name: Pip
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1B 00 00 00
+#
+name: Select
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1A 00 00 00
+#
+name: Speaker
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1D 00 00 00

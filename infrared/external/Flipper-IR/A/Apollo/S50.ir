@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: A_U_X
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3C 00 00
+#
+name: B_a_s_s_+
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 4A 00 00
+#
+name: B_a_s_s_-
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 4D 00 00
+#
+name: B_l_u_e_t_o_o_t_h
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3D 00 00
+#
+name: B_l_u_e
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3D 00 00
+#
+name: G_a_m_e
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 5D 00 00
+#
+name: H_d_m_i
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3E 00 00
+#
+name: L_E_D
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 4B 00 00
+#
+name: M_o_v_i_e
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 4C 00 00
+#
+name: M_u_s_i_c
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 5A 00 00
+#
+name: M_u_t_e
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 2B 00 00
+#
+name: N_a_v_i_g_a_t_e_l_e_f_t
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 2D 00 00
+#
+name: N_a_v_i_g_a_t_e_r_i_g_h_t
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3A 00 00
+#
+name: O_p_t_i_c_a_l
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 5C 00 00
+#
+name: P_l_a_y_P_a_u_s_e
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 2E 00 00
+#
+name: P_o_w_e_r
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 2A 00 00
+#
+name: U_S_B
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 4E 00 00
+#
+name: V_o_l_u_m_e_d_o_w_m
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 3B 00 00
+#
+name: V_o_l_u_m_e_u_p
+type: parsed
+protocol: NECext
+address: 00 0B 00 00
+command: BB 2C 00 00

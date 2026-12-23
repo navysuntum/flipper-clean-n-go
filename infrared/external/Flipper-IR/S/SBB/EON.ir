@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D0 2F 00 00
+#
+name: Play_pause
+type: raw
+frequency: 38137
+duty_cycle: 0.330000
+data: 9034 2267 549 96283
+#
+name: Reverse
+type: raw
+frequency: 37592
+duty_cycle: 0.330000
+data: 9008 2293 522 96283
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 86 79 00 00
+#
+name: Volume_down
+type: raw
+frequency: 38169
+duty_cycle: 0.330000
+data: 1642 9664 501 96277
+#
+name: Channel_up
+type: raw
+frequency: 38195
+duty_cycle: 0.330000
+data: 9002 2294 522 96283
+#
+name: Volume_up
+type: raw
+frequency: 37494
+duty_cycle: 0.330000
+data: 9013 2288 522 96310
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 95 6A 00 00
+#
+name: Home
+type: raw
+frequency: 38218
+duty_cycle: 0.330000
+data: 9040 2288 522 96283
+#
+name: Back
+type: raw
+frequency: 38146
+duty_cycle: 0.330000
+data: 9008 2288 522 96283
+#
+name: Navigate_down
+type: raw
+frequency: 38223
+duty_cycle: 0.330000
+data: 522 96283
+#
+name: Navigate_right
+type: raw
+frequency: 38221
+duty_cycle: 0.330000
+data: 112 11184
+#
+name: Ok
+type: raw
+frequency: 37685
+duty_cycle: 0.330000
+data: 8992 2288 517 139904
+#
+name: Navigate_left
+type: raw
+frequency: 38185
+duty_cycle: 0.330000
+data: 1136 154 1210 11003 522 1739 528 576 528 608 522 614 490 603 528 581 522 608 528 576 522 1739 528 576 522 1739 528 1712 522 1712 522 1739 528 1712 522 1712 528 1738 528 576 522 603 522 1712 522 1739 528 576 528 608 522 1712 522 608 522 1712 522 1734 506 603 528 581 522 1739 522 1712 528 602 522 40480
+#
+name: Navigate_up
+type: raw
+frequency: 37818
+duty_cycle: 0.330000
+data: 501 603 517 1712 528 602 522 582 528 1733 522 1712 528 1712 528 602 528 1712 528 602 522 1712 528 1717 544 581 528 576 549 40480
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DC 23 00 00

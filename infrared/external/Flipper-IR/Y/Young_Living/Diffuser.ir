@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 00 FF 00 00
+#
+name: 12h
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 01 FE 00 00
+#
+name: 2h
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 02 FD 00 00
+#
+name: 3h
+type: raw
+frequency: 33383
+duty_cycle: 0.330000
+data: 2636 10654 494 598 507 1720 507 621 467 623 421 623 411 623 399 624 393 624 442 1723 480 1721 506 1720 521 1719 520 1718 520 1719 507 1742 519 1718 520 598 521 621 416 1721 521 621 465 622 404 624 422 623 417 623 436 1722 507 1720 520 598 507 1744 520 1719 520 1718 520 1698 520 1718 573 200000
+#
+name: 6h
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 06 F9 00 00
+#
+name: Ionizer
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 05 FA 00 00
+#
+name: LED_Control
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 07 F8 00 00
+#
+name: Mist
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 03 FC 00 00

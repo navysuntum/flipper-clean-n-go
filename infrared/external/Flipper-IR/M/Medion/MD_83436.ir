@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 40 2C 00 00
+command: 0A F5 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 40 2C 00 00
+command: 4B B4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 40 2C 00 00
+command: 1C E3 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 40 2C 00 00
+command: 1C E3 00 00
+#
+name: Rs-Bass
+type: parsed
+protocol: NECext
+address: 40 2C 00 00
+command: 0C F3 00 00
+#
+name: Source_down
+type: parsed
+protocol: NECext
+address: 40 2C 00 00
+command: 09 F6 00 00
+#
+name: Source_up
+type: parsed
+protocol: NECext
+address: 40 2C 00 00
+command: 1E E1 00 00

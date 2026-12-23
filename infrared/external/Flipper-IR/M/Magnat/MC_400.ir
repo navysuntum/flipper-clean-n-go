@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 47 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 0A 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 46 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 1E 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 1F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 0D 00 00 00
+#
+name: Channel_up
+type: raw
+frequency: 38204
+duty_cycle: 0.330000
+data: 1370 12123 543 566 559 566 559 571 559 566 559 566 559 1697 559 1697 559 1697 559 1697 559 1707 543 1697 554 1696 559 1697 559 571 559 571 559 566 559 566 559 1697 559 571 559 1697 559 1707 543 566 559 566 559 566 559 1697 559 566 559 1697 559 566 559 566 559 1697 559 1697 559 1697 559 39398 8986 2272 559 95798 8980 2273 559 95798 8980 2273 559 95798 8980 2278 559 95798 8986 2283 543 95787 8991 2273 554 95808 8975 2273 559 95793 8980 2278 549 200000
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 1B 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 5B 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 0A 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 14 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 1D 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 47 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 0A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 46 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 19 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 12 00 00 00
+#
+name: Auswerfen
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 10 00 00 00
+#
+name: AUX_1_2
+type: raw
+frequency: 38235
+duty_cycle: 0.330000
+data: 714 12779 548 566 554 571 559 571 559 566 559 566 559 1702 538 1696 559 1697 554 1696 559 1697 554 1696 559 1697 559 1697 559 566 559 566 559 566 564 572 543 571 559 1697 559 1697 559 571 559 566 559 1697 559 571 559 1697 559 1697 559 571 559 566 559 1697 554 1696 559 566 559 1697 554 39392 8991 2273 559 95809 8986 2272 559 95814 8986 2272 554 95814 8980 2289 543 95798 8991 2273 559 95798 8980 2278 559 95798 8980 2278 549 200000
+#
+name: Bt
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 13 00 00 00
+#
+name: Cd
+type: raw
+frequency: 38122
+duty_cycle: 0.330000
+data: 8980 2278 559 95803 8980 2289 543 95798 8986 2272 559 95798 8986 2272 559 95803 8986 2278 559 95787 8991 2278 559 95809 8980 2273 549 200000
+#
+name: FM_DAB+
+type: raw
+frequency: 38132
+duty_cycle: 0.330000
+data: 8980 2273 559 95803 8980 2300 532 95804 8986 2278 559 95809 8980 2278 559 95793 8986 2272 559 95798 8986 2272 549 200000
+#
+name: Hdmi
+type: raw
+frequency: 38309
+duty_cycle: 0.330000
+data: 1348 12140 538 571 559 566 559 566 559 566 559 566 554 1702 559 1697 559 1707 543 1697 559 1697 559 1702 559 1697 554 1702 559 566 559 566 559 566 559 566 559 566 559 1707 543 1697 559 1697 559 566 559 571 559 571 559 1702 559 1697 559 566 559 566 559 571 559 1702 559 1697 554 1696 559 39414 8986 2272 559 95809 8991 2289 533 200000
+#
+name: Net-Radio
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 5D 00 00 00
+#
+name: Network
+type: parsed
+protocol: NEC
+address: E0 00 00 00
+command: 0C 00 00 00

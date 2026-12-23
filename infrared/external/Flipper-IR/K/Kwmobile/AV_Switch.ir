@@ -1,0 +1,8 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: raw
+frequency: 37427
+duty_cycle: 0.330000
+data: 624 96373 8922 2267 528 96464 8949 2267 528 96458 8954 2278 496 96464 5669 319008

@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: raw
+frequency: 37934
+duty_cycle: 0.330000
+data: 651 554 1702 554 576 554 1702 560 39818 8992 2261 554 96390 538 1680 544 565 544 565 544 1680 544 565 544 1680 544 1680 544 1680 544 565 544 1680 544 1680 544 565 538 1680 544 1680 544 565 538 571 544 1680 544 565 544 565 544 565 538 571 544 565 544 1680
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: CB 34 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00

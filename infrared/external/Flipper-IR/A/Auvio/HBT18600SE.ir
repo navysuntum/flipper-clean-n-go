@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 14 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 0D 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 0D 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 0D 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 0E 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 19 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 0B 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 0A 00 00 00
+#
+name: 3d_game
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 57 00 00 00
+#
+name: 3d_movie
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 54 00 00 00
+#
+name: 3d_music
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1D 00 00 00
+#
+name: 3d_off
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1F 00 00 00
+#
+name: Bass_down
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 45 00 00 00
+#
+name: Bass_up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 4B 00 00 00
+#
+name: Dim
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1C 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 43 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 10 00 00 00
+#
+name: Treble_down
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 15 00 00 00
+#
+name: Treble_up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 50 00 00 00

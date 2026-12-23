@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 03 FC 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 50 AF 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 50 AF 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 50 AF 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 18 E7 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 13 EC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 09 F6 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 48 B7 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 17 E8 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 17 E8 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 4C B3 00 00
+#
+name: Classic_mode
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 19 E6 00 00
+#
+name: Dynamic_mode
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 01 FE 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 03 FC 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 40 BF 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 15 EA 00 00
+#
+name: Input_pc
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 14 EB 00 00
+#
+name: Monitor_mode
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 1A E5 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 44 BB 00 00
+#
+name: Vocal_mode
+type: parsed
+protocol: NECext
+address: 78 0E 00 00
+command: 00 FF 00 00

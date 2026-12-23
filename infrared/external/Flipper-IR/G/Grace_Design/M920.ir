@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0D 5C 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 5E 5C 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0B 5C 00 00
+#
+name: Balance_Mono
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 07 5C 00 00
+#
+name: Pair
+type: parsed
+protocol: NECext
+address: E0 87 00 00
+command: 03 5C 00 00
+#
+name: Phones_line
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 5D 5C 00 00
+#
+name: Unpair
+type: parsed
+protocol: NECext
+address: E0 87 00 00
+command: 05 5C 00 00
+#
+name: X-feed
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 08 5C 00 00

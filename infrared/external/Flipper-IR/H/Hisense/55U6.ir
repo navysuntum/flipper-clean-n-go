@@ -1,0 +1,278 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 76 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A4 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5A 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 04 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 04 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5A 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 90 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 99 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 98 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 97 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 96 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 95 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 94 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 93 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 92 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 91 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A7 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A5 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A6 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 8D 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5A 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 9B 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 57 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 9F 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5A 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 56 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 70 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 70 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 58 00 00 00
+#
+name: Apps
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0F 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A8 00 00 00
+#
+name: Hi_dmp
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0D 00 00 00
+#
+name: Hi_smart
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4A 00 00 00
+#
+name: Input_av
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 76 00 00 00
+#
+name: Input_component
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 79 00 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 7C 00 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 7D 00 00 00
+#
+name: Input_hdmi3
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 7E 00 00 00
+#
+name: Input_hdmi4
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 7F 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 59 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 74 00 00 00
+#
+name: Netflix
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4C 00 00 00
+#
+name: Vudu
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 48 00 00 00
+#
+name: Youtube
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: B8 00 00 00

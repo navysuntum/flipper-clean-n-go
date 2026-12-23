@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 2F D0 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 6E 91 00 00
+#
+name: Reverse
+type: raw
+frequency: 38101
+duty_cycle: 0.330000
+data: 5013 1733 517 45323 9045 2283 522 96571
+#
+name: Channel_down
+type: raw
+frequency: 38114
+duty_cycle: 0.330000
+data: 565 603 517 603 522 603 522 603 522 608 522 603 522 603 522 1734 522 603 522 608 522 603 522 603 522 1734 522 603 522 1734 522 1734 522 1734 522 608 522 1734 522 608 522 1734 522 1734 528 602 522 603 522 603 522 1734 522 603 522 1734 522 603 522 608 522 1734 522 1734 522 45318 9050 2288 522 96571
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 7E 81 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 63 9C 00 00
+#
+name: Channel_up
+type: raw
+frequency: 38108
+duty_cycle: 0.330000
+data: 9045 2288 522 96571 9050 2288 522 96571
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 7F 80 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 30 CF 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 73 8C 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 38087
+duty_cycle: 0.330000
+data: 9050 2283 522 96571 9050 2283 522 96582
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 3E C1 00 00
+#
+name: Ok
+type: raw
+frequency: 38084
+duty_cycle: 0.330000
+data: 9056 2282 522 96576 9056 2282 522 96576
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 66 99 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38101
+duty_cycle: 0.330000
+data: 517 3648 4858 4598 522 608 522 603 528 602 522 603 522 603 522 608 522 603 522 1734 522 603 522 603 522 608 522 603 522 1734 522 603 522 1734 522 1734 522 1734 528 602 522 1734 528 602 522 1734 522 1734 522 603 522 603 528 597 522 1728 522 603 517 1733 522 603 522 608 522 1734 522 1734 522 45318 9056 2282 522 96576
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 23 DC 00 00

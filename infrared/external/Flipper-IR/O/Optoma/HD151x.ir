@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0D 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 02 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 20 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 20 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0C 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0E 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0F 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 03 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 09 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0F 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 07 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 04 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 01 00 00 00
+#
+name: Aspect_ratio
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 22 00 00 00
+#
+name: Ipod
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 05 00 00 00
+#
+name: Next
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 08 00 00 00
+#
+name: Previous
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 06 00 00 00
+#
+name: Random_play
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0A 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0B 00 00 00
+#
+name: Screen_close
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 21 00 00 00

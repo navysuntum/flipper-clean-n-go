@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Pause
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 38 00 00 00
+#
+name: Forward
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 34 00 00 00
+#
+name: Play_pause
+type: raw
+frequency: 22455
+duty_cycle: 0.330000
+data: 3429 4503 502 1695 462 580 474 1695 489 1695 487 580 469 1695 445 580 454 580 471 1695 445 580 440 1695 458 1695 488 580 454 1695 470 580 450 580 493 1695 495 580 443 580 460 580 443 1695 492 1695 504 580 468 580 493 580 450 1695 513 1695 512 1695 498 580 512 580 527 1695 498 1695 527 44490 4193 4502 526 579 514 96903 3956 4503 469 580 455 96903 369 8466 336 712 246 97166 274 8571 289 738 248 200000
+#
+name: Reverse
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 35 00 00 00
+#
+name: Menu
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 3A 00 00 00
+#
+name: Home
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 67 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 45 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 48 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 5A 00 00 00
+#
+name: Ok
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 59 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 47 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 30 00 00 00
+#
+name: Open_Close
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 36 00 00 00

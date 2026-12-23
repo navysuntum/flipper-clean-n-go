@@ -1,0 +1,260 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 4B 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 38 00 00 00
+#
+name: Exit
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2371 628 1169 628 569 628 1169 653 1169 628 1169 628 1169 628 1169 628 569 628 569 628 569 628 569 628 1169 628 569 628 569 628 569 628 1169 628 569 628 569 628 569 628 569 13827 2369 628 1169 628 569 628 1169 628 1169 628 1169 628 1169 627 1169 653 569 628 569 628 569 628 569 628 1169 628 569 628 569 628 569 628 1169 628 569 628 569 628 569 628 569 13827
+#
+name: Power_off
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2E 00 00 00
+#
+name: Blue
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 03 00 00 00
+#
+name: Yellow
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2373 627 1170 627 1170 627 1170 627 570 627 1170 627 570 627 570 627 570 627 570 627 570 627 570 627 1170 627 570 627 570 627 570 627 1170 627 570 627 1170 627 570 627 570 14431 2370 627 1170 627 1170 627 1170 627 570 627 1170 627 570 627 570 627 570 627 570 627 570 627 570 627 1170 627 570 627 570 627 570 627 1170 627 570 627 1170 627 570 627 570 14431
+#
+name: Green
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 22 00 00 00
+#
+name: Red
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 6A 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 31 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 30 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 30 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 31 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 53 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 53 00 00 00
+#
+name: Back
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2373 627 1170 627 570 627 1170 627 1170 627 1170 627 1170 627 1170 627 570 627 570 627 570 627 570 627 1170 627 570 627 570 627 570 627 1170 627 570 627 570 627 570 627 570 13831 2370 627 1170 627 570 627 1170 627 1170 627 1170 627 1170 627 1170 627 570 627 570 627 570 627 570 627 1170 627 570 627 570 627 570 627 1170 627 570 627 570 627 570 627 570 13831
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7B 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7A 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: Amp_menu
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 77 00 00 00
+#
+name: Fm
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 18 00 00 00
+#
+name: Input_bd
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 16 00 00 00
+#
+name: Input_bluetooth
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2371 627 1169 627 569 627 569 627 569 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 1194 627 569 627 1169 627 569 627 569 14427 2369 627 1169 627 569 627 569 627 569 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 1169 627 569 627 1169 627 569 627 594 14427
+#
+name: Input_dvd
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 16 00 00 00
+#
+name: Input_game
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 7C 00 00 00
+#
+name: Input_sa-cd_cd
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 25 00 00 00
+#
+name: Input_sat_catv
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 03 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 6A 00 00 00
+#
+name: Input_video
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 22 00 00 00
+#
+name: Inputusb
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2371 628 1169 628 1169 628 1169 628 569 628 1169 628 568 628 569 628 569 628 569 628 569 628 569 628 1169 628 569 628 569 628 569 628 1169 628 569 628 1169 628 569 628 569 14453 2369 628 1169 628 1169 628 1169 628 569 628 1169 628 569 628 569 628 569 628 569 628 569 628 569 628 1169 628 569 628 569 628 568 628 1169 628 569 628 1169 628 569 628 569 14428
+#
+name: Memory
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Pure_direct
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2371 628 1169 628 569 628 569 628 1169 628 1169 653 1169 628 1169 628 569 628 569 628 569 628 569 628 1169 628 569 628 569 628 569 628 1169 628 569 628 1169 628 569 628 569 13827 2369 628 1169 628 569 628 569 628 1169 628 1169 628 1169 628 1169 628 569 628 569 653 569 628 569 628 1169 628 569 628 569 628 569 628 1169 628 569 628 1169 628 569 628 569 13828
+#
+name: Sf-movie
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 43 00 00 00
+#
+name: Sf-music
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 49 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 60 00 00 00

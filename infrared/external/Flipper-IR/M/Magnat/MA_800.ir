@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 14 00 00 00
+command: 06 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 14 00 00 00
+command: 0A 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 14 00 00 00
+command: 02 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 14 00 00 00
+command: 13 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 14 00 00 00
+command: 13 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 14 00 00 00
+command: 0E 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: 14 00 00 00
+command: 0D 00 00 00
+#
+name: Input_line
+type: parsed
+protocol: NEC
+address: 14 00 00 00
+command: 0F 00 00 00
+#
+name: Input_Phono_MC
+type: parsed
+protocol: NEC
+address: 14 00 00 00
+command: 10 00 00 00
+#
+name: Input_Phono_MM
+type: parsed
+protocol: NEC
+address: 14 00 00 00
+command: 0C 00 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NEC
+address: 14 00 00 00
+command: 12 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: 14 00 00 00
+command: 11 00 00 00

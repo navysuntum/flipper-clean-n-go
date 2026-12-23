@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: raw
+frequency: 33716
+duty_cycle: 0.330000
+data: 8981 4501 549 1717 522 576 549 581 554 576 554 1712 554 576 554 576 554 582 549 581 554 1712 501 1760 208 2053 133 997 53 2213 2266 284827
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 93 00 00 00
+#
+name: Mute
+type: raw
+frequency: 37414
+duty_cycle: 0.330000
+data: 154 2134 538 576 554 1718 538 1707 549 1712 554 1707 554 1707 554 1712 554 576 554 1707 549 581 554 576 554 1707 528 581 554 576 554 576 554 1712 554 576 554 1707 549 1712 554 571 549 147072
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 87 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 8F 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 8E 00 00 00

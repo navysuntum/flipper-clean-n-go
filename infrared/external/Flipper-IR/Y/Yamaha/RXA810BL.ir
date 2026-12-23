@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5F A0 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 60 9F 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 02 7D 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 06 79 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5E A1 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: A0 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00
+#
+name: Control
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 84 00 00 00
+#
+name: Last
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5D A2 00 00
+#
+name: Page_down
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 65 9A 00 00
+#
+name: Page_up
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 61 9E 00 00

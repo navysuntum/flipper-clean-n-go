@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 51 76 00 00
+command: 20 10 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 51 76 00 00
+command: 20 10 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 51 76 00 00
+command: 20 10 00 00
+#
+name: Brighten
+type: parsed
+protocol: NECext
+address: 51 76 00 00
+command: 20 10 00 00
+#
+name: Darken
+type: parsed
+protocol: NECext
+address: 51 76 00 00
+command: 20 10 00 00
+#
+name: Whiten
+type: parsed
+protocol: NECext
+address: 51 76 00 00
+command: 20 10 00 00

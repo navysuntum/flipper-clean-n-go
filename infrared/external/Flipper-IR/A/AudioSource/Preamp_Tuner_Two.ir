@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 0B 00 00 00
+#
+name: Blue
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 60 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 09 00 00 00
+#
+name: Green
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 0A 00 00 00
+#
+name: Red
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: A0 00 00 00
+#
+name: Red_1
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: A0 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 13 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 0C 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 1C 00 00 00
+#
+name: Channel
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 0D 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 1B 00 00 00

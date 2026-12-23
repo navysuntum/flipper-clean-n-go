@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 0D F2 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 28 D7 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: AD 52 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 26 D9 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: FD 02 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 38002
+duty_cycle: 0.330000
+data: 3364 124 36 9948 554 560 559 1686 564 561 559 566 564 561 559 566 564 561 559 566 564 1681 559 1697 543 566 559 1681 559 1686 564 561 559 1686 564 1681 559 1681 559 1686 564 1681 559 571 559 561 559 1686 564 561 559 566 564 561 559 566 564 561 559 1686 564 1681 559 566 564 1681 559 1686 564 41137 8975 2251 559 96235 8980 2252 559 96241 8975 2257 564 96241 8980 2257 564 96241 8975 2257 559 96246 8975 2257 559 96235 8975 2267 543 96225 8975 2251 559 96225 8975 2251 559 96230 8975 2257 564 96236 8964 2257 564 96220 8975 2267 543 96235 8975 2251 559 96241 8975 2257 554 200000
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 25 DA 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: FE 01 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 53 AC 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 18 E7 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 1B E4 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 08 F7 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 20 DF 00 00
+#
+name: Tv
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 6D 92 00 00
+#
+name: Voice
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 16 E9 00 00

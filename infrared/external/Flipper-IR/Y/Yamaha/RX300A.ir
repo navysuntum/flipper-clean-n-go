@@ -1,0 +1,266 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 60 9F 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 68 97 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 67 98 00 00
+#
+name: Stop
+type: raw
+frequency: 38200
+duty_cycle: 0.330000
+data: 31 1067 31 2235 164 966 164 966 218 2059 548 40652 8959 2246 549 200000
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 7F 61 00 00
+command: 6B 94 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6A 95 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: BE C1 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C3 BC 00 00
+#
+name: Fm_mode
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 58 27 00 00
+#
+name: Input_-_Next
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 1F 60 00 00
+#
+name: Input_-_Previous
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 23 5C 00 00
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 67 18 00 00
+#
+name: Options
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 6B 14 00 00
+#
+name: Presets_-_Scroll_Back
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5E 21 00 00
+#
+name: Presets_-_Scroll_Forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5B 24 00 00
+#
+name: Scene_1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 00 7F 00 00
+#
+name: Scene_2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 03 7C 00 00
+#
+name: Scene_3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 06 79 00 00
+#
+name: Scene_4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 09 76 00 00
+#
+name: Scene_Settings
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C2 BD 00 00
+#
+name: Settings
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 84 00 00 00
+#
+name: Skip_back
+type: raw
+frequency: 38331
+duty_cycle: 0.330000
+data: 8954 4507 564 1702 554 1707 564 1702 559 1702 559 1702 559 1702 559 1707 559 571 559 1707 564 566 564 577 548 566 564 566 564 566 564 566 559 566 564 566 559 566 559 1702 559 1702 559 566 559 1702 559 1702 559 566 559 1718 548 1702 559 566 559 566 559 1707 452 678 298 827 244 2017 244 40982 8954 2251 549 200000
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6D 92 00 00
+#
+name: Sound_Mode_-_2_Ch_Stereo
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: C0 00 00 00
+#
+name: Sound_Mode_-_All_Ch_Stereo
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: FF 00 00 00
+#
+name: Sound_Mode_-_Movie
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 88 00 00 00
+#
+name: Sound_Mode_-_Music
+type: raw
+frequency: 38359
+duty_cycle: 0.330000
+data: 31 2209 84 1046 63 1067 58 2203 111 1019 84 1046 74 1046 90 2176 138 987 111 2150 191 2070 218 912 191 2075 271 1995 346 1915 479 651 452 40774 8970 2256 549 200000
+#
+name: Sound_Mode_-_Night
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: FE 00 00 00
+#
+name: Sound_Mode_-_Pure_Direct
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DD 00 00 00
+#
+name: Sound_Mode_-_Straight
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 56 00 00 00
+#
+name: Tuner
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 16 00 00 00
+#
+name: Tuning_-_Seek_Back
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 64 1B 00 00
+#
+name: Tuning_-_Seek_Forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 61 1E 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 72 0D 00 00

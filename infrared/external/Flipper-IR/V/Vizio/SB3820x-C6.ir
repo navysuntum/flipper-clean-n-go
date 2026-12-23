@@ -1,0 +1,254 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C8 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8E 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8E 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8E 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8A 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 48 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 41 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8E 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8E 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Av_delay_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 71 00 00 00
+#
+name: Av_delay_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: D6 00 00 00
+#
+name: Bass_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 6A 00 00 00
+#
+name: Bass_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 6B 00 00 00
+#
+name: Bluetooth_pair
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 6F 00 00 00
+#
+name: Eco_power_off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 27 00 00 00
+#
+name: Eco_power_on
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 26 00 00 00
+#
+name: Input_aux1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: B1 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 22 00 00 00
+#
+name: Input_digital
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C9 00 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: AB 00 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A1 00 00 00
+#
+name: Night_mode_off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 62 00 00 00
+#
+name: Night_mode_on
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 61 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8B 00 00 00
+#
+name: Surr_bal_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: B4 00 00 00
+#
+name: Surr_bal_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: B3 00 00 00
+#
+name: Surround_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 6C 00 00 00
+#
+name: Surround_off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 24 00 00 00
+#
+name: Surround_on
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 23 00 00 00
+#
+name: Surround_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 6D 00 00 00
+#
+name: Treble_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 68 00 00 00
+#
+name: Treble_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 69 00 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 6E 00 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 70 00 00 00
+#
+name: Volume_subwoofer_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 51 00 00 00
+#
+name: Volume_subwoofer_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4D 00 00 00
+#
+name: Volume_tru_off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 42 00 00 00
+#
+name: Volume_tru_on
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 28 00 00 00
+#
+name: Vztv_rmt_off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1F 00 00 00
+#
+name: Vztv_rmt_on
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1E 00 00 00

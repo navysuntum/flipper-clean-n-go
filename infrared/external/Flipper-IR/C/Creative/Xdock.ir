@@ -1,0 +1,182 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: A0 5F 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: B0 4F 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: B0 4F 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: B0 4F 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 08 F7 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 88 77 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: F0 0F 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: F0 0F 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 48 B7 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: C0 3F 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 20 DF 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 70 8F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 40 BF 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 60 9F 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 48 B7 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 88 77 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 08 F7 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: F0 0F 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 70 8F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 80 7F 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 80 7F 00 00
+#
+name: 3DOff
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 10 EF 00 00
+#
+name: 3DOn
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: E0 1F 00 00
+#
+name: Broadcast
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: A8 57 00 00
+#
+name: Crystalizer_Off
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: D0 2F 00 00
+#
+name: Crystalizer_On
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 50 AF 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 30 CF 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 90 6F 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 88 77 00 00
+#
+name: Zone
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 18 E7 00 00

@@ -1,0 +1,302 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 11 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 01 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 05 00 00 00
+#
+name: 7
+type: raw
+frequency: 38139
+duty_cycle: 0.330000
+data: 1327 12161 516 1702 532 588 506 619 431 1809 532 588 506 614 298 1942 538 587 452 668 298 1942 522 1707 532 588 532 1708 538 1702 532 588 479 1761 538 1702 532 588 452 668 244 1996 532 588 452 668 239 875 191 934 116 1009 116 2124 532 1708 532 593 426 1808 532 1708 538 1702 532 1708 484 40198 388 10854 341 200000
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 02 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 06 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 0A 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 03 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 07 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 0B 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 56 00 00 00
+#
+name: Menu
+type: raw
+frequency: 37848
+duty_cycle: 0.330000
+data: 1642 4235 5887 -5786 2991 4502 532 1708 538 587 538 587 538 1702 532 588 532 588 532 1708 532 593 532 588 538 1702 538 1696 532 593 532 1708 538 1702 532 588 532 1708 532 593 532 593 431 1809 538 1702 532 1708 532 593 532 1708 538 587 532 1702 532 1702 532 593 532 593 458 667 351 1889 532 588 532 1708 532 40134 724 10518 522 96160 735 10502 532 96156 8986 2256 522 200000
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 42 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 10 00 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 38001
+duty_cycle: 0.330000
+data: 1983 3526 5519 -5418 3354 4502 532 1702 532 588 532 588 532 1708 532 588 532 588 527 1702 532 593 532 593 532 1708 538 1702 538 587 532 1702 532 1708 532 593 532 1708 532 1718 522 1702 532 1708 532 1708 538 587 506 614 378 1862 532 588 532 588 324 796 191 929 164 961 164 2076 538 1702 532 588 506 1728 532 40113 660 10582 532 96166 8980 2252 554 96123 8980 2252 549 200000
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 53 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 57 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 18 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 1A 00 00 00
+#
+name: 10
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 25 00 00 00
+#
+name: 1080p
+type: raw
+frequency: 38245
+duty_cycle: 0.330000
+data: 692 12785 532 1708 484 641 191 934 111 2129 474 640 218 902 111 2129 506 619 218 907 116 2124 532 1702 532 593 298 1942 532 1708 532 609 351 1862 532 1708 532 593 458 667 351 774 271 1969 532 1702 532 588 532 593 532 593 532 1708 532 1718 516 1708 538 587 532 593 532 1708 532 1708 532 40134 8986 2267 522 96198 8986 2251 544 200000
+#
+name: 11
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 26 00 00 00
+#
+name: 12
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 27 00 00 00
+#
+name: 1440p
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 32 00 00 00
+#
+name: 480p
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 33 00 00 00
+#
+name: 4k
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 30 00 00 00
+#
+name: ADC
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 23 00 00 00
+#
+name: Auto-Gain
+type: raw
+frequency: 11822
+duty_cycle: 0.330000
+data: 954 12523 538 1702 426 699 159 955 58 2182 404 721 138 987 1135 1105 266 854 58 1062 1130 1110 244 1996 271 849 31 2209 138 2112 207 902 1119 1121 138 2102 191 2043 138 982 1130 1110 58 1062 1130 1110 58 1067 1135 4486 47 1067 1124 1116 31 1089 1130 1104 31 2209 84 40582 308 10929 128 200000
+#
+name: Auto-Phase
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 2D 00 00 00
+#
+name: AUX_1
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 38 00 00 00
+#
+name: Aux_2
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 39 00 00 00
+#
+name: Aux_3
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 3A 00 00 00
+#
+name: AUX_4
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 3B 00 00 00
+#
+name: Aux_5
+type: raw
+frequency: 24765
+duty_cycle: 0.330000
+data: 8980 4502 532 1702 532 588 532 588 506 1734 399 721 1120 200000
+#
+name: Aux_6
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 3D 00 00 00
+#
+name: Aux_7
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 3E 00 00 00
+#
+name: Aux_8
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 3F 00 00 00
+#
+name: Diagnostic
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 28 00 00 00
+#
+name: Effects
+type: raw
+frequency: 38303
+duty_cycle: 0.330000
+data: 1380 12097 538 1702 538 587 538 587 538 1702 532 588 532 588 532 1708 538 587 532 604 516 1702 532 1702 532 593 538 1702 532 1702 532 588 532 1708 538 587 538 1702 532 588 532 588 532 604 490 1734 532 593 538 587 532 1702 532 588 532 1702 532 1708 532 1702 532 588 532 1702 532 1708 538 40123 8986 2251 532 96182 591 10667 362 200000
+#
+name: Out
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 20 00 00 00
+#
+name: Profiles
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 24 00 00 00
+#
+name: Res_1
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 34 00 00 00
+#
+name: Res_2
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 35 00 00 00
+#
+name: Res_3
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 36 00 00 00
+#
+name: Res_4
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 37 00 00 00
+#
+name: Safe_Mode
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 2E 00 00 00
+#
+name: Scaling_Cropping
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 21 00 00 00
+#
+name: Status
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 29 00 00 00
+#
+name: Sync-Buf
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 2F 00 00 00
+#
+name: Sync-Gen
+type: raw
+frequency: 32641
+duty_cycle: 0.330000
+data: 1300 3788 1274 96 1380 5628 538 1702 532 588 532 588 532 1708 532 588 532 588 426 1808 532 593 431 694 260 1969 532 1708 532 593 378 1862 532 1702 532 588 271 1969 452 668 191 929 31 2209 479 1771 468 641 218 2016 431 689 138 987 36 2204 399 1835 506 614 218 907 1135 1105 399 721 138 2102 458 1798 490 40150 527 10715 479 96246 388 10844 234 200000

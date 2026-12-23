@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4A 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4E 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1E 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CC 00 00 00
+#
+name: 3d_surround
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C9 00 00 00
+#
+name: Alexa
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CA 00 00 00
+#
+name: Bass_extension
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8B 00 00 00
+#
+name: Clear_voice
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 5C 00 00 00
+#
+name: Game
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DC 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 29 00 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4A 00 00 00
+#
+name: Input_net
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: BC 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DF 00 00 00
+#
+name: Movie_mode
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D9 00 00 00
+#
+name: Music_mode
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DA 00 00 00
+#
+name: Sports
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DB 00 00 00
+#
+name: Stereo
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 50 00 00 00
+#
+name: Subwoofer_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4D 00 00 00
+#
+name: Subwoofer_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4C 00 00 00

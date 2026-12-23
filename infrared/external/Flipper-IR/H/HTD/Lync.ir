@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 20 09 00 00
+command: 0B F4 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 20 09 00 00
+command: 17 E8 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 20 09 00 00
+command: 16 E9 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 20 09 00 00
+command: 0F F0 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 20 09 00 00
+command: 13 EC 00 00

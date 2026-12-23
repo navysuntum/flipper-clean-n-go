@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 12 ED 00 00
+#
+name: Port1
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 01 FE 00 00
+#
+name: Port2
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 02 FD 00 00
+#
+name: Port3
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 03 FC 00 00

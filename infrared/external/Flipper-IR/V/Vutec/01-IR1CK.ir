@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Screen_down
+type: raw
+frequency: 42127
+duty_cycle: 0.330000
+data: 266 816 234 1766 234 816 234 1766 234 822 234 816 234 816 234 816 234 1766 234 816 234 29979
+#
+name: Screen_up
+type: raw
+frequency: 42282
+duty_cycle: 0.330000
+data: 266 816 234 1766 234 816 234 816 234 1766 234 816 234 816 234 816 240 1760 234 816 234 29968

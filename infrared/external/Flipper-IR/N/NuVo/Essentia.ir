@@ -1,0 +1,266 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 3E C1 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 27 D8 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 27 D8 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 27 D8 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 20 DF 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 19 E6 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 18 E7 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 25 DA 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 0B F4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 16 E9 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 0A F5 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 42 BD 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 20 DF 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 15 EA 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 15 EA 00 00
+#
+name: All_off
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 17 E8 00 00
+#
+name: F1
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 22 DD 00 00
+#
+name: F2
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 21 DE 00 00
+#
+name: F3
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 24 DB 00 00
+#
+name: F4
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 23 DC 00 00
+#
+name: Favorite1
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 2A D5 00 00
+#
+name: Favorite10
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 28 D7 00 00
+#
+name: Favorite11
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 29 D6 00 00
+#
+name: Favorite12
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 3D C2 00 00
+#
+name: Favorite2
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 2B D4 00 00
+#
+name: Favorite3
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 2C D3 00 00
+#
+name: Favorite4
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 2D D2 00 00
+#
+name: Favorite5
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 2E D1 00 00
+#
+name: Favorite6
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 2F D0 00 00
+#
+name: Favorite7
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 30 CF 00 00
+#
+name: Favorite8
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 31 CE 00 00
+#
+name: Favorite9
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 32 CD 00 00
+#
+name: G1
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 40 BF 00 00
+#
+name: G2
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 41 BE 00 00
+#
+name: Menu_off
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 43 BC 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 26 D9 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 3F C0 00 00
+#
+name: Source1
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 00 FF 00 00
+#
+name: Source2
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 01 FE 00 00
+#
+name: Source3
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 02 FD 00 00
+#
+name: Source4
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 03 FC 00 00
+#
+name: Source5
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 04 FB 00 00
+#
+name: Source6
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 05 FA 00 00
+#
+name: Source8
+type: parsed
+protocol: NECext
+address: 55 85 00 00
+command: 07 F8 00 00

@@ -1,0 +1,200 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 56 29 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: BB 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: BA 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DB 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DC 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DA 00 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 45 3A 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 45 3A 00 00
+#
+name: Input_airplay
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 92 ED 00 00
+#
+name: Input_am
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 56 29 00 00
+#
+name: Input_audio1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 66 19 00 00
+#
+name: Input_audio2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 69 16 00 00
+#
+name: Input_audio3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 7D 02 00 00
+#
+name: Input_audio4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 80 FF 00 00
+#
+name: Input_audio5
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: AD D2 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: BF C0 00 00
+#
+name: Input_fm
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 59 26 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 48 37 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4B 34 00 00
+#
+name: Input_hdmi3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4E 31 00 00
+#
+name: Input_hdmi4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 51 2E 00 00
+#
+name: Input_hdmi5
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 71 0E 00 00
+#
+name: Input_hdmi6
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 74 0B 00 00
+#
+name: Input_hdmi7
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 99 E6 00 00
+#
+name: Input_net
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: A9 D6 00 00
+#
+name: Input_net_radio
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 70 0F 00 00
+#
+name: Input_pandora
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 86 F9 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: D0 00 00 00
+#
+name: Input_server
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6D 12 00 00
+#
+name: Input_sirius_xm
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 82 FD 00 00
+#
+name: Input_spotify
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 8E F1 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 40 BF 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 73 0C 00 00

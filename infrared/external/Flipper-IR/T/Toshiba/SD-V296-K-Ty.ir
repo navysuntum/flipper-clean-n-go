@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 00 00 00 00
+#
+name: Poweroff
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 12 00 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 12 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 13 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 15 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 19 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 81 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 4D 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 51 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 80 00 00 00
+#
+name: Dvd
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: CC 00 00 00
+#
+name: Eject
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: F5 00 00 00
+#
+name: Skip
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 23 00 00 00
+#
+name: Skip_1
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 24 00 00 00
+#
+name: Subtitles
+type: raw
+frequency: 36368
+duty_cycle: 0.330000
+data: 608 95696 8896 2266 528 95733 8938 2267 528 95733 8938 2267 528 95733 8933 2272 528 95728 8933 2267 522 95734 8938 2267 528 95733 8933 2272 528 95728 2554 107 2661 5877 314 95942 314 107152 133 200000
+#
+name: Vcr
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: CD 00 00 00

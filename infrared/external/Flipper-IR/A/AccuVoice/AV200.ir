@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 00 F5 00 00
+command: 06 F9 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 F5 00 00
+command: 02 FD 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 F5 00 00
+command: 19 E6 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 F5 00 00
+command: 16 E9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 F5 00 00
+command: 05 FA 00 00
+#
+name: Accuvoice
+type: parsed
+protocol: NECext
+address: 00 F5 00 00
+command: 1E E1 00 00
+#
+name: Surround
+type: raw
+frequency: 37811
+duty_cycle: 0.330000
+data: 8992 2268 555 97035 8999 2268 555 97043 8995 2267 555 97045 8994 2268 555 97039 8994 2267 555 97020 8456 2273 441 200000

@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: 8C 00 00 00
+command: 16 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 8C 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 8C 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 8C 00 00 00
+command: 12 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 8C 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC15
+address: 8C 00 00 00
+command: 15 00 00 00
+#
+name: DSEE
+type: parsed
+protocol: SIRC15
+address: AC 00 00 00
+command: 28 00 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: SIRC15
+address: 8C 00 00 00
+command: 16 00 00 00
+#
+name: Input_line
+type: parsed
+protocol: SIRC15
+address: 8C 00 00 00
+command: 51 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: SIRC15
+address: 8C 00 00 00
+command: 17 00 00 00
+#
+name: Input_Usb_Front
+type: parsed
+protocol: SIRC15
+address: AC 00 00 00
+command: 05 00 00 00
+#
+name: Input_Usb_Rear
+type: parsed
+protocol: SIRC15
+address: AC 00 00 00
+command: 04 00 00 00

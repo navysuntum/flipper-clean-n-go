@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 5D 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 5F 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 03 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 40 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 5A 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 13 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 10 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 51 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 14 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 55 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 56 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 59 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 1C 00 00 00
+#
+name: 123
+type: raw
+frequency: 37837
+duty_cycle: 0.330000
+data: 31 13462 532 598 506 624 212 150 372 385 218 118 84 700 559 577 554 1702 559 571 559 1702 559 1697 559 1702 559 1702 559 1697 559 1702 559 571 559 1702 554 566 559 1702 559 571 559 571 559 1702 559 1697 559 1702 559 1702 559 566 559 566 559 1702 559 1713 543 571 559 566 559 566 559 571 559 1702 559 39617 8986 2262 554 96214 8991 2251 549 200000
+#
+name: APPLE_TV
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 69 00 00 00
+#
+name: Netflix
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 66 00 00 00
+#
+name: Prime_video
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 6A 00 00 00
+#
+name: Settings
+type: raw
+frequency: 38159
+duty_cycle: 0.330000
+data: 559 1670 2239 17 36 2225 106 1014 84 1041 84 1041 218 2043 559 1702 559 566 559 566 559 566 559 1702 559 39595 8986 2256 559 96209 2768 200000
+#
+name: Youtube
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 65 00 00 00

@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 11 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 4D 00 00 00

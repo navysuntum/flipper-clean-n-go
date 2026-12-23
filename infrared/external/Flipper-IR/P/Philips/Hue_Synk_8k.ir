@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: raw
+frequency: 40516
+duty_cycle: 0.330000
+data: 527 641 1156 19830 2367 641 548 641 1156 646 458 742 410 1414 170 200000
+#
+name: Yellow
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 26 00 00 00
+#
+name: Green
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 25 00 00 00
+#
+name: Red
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 24 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 27 00 00 00
+#
+name: Entr_e_Apple_TV
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 25 00 00 00
+#
+name: Entr_e_DVD_OPPO
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 1A 00 00 00
+#
+name: Entr_e_Nintendo
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 26 00 00 00
+#
+name: Entr_e_t_l
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 24 00 00 00

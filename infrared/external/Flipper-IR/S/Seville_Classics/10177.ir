@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 08 04 00 00
+command: 0C 02 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 88 04 00 00
+command: 0C 02 00 00
+#
+name: 5_minutes
+type: parsed
+protocol: NECext
+address: 88 84 00 00
+command: 8C 02 00 00
+#
+name: Fan_mode
+type: parsed
+protocol: NECext
+address: 88 04 00 00
+command: 0C 82 00 00
+#
+name: Fan_speed
+type: parsed
+protocol: NECext
+address: 88 44 00 00
+command: 0C 02 00 00
+#
+name: Hi
+type: parsed
+protocol: NECext
+address: 88 04 00 00
+command: 8C 82 00 00
+#
+name: Oscillation
+type: parsed
+protocol: NECext
+address: 88 44 00 00
+command: 0C 02 00 00
+#
+name: Rotate
+type: parsed
+protocol: NECext
+address: 88 04 00 00
+command: 8C 02 00 00
+#
+name: Timer_mode
+type: parsed
+protocol: NECext
+address: 88 44 00 00
+command: 0C 82 00 00

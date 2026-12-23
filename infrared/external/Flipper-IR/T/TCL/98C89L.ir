@@ -1,0 +1,482 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Pause
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Stop
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Exit
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Menu
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Ok
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Accueil
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Ajouter_la_liste
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Appairage
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: APPLE_TV
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Arr_t
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Av
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Avance_rapide
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Bas
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: BLEU
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Cha_ne_+
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Cha_ne_-
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Chiffre_0
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Chiffre_1
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Chiffre_2
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Chiffre_3
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Chiffre_4
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Chiffre_5
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Chiffre_6
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Chiffre_7
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Chiffre_8
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Chiffre_9
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Compte
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Contr_le_parental
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Disney+
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Droite
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Entr_e_pr_c_dente
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Entr_e_TV
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Entr_es
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Etoile
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: FPT_Play
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Gauche
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Globoplay
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Haut
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: hdmi_1
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: HDMI_2
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: HDMI_3
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: HDMI_4
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: iqiyi
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: IVI
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: JAUNE
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Kinopoisk
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Lecteur_multim_dia
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Lecture
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Lecture_pause
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Live_Tv
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Marche_long
+type: raw
+frequency: 38123
+duty_cycle: 0.330000
+data: 3987 3987 471 2014 471 2014 471 2014 471 2014 471 2014 471 1015 471 2014 471 2014 471 2014 471 1015 471 1015 471 2014 471 1015 471 1015 471 1015 471 1015 471 1015 471 2014 471 1015 471 1015 471 1015 471 2014 471 2014 471 1015 471 8951 3987 3987 471 2014 471 2014 471 2014 471 2014 471 2014 471 1015 471 2014 471 2014 471 2014 471 1015 471 1015 471 2014 471 1015 471 1015 471 1015 471 1015 471 1015 471 2014 471 1015 471 1015 471 1015 471 2014 471 2014 471 1015 471 8951 3987 3987 471 2014 471 2014 471 2014 471 2014 471 2014 471 1015 471 2014 471 2014 471 2014 471 1015 471 1015 471 2014 471 1015 471 1015 471 1015 471 1015 471 1015 471 2014 471 1015 471 1015 471 1015 471 2014 471 2014 471 1015 471 8951 3987 3987 471 2014 471 2014 471 2014 471 2014 471 2014 471 1015 471 2014 471 2014 471 2014 471 1015 471 1015 471 2014 471 1015 471 1015 471 1015 471 1015 471 1015 471 2014 471 1015 471 1015 471 1015 471 2014 471 2014 471 1015 471 8951 3987 3987 471 2014 471 2014 471 2014 471 2014 471 2014 471 1015 471 2014 471 2014 471 2014 471 1015 471 1015 471 2014 471 1015 471 1015 471 1015 471 1015 471 1015 471 2014 471 1015 471 1015 471 1015 471 2014 471 2014 471 1015 471 8951 3987 3987 471 2014 471 2014 471 2014 471 2014 471 2014 471 1015 471 2014 471 2014 471 2014 471 1015 471 1015 471 2014 471 1015 471 1015 471 1015 471 1015 471 1015 471 2014 471 1015 471 1015 471 1015 471 2014 471 2014 471 1015 471 200000
+#
+name: marche_arret
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: megogo
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: muet
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Navigateur
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Netflix
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: NT_iptv
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Pluto_TV
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Prime_video
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: reglages
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: R_glages_antenne
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: retour
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: retour_rapide
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: ROUGE
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Sources
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Sous-titres
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Stan
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Tcl_home
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: TCL_TV+
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Tiret
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Touche_123
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: TV_Plus
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: VERT
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Voix
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: volume_+
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: volume_-
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: WeTV
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: Youtube
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null
+#
+name: ZEE5
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: null

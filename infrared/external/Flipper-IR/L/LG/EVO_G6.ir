@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3E 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: AB 00 00 00
+#
+name: Yellow
+type: raw
+frequency: 38988
+duty_cycle: 0.330000
+data: 3283 1725 384 459 384 459 384 1292 384 459 384 1292 384 459 384 1292 384 459 384 459 384 1292 384 459 384 459 384 1293 384 1292 384 459 384 459 384 459 384 459 384 459 384 459 384 459 384 459 384 1292 384 459 384 1292 354 459 384 459 384 459 384 1292 384 459 384 1292 384 459 384 459 384 459 384 459 384 459 384 459 384 459 384 459 384 459 384 1292 359 459 358 459 384 459 384 1292 384 459 384 459 384 459 384 73956 3282 1723 384 458 384 458 384 1291 384 458 384 1291 384 458 384 1291 384 458 384 458 384 1291 384 458 384 458 384 1291 384 1291 384 458 359 458 384 458 384 458 384 458 384 458 384 458 384 458 384 1291 384 458 384 1291 384 458 384 458 384 458 384 1291 384 458 384 1291 384 458 384 458 384 458 384 458 355 458 384 458 384 458 384 458 384 458 384 1291 384 458 384 458 384 458 384 1291 384 458 384 458 384 458 384 79516 3283 1724 384 458 384 458 384 1291 384 458 384 1291 384 458 384 1291 384 458 384 458 384 1291 384 458 384 458 384 1292 384 1291 384 458 384 458 384 458 384 458 358 458 384 458 384 458 384 458 384 1291 384 458 384 1291 384 458 384 458 384 458 384 1291 381 458 384 1291 384 458 384 458 384 458 384 458 384 458 384 458 384 458 384 458 384 458 359 1291 384 458 384 458 384 458 384 1291 384 458 384 458 384 458 384 73956 3282 1724 384 459 384 459 384 1292 384 459 384 1292 384 459 384 1292 384 459 384 459 359 1292 384 459 384 459 384 1292 384 1292 384 459 384 459 384 459 384 459 384 459 384 459 384 459 384 459 384 1292 384 459 384 1292 384 459 384 459 384 459 384 1292 384 459 384 1292 384 459 384 459 384 459 384 458 384 458 384 458 384 458 384 458 384 458 384 1292 384 458 384 458 384 458 384 1291 384 458 358 458 384 458 384 200000
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5C 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 56 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 01 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 00 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 02 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 43 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 7C 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 28 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 41 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 06 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 44 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 07 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 40 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00
+#
+name: Netflix
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 56 00 00 00
+#
+name: Prime_video
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5C 00 00 00

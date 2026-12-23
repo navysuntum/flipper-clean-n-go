@@ -1,0 +1,218 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 02 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 28 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 28 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 28 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 81 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 80 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 2A 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 26 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 14 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 2A 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 29 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 28 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 27 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 26 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 00 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 00 00 00 00
+#
+name: Aspect
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 13 00 00 00
+#
+name: Auto
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 01 00 00 00
+#
+name: Black
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0E 00 00 00
+#
+name: Brightness_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 07 00 00 00
+#
+name: Brightness_Up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 03 00 00 00
+#
+name: Color_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 09 00 00 00
+#
+name: Color_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 05 00 00 00
+#
+name: Contrast_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 08 00 00 00
+#
+name: Contrast_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 04 00 00 00
+#
+name: Gamma_Down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 17 00 00 00
+#
+name: Gamma_Up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 18 00 00 00
+#
+name: Input_C-Video
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0D 00 00 00
+#
+name: Input_dvi
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 10 00 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 11 00 00 00
+#
+name: Input_s-video
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0C 00 00 00
+#
+name: Input_vga
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0F 00 00 00
+#
+name: Input_ypbpr
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0B 00 00 00
+#
+name: Keystone
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 12 00 00 00
+#
+name: Still
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0A 00 00 00
+#
+name: Time
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 06 00 00 00

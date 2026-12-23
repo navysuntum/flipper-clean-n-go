@@ -1,0 +1,398 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 15 EB 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 60 9E 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 68 96 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 67 99 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 69 97 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: AA 54 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: DE 20 00 00
+#
+name: E
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5C A2 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5A A4 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 59 A7 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 58 A6 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 57 A9 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 56 A8 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 55 AB 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 54 AA 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 53 AD 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 52 AC 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 51 AF 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6B 95 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6A 94 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6C 92 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 64 1A 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 1B E5 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 1C E2 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 61 1F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 1A E4 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C2 3C 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C2 3C 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: AA 54 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: AA 54 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 9C 62 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 9E 60 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: DE 20 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 9F 61 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 9D 63 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: 2A D4 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: 2A D4 00 00
+#
+name: Am
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 55 2B 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 82 FC 00 00
+#
+name: Fm
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 58 26 00 00
+#
+name: Greater_10
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5B A5 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 15 EB 00 00
+#
+name: Input_Coaxl1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 18 E6 00 00
+#
+name: Input_Coaxl2
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 4A B4 00 00
+#
+name: Input_line1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 19 E7 00 00
+#
+name: Input_line2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C1 3F 00 00
+#
+name: Input_line3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C0 3E 00 00
+#
+name: Input_net
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 3F C1 00 00
+#
+name: Input_opt1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 53 2D 00 00
+#
+name: Input_opt2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 56 28 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 14 EA 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 16 E8 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 72 0C 00 00
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 67 18 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 66 98 00 00
+#
+name: Now_playing
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 43 3D 00 00
+#
+name: Option
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 6B 15 00 00
+#
+name: Preset_next
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5B 25 00 00
+#
+name: Preset_Prev
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5E 20 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 45 BB 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 84 7A 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 46 B8 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6D 93 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 30 CE 00 00
+#
+name: Speaker_a
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 9A 64 00 00
+#
+name: Speaker_b
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 9B 65 00 00

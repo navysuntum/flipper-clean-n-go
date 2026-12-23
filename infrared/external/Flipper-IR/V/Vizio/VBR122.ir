@@ -1,0 +1,218 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1B 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 33 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 33 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 30 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 36 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 35 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 2E 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4E 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 2B 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4A 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5B 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4F 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Amazon
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 7A 00 00 00
+#
+name: Angle
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 3F 00 00 00
+#
+name: Audio
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0B 00 00 00
+#
+name: Eject
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 3D 00 00 00
+#
+name: Netflix
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 7B 00 00 00
+#
+name: Pip
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 60 00 00 00
+#
+name: Popup_menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 56 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 31 00 00 00
+#
+name: Repeat_A-B
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 3E 00 00 00
+#
+name: Search
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4B 00 00 00
+#
+name: Setup
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 2C 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 32 00 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5C 00 00 00
+#
+name: Top_menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 56 00 00 00
+#
+name: Tv_resolution
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5F 00 00 00
+#
+name: V-Button
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 2D 00 00 00
+#
+name: Vudu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 7C 00 00 00

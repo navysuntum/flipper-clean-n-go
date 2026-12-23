@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 3F 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 2B 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 27 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 23 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 1F 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 1B 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 17 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 13 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 0F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 0B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 07 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 07 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 67 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 2B 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 03 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 63 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 6F 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 EF 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 03 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 03 00 00
+#
+name: Enter
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 AB 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 3B 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 7B 80 00 00
+command: F0 0F 00 00

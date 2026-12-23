@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 83 71 00 00
+command: 7E 81 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 83 71 00 00
+command: 7D 82 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 83 71 00 00
+command: 7F 80 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 71 00 00
+command: 7C 83 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 83 71 00 00
+command: 7C 83 00 00

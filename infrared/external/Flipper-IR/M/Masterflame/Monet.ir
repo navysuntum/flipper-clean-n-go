@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 12 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 12 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 16 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 12 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 16 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1B 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1B 00 00 00
+#
+name: Flame_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 12 00 00 00
+#
+name: Flame_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 16 00 00 00
+#
+name: Heat_High
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 10 00 00 00
+#
+name: HEAT_LOW
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 14 00 00 00
+#
+name: Heat_Off
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0C 00 00 00

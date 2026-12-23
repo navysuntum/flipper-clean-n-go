@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 09 00 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: HDMI_4
+type: raw
+frequency: 39317
+duty_cycle: 0.330000
+data: 8976 4496 544 565 544 565 544 565 416 698 234 880 549 565 549 565 256 213 74 1691 544 1685 544 1685 48 160 336 1685 549 1680 549 1680 549 1680 549 1680 549 571 544 1685 549 565 544 1685 549 1680 549 565 549 565 549 565 549 565 544 565 544 1680 544 565 544 565 544 1680 544 1680 544 1680 544 1685 544 40170 8928 2250 549 200000
+#
+name: Up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00

@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 6F 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 73 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 1F 00 00
+#
+name: Band_AM_FM
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 0B 00 00
+#
+name: HD_SEEK+
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 67 00 00
+#
+name: HD_SEEK-
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 5F 00 00
+#
+name: P1_WBLS_107_5_FM
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 37 00 00
+#
+name: P10_Jazz_88_88_3_FM
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 23 00 00
+#
+name: P2_LITE_FM_106_7_FM
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 3B 00 00
+#
+name: P3_WBAI_FM_99_5_FM
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 3F 00 00
+#
+name: P4_WFAN_66_101_9_FM
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 43 00 00
+#
+name: P5_HOT_97_WQHT_97_1_FM
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 47 00 00
+#
+name: P6_1010_WINS_92_3_FM
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 4B 00 00
+#
+name: P7_BIN_1600_105_1_HD3_FM
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 4F 00 00
+#
+name: P8_ESPN_880_101_1HD2_FM
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 53 00 00
+#
+name: P9_WNYC_93_9_FM
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 0F 00 00
+#
+name: SEEK_SELECT
+type: raw
+frequency: 38193
+duty_cycle: 0.330000
+data: 8959 4513 532 1697 532 566 532 566 532 566 532 566 532 566 538 587 506 566 532 566 532 566 532 572 532 572 532 572 532 572 532 1697 532 1697 532 1697 532 1697 532 1697 538 1696 527 1702 532 1702 532 1702 532 1697 532 1697 532 1697 532 566 532 566 532 566 372 1857 314 1910 138 258774 8954 4507 532 93873 8943 4507 532 93878 8959 4513 532 93846 8954 4512 532 93830 8948 4513 532 93868 8954 4512 532 93830 8948 4524 516 93846 8954 4507 532 93836 8954 4512 532 93857 8954 4507 532 93852 8954 4507 532 93846 8948 4524 522 93814 8959 4507 527 93814 8954 4512 527 93846 8954 4512 532 93900 8964 4518 532 93948 8964 4529 522 93920 8959 4518 532 93873 8954 4512 522 200000
+#
+name: Tune+
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 5B 00 00
+#
+name: Tune-
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 6B 00 00

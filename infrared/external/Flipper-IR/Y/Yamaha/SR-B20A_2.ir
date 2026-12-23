@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1E 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CC 00 00 00
+#
+name: 3d_sound
+type: raw
+frequency: 38635
+duty_cycle: 0.330000
+data: 452 13046 543 571 452 678 399 731 399 1835 559 1691 543 1686 554 1675 559 571 559 1681 559 1681 559 1681 559 571 559 571 559 571 559 571 554 1680 548 1681 559 571 559 571 559 1675 559 571 559 571 559 1675 554 1680 559 571 554 1680 559 1681 559 582 543 1681 559 1681 559 571 559 571 559 40107 1103 10139 549 200000
+#
+name: Clear_voice
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 5C 00 00 00
+#
+name: LED_Indicators
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4E 00 00 00
+#
+name: Less_Bass
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4D 00 00 00
+#
+name: More_Bass
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4C 00 00 00
+#
+name: Source_BLUETOOTH
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 29 00 00 00
+#
+name: Source_Optical
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 49 00 00 00
+#
+name: Source_TV
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DF 00 00 00

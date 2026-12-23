@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 13 EC 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 23 DC 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 12 ED 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 22 DD 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 18 E7 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 08 F7 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 19 E6 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 17 E8 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 21 DE 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 20 DF 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 37885
+duty_cycle: 0.330000
+data: 9088 4517 549 581 549 581 549 581 549 581 549 581 549 1691 549 1691 549 581 549 581 549 581 549 1691 549 581 549 581 549 1691 544 1690 549 581 549 1691 554 582 554 582 554 1691 554 1691 554 582 554 582 554 582 554 582 554 1691 549 1691
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 11 EE 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 37883
+duty_cycle: 0.330000
+data: 9072 2277 554 96198 8997 2272 554 96208 9002 2278 554 96214 9002 2278 554 96198 9002 2272 554 96203 9002 2272 554 96198 9002 2272 554 96192 9002 2272 554 96198 9002 2272 554 96198 8992 2277 554 96208 9002 2272 549 96213 9008 2272 554 96208 9002 2272 554 96224 9008 2272 554 96224 9008 2272 549 96224 554 1691 554 1691 554 582 549 581 549 581 549 1691 549 581 554 582 554 1691 554 1691 554 582 554 576 549 1691 549 581 544 581 554 1691 554 582 554 582 554 582 554 1686 554 576 549 1691 549 1691 554 582 554 1691 554 1691 554 1686 549 43184
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 0C F3 00 00

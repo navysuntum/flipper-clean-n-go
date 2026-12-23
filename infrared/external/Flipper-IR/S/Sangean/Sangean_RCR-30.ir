@@ -1,0 +1,206 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 6F 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 63 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 63 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 23 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 0F 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 53 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 4F 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 4B 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 47 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 43 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 3F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 3B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 37 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 6B 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 2F 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 2B 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 5B 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 33 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 73 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 63 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 6B 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 67 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 63 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 5F 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 5B 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 1F 00 00
+#
+name: 10
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 23 00 00
+#
+name: Band
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 0B 00 00
+#
+name: Frequency
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 1B 00 00
+#
+name: Hd_seek_down
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 5F 00 00
+#
+name: Hd_seek_up
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 67 00 00
+#
+name: Less_light
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 07 00 00
+#
+name: Mono
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 17 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 7F 00 00

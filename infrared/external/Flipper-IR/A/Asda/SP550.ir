@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 5E 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 00 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 06 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 10 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 10 00 00 00
+#
+name: Centre_DOWN
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0F 00 00 00
+#
+name: Centre_UP
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1F 00 00 00
+#
+name: Front_Plus
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 02 00 00 00
+#
+name: Frontminus
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0E 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 11 00 00 00
+#
+name: Reset
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 01 00 00 00
+#
+name: Speaker
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 09 00 00 00
+#
+name: Sub-
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 45 00 00 00
+#
+name: Sur_Minus
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 50 00 00 00
+#
+name: Sur_Plus
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 44 00 00 00
+#
+name: SW
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 41 00 00 00

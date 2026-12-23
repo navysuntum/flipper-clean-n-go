@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: F5 0A 00 00
+#
+name: 1_hr_countdown_timer
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: E9 16 00 00
+#
+name: Brightness_+
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: AB 54 00 00
+#
+name: Brightness_-
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: BC 43 00 00
+#
+name: Computer
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: FA 05 00 00
+#
+name: Dim
+type: raw
+frequency: 38226
+duty_cycle: 0.330000
+data: 527 571 559 1697 554 571 559 1697 559 1697 554 1696 559 1697 559 566 559 1697 559 1697 559 571 559 1697 554 571 559 566 559 1697 559 1697 554 571 559 1697 554 571 559 1697 559 1702 543 1697 554 571 559 566 559 1697 554 571 559 1697 559 566 559 39515 8980 2273 559 95942 8975 2273 559 96011 8975 2278 559 96006 8964 2278 559 95969 8970 2272 559 95963 8970 2272 554 95958 8975 2273 559 95931 8970 2272 554 95915 8964 2273 559 95947 8975 2278 549 200000
+#
+name: hygge
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: AC 53 00 00
+#
+name: K_color_temp
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: 09 F6 00 00
+#
+name: max_brightness
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: DB 24 00 00
+#
+name: Reading
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: A8 57 00 00
+#
+name: Really_dim
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: 02 FD 00 00
+#
+name: K_cooler
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: EB 14 00 00
+#
+name: K_warmer
+type: parsed
+protocol: NECext
+address: A0 B7 00 00
+command: EF 10 00 00

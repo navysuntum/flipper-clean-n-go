@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 15 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 55 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 55 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 16 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 06 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 46 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 55 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 55 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 15 00 00 00
+#
+name: Auto
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 10 00 00 00
+#
+name: Fir
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 54 00 00 00
+#
+name: Headphone
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 04 00 00 00
+#
+name: Input_previous
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 47 00 00 00
+#
+name: Lineout
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 40 00 00 00

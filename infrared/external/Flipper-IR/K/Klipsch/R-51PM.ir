@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0E 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 21 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 21 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 21 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: Channel
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 3C 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 3D 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0E 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0C 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0F 00 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00
+#
+name: Led_on_off
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1F 00 00 00
+#
+name: Sub_reset
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 3E 00 00 00
+#
+name: Subwoofer_down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 3D 00 00 00
+#
+name: Subwoofer_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 3C 00 00 00

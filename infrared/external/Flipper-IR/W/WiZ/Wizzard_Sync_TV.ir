@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: raw
+frequency: 38029
+duty_cycle: 0.330000
+data: 7716 5846 559 571 564 572 564 572 564 572 564 572 564 572 564 572 564 572 564 1686 564 1708 538 1686 559 1686 559 1686 559 1686 559 1686 559 1686 559 1686 559 1686 559 1697 548 1686 559 1686 559 577 564 572 559 577 564 572 559 577 564 572 559 577 564 572 559 1686 559 1686 559 1702 548 40054 9055 2267 564 97052 9050 2278 548 97052 9050 2267 564 97052 9050 2267 560 200000
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1B 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1D 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1D 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: BLEU
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 11 00 00 00
+#
+name: Off
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 02 FD 00 00
+#
+name: On
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 03 FC 00 00
+#
+name: White
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00

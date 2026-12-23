@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 6D 92 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 6C 93 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 6B 94 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 83 7C 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 14 EB 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 82 7D 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 0F F0 00 00
+#
+name: Home
+type: raw
+frequency: 35972
+duty_cycle: 0.330000
+data: 954 118 1082 11344 516 598 538 592 506 619 506 619 479 646 399 123 532 70 452 673 506 619 426 699 479 646 399 726 452 673 506 1750 532 1729 506 635 490 624 431 699 404 1857 506 624 298 832 298 1963 452 673 372 753 292 1964 532 1724 506 619 479 1777 532 1724 506 619 532 1729 532 1729 532 598 532 46598 8964 2278 532 96156 8959 2278 532 96140 8970 2278 532 96161 8959 2278 522 200000
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 48 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 16 00 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 38130
+duty_cycle: 0.330000
+data: 8948 2284 532 96156 8964 2289 522 96155 8959 2278 532 96156 8959 2278 532 96156 8959 2278 522 200000
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 19 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 17 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 15 00 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 02 FD 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 04 FB 00 00

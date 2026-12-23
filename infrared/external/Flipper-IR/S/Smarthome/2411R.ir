@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Add_To_Scene
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 19 00 00 00
+#
+name: All_off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1C 00 00 00
+#
+name: All_on
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1D 00 00 00
+#
+name: Remove_From_Scene
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 18 00 00 00
+#
+name: Scene_A_Off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 02 00 00 00
+#
+name: Scene_A_On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 03 00 00 00
+#
+name: Scene_ActivationI
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 13 00 00 00
+#
+name: Scene_ActivationJ
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 12 00 00 00
+#
+name: Scene_ActivationK
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 16 00 00 00
+#
+name: Scene_ActivationL
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 15 00 00 00
+#
+name: Scene_B_off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 00 00 00 00
+#
+name: Scene_B_On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 01 00 00 00
+#
+name: Scene_C_Off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 06 00 00 00
+#
+name: Scene_C_On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 07 00 00 00
+#
+name: Scene_D_Off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 04 00 00 00
+#
+name: Scene_D_On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 05 00 00 00
+#
+name: Scene_E_Off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0A 00 00 00
+#
+name: Scene_E_On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0B 00 00 00
+#
+name: Scene_F_off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 08 00 00 00
+#
+name: Scene_F_On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 09 00 00 00
+#
+name: Scene_G_Off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0E 00 00 00
+#
+name: Scene_G_On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0F 00 00 00
+#
+name: Scene_H_Off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0C 00 00 00
+#
+name: Scene_H_On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0D 00 00 00

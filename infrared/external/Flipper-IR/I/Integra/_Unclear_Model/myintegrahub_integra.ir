@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 47 B8 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 04 FB 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: cable_sat
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: Cd
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: PC_Audio
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9D 62 00 00
+#
+name: SONOS
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00

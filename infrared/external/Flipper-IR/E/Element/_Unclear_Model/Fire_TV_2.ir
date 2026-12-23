@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 46 B9 00 00
+#
+name: P
+type: raw
+frequency: 37896
+duty_cycle: 0.330000
+data: 9066 2278 554 96006 9040 2272 554 96006 9034 2278 554 96016 9040 2277 554 96016 9040 2277 554 96011 9040 2277 554 96011 9034 2278 554 96006 9040 2277 554 95995 576 200000

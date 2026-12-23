@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0D 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 1B 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 1B 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 1F 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 17 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0F 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 07 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 1E 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 06 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 1F 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 09 00 00 00

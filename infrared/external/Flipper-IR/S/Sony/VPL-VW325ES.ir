@@ -1,0 +1,242 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 6F 00 00 00
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 36 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 5A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 5A 00 00 00
+#
+name: Guide
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 5A 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 2F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 2E 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 36 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 35 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 29 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 5A 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 36 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 33 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 5A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 34 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 35 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 15 00 00 00
+#
+name: Adjust_picture
+type: raw
+frequency: 40404
+duty_cycle: 0.330000
+data: 2369 630 1166 630 566 630 566 630 1166 630 566 630 591 630 566 630 566 630 1166 630 566 630 1166 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 566 13830 2366 630 1166 630 566 630 566 630 1166 630 566 630 566 630 566 630 566 630 1166 630 591 630 1166 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 566 13830
+#
+name: Brightens_down
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 1F 00 00 00
+#
+name: Brightnessup
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 1E 00 00 00
+#
+name: Cinema
+type: parsed
+protocol: SIRC20
+address: 5A 05 00 00
+command: 53 00 00 00
+#
+name: Contrast_down
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 19 00 00 00
+#
+name: Contrast_up
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 18 00 00 00
+#
+name: Dynamic
+type: raw
+frequency: 40404
+duty_cycle: 0.330000
+data: 2369 630 1166 630 566 630 566 630 566 630 1166 630 566 630 1166 630 566 655 1166 630 566 630 1166 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 566 13230 2366 630 1166 630 566 630 566 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 1166 655 566 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 566 13230
+#
+name: Input_a
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 2B 00 00 00
+#
+name: Input_component
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 2C 00 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 6F 00 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 70 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 57 00 00 00
+#
+name: Input_s-video
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 5F 00 00 00
+#
+name: Input_video
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 2A 00 00 00
+#
+name: Lens
+type: raw
+frequency: 40404
+duty_cycle: 0.330000
+data: 2369 630 566 630 566 630 566 630 1166 630 1166 630 1166 630 1166 630 566 630 1166 630 566 630 1166 630 1166 630 566 630 1166 655 566 630 1166 630 566 630 1166 630 566 630 566 12630 2366 630 566 630 566 630 566 630 1166 630 1166 630 1166 630 1166 630 566 630 1166 630 566 630 1166 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 655 566 630 566 12630
+#
+name: Rcp
+type: parsed
+protocol: SIRC20
+address: 5A 05 00 00
+command: 08 00 00 00
+#
+name: Reset
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 7B 00 00 00
+#
+name: Standard
+type: raw
+frequency: 40404
+duty_cycle: 0.330000
+data: 2369 630 566 630 1166 630 566 630 566 630 1166 630 566 630 1191 630 566 630 1166 630 566 630 1166 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 566 13230 2366 630 566 630 1166 630 566 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1191 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 566 13230
+#
+name: User1
+type: raw
+frequency: 40404
+duty_cycle: 0.330000
+data: 2369 630 566 630 591 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 1166 651 545 631 1166 651 545 630 1166 651 545 630 1166 631 566 651 545 13230 2366 630 566 630 566 630 1166 630 566 630 1166 651 570 630 1166 651 545 630 1166 651 545 630 1166 651 1145 630 566 651 1145 651 545 630 1166 630 566 651 1145 651 545 630 566 13230
+#
+name: User2
+type: raw
+frequency: 40404
+duty_cycle: 0.330000
+data: 2369 630 1166 630 566 651 1145 630 566 630 1166 631 566 651 1145 651 545 630 1166 651 545 631 1166 630 1166 630 566 651 1145 631 566 651 1145 651 545 651 1145 631 566 651 545 12630 2366 630 1166 651 570 630 1166 651 545 630 1166 630 566 651 1145 630 566 651 1145 651 545 630 1166 630 1166 651 545 651 1145 651 545 651 1145 651 545 651 1145 651 545 631 566 12630
+#
+name: User3
+type: raw
+frequency: 40404
+duty_cycle: 0.330000
+data: 2369 630 566 630 1166 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 591 630 566 12630 2366 630 566 630 1166 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 1166 651 545 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 566 12630
+#
+name: Wide
+type: raw
+frequency: 40404
+duty_cycle: 0.330000
+data: 2369 630 566 630 1191 630 1166 630 1166 630 566 630 1166 630 1166 630 566 630 1166 630 566 630 1166 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 566 12030 2366 630 566 630 1166 630 1166 630 1166 630 566 630 1191 630 1166 630 566 630 1166 630 566 630 1166 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 1166 630 566 630 566 12030

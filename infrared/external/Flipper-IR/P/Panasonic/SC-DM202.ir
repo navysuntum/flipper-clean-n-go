@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 57 A8 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 5B A4 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 50 AF 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 4F B0 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 4E B1 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 53 AC 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 52 AD 00 00
+#
+name: Mute
+type: raw
+frequency: 24925
+duty_cycle: 0.330000
+data: 7382 4504 553 1679 553 559 553 559 553 559 553 559 552 559 552 559 552 559 552 558 552 558 552 1679 553 558 552 558 552 558 552 558 552 558 552 558 552 1679 553 1678 553 1678 552 1678 552 558 552 1678 552 558 552 1678 552 558 552 558 552 558 552 558 552 1678 552 558 543 1678 552 46646 8960 2249 552 96045 7530 2252 487 200000
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 51 AE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 4C B3 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 04 FB 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 56 A9 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 08 F7 00 00
+#
+name: Eq
+type: parsed
+protocol: NECext
+address: 01 04 00 00
+command: 5D A2 00 00

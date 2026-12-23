@@ -1,0 +1,182 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: BB 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: BA 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 65 1A 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DB 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DC 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 62 1D 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DA 00 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 45 3A 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 45 3A 00 00
+#
+name: Input_audio1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 66 19 00 00
+#
+name: Input_audio2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 69 16 00 00
+#
+name: Input_av1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 54 2B 00 00
+#
+name: Input_av2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 57 28 00 00
+#
+name: Input_av3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 5A 25 00 00
+#
+name: Input_av4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 5D 22 00 00
+#
+name: Input_av5
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 60 1F 00 00
+#
+name: Input_av6
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 63 1C 00 00
+#
+name: Input_dock
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 4B B4 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 48 37 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4B 34 00 00
+#
+name: Input_hdmi3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4E 31 00 00
+#
+name: Input_hdmi4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 51 2E 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: D0 00 00 00
+#
+name: Input_sirius
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 3A 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: D2 00 00 00
+#
+name: Input_Usb_Net
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 40 BF 00 00
+#
+name: Input_vaux
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: D8 00 00 00
+#
+name: Input_xm
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: B8 00 00 00
+#
+name: Preset_next
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5C 23 00 00
+#
+name: Preset_Prev
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5F 20 00 00

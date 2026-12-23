@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: Samsung32
+address: A0 00 00 00
+command: 15 00 00 00
+#
+name: Pause
+type: parsed
+protocol: Samsung32
+address: A0 00 00 00
+command: 1D 00 00 00
+#
+name: Stop
+type: parsed
+protocol: Samsung32
+address: A0 00 00 00
+command: 1C 00 00 00
+#
+name: Forward
+type: parsed
+protocol: Samsung32
+address: A0 00 00 00
+command: 0C 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: Samsung32
+address: A0 00 00 00
+command: 04 00 00 00
+#
+name: Open_close
+type: parsed
+protocol: Samsung32
+address: A0 00 00 00
+command: 07 00 00 00
+#
+name: Random
+type: parsed
+protocol: Samsung32
+address: A0 00 00 00
+command: 0E 00 00 00
+#
+name: search_back
+type: parsed
+protocol: Samsung32
+address: A0 00 00 00
+command: 05 00 00 00
+#
+name: Search_forward
+type: parsed
+protocol: Samsung32
+address: A0 00 00 00
+command: 0D 00 00 00

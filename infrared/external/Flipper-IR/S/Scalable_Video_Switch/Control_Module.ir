@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 00 FF 00 00
+#
+name: 9
+type: raw
+frequency: 21881
+duty_cycle: 0.330000
+data: 457 577 456 577 454 577 451 577 447 577 444 576 441 1685 433 576 432 576 429 575 427 575 552 575 494 575 520 575 551 1684 521 575 522 1683 537 574 537 574 551 1683 551 574 551 574 551 574 551 574 538 574 552 1682 551 1682 552 573 551 1682 551 1682 551 1681 552 1681 551 46484 8949 2262 552 96134 8956 2261 552 200000
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 08 F7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 07 F8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 06 F9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 05 FA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 04 FB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 03 FC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 02 FD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 01 FE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 4D B2 00 00
+#
+name: Attract_Mode_On_Off
+type: raw
+frequency: 38032
+duty_cycle: 0.330000
+data: 8966 4507 490 575 520 575 552 575 411 575 429 576 433 576 437 1685 442 576 448 577 452 577 457 577 461 577 466 578 471 578 475 1686 479 604 437 1713 343 200000
+#
+name: Cycle_Input_Down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0E F1 00 00
+#
+name: Cycle_Input_Up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0B F4 00 00
+#
+name: RGB_to_YPbPr_Toggle
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 1A E5 00 00
+#
+name: Seek_Input_Down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 11 EE 00 00
+#
+name: Seek_Input_Up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 10 EF 00 00
+#
+name: YPbPr_to_RGB_Toggle
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 45 BA 00 00

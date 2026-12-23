@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: raw
+frequency: 38391
+duty_cycle: 0.330000
+data: 351 8571 223 870 58 97312 4420 4502 527 582 517 200000
+#
+name: Yellow
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 7E 00 00 00
+#
+name: Green
+type: raw
+frequency: 38529
+duty_cycle: 0.330000
+data: 1162 7750 532 577 527 96843 4442 4496 511 582 527 96843 4442 4480 532 582 532 96838 4442 4480 527 582 527 96843 4442 4491 516 582 522 200000
+#
+name: Red
+type: raw
+frequency: 38414
+duty_cycle: 0.330000
+data: 4415 4502 527 582 532 96844 4442 4491 516 582 532 96849 4431 4481 532 577 527 96843 4442 4480 532 582 532 96838 4442 4491 522 576 532 96838 4442 4480 532 582 522 200000
+#
+name: Forward
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 33 00 00 00
+#
+name: Play_pause
+type: raw
+frequency: 38433
+duty_cycle: 0.330000
+data: 191 8731 68 98401 4436 4481 532 577 532 96838 4426 4502 532 582 522 200000
+#
+name: Reverse
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 32 00 00 00
+#
+name: Channel_down
+type: raw
+frequency: 38392
+duty_cycle: 0.330000
+data: 559 12849 516 582 532 577 532 1692 532 577 532 577 527 582 527 582 532 577 522 1696 532 1697 532 582 532 1697 532 1697 532 1692 532 1692 527 1697 527 1697 527 582 532 582 532 582 532 582 532 582 532 582 532 577 532 577 532 1692 532 1692 527 1697 527 1697 532 1697 548 1681 522 1691 532 39974 8943 2241 532 95686 8943 2241 532 95697 8938 2240 527 95697 8938 2240 517 200000
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 00 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 02 00 00 00
+#
+name: Menu
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 4B 00 00 00
+#
+name: Home
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 67 00 00 00
+#
+name: Back
+type: raw
+frequency: 38533
+duty_cycle: 0.330000
+data: 874 8043 527 1697 532 604 506 1691 532 1692 532 577 532 1692 527 582 527 582 527 1697 532 582 532 1697 532 1697 532 577 532 1692 527 577 532 577 527 1697 527 582 527 1697 532 582 532 582 532 582 532 1692 532 577 532 577 532 1692 532 577 522 1696 527 1697 532 1697 532 582 532 1692 532 44460 4452 4476 532 577 532 96833 4442 4480 527 582 517 200000
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 48 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 5A 00 00 00
+#
+name: Ok
+type: raw
+frequency: 38482
+duty_cycle: 0.330000
+data: 31 52337 52 2166 58 4395 58 3291 74 44912 986 7936 527 582 532 96838 2271 6651 532 582 532 96838 4420 4502 532 582 522 200000
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 59 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 47 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 30 00 00 00

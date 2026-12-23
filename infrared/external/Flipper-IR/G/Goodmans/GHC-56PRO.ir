@@ -1,0 +1,188 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 47 B8 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 1D E2 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 1B E4 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 19 E6 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 08 F7 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 08 F7 00 00
+#
+name: Volume_Rear_Right_Up
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 11 EE 00 00
+#
+name: Classic
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 03 FC 00 00
+#
+name: Dance
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 07 F8 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 47 B8 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 41 BE 00 00
+#
+name: Input_game
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 43 BC 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 46 B9 00 00
+#
+name: Input_Tv_Vcr
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 44 BB 00 00
+#
+name: Jazz
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 04 FB 00 00
+#
+name: Normal
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 02 FD 00 00
+#
+name: Pop
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 05 FA 00 00
+#
+name: Rock
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 06 F9 00 00
+#
+name: Surround_off
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 1A E5 00 00
+#
+name: Surround_on
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 1C E3 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 0D F2 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 0A F5 00 00
+#
+name: Volume_Front_Left_Down
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 0C F3 00 00
+#
+name: Volume_Front_Left_Up
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 09 F6 00 00
+#
+name: Volume_Front_Right_Down
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 0E F1 00 00
+#
+name: Volume_Front_Right_Up
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 0B F4 00 00
+#
+name: Volume_rear_left_down
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 12 ED 00 00
+#
+name: Volume_rear_left_up
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 0F F0 00 00
+#
+name: Volume_rear_right_down
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 14 EB 00 00
+#
+name: Volume_sub_down
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 13 EC 00 00
+#
+name: Volume_sub_up
+type: parsed
+protocol: NECext
+address: 40 B7 00 00
+command: 10 EF 00 00

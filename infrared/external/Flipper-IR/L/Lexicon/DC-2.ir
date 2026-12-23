@@ -1,0 +1,260 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 0F F0 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 1D E2 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 19 E6 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 18 E7 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 1D E2 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 16 E9 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 15 EA 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 01 FE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 17 E8 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 1D E2 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 08 F7 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 0A F5 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 01 FE 00 00
+#
+name: 2_channel
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 24 DB 00 00
+#
+name: Cathedral
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 23 DC 00 00
+#
+name: Church
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 22 DD 00 00
+#
+name: Concert_hall
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 21 DE 00 00
+#
+name: Dolby
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 20 DF 00 00
+#
+name: Dts
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 23 DC 00 00
+#
+name: FX_down
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 1B E4 00 00
+#
+name: FX_up
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 1A E5 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 0F F0 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 0E F1 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 12 ED 00 00
+#
+name: Input_laserdisc
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 11 EE 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 0C F3 00 00
+#
+name: Input_television
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 10 EF 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 0D F2 00 00
+#
+name: Input_vcr
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 13 EC 00 00
+#
+name: Logic_7
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 22 DD 00 00
+#
+name: Master_Volume_-10db
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 26 D9 00 00
+#
+name: Master_Volume_-20db
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 25 DA 00 00
+#
+name: Master_Volume_-30db
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 24 DB 00 00
+#
+name: Master_Volume_0db
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 27 D8 00 00
+#
+name: Mono_Logic
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: A6 59 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 27 D8 00 00
+#
+name: Nightclub
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 20 DF 00 00
+#
+name: ODS_off
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 02 FD 00 00
+#
+name: ODS_on
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 05 FA 00 00
+#
+name: Panorama
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 25 DA 00 00
+#
+name: Party
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 25 DA 00 00
+#
+name: Thx
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 21 DE 00 00
+#
+name: TV_Mono
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 26 D9 00 00

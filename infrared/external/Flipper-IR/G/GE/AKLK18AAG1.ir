@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: raw
+frequency: 29712
+duty_cycle: 0.330000
+data: 8288 106 21 5088 549 1691 517 597 341 779 234 886 128 992 128 992 80 1066 1146 2198 101 2139 176 2064 101 2144 53 2192 26 4464 48 2218 2266 200000
+#
+name: Fan
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 0E F1 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 02 FD 00 00
+#
+name: temp+
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 1A E5 00 00
+#
+name: Temp-
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 13 EC 00 00

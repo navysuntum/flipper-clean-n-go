@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 1F E0 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 1F E0 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 1F E0 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 03 FC 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 0B F4 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 13 EC 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 17 E8 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 07 F8 00 00
+#
+name: Album_next
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 0C F3 00 00
+#
+name: Album_prev
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 0D F2 00 00
+#
+name: Play_List_Next
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 14 EB 00 00
+#
+name: Play_List_Prev
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 15 EA 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 18 E7 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 16 E9 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 01 DE 00 00
+command: 12 ED 00 00

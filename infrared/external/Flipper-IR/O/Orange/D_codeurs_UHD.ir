@@ -1,0 +1,248 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 24 DB 00 00
+#
+name: Guide
+type: raw
+frequency: 38815
+duty_cycle: 0.330000
+data: 336 816 448 1813 549 1707 549 1707 554 576 554 576 549 581 549 581 549 581 549 581 549 576 549 576 549 576 549 1707 554 576 549 581 549 1712 549 1707 549 1707 549 1712 549 1707 549 576 554 1707 549 1707 549 41680 8992 2288 549 95861 8992 2282 549 200000
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 00 FF 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 09 F6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 08 F7 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 06 F9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 05 FA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 04 FB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 03 FC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 02 FD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 01 FE 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 19 E6 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 18 E7 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 17 E8 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 16 E9 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 26 D9 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 25 DA 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 1D E2 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 1A E5 00 00
+#
+name: Volume_dowm
+type: raw
+frequency: 37386
+duty_cycle: 0.330000
+data: 9013 4517 549 581 549 1707 554 1707 549 576 549 576 554 576 549 581 549 1707 549 576 501 1760 442 1814 416 1840 368 762 181 949 154 971 101 1024 74 1051 80 2181 234 2022 234 2022 181 949 53 1099 1152 165669 8981 2288 549 95845 8992 2282 549 200000
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 0F F0 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 10 EF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 0D F2 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 14 EB 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 14 EB 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 0A F5 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 0C F3 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 38033
+duty_cycle: 0.330000
+data: 9024 2293 544 95850 8965 2283 554 95851 8970 2283 549 200000
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 15 EA 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 1B E4 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 0B F4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 12 ED 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 07 F8 00 00
+#
+name: C
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 34 CB 00 00
+#
+name: enregistrement
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 21 DE 00 00
+#
+name: Infos
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 13 EC 00 00
+#
+name: Liste
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 30 CF 00 00
+#
+name: r_solution_crans
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 33 CC 00 00
+#
+name: saut_chapitre_-
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 35 CA 00 00
+#
+name: saut_chapitre+
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 36 C9 00 00
+#
+name: Vod
+type: parsed
+protocol: NECext
+address: 86 0E 00 00
+command: 1F E0 00 00

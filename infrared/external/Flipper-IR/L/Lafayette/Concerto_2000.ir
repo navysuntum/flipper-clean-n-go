@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: D2 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: D6 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 81 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 81 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 89 00 00 00

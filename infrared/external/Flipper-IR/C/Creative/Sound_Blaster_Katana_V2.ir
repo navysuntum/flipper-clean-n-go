@@ -1,0 +1,188 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 1F E0 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 09 F6 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 06 F9 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 09 F6 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 07 F8 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 01 FE 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 0C F3 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 0A F5 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 08 F7 00 00
+#
+name: Aux
+type: raw
+frequency: 38232
+duty_cycle: 0.330000
+data: 8919 4527 551 1681 551 1681 551 573 551 573 551 573 551 572 551 572 550 1679 551 573 551 1680 551 573 551 573 1116 1679 551 573 551 573 538 573 551 1680 551 572 551 572 551 1679 550 572 539 573 539 573 551 1678 550 572 550 1678 551 1677 550 571 539 1679 550 1677 551 1679 551 43394 8948 2256 549 200000
+#
+name: Bluetooth
+type: raw
+frequency: 20134
+duty_cycle: 0.330000
+data: 149 1687 490 1686 480 577 479 577 476 578 473 577 470 576 466 1681 456 576 456 1683 450 576 450 576 450 576 449 1682 445 576 445 576 445 576 445 576 445 1681 441 1683 441 1682 440 575 442 575 443 575 444 1681 443 1682 444 575 448 576 450 576 452 1683 453 1684 457 1683 464 200000
+#
+name: C1
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 28 D7 00 00
+#
+name: C2
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 29 D6 00 00
+#
+name: C3
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 2A D5 00 00
+#
+name: C4
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 2B D4 00 00
+#
+name: c5
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 2C D3 00 00
+#
+name: c6
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 2D D2 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 00 FF 00 00
+#
+name: HP
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 1D E2 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 41 BE 00 00
+#
+name: Opt
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 11 EE 00 00
+#
+name: Prev
+type: raw
+frequency: 21594
+duty_cycle: 0.330000
+data: 7826 4533 409 1683 460 1682 468 577 476 577 483 578 640 200000
+#
+name: RGB_+
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 47 B8 00 00
+#
+name: RGB_-
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 46 B9 00 00
+#
+name: RGB_Light
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 02 FD 00 00
+#
+name: Spk
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 1A E5 00 00
+#
+name: SUB_+
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 42 BD 00 00
+#
+name: SUB_-
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 43 BC 00 00
+#
+name: SXFI
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 3F C0 00 00
+#
+name: Tv
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 36 C9 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 83 22 00 00
+command: 13 EC 00 00

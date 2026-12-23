@@ -1,0 +1,272 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 3F 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 83 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 83 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 8B 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 93 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 03 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 27 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 23 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 1F 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 1B 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 17 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 13 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 0F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 0B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 07 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 7B 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 73 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 63 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 5F 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 53 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 6F 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 57 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 57 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 63 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 67 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 6F 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 6B 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 5F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 47 00 00
+#
+name: 3d
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 AF 00 00
+#
+name: Angle
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 4B 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 3B 00 00
+#
+name: Bookmark
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 A7 00 00
+#
+name: Digest
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 BB 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 33 00 00
+#
+name: Ireplay
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 B7 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 9F 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 77 00 00
+#
+name: Repeat_a-b
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 A3 00 00
+#
+name: S_fit
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 BF 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 2F 00 00
+#
+name: Step
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 9B 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 43 00 00
+#
+name: Top_menu
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 4F 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 AB 00 00

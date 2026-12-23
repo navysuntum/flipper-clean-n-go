@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 14 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 5E 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 09 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 08 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 17 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: 3d
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4F 00 00 00
+#
+name: Aux
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4D 00 00 00
+#
+name: Bass_+
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 47 00 00 00
+#
+name: Bass_-
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0A 00 00 00
+#
+name: Bt
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 40 00 00 00
+#
+name: Eq
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 50 00 00 00
+#
+name: HDMI_ARC
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4B 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 43 00 00 00
+#
+name: Opt
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4C 00 00 00
+#
+name: Switch
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4E 00 00 00
+#
+name: Treble_+
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4A 00 00 00
+#
+name: Treble_-
+type: raw
+frequency: 39334
+duty_cycle: 0.330000
+data: 1722 11872 554 1718 554 576 554 576 554 571 554 571 554 571 522 603 528 613 506 624 501 1771 554 1712 554 1712 554 1712 554 1712 554 1718 554 1728 554 1718 554 576 554 576 554 1718 554 576 554 571 554 1718 554 587 554 571 554 1718 554 1718 554 571 554 1712 554 1712 554 571 554 1718 554 40091 944 10368 80 97312 1610 9712 554 200000
+#
+name: Usb
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 13 00 00 00

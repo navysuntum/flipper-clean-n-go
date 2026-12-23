@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 02 FA 00 00
+command: 1A E5 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 FA 00 00
+command: 00 FF 00 00

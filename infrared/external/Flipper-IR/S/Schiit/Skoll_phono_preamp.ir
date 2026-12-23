@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: F1 1B 00 00
+command: F3 0C 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: F1 1B 00 00
+command: F5 0A 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: F1 1B 00 00
+command: F2 0D 00 00
+#
+name: Capacitive_Down
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 0E 00 00 00
+#
+name: Capacitive_Up
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 59 00 00 00
+#
+name: Gain_down
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 56 00 00 00
+#
+name: Gain_up
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 0D 00 00 00
+#
+name: Input_select
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 0A 00 00 00
+#
+name: LF_Filter
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 15 00 00 00
+#
+name: Resistive_Down
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 13 00 00 00
+#
+name: Resistive_Up
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 51 00 00 00

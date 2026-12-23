@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 56 A9 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 55 AA 00 00
+#
+name: Left_Bass_Down
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 91 6E 00 00
+#
+name: Left_Bass_Up
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 81 7E 00 00
+#
+name: Low_Level_Off
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: D9 26 00 00
+#
+name: Low_Level_On
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: D8 27 00 00
+#
+name: Mute_Left
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 40 BF 00 00
+#
+name: Mute_Right
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 41 BE 00 00
+#
+name: Right_Bass_Down
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 93 6C 00 00
+#
+name: Right_Bass_Up
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 83 7C 00 00
+#
+name: Stereo_Bass_Down
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 95 6A 00 00
+#
+name: Stereo_Bass_Up
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 85 7A 00 00

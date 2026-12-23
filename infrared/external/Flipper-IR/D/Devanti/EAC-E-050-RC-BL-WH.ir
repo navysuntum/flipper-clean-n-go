@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 10 00 00 00
+#
+name: Cool
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 16 00 00 00
+#
+name: ION
+type: raw
+frequency: 38045
+duty_cycle: 0.330000
+data: 58 8518 8586 -8480 271 4518 543 566 564 561 559 566 564 566 559 566 559 1686 564 561 559 566 559 1686 564 1686 564 1681 564 1681 559 1686 564 561 559 1686 559 1686 559 566 564 561 559 1686 564 566 559 566 559 566 564 561 559 577 554 1680 564 1681 559 566 559 1686 564 1686 564 1681 559 1686 559 1686 559 40139 8975 2257 559 96459 8970 2256 559 96443 8964 2257 549 200000
+#
+name: Sleep
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 11 00 00 00
+#
+name: Speed
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 06 00 00 00
+#
+name: Swing
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0D 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 1B 00 00 00
+#
+name: Wind
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 40 00 00 00

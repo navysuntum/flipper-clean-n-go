@@ -1,0 +1,212 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 17 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 16 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 16 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 00 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 09 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 08 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 07 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 06 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 05 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 04 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 03 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 02 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 01 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 1B 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 10 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 11 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 16 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 1A 00 00 00
+#
+name: Deck_1pause
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 18 00 00 00
+#
+name: Deck_1playfwd
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 56 00 00 00
+#
+name: Deck_1rewind
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 57 00 00 00
+#
+name: Deck_1stop
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 5C 00 00 00
+#
+name: Deck_2rewind
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 11 00 00 00
+#
+name: Deck_2stop
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 16 00 00 00
+#
+name: Deck_i
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 0C 00 00 00
+#
+name: Deck_ii
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 0D 00 00 00
+#
+name: Deck1forward
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 56 00 00 00
+#
+name: Deck1pause
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 18 00 00 00
+#
+name: Deck1play_rev
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 5B 00 00 00
+#
+name: Deck2fastfor_ward
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 10 00 00 00
+#
+name: Deck2play_rev
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 15 00 00 00
+#
+name: Reck2play_fwd
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 17 00 00 00
+#
+name: Record_mode
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 14 00 00 00
+#
+name: Skip
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 54 00 00 00
+#
+name: Skip-
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 50 00 00 00

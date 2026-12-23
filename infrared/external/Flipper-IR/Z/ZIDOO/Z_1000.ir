@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 4D B2 00 00
+#
+name: Power_off_1
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0D F2 00 00
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 4D B2 00 00
+#
+name: PowerOn
+type: raw
+frequency: 38223
+duty_cycle: 0.330000
+data: 8981 2267 544 95941 8896 2266 549 95931
+#
+name: Forward
+type: raw
+frequency: 34776
+duty_cycle: 0.330000
+data: 8981 2299 522 96843 8928 2298 522 96827
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 57 A8 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 16 E9 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0D F2 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0D F2 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0D F2 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0D F2 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 1A E5 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 42 BD 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0E F1 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 11 EE 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0D F2 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 10 EF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0B F4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 4D B2 00 00
+#
+name: Power_1
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 4D B2 00 00
+#
+name: Zidoo
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0D F2 00 00
+#
+name: Zidoo_1
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0D F2 00 00
+#
+name: Zidoo_2
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0D F2 00 00

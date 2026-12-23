@@ -1,0 +1,176 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1E 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9D 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C0 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8F 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9E 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C1 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8E 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CC 00 00 00
+#
+name: AUX_1
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D1 00 00 00
+#
+name: Aux_2
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DE 00 00 00
+#
+name: beam
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C7 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 29 00 00 00
+#
+name: Clear_voice
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 5C 00 00 00
+#
+name: Enhancer
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CB 00 00 00
+#
+name: Entertainment
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DB 00 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4A 00 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D0 00 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 2A 00 00 00
+#
+name: Movie
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D9 00 00 00
+#
+name: Music
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DA 00 00 00
+#
+name: Optical
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 49 00 00 00
+#
+name: Option
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 2B 00 00 00
+#
+name: SUB_+
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4C 00 00 00
+#
+name: SUB_-
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4D 00 00 00
+#
+name: Surround
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: B4 00 00 00
+#
+name: Tv
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DF 00 00 00

@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D1 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1E 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CC 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CC 00 00 00
+#
+name: Audio_delay
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 24 00 00 00
+#
+name: Bluetooth_standby
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 34 00 00 00
+#
+name: Ch_level
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 48 00 00 00
+#
+name: Clear_voice
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 5C 00 00 00
+#
+name: DSP_Game
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DC 00 00 00
+#
+name: Dsp_movie
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D9 00 00 00
+#
+name: Dsp_music
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DA 00 00 00
+#
+name: DSP_Sports
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DB 00 00 00
+#
+name: DSP_Tv_Program
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9B 00 00 00
+#
+name: Input_analog
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D1 00 00 00
+#
+name: Input_bd_dvd
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4A 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 29 00 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 49 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DF 00 00 00
+#
+name: Stereo
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 50 00 00 00
+#
+name: Uni_volume
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8A 00 00 00
+#
+name: Vol_subwoofer_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4D 00 00 00
+#
+name: Vol_subwoofer_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4C 00 00 00

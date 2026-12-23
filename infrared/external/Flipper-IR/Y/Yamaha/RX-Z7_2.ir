@@ -1,0 +1,296 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Dvr
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 13 00 00 00
+#
+name: 0
+type: raw
+frequency: 21870
+duty_cycle: 0.330000
+data: 2972 212980 6230 3329 434 96703 6287 3174 482 96703 7522 2293 424 96701 7892 2292 422 200000
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 09 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 08 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 07 00 00 00
+#
+name: 6
+type: raw
+frequency: 38776
+duty_cycle: 0.330000
+data: 8923 4514 515 591 515 590 515 590 515 592 515 590 515 592 515 1716 501 591 501 1716 501 1717 501 1716 515 1716 515 1717 485 1717 455 592 453 1717 433 592 418 1717 422 1718 384 593 433 594 440 593 447 594 454 594 461 1720 420 595 427 595 679 266467 2055 105730 7731 2293 458 200000
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 05 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 04 00 00 00
+#
+name: 3
+type: raw
+frequency: 38802
+duty_cycle: 0.330000
+data: 8917 4511 515 588 515 587 515 587 515 588 515 587 515 588 515 1713 515 587 515 1713 515 1714 515 1713 515 1713 515 1714 515 1715 515 589 515 1714 515 1715 515 1716 515 590 515 590 515 591 488 591 515 592 456 591 438 592 425 592 422 1718 429 1719 439 1719 450 1720 461 1720 766 148995 8911 2288 515 200000
+#
+name: 2
+type: raw
+frequency: 38828
+duty_cycle: 0.330000
+data: 8911 4514 515 591 515 591 502 590 515 592 515 591 515 592 515 1717 486 591 470 1717 440 1717 438 1717 417 1717 377 1718 424 1718 431 593 439 1718 447 594 410 1719 416 595 472 595 773 59934 7782 2291 423 96703 7299 2293 466 200000
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 01 00 00 00
+#
+name: Power_off
+type: raw
+frequency: 38825
+duty_cycle: 0.330000
+data: 8989 4549 567 607 567 1718 567 1719 556 1719 567 1719 567 1719 567 1718 555 608 567 1719 567 608 567 609 567 608 567 608 567 609 567 609 567 1719 567 1720 524 1721 508 1721 491 1720 444 1722 471 1723 487 1723 460 612 719 200000
+#
+name: Power_on
+type: raw
+frequency: 28553
+duty_cycle: 0.330000
+data: 7845 2287 438 96599 7875 2288 482 96600 5575 2731 243 96600 7813 2287 489 96598 8066 2286 489 96598 8810 2284 552 96599 8462 2285 536 96598 8067 2285 480 96599 7944 2286 473 96599 7853 2288 492 96600 3939 103322 862 200000
+#
+name: Forward
+type: raw
+frequency: 35998
+duty_cycle: 0.330000
+data: 2639 913 416 913 416 465 416 466 1305 1360 416 466 861 467 416 913 416 467 416 467 416 467 416 466 416 467 861 913 861 914 416 466 416 467 416 97141 2639 912 416 913 416 466 416 467 1305 1361 416 467 861 466 416 913 416 467 416 467 416 467 416 467 416 467 860 914 861 914 416 467 416 467 416 86796 2638 912 416 913 416 466 416 467 1305 1360 416 466 861 467 416 913 416 467 416 467 416 467 416 466 416 467 861 913 861 913 416 466 404 467 416 97141 2639 912 416 912 416 465 416 465 1305 1360 416 466 861 465 416 913 416 465 416 465 416 466 416 466 405 465 861 912 861 913 416 466 416 466 416 200000
+#
+name: Reverse
+type: raw
+frequency: 35998
+duty_cycle: 0.330000
+data: 2639 910 416 910 416 463 416 464 1305 1358 416 463 861 464 416 910 416 464 416 464 416 464 416 463 416 464 861 910 861 911 416 463 861 86794 2638 910 416 910 416 464 416 464 1305 1358 416 464 861 463 416 910 416 464 416 464 416 464 416 464 416 464 861 911 861 911 416 465 861 86794 2638 910 416 911 416 464 416 464 1305 1358 416 463 861 464 416 911 416 464 416 464 416 464 416 463 416 464 861 911 861 911 416 463 861 86794 2638 910 416 910 416 463 416 463 1305 1358 416 464 861 463 416 910 416 463 416 463 416 464 416 464 416 463 861 910 861 910 416 464 861 200000
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 84 00 00 00
+#
+name: Menu_1
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 84 00 00 00
+#
+name: Submenu
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Back
+type: raw
+frequency: 21569
+duty_cycle: 0.330000
+data: 2689 104898 8988 2282 567 96599 8990 2282 567 96599 8989 2282 567 96598 8990 2283 567 200000
+#
+name: Return
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: BD_HD_DVD
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: C8 00 00 00
+#
+name: CBL_SAT
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: C0 00 00 00
+#
+name: Classical
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 88 00 00 00
+#
+name: Display
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: C2 00 00 00
+#
+name: Enhancer
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 94 00 00 00
+#
+name: Entertain
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8A 00 00 00
+#
+name: EXTD_SUR
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 97 00 00 00
+#
+name: Hdmi_out
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 35 00 00 00
+#
+name: LIVE_CLUB
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 89 00 00 00
+#
+name: Movie
+type: raw
+frequency: 30666
+duty_cycle: 0.330000
+data: 5087 211097 7808 2287 495 96597 8866 2285 567 200000
+#
+name: Phono
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 14 00 00 00
+#
+name: Pure_direct
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DD 00 00 00
+#
+name: Stereo
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8C 00 00 00
+#
+name: Straight
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 56 00 00 00
+#
+name: Sur_Decode
+type: raw
+frequency: 34491
+duty_cycle: 0.330000
+data: 8321 4553 444 612 451 1723 500 612 507 1724 462 1723 511 1723 514 1724 517 613 476 1723 1257 181048 7788 2288 506 200000
+#
+name: SYS_MEM_1
+type: raw
+frequency: 38825
+duty_cycle: 0.330000
+data: 8989 2282 567 96592 8991 2282 567 96592 8991 2281 567 200000
+#
+name: SYS_MEM_2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 03 7C 00 00
+#
+name: Title
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 43 3C 00 00
+#
+name: Tuner
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 16 00 00 00
+#
+name: Tv
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 54 00 00 00
+#
+name: USB_NET
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 3F C0 00 00

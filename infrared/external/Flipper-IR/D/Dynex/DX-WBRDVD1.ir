@@ -1,0 +1,284 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 24 DB 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 1A E5 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 1B E4 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 19 E6 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 28 D7 00 00
+#
+name: -
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 40 BF 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 3A C5 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 38 C7 00 00
+#
+name: 7
+type: raw
+frequency: 38095
+duty_cycle: 0.330000
+data: 8947 2257 547 96125 8947 2257 521 96125 8947 2258 547 96099 8947 2258 547 96125 8947 2257 521 96125 8947 2257 521 96125 8947 2257 547 96099 8947 2257 547 96125 8947 2257 521 96125 8947 2257 547 96099 8947 2257 547 96099 8947 2257 547 96125 8947 2257 521 96125 8947 2257 547 96099 8947 2257
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 34 CB 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 32 CD 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 30 CF 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 2E D1 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 2C D3 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 2A D5 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 1F E0 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 1E E1 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 15 EA 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 11 EE 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 0B F4 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 17 E8 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 46 B9 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 46 B9 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 15 EA 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 13 EC 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 17 E8 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 0F F0 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 11 EE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 06 F9 00 00
+#
+name: A
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 4C B3 00 00
+#
+name: Angle
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 27 D8 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 09 F6 00 00
+#
+name: B
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 4D B2 00 00
+#
+name: C
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 4E B1 00 00
+#
+name: Cinema_now
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 57 A8 00 00
+#
+name: D
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 4F B0 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 26 D9 00 00
+#
+name: Netflix
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 56 A9 00 00
+#
+name: Pop_upmenu
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 0C F3 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 3E C1 00 00
+#
+name: Repeat_a-b
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 3F C0 00 00
+#
+name: Resolution
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 42 BD 00 00
+#
+name: Search
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 45 BA 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 0D F2 00 00
+#
+name: Step
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 23 DC 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 0A F5 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 3C C3 00 00

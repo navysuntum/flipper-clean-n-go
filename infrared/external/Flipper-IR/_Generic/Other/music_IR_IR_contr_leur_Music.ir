@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 02 FD 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 03 FC 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 06 F9 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 01 FE 00 00
+#
+name: Volume_up
+type: raw
+frequency: 35740
+duty_cycle: 0.330000
+data: 9088 4533 554 582 549 581 554 582 549 581 549 581 554 576 549 581 554 576 549 1691 549 1691 549 1691 549 1691 549 581 549 1685 549 1685 549 1685 549 581 554 582 549 581 554 582 549 581 554 582 549 581 554 582 549 1691 549 1691 21 2213 2234 200000
+#
+name: BLANC
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 07 F8 00 00
+#
+name: Fade
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 13 EC 00 00
+#
+name: Flash
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0B F4 00 00
+#
+name: ROUGE
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 04 FB 00 00
+#
+name: Smooth
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 17 E8 00 00
+#
+name: Strobe
+type: raw
+frequency: 38036
+duty_cycle: 0.330000
+data: 9045 2267 549 96229 9002 2267 554 96224 9013 2267 549 96219 9013 2267 554 200000
+#
+name: VERT
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 05 FA 00 00

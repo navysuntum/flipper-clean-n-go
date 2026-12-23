@@ -1,0 +1,422 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D4 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 8A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 8A 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D3 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D4 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 00 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 09 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 08 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 07 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 06 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 05 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 04 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 03 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 02 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 01 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 1B 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 1A 00 00 00
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D4 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D4 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D4 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 11 00 00 00
+#
+name: Pip_channel_down
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D3 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 49 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 10 00 00 00
+#
+name: Pip_channel_up
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D3 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 0A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 8B 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 5C 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 97 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 94 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 8A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 95 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 96 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 1C 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 1C 00 00 00
+#
+name: Antenna_cable
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 45 00 00 00
+#
+name: Display
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 4A 00 00 00
+#
+name: Freeze
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D5 00 00 00
+#
+name: Greater100
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D3 00 00 00
+#
+name: Input_computer
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D3 00 00 00
+#
+name: Input_dtv
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D3 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 0D 00 00 00
+#
+name: Input_ilink
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D5 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 13 00 00 00
+#
+name: Input_pc
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 11 00 00 00
+#
+name: Input_rgb_input
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2504 2699 1279 1111 1280 2727 1276 1161 1284 2673 1280 1136 1255 2748 1255 2752 1255 1136 1255 2752 1251 1140 1305 1132 1233 2723 1305 2718 1284 2698 1284 1136 1255 1136 1255 57379 2504 2698 1280 1136 1280 2727 1251 1140 1255 2748 1255 1161 1255 2748 1284 2719 1230 1140 1280 2723 1305 1086 1309 1132 1230 2773 1259 2723 1255 2723 1309 1111 1280 1111 1305 57329 2504 2723 1255 1136 1280 2727 1251 1140 1280 2723 1305 1086 1280 2723 1280 2727 1305 1111 1255 2722 1280 1137 1254 1140 1280 2723 1305 2698 1255 2748 1255 1140 1276 1139 1251 93000
+#
+name: Input_sat
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 12 00 00 00
+#
+name: Input_SVIDEO_INPUT
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2504 2697 1280 1136 1284 2698 1280 1136 1255 2747 1280 1115 1280 2743 1230 2752 1254 1161 1255 2727 1276 1115 1277 1160 1259 2723 1255 2723 1280 1136 1280 2727 1251 2773 1259 55738 2480 2748 1256 1139 1280 2723 1255 1136 1305 2723 1230 1161 1255 2748 1284 2698 1280 1132 1259 2748 1255 1161 1230 1140 1280 2723 1251 2752 1255 1136 1305 2698 1280 2727 1251 55766 2480 2752 1251 1140 1276 2748 1284 1086 1280 2748 1255 1140 1251 2727 1305 2698 1280 1137 1254 2748 1255 1138 1307 1107 1255 2723 1285 2743 1259 1111 1305 2718 1284 2698 1309 93000
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 0C 00 00 00
+#
+name: Input_tv_input
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2479 2723 1280 1136 1255 2748 1255 1136 1280 2723 1255 1136 1309 2698 1305 2698 1280 1111 1280 2723 1284 1107 1284 1157 1259 2723 1255 1136 1309 2694 1255 2748 1280 2727 1255 55763 2479 2752 1280 1111 1305 2698 1255 1136 1280 2727 1280 1111 1305 2698 1280 2723 1305 1115 1251 2723 1305 1115 1251 1140 1280 2723 1280 1111 1305 2698 1280 2727 1305 2698 1280 55764 2508 2694 1284 1132 1284 2698 1304 1111 1280 2698 1280 1136 1255 2748 1255 2748 1255 1136 1259 2748 1280 1111 1309 1082 1280 2723 1280 1161 1259 2723 1255 2723 1280 2719 1309 93000
+#
+name: Input_VIDEO_INPUT
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2480 2744 1284 1136 1230 2773 1255 1136 1280 2702 1276 1136 1255 2727 1305 2719 1255 1136 1255 2748 1284 1132 1230 1140 1280 2744 1259 1132 1259 2723 1305 1086 1305 2698 1305 57331 2475 2752 1280 1132 1284 2698 1280 1132 1259 2723 1280 1136 1255 2723 1280 2723 1280 1136 1280 2748 1230 1162 1254 1116 1280 2744 1284 1111 1255 2744 1284 1111 1255 2748 1255 57380 2476 2748 1255 1136 1255 2748 1259 1157 1284 2699 1255 1136 1255 2748 1255 2773 1230 1136 1280 2748 1230 1140 1305 1112 1280 2744 1234 1157 1255 2748 1259 1132 1284 2698 1309 93000
+#
+name: Input_video1
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 0F 00 00 00
+#
+name: Input_video2
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 0E 00 00 00
+#
+name: Input_video3
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 56 00 00 00
+#
+name: Input_video4
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: DE 00 00 00
+#
+name: Input_video5
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D3 00 00 00
+#
+name: Input_video6
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D3 00 00 00
+#
+name: Input_ypbpr
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2479 2752 1251 1161 1255 2727 1276 1136 1259 2723 1305 1115 1251 2723 1305 2698 1280 1161 1234 2748 1279 1136 1230 2752 1251 1161 1259 1111 1280 1136 1280 2748 1229 1161 1280 58942 2504 2698 1280 1111 1309 2719 1259 1161 1230 2723 1280 1140 1251 2773 1230 2773 1259 1132 1260 2722 1255 1161 1255 2727 1276 1136 1259 1136 1255 1161 1280 2723 1284 1086 1276 58967 2475 2748 1284 1136 1230 2773 1231 1160 1230 2773 1259 1132 1259 2748 1255 2748 1255 1115 1301 2723 1258 1161 1255 2719 1259 1161 1230 1140 1276 1136 1259 2744 1259 1161 1230 93000
+#
+name: Pip_input
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 57 00 00 00
+#
+name: Pip_swap
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D7 00 00 00
+#
+name: Pip_toggle
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 14 00 00 00
+#
+name: Screen_size
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D3 00 00 00
+#
+name: Screen16_9
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 59 00 00 00
+#
+name: Service_menu
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 5F 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 48 00 00 00
+#
+name: Split
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D5 00 00 00
+#
+name: Srs_sound
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 1D 00 00 00
+#
+name: Stereo
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 1E 00 00 00
+#
+name: Teletext
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: D4 00 00 00

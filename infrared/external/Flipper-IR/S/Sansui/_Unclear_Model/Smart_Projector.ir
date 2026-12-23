@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 12 ED 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 4D B2 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 1A E5 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 16 E9 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 1B E4 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 17 E8 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 42 BD 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 13 EC 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 0D F2 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 0E F1 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 10 EF 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 0F F0 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 0C F3 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 15 EA 00 00
+#
+name: Focus
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 4C B3 00 00
+#
+name: Focus_1
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 4C B3 00 00
+#
+name: Netflix
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 4F B0 00 00
+#
+name: Prime_video
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 1C E3 00 00
+#
+name: Youtube
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 4E B1 00 00

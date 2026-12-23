@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 24 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 27 00 00 00
+#
+name: Green
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 26 00 00 00
+#
+name: Red
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 25 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 1C 00 00 00
+#
+name: Play_pause
+type: raw
+frequency: 40685
+duty_cycle: 0.330000
+data: 330 624 570 630 1178 624 1173 629 576 629 576 624 1178 630 1173 629 1178 624 576 624 1178 651 549 629 576 629 1173 19781 2357 629 576 624 1173 629 576 624 1173 629 1173 629 576 629 576 624 1178 630 1173 629 1168 624 570 630 1178 624 570 630 576 624 1173 19776
+#
+name: Reverse
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 1B 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: C4 00 00 00
+command: 4B 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 60 00 00 00
+#
+name: Back
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 23 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 75 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 33 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 65 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 34 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 74 00 00 00
+#
+name: Power
+type: raw
+frequency: 40862
+duty_cycle: 0.330000
+data: 565 629 576 624 1173 629 576 624 576 624 576 629 576 25893

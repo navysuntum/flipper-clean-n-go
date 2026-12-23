@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 00 00 00 00
+#
+name: Arc
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 02 00 00 00
+#
+name: Audio
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 01 00 00 00
+#
+name: Enter
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: Out_A_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: Out_A_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: OUT_A_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Out_A_4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Out_A_5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0A 00 00 00
+#
+name: Out_A_6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0B 00 00 00
+#
+name: OUT_B_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: OUT_B_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: OUT_B_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0E 00 00 00
+#
+name: Out_B_4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0F 00 00 00
+#
+name: Out_B_5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: Out_B_6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 11 00 00 00
+#
+name: Pip
+type: raw
+frequency: 36771
+duty_cycle: 0.330000
+data: 3050 10795 452 684 303 822 282 875 308 844 303 822 276 876 250 902 196 934 143 2150 223 2043 223 2038 196 2097 170 2091 223 2038 164 2124 138 2123 111 2150 143 2150 170 960 570 576 554 598 548 577 575 577 554 598 522 603 442 710 442 1819 575 1713 554 1712 554 1712 580 1724 543 1707 554 40070 340 11260 164 96844 9290 2294 548 96492 175 11425 298 96710 9284 2305 538 96454 9284 2289 554 96448 9295 2289 554 96454 9284 2289 548 96454 9295 2289 548 96465 9290 2288 554 96448 9279 2289 554 96432 9290 2304 538 96443 9290 2294 554 96459 9295 2294 554 96438 9290 2288 554 96432 9290 2288 554 96438 9290 2288 548 96481 7860 758 303 182 58 2406 432 200000
+#
+name: Select
+type: raw
+frequency: 36779
+duty_cycle: 0.330000
+data: 9306 4539 554 598 554 576 580 577 554 598 554 571 580 572 554 598 554 571 580 1708 554 1712 554 1707 580 1718 554 1712 559 1718 100 236 228 1708 554 1707 276 102 36 97 36 598 554 571 580 1708 554 571 580 625 500 598 554 571 586 571 554 1712 580 1708 527 619 36 209 308 1708 223 2043 554 1707 58 347 170 1707 90 2176 170 258203 74 1851 6740 348 276 2294 533 200000

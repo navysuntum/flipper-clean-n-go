@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 1_-_Switch_2
+type: parsed
+protocol: NECext
+address: 82 FF 00 00
+command: 1E E1 00 00
+#
+name: 1_-_Game
+type: parsed
+protocol: NECext
+address: 82 FF 00 00
+command: 01 FE 00 00
+#
+name: 1_-_Mac
+type: parsed
+protocol: NECext
+address: 82 FF 00 00
+command: 12 ED 00 00
+#
+name: 1_-_PC
+type: parsed
+protocol: NECext
+address: 82 FF 00 00
+command: 1A E5 00 00
+#
+name: 2_-_Game
+type: parsed
+protocol: NECext
+address: 82 FF 00 00
+command: 07 F8 00 00
+#
+name: 2_-_Mac
+type: parsed
+protocol: NECext
+address: 82 FF 00 00
+command: 04 FB 00 00
+#
+name: 2_-_PC
+type: parsed
+protocol: NECext
+address: 82 FF 00 00
+command: 05 FA 00 00
+#
+name: 2_-_Switch_2
+type: raw
+frequency: 38229
+duty_cycle: 0.330000
+data: 538 5387 3050 4464 559 577 564 1692 559 577 564 572 559 571 564 572 564 572 559 1697 564 1708 548 1697 559 1691 559 1697 559 1691 564 1692 559 1691 564 1692 559 577 564 1697 548 1697 564 572 399 737 298 838 244 892 244 892 244 2012 538 598 479 657 559 1697 559 1697 559 1697 559 1697 554 1696 564 37777 8980 2262 554 200000

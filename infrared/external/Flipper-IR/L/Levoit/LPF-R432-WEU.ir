@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 01 00 00 00
+#
+name: AN_Aus
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 01 00 00 00
+#
+name: Hoch_Runter
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 09 00 00 00
+#
+name: Rechts_Links
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 02 00 00 00
+#
+name: Sound_Display
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 07 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 03 00 00 00
+#
+name: Ventilator_Drehzahl_+
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 04 00 00 00
+#
+name: Ventilator_Drehzahl_-
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 06 00 00 00
+#
+name: Ventilator-Modus
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 05 00 00 00

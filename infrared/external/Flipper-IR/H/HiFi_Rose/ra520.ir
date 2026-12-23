@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 4C B3 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 1A E5 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 2B D4 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 5B A4 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 2A D5 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 5A A5 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 1B E4 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 5D A2 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 4A B5 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 5E A1 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 5C A3 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 02 FD 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 04 FB 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 0F F0 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 32159
+duty_cycle: 0.330000
+data: 9061 4560 549 1776 549 656 549 645 549 645 549 640 549 645 549 640 549 640 474 1846 341 101 74 678 208 2106 128 2186 53 2299 2352 292224 538 107 645 9995 80 200000
+#
+name: Navigate_up
+type: raw
+frequency: 38272
+duty_cycle: 0.330000
+data: 8981 2299 549 97269 8981 2288 549 97248 9002 2342 549 97248 8997 2293 549 97248 9002 2294 549 97253 9002 2283 549 97269 9002 2294 549 97264 9002 2304 549 97253 8997 2304 549 97248 9002 2310 549 97248 9002 2294 549 200000
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 1A E5 00 00
+#
+name: rose_home
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 4C B3 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 4D B2 00 00

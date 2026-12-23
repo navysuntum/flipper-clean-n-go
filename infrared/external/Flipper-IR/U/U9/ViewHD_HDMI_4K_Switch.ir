@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 04 FB 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 16 E9 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 0F F0 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 43 BC 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 00 FF 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 1B E4 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 59 A6 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 42 BD 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 1A E5 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38250
+duty_cycle: 0.330000
+data: 1925 4528 554 576 549 1712 554 1707 549 581 549 581 554 576 549 581 560 1712 533 1712 554 1707 549 1712 554 576 549 581 549 1712 554 1707 549 1712 554 1707 549 1712 533 1707 549 581 554 1707 549 581 549 581 554 576 549 581 549 581 554 576 549 1712 549 581 554 1712 549 1712 554 1712 549 38373 8976 2288 549 96027

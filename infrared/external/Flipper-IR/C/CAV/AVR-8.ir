@@ -1,0 +1,218 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 08 F7 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 40 BF 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 01 FE 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 09 F6 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 18 E7 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 19 E6 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 41 BE 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 42 BD 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 10 EF 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 0C F3 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 0D F2 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 4B B4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 13 EC 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 47 B8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 11 EE 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 11 EE 00 00
+#
+name: Am_Fm_Toggle
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 44 BB 00 00
+#
+name: Analog
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 4A B5 00 00
+#
+name: Coaxial
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 5A A5 00 00
+#
+name: Equalizer_bass_down
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 58 A7 00 00
+#
+name: Equalizer_bass_up
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 54 AB 00 00
+#
+name: Equalizer_treble_down
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 5C A3 00 00
+#
+name: Equalizer_treble_up
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 4F B0 00 00
+#
+name: Input_5_1ch
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 08 F7 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 06 F9 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 03 FC 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 07 F8 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 5E A1 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 0B F4 00 00
+#
+name: Input_vcr
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 0A F5 00 00
+#
+name: Optical
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 56 A9 00 00
+#
+name: Test
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 48 B7 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 1A E5 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 1B E4 00 00
+#
+name: Volume_sub_down
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 52 AD 00 00
+#
+name: Volume_sub_up
+type: parsed
+protocol: NECext
+address: 04 F7 00 00
+command: 43 BC 00 00

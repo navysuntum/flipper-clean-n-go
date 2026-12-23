@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: FF FF 00 00
+command: 54 AB 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 5E 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 5B 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 57 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 5C 00 00 00
+#
+name: Band
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 5D 00 00 00
+#
+name: Function
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 5A 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: FF FF 00 00
+command: 54 AB 00 00
+#
+name: Memory
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 49 00 00 00
+#
+name: Mono_stereo
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 4A 00 00 00
+#
+name: Next
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 4E 00 00 00
+#
+name: Prev
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 4D 00 00 00
+#
+name: Prologic
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 44 00 00 00
+#
+name: Sound
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 50 00 00 00
+#
+name: Test
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 54 00 00 00
+#
+name: Tuning_down
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 59 00 00 00
+#
+name: Tuning_up
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 55 00 00 00

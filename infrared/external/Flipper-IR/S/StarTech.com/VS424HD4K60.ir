@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 12 ED 00 00
+#
+name: A1
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 01 FE 00 00
+#
+name: A2
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 02 FD 00 00
+#
+name: A3
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 03 FC 00 00
+#
+name: A4
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 1A E5 00 00
+#
+name: B1
+type: raw
+frequency: 20833
+duty_cycle: 0.330000
+data: 48 13509 94 976 96 2062 485 1744 453 578 477 604 472 604 468 577 443 1742 442 1715 431 1715 513 602 499 1714 515 602 529 1714 529 1697 554 574 555 579 528 579 554 1713 528 579 554 574 528 579 528 579 554 574 554 1696 554 1713 528 578 554 1713 528 1713 555 1695 554 1712 528 1712 555 367156 9000 4523 554 576 528 1710 554 1693 549 571 554 575 528 576 549 571 554 1693 549 1710 528 1710 554 575 528 1710 554 575 528 1710 554 1693 549 571 554 575 528 576 549 1710 528 576 549 571 554 575 527 576 550 571 554 1693 550 1710 527 576 549 1710 528 1710 554 1693 549 1710 528 1710 554 40133 8990 2272 528 200000
+#
+name: B2
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 05 FA 00 00
+#
+name: B3
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 06 F9 00 00
+#
+name: B4
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 1E E1 00 00
+#
+name: C1
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 07 F8 00 00
+#
+name: C2
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 08 F7 00 00
+#
+name: C3
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 09 F6 00 00
+#
+name: C4
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 1B E4 00 00
+#
+name: D1
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 11 EE 00 00
+#
+name: D2
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 00 FF 00 00
+#
+name: D3
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 17 E8 00 00
+#
+name: D4
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 1F E0 00 00

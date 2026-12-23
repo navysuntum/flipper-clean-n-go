@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 84 00 00 00
+#
+name: fan_speed_+
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8D 00 00 00
+#
+name: Fan_speed_-
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 81 00 00 00
+#
+name: Fan_Speed_15
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8C 00 00 00
+#
+name: Fan_Speed_24
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 80 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 90 00 00 00
+#
+name: Oscilate
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 85 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 88 00 00 00

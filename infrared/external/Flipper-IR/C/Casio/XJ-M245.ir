@@ -1,0 +1,200 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 01 FE 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 63 9C 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 53 AC 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 53 AC 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 64 9B 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 53 AC 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 63 9C 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 43 BC 00 00
+#
+name: Volume
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 13 EC 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 42 BD 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 53 AC 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 64 9B 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 63 9C 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 54 AB 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 53 AC 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 43 BC 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 43 BC 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 04 FB 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 04 FB 00 00
+#
+name: Aspect
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 61 9E 00 00
+#
+name: Auto
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 02 FD 00 00
+#
+name: Blank
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 11 EE 00 00
+#
+name: Bright
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 41 BE 00 00
+#
+name: Color
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 14 EB 00 00
+#
+name: D_Zoom_in
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 23 DC 00 00
+#
+name: D_Zoom_out
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 33 CC 00 00
+#
+name: Eco
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 51 AE 00 00
+#
+name: Freeze
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 12 ED 00 00
+#
+name: Function
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 62 9D 00 00
+#
+name: Keystone_down
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 34 CB 00 00
+#
+name: Keystone_up
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 24 DB 00 00
+#
+name: Pointer
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 44 BB 00 00
+#
+name: Style
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 53 AC 00 00

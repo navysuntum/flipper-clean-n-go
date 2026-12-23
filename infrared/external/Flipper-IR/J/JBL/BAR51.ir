@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: raw
+frequency: 40201
+duty_cycle: 0.330000
+data: 2369 630 1167 630 567 630 567 630 567 630 1167 630 1166 630 1192 630 567 630 567 630 567 630 567 630 1167 630 567 630 567 630 567 630 1167 630 567 630 1167 630 567 630 567 14429 2367 630 1167 630 567 630 567 630 567 630 1167 630 1167 630 1167 630 567 630 567 630 567 630 592 630 1167 630 566 630 567 630 567 630 1167 630 567 630 1167 630 567 630 566 14429
+#
+name: Power_off
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2E 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: Bass_down
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 51 00 00 00
+#
+name: Bass_up
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 50 00 00 00
+#
+name: Bt-pairing
+type: raw
+frequency: 40201
+duty_cycle: 0.330000
+data: 2369 630 1167 630 1167 630 1167 630 567 630 1167 655 1167 630 1167 630 567 630 567 630 567 630 567 630 1167 630 567 630 567 630 567 630 1167 630 567 630 1167 630 567 630 567 13229 2367 630 1167 630 1167 630 1167 630 567 630 1167 630 1167 630 1167 630 567 630 567 655 567 630 567 630 1167 630 566 630 567 630 567 630 1167 630 566 630 1167 630 567 630 567 13229
+#
+name: Function
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 69 00 00 00
+#
+name: Input_bluetooth
+type: raw
+frequency: 40201
+duty_cycle: 0.330000
+data: 2372 627 1169 627 569 627 569 627 569 627 1169 627 1169 627 1169 627 569 627 569 652 569 627 569 627 1169 627 569 627 569 627 569 627 1169 627 569 627 1169 627 569 627 569 14427 2369 627 1169 627 569 627 569 627 569 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 569 627 1169 627 569 652 569 627 569 627 1169 627 569 627 1169 627 569 627 569 14427
+#
+name: Surround
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 6E 00 00 00
+#
+name: Treble_down
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 57 00 00 00
+#
+name: Treble_up
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 56 00 00 00

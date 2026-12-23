@@ -1,0 +1,716 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 55 AA 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 84 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 86 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 85 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 54 AB 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 97 68 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: DE 21 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: DD 22 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: DC 23 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: DB 24 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: DA 25 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: D9 26 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: D8 27 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: D7 28 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: D6 29 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: D5 2A 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 47 B8 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 04 FB 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 80 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 84 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 81 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 41 BE 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 40 BF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C0 3F 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C0 3F 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 54 AB 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 54 AB 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 97 68 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 84 7B 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 82 7D 00 00
+#
+name: Audyssey_XT_On
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 8F 00 00
+#
+name: Listen_Mode_Down
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 45 BA 00 00
+#
+name: Listen_Mode_Up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 4C B3 00 00
+#
+name: Listening_Mode_Game_Action
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 C4 00 00
+#
+name: Listening_Mode_Studio_Mix
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 C9 00 00
+#
+name: Net_Usb_Right
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: C3 3C 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 5D A2 00 00
+#
+name: Volume_Level_Up5_Step
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 02 00 00
+#
+name: Am
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 47 B8 00 00
+#
+name: Audio_muting_off
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 85 7A 00 00
+#
+name: Audio_muting_on
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 84 7B 00 00
+#
+name: Audyssey2Eq_MultEg_Mult_Eq_XT
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: DF 20 00 00
+#
+name: Audyssey2EQ_MultEQ_Mult_EQMusic_On
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 9E 00 00
+#
+name: AudysseyXT_Off
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 8E 00 00
+#
+name: Caps
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: D0 2F 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 95 6A 00 00
+#
+name: Direct_tune
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: DF 20 00 00
+#
+name: Dsp_down
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 19 E6 00 00
+#
+name: DSP_Up
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 18 E7 00 00
+#
+name: Fm
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 46 B9 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: Input_bd_dvd
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00
+#
+name: Input_cbl_sat
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: Input_game
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: Input_net_usb
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 87 78 00 00
+#
+name: Input_pc
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9C 63 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0A F5 00 00
+#
+name: Input_port
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 8A 75 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: Input_tv_cd
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: Input_vcr_dvr
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: iPod_Album_Down
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 01 00 00
+#
+name: iPod_Album_Up
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 00 00 00
+#
+name: Ipod_display
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 48 00 00
+#
+name: Ipod_down
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 41 00 00
+#
+name: Ipod_enter
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 45 00 00
+#
+name: Ipod_left
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 42 00 00
+#
+name: Ipod_repeat
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 8A 00 00
+#
+name: Ipod_return
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 46 00 00
+#
+name: Ipod_right
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 43 00 00
+#
+name: Ipod_shuffle
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 8B 00 00
+#
+name: Ipod_up
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 40 00 00
+#
+name: Listen_Mode_Dolby_PLIIx_Movie
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 0A F5 00 00
+#
+name: Listen_Mode_DTS_Neo6_Cinema
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 0D F2 00 00
+#
+name: Listen_Mode_Mono
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 54 AB 00 00
+#
+name: Listen_Mode_Straight
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 52 AD 00 00
+#
+name: Listen_Mode_Theater_Dimensional
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: DC 23 00 00
+#
+name: Listening_Mode_Full_Mono
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 CB 00 00
+#
+name: Listening_Mode_Game
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D2 2D 00 00
+#
+name: Listening_Mode_Game_Rock
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 C5 00 00
+#
+name: Listening_Mode_Game_RPG
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 C3 00 00
+#
+name: Listening_Mode_Game_Sports
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 C6 00 00
+#
+name: Listening_Mode_Movie_Tv
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D0 2F 00 00
+#
+name: Listening_Mode_Music
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D1 2E 00 00
+#
+name: Listening_Mode_Orchestra
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 C7 00 00
+#
+name: Listening_Mode_THX
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 4E B1 00 00
+#
+name: Listening_Mode_Tv_Logic
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 CA 00 00
+#
+name: Listening_Mode_Unplugged
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 C8 00 00
+#
+name: Net_usb_display
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 9E 61 00 00
+#
+name: Net_usb_down
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: C1 3E 00 00
+#
+name: Net_usb_forward
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 80 7F 00 00
+#
+name: Net_usb_left
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: C2 3D 00 00
+#
+name: Net_Usb_Menu
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 95 6A 00 00
+#
+name: Net_usb_next_track
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 8F 70 00 00
+#
+name: Net_usb_pause
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 91 6E 00 00
+#
+name: Net_usb_play
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 8D 72 00 00
+#
+name: Net_Usb_Previous_Track
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 90 6F 00 00
+#
+name: Net_usb_random
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 93 6C 00 00
+#
+name: Net_usb_repeat
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 92 6D 00 00
+#
+name: Net_usb_return
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 86 79 00 00
+#
+name: Net_usb_rewind
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 81 7E 00 00
+#
+name: Net_usb_select
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: C4 3B 00 00
+#
+name: Net_usb_stop
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 8E 71 00 00
+#
+name: Net_Usb_Top_Menu
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 94 6B 00 00
+#
+name: Net_usb_up
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: C0 3F 00 00
+#
+name: Preset_next
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 00 FF 00 00
+#
+name: Preset_Prev
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 01 FE 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 53 AC 00 00
+#
+name: Skip
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 48 87 00 00
+#
+name: SpLayout
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 88 77 00 00
+#
+name: Surround
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 4D B2 00 00
+#
+name: Video
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 87 78 00 00
+#
+name: Volume_Level_Down5_Step
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 03 00 00

@@ -1,0 +1,17 @@
+REM Title: Winget Auto-Upgrader
+REM Author: CayleRose (GitHub: CayleRose)
+REM Description: Upgrades all available packages via winget silently.
+REM              Auto-accepts source and package agreements to avoid prompts.
+REM              Assumes winget is pre-installed on Windows 10/11.
+REM              Runs in cmd and closes automatically when finished.
+
+DELAY 1000
+GUI r
+DELAY 500
+STRING cmd
+ENTER
+DELAY 900
+
+REM Full silent upgrade command with agreement auto-accept
+STRING winget upgrade --all --silent --accept-source-agreements --accept-package-agreements && exit
+ENTER

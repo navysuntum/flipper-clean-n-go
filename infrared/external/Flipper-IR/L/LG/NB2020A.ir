@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 16 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 17 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1E 00 00 00
+#
+name: Auto_off
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C8 00 00 00
+#
+name: Auto_on
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C7 00 00 00
+#
+name: Av_sync_down
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C5 00 00 00
+#
+name: Av_sync_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C6 00 00 00
+#
+name: Dolby_off
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C4 00 00 00
+#
+name: Dolby_on
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C3 00 00 00

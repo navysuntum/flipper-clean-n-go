@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Hdmi1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 05 00 00 00
+#
+name: Hdmi2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 09 00 00 00
+#
+name: Hdmi3
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 07 00 00 00
+#
+name: Hdmi4
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1B 00 00 00
+#
+name: Hdmi5
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 08 00 00 00
+#
+name: Next
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1F 00 00 00

@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 20 DF 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 29 D6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 28 D7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 27 D8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 26 D9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 25 DA 00 00
+#
+name: 4
+type: raw
+frequency: 38396
+duty_cycle: 0.330000
+data: 8907 2278 551 96710 8991 2275 552 96720 8991 2274 552 96717 8982 2273 552 96715 8987 2273 551 200000
+#
+name: 3
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 23 DC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 22 DD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 21 DE 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 0B F4 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 2E D1 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 0A F5 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 0C F3 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 15 EA 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 36 C9 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 0D F2 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 14 EB 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 38 C7 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 19 E6 00 00
+#
+name: Angle
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 3B C4 00 00
+#
+name: Answer_End
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 17 E8 00 00
+#
+name: Aspect
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 3E C1 00 00
+#
+name: Direct
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 2F D0 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 3F C0 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: B9 43 00 00
+command: 33 CC 00 00

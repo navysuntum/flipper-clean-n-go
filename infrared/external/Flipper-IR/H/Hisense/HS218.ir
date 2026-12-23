@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 23 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 34 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 34 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 34 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 23 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 23 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 21 00 00 00
+#
+name: Channel
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 22 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 22 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 34 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 23 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 36 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 34 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 35 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 22 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 20 00 00 00
+#
+name: Bass
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3F 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 29 00 00 00
+#
+name: Dimmer_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3C 00 00 00
+#
+name: Dimmer_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3B 00 00 00
+#
+name: Eq
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3D 00 00 00
+#
+name: High_pitch
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: DB 00 00 00
+#
+name: Pair
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 34 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 24 00 00 00
+#
+name: Surround
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 31 00 00 00

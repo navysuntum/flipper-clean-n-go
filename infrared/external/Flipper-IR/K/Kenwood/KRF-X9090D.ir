@@ -1,0 +1,692 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 1E E1 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 91 6E 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 91 6E 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 91 6E 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 80 7F 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 89 76 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 88 77 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 87 78 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 86 79 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 85 7A 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 84 7B 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 83 7C 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 82 7D 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 81 7E 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: B8 06 00 00
+command: 80 7F 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: B8 06 00 00
+command: 81 7E 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 06 F9 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9A 65 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9C 63 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 07 F8 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9B 64 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 54 AB 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 01 FE 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 91 6E 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 00 FF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 55 AA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9D 62 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9D 62 00 00
+#
+name: 10
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 0D F2 00 00
+#
+name: 100
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 4F B0 00 00
+#
+name: 3-stereo
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 0E F1 00 00
+#
+name: 6ChInput
+type: parsed
+protocol: NECext
+address: B8 06 00 00
+command: 53 AC 00 00
+#
+name: Active_eq
+type: parsed
+protocol: NECext
+address: B8 06 00 00
+command: 47 B8 00 00
+#
+name: Arena
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 44 BB 00 00
+#
+name: Auto
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 04 FB 00 00
+#
+name: Balance
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 8A 75 00 00
+#
+name: Balance_left
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 10 EF 00 00
+#
+name: Balance_right
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 11 EE 00 00
+#
+name: Band
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 06 F9 00 00
+#
+name: Bass_boost
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 57 A8 00 00
+#
+name: Cathedral
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 48 B7 00 00
+#
+name: Delay_down
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 4C B3 00 00
+#
+name: Delay_up
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 4D B2 00 00
+#
+name: Dig_manual
+type: parsed
+protocol: NECext
+address: B8 06 00 00
+command: 52 AD 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 1D E2 00 00
+#
+name: Direct_tune
+type: parsed
+protocol: NECext
+address: B8 05 00 00
+command: 4E B1 00 00
+#
+name: Dolby_digital
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 5C A3 00 00
+#
+name: Dsp
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 8C 73 00 00
+#
+name: Dsp_mode
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 0C F3 00 00
+#
+name: Dts
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: CB 34 00 00
+#
+name: Effect_down
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 04 FB 00 00
+#
+name: Effect_up
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 05 FA 00 00
+#
+name: Enter
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 5A A5 00 00
+#
+name: Equalizer_bass_down
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 58 A7 00 00
+#
+name: Equalizer_bass_up
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 59 A6 00 00
+#
+name: Equalizer_treble_down
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 5A A5 00 00
+#
+name: Equalizer_treble_up
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 5B A4 00 00
+#
+name: Full_auto
+type: parsed
+protocol: NECext
+address: B8 06 00 00
+command: 50 AF 00 00
+#
+name: Input_analog
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: CA 35 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 90 6F 00 00
+#
+name: Input_aux2
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 8A 75 00 00
+#
+name: Input_av_aux
+type: parsed
+protocol: NECext
+address: B8 05 00 00
+command: 4F B0 00 00
+#
+name: Input_cd_dvd
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 92 6D 00 00
+#
+name: Input_cinema_eq
+type: parsed
+protocol: NECext
+address: B8 06 00 00
+command: 48 B7 00 00
+#
+name: Input_digital
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: C9 36 00 00
+#
+name: Input_dvd_6ch
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 80 7F 00 00
+#
+name: Input_front_aux
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 93 6C 00 00
+#
+name: Input_game
+type: parsed
+protocol: NECext
+address: B8 06 00 00
+command: 15 EA 00 00
+#
+name: Input_ld
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 14 EB 00 00
+#
+name: Input_md_tape
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 95 6A 00 00
+#
+name: Input_mode
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 9F 60 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: B8 05 00 00
+command: 44 BB 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 90 6F 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 1A E5 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 91 6E 00 00
+#
+name: Input_video1
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 96 69 00 00
+#
+name: Input_video2
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 02 FD 00 00
+#
+name: Input_video3
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 1D E2 00 00
+#
+name: Input_video4
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 1E E1 00 00
+#
+name: Jazz_club
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 45 BA 00 00
+#
+name: Listen_mode_down
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 1F E0 00 00
+#
+name: Listen_mode_up
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: DF 20 00 00
+#
+name: Loudness
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 5F A0 00 00
+#
+name: Midnight
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: CC 33 00 00
+#
+name: PL2_Movie
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 00 FF 00 00
+#
+name: PL2_Music
+type: parsed
+protocol: NECext
+address: B8 07 00 00
+command: 01 FE 00 00
+#
+name: Prologic
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 00 FF 00 00
+#
+name: Pty
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 9C 63 00 00
+#
+name: Rds
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 58 A7 00 00
+#
+name: Relay_off
+type: parsed
+protocol: NECext
+address: B8 06 00 00
+command: 88 77 00 00
+#
+name: Relay_on
+type: parsed
+protocol: NECext
+address: B8 06 00 00
+command: 89 76 00 00
+#
+name: RoomA
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 1D E2 00 00
+#
+name: RoomB
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 1E E1 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 19 E6 00 00
+#
+name: Sound_menu
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 57 A8 00 00
+#
+name: Source_direct
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 54 AB 00 00
+#
+name: Speaker_eq
+type: parsed
+protocol: NECext
+address: B8 06 00 00
+command: 49 B6 00 00
+#
+name: Stadium
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 46 B9 00 00
+#
+name: Status
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 8B 74 00 00
+#
+name: Stereo
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: D7 28 00 00
+#
+name: Test_tone
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 56 A9 00 00
+#
+name: Theater
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 49 B6 00 00
+#
+name: Thx
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: C2 3D 00 00
+#
+name: Tone
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: D5 2A 00 00
+#
+name: Tuner_mode
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 18 E7 00 00
+#
+name: Tuning_down
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 02 FD 00 00
+#
+name: Tuning_up
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 03 FC 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 0A F5 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 0B F4 00 00
+#
+name: Volume_rear_down
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: C6 39 00 00
+#
+name: Volume_rear_up
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: C7 38 00 00
+#
+name: Volume_Spk2Down
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 4D B2 00 00
+#
+name: Volume_Spk2Up
+type: parsed
+protocol: NECext
+address: B8 04 00 00
+command: 4E B1 00 00
+#
+name: Volume_subdown
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 54 AB 00 00
+#
+name: Volume_subup
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 55 AA 00 00

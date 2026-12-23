@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: FA 25 00 00
+command: D5 0A 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: FA 25 00 00
+command: D9 06 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: FA 25 00 00
+command: D1 0E 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: F6 29 00 00
+command: DA 05 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: FA 25 00 00
+command: DC 03 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: FA A5 00 00
+command: 58 07 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: F6 29 00 00
+command: D2 0D 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: FA 25 00 00
+command: D4 0B 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: FA C5 00 00
+command: 32 0D 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: F6 C9 00 00
+command: 33 0C 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: F6 C9 00 00
+command: 35 0A 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: FA C5 00 00
+command: 39 06 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: F6 C9 00 00
+command: 31 0E 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: F6 C9 00 00
+command: 36 09 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: FA C5 00 00
+command: 38 07 00 00
+#
+name: Boxoffice
+type: parsed
+protocol: NECext
+address: FA C5 00 00
+command: 3B 04 00 00
+#
+name: Catch_up
+type: parsed
+protocol: NECext
+address: FA C5 00 00
+command: 3D 02 00 00
+#
+name: Playlist
+type: parsed
+protocol: NECext
+address: FA C5 00 00
+command: 37 08 00 00
+#
+name: Tv
+type: parsed
+protocol: NECext
+address: F6 29 00 00
+command: D6 09 00 00
+#
+name: Tv_guide
+type: parsed
+protocol: NECext
+address: FA C5 00 00
+command: 3A 05 00 00

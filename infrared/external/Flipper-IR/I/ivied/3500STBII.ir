@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Mute
+type: raw
+frequency: 37679
+duty_cycle: 0.330000
+data: 576 1701 549 576 554 576 554 576 554 576 549 581 549 581 549 581 549 581 549 1707 549 1707 554 1712 522 1707 549 1707 554 1702 549 1701 549 1707 549 581 549 1707 554 576 549 587 554 576 554 582 522 576 549 581 549 1707 554 576 549 1707 549 1707 549 1707 554 1702 549 1717 554 40651 8949 2277 549 97227
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1B 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 12 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 22662
+duty_cycle: 0.330000
+data: 5370 5926 549 97205 4832 133 4965 1296 512 97205
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 19 00 00 00

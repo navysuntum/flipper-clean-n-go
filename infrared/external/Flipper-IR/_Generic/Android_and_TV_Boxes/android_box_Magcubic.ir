@@ -1,0 +1,176 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 01 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 04 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 05 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 46 00 00 00
+#
+name: 6
+type: raw
+frequency: 38035
+duty_cycle: 0.330000
+data: 159 2059 538 1686 559 1686 554 1686 564 1681 564 572 559 577 564 572 559 1686 564 572 559 577 564 572 559 577 564 1686 564 1686 554 1686 559 577 564 1686 564 1686 564 1686 559 1686 559 39963 9023 2267 564 96444 9023 2267 564 96454 64 200000
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 09 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4A 00 00 00
+#
+name: 3
+type: raw
+frequency: 37889
+duty_cycle: 0.330000
+data: 532 96454 9023 2267 559 96465 9018 2267 564 96454 9023 2267 564 96460 9018 2267 564 96433 9023 2273 564 96465 9023 2267 564 96465 9028 2278 538 200000
+#
+name: 2
+type: raw
+frequency: 37874
+duty_cycle: 0.330000
+data: 522 571 564 572 564 572 564 582 548 577 564 1686 564 572 564 572 564 1686 559 1686 564 1681 564 1681 564 39969 9028 2268 564 96454 9023 2267 564 96460 9023 2267 559 96459 9023 2267 564 96449 9023 2267 554 96448 9018 2267 559 96449 9018 2267 564 96449 9023 2267 559 96459 9023 2267 559 96454 9018 2283 554 96443 9023 2267 564 96470 9007 2267 554 200000
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4E 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 54 00 00 00
+#
+name: Reverse
+type: raw
+frequency: 38338
+duty_cycle: 0.330000
+data: 9018 4534 548 1686 564 572 564 572 564 572 564 572 564 572 564 572 564 572 564 572 559 1686 559 1686 559 1686 559 1686 559 1686 559 1686 559 1686 559 1686 559 577 564 1686 564 572 559 1686 559 577 564 1686 554 571 559 577 554 200000
+#
+name: Volume_dowm
+type: raw
+frequency: 37826
+duty_cycle: 0.330000
+data: 9018 2278 548 96460 9023 2267 559 96459 9012 2273 564 96454 9018 2267 564 96460 9023 2267 564 96460 9023 2267 564 96449 9023 2267 559 96470 9028 2278 548 96476 9018 2272 564 96476 9018 2267 564 96449 9023 2267 564 96460 9023 2273 564 96481 9023 2278 538 200000
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 41 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 18 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4C 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 19 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1A 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 50 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 13 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 51 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 16 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 40 00 00 00
+#
+name: Button
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 52 00 00 00
+#
+name: App
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0F 00 00 00
+#
+name: Delete
+type: raw
+frequency: 37853
+duty_cycle: 0.330000
+data: 9012 2273 564 96449 9018 2267 559 96454 9018 2267 564 96422 9028 2252 564 96406 9034 2267 564 96444 9034 2267 564 96438 9023 2267 564 96428 9007 2267 564 96438 9018 2267 564 96433 9018 2267 559 96427 9018 2283 548 96438 9018 2267 559 96454 9012 2268 564 96449 9023 2267 554 200000
+#
+name: Kodi
+type: raw
+frequency: 37875
+duty_cycle: 0.330000
+data: 9018 2267 559 96438 9018 2267 559 96411 9012 2268 564 96433 9023 2267 564 96433 9018 2267 559 96427 9023 2267 564 96449 9023 2267 559 96449 9018 2267 564 96449 9023 2273 554 200000
+#
+name: Mouse
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 00 00 00 00

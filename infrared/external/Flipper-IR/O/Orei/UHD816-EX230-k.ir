@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: Input_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1B 00 00 00
+#
+name: Input_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 11 00 00 00
+#
+name: Input_4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: Input_5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 17 00 00 00
+#
+name: Input_6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 12 00 00 00
+#
+name: Input_7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: Input_8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Output_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00
+#
+name: Output_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: Output_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Output_4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 02 00 00 00
+#
+name: Output_5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+name: Output_6
+type: raw
+frequency: 39038
+duty_cycle: 0.330000
+data: 1312 160 7546 4512 554 582 554 582 549 581 549 581 554 582 549 581 549 581 554 582 554 1686 549 1691 554 1686 549 1691 554 1686 549 1691 554 1691 549 1691 554 582 554 582 549 1691 549 581 554 582 549 587 549 1691 554 582 549 1691 549 1691 554 582 549 1691 549 1691 554 1686 549 581 554 1691 549 200000
+#
+name: Output_7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0F 00 00 00
+#
+name: Output_8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 51 00 00 00

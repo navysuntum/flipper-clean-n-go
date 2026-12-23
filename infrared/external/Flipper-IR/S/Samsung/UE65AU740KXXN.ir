@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: CE 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: CE 00 00 00
+#
+name: Green
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: CE 00 00 00
+#
+name: Red
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: CE 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: B9 00 00 00
+#
+name: Channel_down
+type: raw
+frequency: 39314
+duty_cycle: 0.330000
+data: 106 8939 69 2176 53 2133 106 2134 133 987 80 1040 106 1014 74 1040 74 1046 74 2166 154 2080 234 2000 336 778 234 886 149 965 176 938 234 886 208 912 261 859 234 880 288 832 341 1899 522 598 522 598 528 592 528 1712 522 1712 522 1712 506 1712 528 592 522 1712 522 1712 522 1712 522 146539 4453 4528 528 1712 528 1712 528 1712 528 592 522 592 522 598 528 592 528 592 538 1702 528 1712 528 1712 522 592 522 598 528 592 528 592 528 592 528 592 522 598 522 598 528 592 528 1712 528 592 528 592 517 592 522 1718 528 1712 528 1712 528 1712 522 598 528 1712 528 1712 522 1712 522 163664 4453 4533 528 1712 528 1712 528 1712 528 592 528 592 517 592 522 598 528 592 528 1712 528 1712 528 1712 528 592 528 592 522 598 522 598 528 592 528 592 528 592 528 592 501 597 528 1712 528 592 528 592 528 592 522 1712 522 1712 522 1712 522 1712 522 592 522 1712 522 1712 501 1712 522 48619 250 992 261 437 261 715 261 137051 4453 4528 517 1712 517 1712 517 1712 517 592 522 598 528 592 528 592 528 592 522 1712 522 1712 522 1712 517
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0B 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 07 00 00 00
+#
+name: Home
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 79 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 61 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 62 00 00 00
+#
+name: Ok
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 68 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 65 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 60 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: E6 00 00 00
+#
+name: 123
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: D2 00 00 00
+#
+name: Netflix
+type: raw
+frequency: 37783
+duty_cycle: 0.330000
+data: 218 109568 181 1013 234 459 234 752 202 196464
+#
+name: Prime_video
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: F4 00 00 00
+#
+name: Samsung_TV_Plus
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: B4 00 00 00

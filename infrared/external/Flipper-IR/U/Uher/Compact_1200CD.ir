@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 7F 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF AF 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF AF 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF BF 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF EB 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF E3 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 3F 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 5F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 3B 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF BF 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 67 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 67 00 00
+#
+name: Band_next
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 63 00 00
+#
+name: Disc
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 9F 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 7F 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 73 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 7B 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 6F 00 00
+#
+name: Intro_scan
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF B7 00 00
+#
+name: Next_Track
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF DB 00 00
+#
+name: Open_Close
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF CB 00 00
+#
+name: Presets
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 47 00 00
+#
+name: Previous_track
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF D3 00 00
+#
+name: Program
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 8B 00 00
+#
+name: Random
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 8F 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 02 A1 00 00
+command: DF 87 00 00

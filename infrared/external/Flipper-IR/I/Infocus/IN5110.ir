@@ -1,0 +1,188 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 19 E6 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 14 EB 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 32 CD 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 32 CD 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 32 CD 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 30 CF 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 2F D0 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 2E D1 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 2D D2 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 32 CD 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 14 EB 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 04 FB 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 29 D6 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 13 EC 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 08 F7 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 02 FD 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 14 EB 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 32 CD 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 13 EC 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 17 E8 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 17 E8 00 00
+#
+name: Auto_image
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 33 CC 00 00
+#
+name: Blank
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 31 CE 00 00
+#
+name: Effect
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 2B D4 00 00
+#
+name: Input_computer
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 19 E6 00 00
+#
+name: Input_Videos
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 1A E5 00 00
+#
+name: Presets
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 2C D3 00 00
+#
+name: Source1
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 2D D2 00 00
+#
+name: Source2
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 2E D1 00 00
+#
+name: Source3
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 2F D0 00 00
+#
+name: Source4
+type: parsed
+protocol: NECext
+address: 87 4E 00 00
+command: 30 CF 00 00

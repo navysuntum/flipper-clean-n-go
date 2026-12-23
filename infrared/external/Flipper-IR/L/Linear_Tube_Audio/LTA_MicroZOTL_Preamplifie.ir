@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 5B 00 00 00
+command: 7A 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 5B 00 00 00
+command: 18 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 5B 00 00 00
+command: 48 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 5B 00 00 00
+command: 62 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 5B 00 00 00
+command: 08 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 5B 00 00 00
+command: C2 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 5B 00 00 00
+command: 02 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 5B 00 00 00
+command: 22 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 5B 00 00 00
+command: 38 00 00 00
+#
+name: Input_left
+type: parsed
+protocol: NEC
+address: 5B 00 00 00
+command: 30 00 00 00
+#
+name: Input_right
+type: parsed
+protocol: NEC
+address: 5B 00 00 00
+command: 98 00 00 00

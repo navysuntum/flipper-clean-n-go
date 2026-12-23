@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: F4 D5 00 00
+command: 14 EB 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: F4 D5 00 00
+command: 4C B3 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: F4 D5 00 00
+command: 5E A1 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: F4 D5 00 00
+command: 0A F5 00 00
+#
+name: Auswahl_Eingang
+type: parsed
+protocol: NECext
+address: F4 D5 00 00
+command: 23 DC 00 00
+#
+name: Ger_testeuerung_P4
+type: parsed
+protocol: NECext
+address: F4 D5 00 00
+command: 30 CF 00 00

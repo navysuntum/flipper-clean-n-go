@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 17 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 18 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 16 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 10 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 11 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 11 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 0B 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 0A 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 16 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 1C 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 1C 00 00 00
+#
+name: Am_Fm_Toggle
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 49 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 0C 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 10 00 00 00
+#
+name: TAPE1PlayBackward
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 59 00 00 00
+#
+name: TAPE1PlayForward
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 5A 00 00 00
+#
+name: TAPE1Stop
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 5B 00 00 00
+#
+name: TAPE2Pause
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 18 00 00 00
+#
+name: TAPE2PlayBackward
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 15 00 00 00
+#
+name: TAPE2PlayForward
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 17 00 00 00
+#
+name: TAPE2Rec
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 14 00 00 00
+#
+name: TAPE2Stop
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 16 00 00 00
+#
+name: Timer_Sleep
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 19 00 00 00
+#
+name: Timer_Snooze
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: CD 00 00 00
+#
+name: Toggle_Cd
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 1D 00 00 00

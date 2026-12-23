@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 40 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 16 00 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 08 F7 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 08 F7 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 08 F7 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 1F 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 04 FB 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 16 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 19 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 4A 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 15 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 18 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 1E 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 16 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 1F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 15 00 00 00
+#
+name: Next_Album
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 09 00 00 00
+#
+name: Next_Playlist
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 1C 00 00 00
+#
+name: Previous_Album
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 0A 00 00 00
+#
+name: Previous_Playlist
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 1D 00 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 4D 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 00 FF 00 00

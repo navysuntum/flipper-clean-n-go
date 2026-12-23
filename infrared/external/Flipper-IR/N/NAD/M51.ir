@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: A3 5C 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: AF 50 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: A1 5E 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: A0 5F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: AC 53 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: AD 52 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: AE 51 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: A0 5F 00 00
+#
+name: Dim
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: AB 54 00 00
+#
+name: Input_aes_ebu
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: A2 5D 00 00
+#
+name: Input_coax
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: A4 5B 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: A3 5C 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: A6 59 00 00
+#
+name: Input_opt
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: A7 58 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: A5 5A 00 00
+#
+name: Polar
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: AA 55 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: A8 57 00 00

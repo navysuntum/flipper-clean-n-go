@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 5F A0 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 50 AF 00 00
+#
+name: 4h
+type: raw
+frequency: 36260
+duty_cycle: 0.330000
+data: 559 1670 2239 -1114 1135 1126 31 1099 31 1099 58 1072 218 918 564 572 564 572 564 1697 554 571 559 1702 564 1697 564 38668 9002 2272 559 96161 8996 2278 554 200000
+#
+name: 6h
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 2A D5 00 00
+#
+name: 8h
+type: raw
+frequency: 38123
+duty_cycle: 0.330000
+data: 564 4438 3972 4529 559 1713 543 1702 564 572 564 1697 564 566 564 566 564 1697 559 1697 564 1697 564 1702 564 572 570 576 548 1697 559 571 559 571 559 1702 564 572 564 572 564 1697 564 1697 559 571 559 1697 559 571 559 571 559 1713 554 1696 564 572 564 566 564 1697 564 572 564 1697 559 1697 559 38667 8991 2273 564 96092 8986 2272 549 200000
+#
+name: Flackern
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 3B C4 00 00

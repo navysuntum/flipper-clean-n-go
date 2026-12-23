@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: raw
+frequency: 24762
+duty_cycle: 0.330000
+data: 8922 4470 564 593 564 593 564 588 564 588 564 588 559 593 564 593 564 1660 564 1660 564 1660 564 1654 564 1654 564 1654 548 1660 564 1660 570 587 564 588 564 1654 564 588 564 588 564 1660 564 593 570 587 564 588 564 1676 548 588 564 1654 564 1686 436 694 138 2086 564 1660 564 1660 564 39334 9071 2230 564 95201 9076 2230 564 95094 9066 2230 564 95238 9087 2230 570 95083 9076 2230 564 95020 9071 2230 559 95019 9076 2230 564 95025 9076 2230 564 95260 9039 2235 543 95025 9066 2230 559 95019 9060 2230 564 95014 9060 2230 564 95014 9060 2230 559 95019 9055 2230 559 95009 9071 2241 554 95014 9050 2230 564 95020 9050 2230 564 94998 95562 200000
+#
+name: A1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: A2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: A3
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: A4
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Arc
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1E 00 00 00
+#
+name: B1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0A 00 00 00
+#
+name: B2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1B 00 00 00
+#
+name: B3
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1F 00 00 00
+#
+name: B4
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0E 00 00 00

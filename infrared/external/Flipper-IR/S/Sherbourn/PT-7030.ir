@@ -1,0 +1,230 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 01 FE 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 55 AA 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 13 EC 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 0B F4 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 0F F0 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 80 7F 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 98 67 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 58 A7 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 17 E8 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 18 E7 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 57 A8 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 16 E9 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 1E E1 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 58 A7 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 1B E4 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 1E E1 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 1C E3 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 57 A8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 98 67 00 00
+#
+name: 2_ch
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 83 7C 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 91 6E 00 00
+#
+name: Input_multi
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 19 E6 00 00
+#
+name: Input_n1
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 01 FE 00 00
+#
+name: Input_n2
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 02 FD 00 00
+#
+name: Input_n3
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 07 F8 00 00
+#
+name: Input_n4
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 08 F7 00 00
+#
+name: Input_n5
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 09 F6 00 00
+#
+name: Input_n6
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 03 FC 00 00
+#
+name: Input_n7
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 04 FB 00 00
+#
+name: Input_n8
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 0D F2 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: D1 2E 00 00
+#
+name: P-eq
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 15 EA 00 00
+#
+name: Plcm
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: D4 2B 00 00
+#
+name: Sel
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 1A E5 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 42 BD 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NECext
+address: 83 34 00 00
+command: 00 FF 00 00
+#
+name: Speaker
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: D3 2C 00 00
+#
+name: Sur
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 1D E2 00 00

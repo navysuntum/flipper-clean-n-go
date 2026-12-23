@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 32 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 39 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 38 00 00 00
+#
+name: All_Discs_One_Disc
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 1D 00 00 00
+#
+name: Check
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 0D 00 00 00
+#
+name: Clear
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 0F 00 00 00
+#
+name: Disc_1
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 40 00 00 00
+#
+name: Disc_2
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 41 00 00 00
+#
+name: Disc_3
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 42 00 00 00
+#
+name: Disc_4
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 43 00 00 00
+#
+name: Disc_5
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 44 00 00 00
+#
+name: Disc_skip
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 3E 00 00 00
+#
+name: Fader
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 5F 00 00 00
+#
+name: Line_Out_+
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 12 00 00 00
+#
+name: Line_Out_-
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 13 00 00 00
+#
+name: Music_scan
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 3C 00 00 00
+#
+name: Next_track
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 31 00 00 00
+#
+name: Previous_track
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 30 00 00 00
+#
+name: Program
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 1F 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 2C 00 00 00
+#
+name: Search_backward
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 33 00 00 00
+#
+name: Search_forward
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 34 00 00 00
+#
+name: Shuffle
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 35 00 00 00

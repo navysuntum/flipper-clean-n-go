@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: raw
+frequency: 38092
+duty_cycle: 0.330000
+data: 208 2250 6517 2267 549 96053
+#
+name: Mute
+type: raw
+frequency: 35113
+duty_cycle: 0.330000
+data: 8981 2267 549 96053 8917 2267 544 96053
+#
+name: Volume_up
+type: raw
+frequency: 38087
+duty_cycle: 0.330000
+data: 96 11141 138 96470 112 11056 165 96421

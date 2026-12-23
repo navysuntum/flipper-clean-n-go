@@ -1,0 +1,632 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5D 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 81 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 84 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 84 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5D 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 00 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 09 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 08 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 07 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 06 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 05 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 04 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 03 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 02 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 01 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 1B 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 1A 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 57 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 12 00 00 00
+#
+name: Channel
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 56 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0A 00 00 00
+#
+name: Home_menu
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9B 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 84 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5D 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5D 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 81 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 82 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 84 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 83 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 80 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 1C 00 00 00
+#
+name: Attenuation
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5E 00 00 00
+#
+name: Audio_parameter
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5A 00 00 00
+#
+name: Ch_level
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 56 00 00 00
+#
+name: Class
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 40 00 00 00
+#
+name: Direct_access
+type: parsed
+protocol: NEC
+address: A4 00 00 00
+command: 43 00 00 00
+#
+name: Hdmi_out
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5B 00 00 00
+#
+name: Hmg_class
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg_clear
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg_display
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg_enter
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg_left
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg_previous_tr
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: C2 00 00 00
+#
+name: Hmg_program
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg_repeat
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg_return
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg_right
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg_stop
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg_topmenu
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg1
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg2
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg3
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg4
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg5
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg6
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg7
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg8
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmg9
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmgnext_track
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmgo
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmgpause
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmgplay
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmgrandom
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: D9 00 00 00
+#
+name: Hmgt_edit
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: Hmgup
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 97 00 00 00
+#
+name: I_ipod_left
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 98 00 00 00
+#
+name: I_podplay
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 98 00 00 00
+#
+name: I_podreturn
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 98 00 00 00
+#
+name: I_podrewind
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 98 00 00 00
+#
+name: Input_adapter
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5C 00 00 00
+#
+name: Input_cd-r
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 88 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 85 00 00 00
+#
+name: Input_dvr
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 89 00 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 56 00 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5E 00 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5E 00 00 00
+#
+name: Input_hdmi3
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5E 00 00 00
+#
+name: Input_hdmi4
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5E 00 00 00
+#
+name: Input_hdmi5
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5E 00 00 00
+#
+name: Input_hdmi6
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5E 00 00 00
+#
+name: Input_homemedia
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5C 00 00 00
+#
+name: Input_multichln
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5E 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 55 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 4D 00 00 00
+#
+name: Input_pod_usb
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Input_prev
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 56 00 00 00
+#
+name: Input_video
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 16 00 00 00
+#
+name: Inputbd
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5C 00 00 00
+#
+name: Inputcd
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 4C 00 00 00
+#
+name: Inputtuner
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 47 00 00 00
+#
+name: Inputtv
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0C 00 00 00
+#
+name: Ipod_right
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 98 00 00 00
+#
+name: Ipodcontrol
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 98 00 00 00
+#
+name: Ipoddown
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 98 00 00 00
+#
+name: Ipodenter
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 98 00 00 00
+#
+name: Ipodfastfo
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 98 00 00 00
+#
+name: Ipodmenu
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 98 00 00 00
+#
+name: Ipodpause
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 98 00 00 00
+#
+name: Less_light
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 56 00 00 00
+#
+name: Signal_select
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 56 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 48 00 00 00
+#
+name: Status
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9B 00 00 00
+#
+name: Thx
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9F 00 00 00

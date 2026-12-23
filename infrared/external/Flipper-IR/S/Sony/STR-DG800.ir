@@ -1,0 +1,518 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 72 00 00 00
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 4B 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 38 00 00 00
+#
+name: Exit
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2372 627 1169 627 569 627 1169 627 1169 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 569 13827 2369 627 1169 652 569 627 1169 627 1169 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 569 13827 2369 627 1169 627 569 627 1169 627 1169 627 1169 652 1169 627 1169 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 569 13852 2344 627 1169 627 569 627 1169 627 1169 627 1169 627 1169 627 1169 627 569 627 594 627 569 627 569 627 1169 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 569 13827 2369 627 1169 627 569 627 1169 627 1169 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 569 627 1169 627 594 627 569 627 569 627 1169 627 569 627 569 627 569 627 569 13827 2369 627 1169 627 569 627 1169 627 1169 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 1169 652 569 627 569 627 569 627 569 13827 2369 627 1169 627 569 627 1169 627 1169 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 569 13852 2369 627 1169 627 569 627 1169 627 1169 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 569 13852 2344 627 1169 627 569 627 1194 627 1169 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 569 13852 2344 627 1169 627 569 627 1169 627 1169 627 1169 627 1169 652 1169 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 569 13852 2344 627 1169 627 569 627 1169 627 1169 627 1169 627 1169 627 1169 627 569 627 569 627 569 652 569 627 1169 627 569 627
+#
+name: Guide
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: 0
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 09 00 00 00
+#
+name: 9
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 08 00 00 00
+#
+name: 8
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 07 00 00 00
+#
+name: 7
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 06 00 00 00
+#
+name: 6
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 00 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2E 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 77 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 53 00 00 00
+#
+name: Back
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2370 630 1167 630 567 630 1167 630 1167 630 1167 630 1167 630 1167 630 567 630 567 630 567 630 567 630 1167 630 567 630 567 630 567 630 1167 630 567 630 567 630 567 630 567 13834 2368 630 1167 630 567 630 1167 630 1167 630 1167 630 1167 630 1167 630 567 630 567 630 567 630 567 630 1167 630 567 630 567 630 567 630 1167 630 567 630 567 630 567 630 567 13834
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7B 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7A 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: 2ch_multi
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 47 00 00 00
+#
+name: Dsdnative
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2372 626 570 626 570 626 1170 626 1170 626 1170 626 1170 626 1170 626 570 626 570 626 595 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 570 626 570 13826 2370 626 570 626 570 626 1170 626 1170 626 1170 626 1170 626 1170 626 570 626 570 626 570 626 570 626 1170 626 570 626 595 626 570 626 1170 626 570 626 1170 626 570 626 570 13826
+#
+name: Hdmi_out
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2373 626 1170 626 1170 626 1170 626 570 626 1170 626 1170 626 570 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 570 626 595 13826 2370 626 1170 626 1170 626 1170 626 570 626 1170 626 1170 626 570 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 570 626 570 13826
+#
+name: Hdmi_outputa
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2372 626 570 626 1170 626 1170 626 1170 626 1170 626 1170 626 570 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 570 626 570 13826 2370 626 570 626 1170 626 1195 626 1170 626 1170 626 1170 626 570 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 570 626 570 13826
+#
+name: Hdmi_outputb
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2371 627 1169 627 1169 627 1169 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 594 627 1169 627 569 627 1169 627 569 627 569 13227 2369 627 1169 627 1169 627 1169 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 1169 627 569 627 1169 627 594 627 569 13227
+#
+name: Hdmi_outputoff
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 44 00 00 00
+#
+name: Input_5_1ch
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 72 00 00 00
+#
+name: Input_am
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 1A 00 00 00
+#
+name: Input_bd_dvd
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 16 00 00 00
+#
+name: Input_bluetooth
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2373 626 1170 626 570 626 570 626 570 626 1170 626 1170 626 1170 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 570 626 595 14426 2370 626 1170 626 570 626 570 626 570 626 1170 626 1170 626 1170 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 570 626 570 14426
+#
+name: Input_cd
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 25 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 7D 00 00 00
+#
+name: Input_fm
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 18 00 00 00
+#
+name: Input_game
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 7C 00 00 00
+#
+name: Input_md_tape
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 69 00 00 00
+#
+name: Input_mode
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 19 00 00 00
+#
+name: Input_musicservier
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2373 626 1170 626 570 626 1170 626 1195 626 1170 626 570 626 570 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 570 626 570 14426 2370 626 1170 626 570 626 1170 626 1170 626 1170 626 570 626 570 626 595 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 570 626 570 14426
+#
+name: Input_network
+type: parsed
+protocol: SIRC20
+address: 10 04 00 00
+command: 15 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 20 00 00 00
+#
+name: Input_sa-cd_cd
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 25 00 00 00
+#
+name: Input_sat_catv
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 03 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 21 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 6A 00 00 00
+#
+name: Input_tv_sat
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 6A 00 00 00
+#
+name: Input_video1
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 22 00 00 00
+#
+name: Input_video2
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 1E 00 00 00
+#
+name: Input_video3
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 42 00 00 00
+#
+name: Inputusb
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2372 627 1169 627 1194 627 1169 627 569 627 1169 627 569 627 569 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 1169 627 569 627 1169 627 569 627 569 14427 2369 627 1169 627 1169 627 1169 627 569 627 1169 627 594 627 569 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 569 627 1169 627 569 627 1169 627 569 627 569 14427
+#
+name: Listen
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2372 627 1170 627 1170 627 1170 627 1170 627 570 627 1170 627 1170 627 570 627 570 627 570 652 570 627 1170 627 570 627 570 627 570 627 1170 627 570 627 1170 627 570 627 570 13226 2370 627 1170 627 1170 627 1170 627 1170 627 570 627 1170 627 1170 627 570 627 570 627 570 627 570 627 1170 627 570 627 570 652 570 627 1170 627 570 627 1170 627 570 627 570 13226
+#
+name: Options
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 73 00 00 00
+#
+name: Sf-movie
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 43 00 00 00
+#
+name: Sf-music
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 49 00 00 00
+#
+name: Sfcinema_studioexa
+type: parsed
+protocol: SIRC20
+address: 10 0D 00 00
+command: 0C 00 00 00
+#
+name: Sfcinema_studioexb
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2372 652 1170 626 570 626 1170 626 1170 626 570 626 570 626 570 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 1170 626 570 14426 2370 626 1170 627 570 626 1170 626 1170 651 570 626 570 626 570 626 570 626 570 626 570 627 570 626 1170 626 570 626 570 627 570 626 1170 626 570 626 1170 626 1170 627 570 14426
+#
+name: Sfcinema_studioexc
+type: parsed
+protocol: SIRC20
+address: 10 0D 00 00
+command: 0E 00 00 00
+#
+name: Sfenchanc
+type: parsed
+protocol: SIRC20
+address: 10 0D 00 00
+command: 00 00 00 00
+#
+name: Sfmulti_stereo
+type: parsed
+protocol: SIRC20
+address: 10 0D 00 00
+command: 0A 00 00 00
+#
+name: Sfneural_surround
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2373 626 1170 626 1170 626 570 626 1170 626 570 626 570 626 570 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 651 1170 626 570 14426 2370 626 1170 626 1170 626 570 626 1170 626 570 626 570 626 570 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 1170 626 570 14426
+#
+name: Sfpro_logic
+type: parsed
+protocol: SIRC20
+address: 10 0D 00 00
+command: 01 00 00 00
+#
+name: Sfpro_logiciigame
+type: parsed
+protocol: SIRC20
+address: 10 0D 00 00
+command: 04 00 00 00
+#
+name: Sfpro_logiciimovie
+type: parsed
+protocol: SIRC20
+address: 10 0D 00 00
+command: 02 00 00 00
+#
+name: Sfpro_logiciimusic
+type: parsed
+protocol: SIRC20
+address: 10 0D 00 00
+command: 03 00 00 00
+#
+name: Sfpro_logiciixgame
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2373 626 1170 626 1170 626 1170 626 570 626 570 626 570 626 570 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 595 626 1170 626 1170 626 570 14426 2370 626 1170 626 1170 626 1170 626 570 626 570 626 570 626 570 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 1170 626 570 14426
+#
+name: Sfpro_logiciixmovie
+type: parsed
+protocol: SIRC20
+address: 10 0D 00 00
+command: 05 00 00 00
+#
+name: Sfpro_logiciixmusie
+type: parsed
+protocol: SIRC20
+address: 10 0D 00 00
+command: 06 00 00 00
+#
+name: Sound_fieldpreset1
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 27 00 00 00
+#
+name: Soundfieldpreset2
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 26 00 00 00
+#
+name: Stereo
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 41 00 00 00
+#
+name: Test_tone
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 28 00 00 00
+#
+name: Tuning_down
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 2C 00 00 00
+#
+name: Tuning_up
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 2B 00 00 00
+#
+name: Watch
+type: raw
+frequency: 40100
+duty_cycle: 0.330000
+data: 2371 628 568 628 1168 628 1168 628 1168 628 568 628 1168 628 1168 628 568 628 568 628 568 628 568 628 1168 628 568 628 568 628 568 628 1168 628 568 628 1168 628 568 628 568 13828 2393 628 568 628 1168 628 1168 628 1168 628 568 628 1168 628 1168 628 568 628 568 628 568 628 568 628 1168 628 568 628 568 628 568 628 1168 628 568 628 1168 628 568 628 568 13828

@@ -1,0 +1,206 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 93 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: D9 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9A 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 98 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9A 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 95 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 92 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 91 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 90 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 8E 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 8D 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 8C 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 8A 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 89 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 88 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 8F 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 8B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: D0 00 00 00
+#
+name: Channel
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9B 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9F 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 97 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9A 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 96 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9D 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9E 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9A 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9C 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 99 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 82 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 82 00 00 00
+#
+name: Aspect
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: DC 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 93 00 00 00
+#
+name: Sound_mode
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: CE 00 00 00

@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 34 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 33 00 00 00
+#
+name: Volume_down
+type: raw
+frequency: 40873
+duty_cycle: 0.330000
+data: 608 2442 48 1728 165 1627 138 1030 272 928 298 1526 218 955 346 854 352 848 448 752 421 779 346 854 474 1328 496 1312 469 704 570 21552 2346 630 1173 624 1168 629 576 624 570 624 1168 629 576 624 570 624 570 624 570 630 570 630 565 629 1173 624 1168 629 576 624 570 21542
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 77 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 53 00 00 00
+#
+name: Back
+type: raw
+frequency: 40835
+duty_cycle: 0.330000
+data: 186 1003 565 624 576 13749 2352 624 1173 629 570 630 1173 624 1168 629 1173 624 1168 629 1173 624 570 630 570 630 570 630 565 624 1173 629 570 630 570 630 570 630 1173 629 570 630 570 630 570 630 576 13733
+#
+name: Navigate_down
+type: raw
+frequency: 40764
+duty_cycle: 0.330000
+data: 613 624 1173 629 1173 624 1168 629 1173 624 570 624 570 630 570 630 570 630 1173 624 1168 629 570 630 1173 19755 2330 624 1173 629 570 630 570 630 1173 624 1168 629 1173 624 1168 629 576 624 576 624 576 624 570 624 1168 640 1130 630 570 630 1173 19749
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7B 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 7A 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: Display
+type: raw
+frequency: 40786
+duty_cycle: 0.330000
+data: 1274 630 1173 624 1173 629 576 624 1173 629 570 630 570 630 1173 629 570 630 570 630 576 624 570 624 1168 629 1173 629 570 630 570 20950 2336 624 1173 629 1173 624 570 630 1173 624 570 624 570 630 1173 624 570 624 570 651 538 630 565 629 1173 624 1168 629 576 624 570 20955
+#
+name: Options
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 73 00 00 00
+#
+name: Tv
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 6A 00 00 00

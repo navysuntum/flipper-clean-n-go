@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00
+#
+name: Blue
+type: raw
+frequency: 43567
+duty_cycle: 0.330000
+data: 154 7472 117 7456 128 7466 133 4928 106 7467 128 7466 133 7461 112 4933 122 7467 133 7461 122 7462 128 43109
+#
+name: Yellow
+type: raw
+frequency: 44791
+duty_cycle: 0.330000
+data: 149 7467 96 7466 122 7462 128 4933 106 7467 122 7462 128 4933 128 4928 128 4933 128 7466 133 4928 106 50704
+#
+name: Green
+type: raw
+frequency: 44414
+duty_cycle: 0.330000
+data: 165 7461 117 4933 128 7466 133 4928 128 7466 122 7467 128 7466 106 4944 128 4933 133 7467 122 4934 128 50693
+#
+name: Red
+type: raw
+frequency: 44345
+duty_cycle: 0.330000
+data: 96 7520 122 7467 128 7466 122 4934 128 7466 128 4933 106 7467 122 7467 133 4928 90 4950 128 7466 133 48171
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 01 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Mute
+type: raw
+frequency: 37958
+duty_cycle: 0.330000
+data: 9018 2267 554 96646 8928 2266 554 96624
+#
+name: Channel_up
+type: raw
+frequency: 43730
+duty_cycle: 0.330000
+data: 149 7467 122 4939 117 7461 122 4934 133 7461 112 7461 128 4928 133 7461 117 4928 128 4933 133 4928 128 53200
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 02 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 43 00 00 00
+#
+name: Home
+type: raw
+frequency: 37985
+duty_cycle: 0.330000
+data: 9013 2267 554 96630 8938 2267 554 96624
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 28 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 41 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 06 00 00 00
+#
+name: Ok
+type: raw
+frequency: 38995
+duty_cycle: 0.330000
+data: 9013
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 07 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 37962
+duty_cycle: 0.330000
+data: 9018 2267 554 96619 8949 2267 554 96619

@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 0C F3 00 00
+#
+name: ARC_Input
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 06 F9 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 0D F2 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 12 ED 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 1E E1 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 01 FE 00 00
+#
+name: HDMI_4
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 03 FC 00 00
+#
+name: HDMI_Ch+
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 1A E5 00 00
+#
+name: HDMI_Ch-
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 02 FD 00 00
+#
+name: HDMI_Input
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 04 FB 00 00
+#
+name: Led
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 0E F1 00 00
+#
+name: Optical_1
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 07 F8 00 00
+#
+name: Optical_2
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 09 F6 00 00
+#
+name: Optical_3
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 0A F5 00 00
+#
+name: Optical_4
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 1F E0 00 00
+#
+name: Optical_Ch+
+type: raw
+frequency: 38168
+duty_cycle: 0.330000
+data: 8934 4485 549 565 550 574 524 566 550 565 551 574 524 566 549 565 524 574 524 1696 550 1679 550 565 524 1679 549 1696 524 1696 524 1680 549 1697 524 566 550 566 524 592 524 1697 524 592 524 567 550 567 520 593 524 1699 524 1700 551 1702 426 575 47 481393 8932 2249 550 200000
+#
+name: Optical_Ch-
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 1B E4 00 00
+#
+name: Optical_Input
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 05 FA 00 00

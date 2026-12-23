@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: N_a_v_i_g_a_t_e_d_o_w_n
+type: parsed
+protocol: NECext
+address: C3 77 00 00
+command: E0 00 00 00
+#
+name: N_a_v_i_g_a_t_e_l_e_f_t
+type: parsed
+protocol: NECext
+address: C3 5F 00 00
+command: 00 00 00 00
+#
+name: N_a_v_i_g_a_t_e_r_i_g_h_t
+type: parsed
+protocol: NECext
+address: C3 6F 00 00
+command: E0 00 00 00
+#
+name: N_a_v_i_g_a_t_e_u_p
+type: parsed
+protocol: NECext
+address: C3 77 00 00
+command: 00 00 00 00
+#
+name: O_k
+type: parsed
+protocol: NECext
+address: C3 77 00 00
+command: E0 00 00 00
+#
+name: P_o_w_e_r_o_f_f
+type: parsed
+protocol: NECext
+address: C3 77 00 00
+command: E0 00 00 00
+#
+name: P_o_w_e_r_o_n
+type: parsed
+protocol: NECext
+address: C3 77 00 00
+command: E0 00 00 00

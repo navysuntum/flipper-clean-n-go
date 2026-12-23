@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 49 B6 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 48 B7 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 47 B8 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 46 B9 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 44 BB 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 42 BD 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 41 BE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 40 BF 00 00
+#
+name: Eq_down
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 43 BC 00 00
+#
+name: Eq_up
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 45 BA 00 00
+#
+name: FN_1
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 4E B1 00 00
+#
+name: FN_2
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 4C B3 00 00
+#
+name: FN_3
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 4F B0 00 00
+#
+name: Light
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 4B B4 00 00
+#
+name: Mode_down
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 4D B2 00 00
+#
+name: Mode_up
+type: parsed
+protocol: NECext
+address: BE BB 00 00
+command: 4A B5 00 00

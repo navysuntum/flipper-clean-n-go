@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 21 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: Aux
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0E 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: Led
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1F 00 00 00
+#
+name: Opt
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0C 00 00 00
+#
+name: Phono
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0F 00 00 00
+#
+name: Reset_SUB
+type: raw
+frequency: 32168
+duty_cycle: 0.330000
+data: 7958 2282 523 96014 7935 2282 537 96019 3539 6970 456 96013 8117 2281 551 200000
+#
+name: Sub+
+type: raw
+frequency: 21450
+duty_cycle: 0.330000
+data: 979 10079 97 96431 7939 2283 490 96007 8872 2281 550 96006 8968 2279 550 96008 8969 2279 550 96011 8948 2280 550 96014 8970 2280 551 96008 8970 2280 550 200000
+#
+name: Sub-
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 3D 00 00 00
+#
+name: Usb
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00

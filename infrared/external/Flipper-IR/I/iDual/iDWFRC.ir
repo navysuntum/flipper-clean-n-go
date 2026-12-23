@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 02 FD 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 01 FE 00 00
+#
+name: 2500_K
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 11 EE 00 00
+#
+name: 3000_K
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 16 E9 00 00
+#
+name: 4000_K
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 0A F5 00 00
+#
+name: 5000_K
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 03 FC 00 00
+#
+name: Dim_Down
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 10 EF 00 00
+#
+name: Dim_UP
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 09 F6 00 00
+#
+name: Nightlight_mode
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 12 ED 00 00
+#
+name: Reading_mode
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 0B F4 00 00
+#
+name: Relax_mode
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 04 FB 00 00

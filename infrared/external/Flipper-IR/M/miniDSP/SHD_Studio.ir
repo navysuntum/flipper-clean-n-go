@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 09 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 0C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 0A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 40 00 00 00
+#
+name: filter_toggle
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 06 00 00 00
+#
+name: Input_aes
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 24 00 00 00
+#
+name: Input_lan
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 28 00 00 00
+#
+name: Input_spdif
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 23 00 00 00
+#
+name: Input_toslink
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 22 00 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 27 00 00 00

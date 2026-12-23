@@ -1,0 +1,224 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 41 BE 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 55 AA 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 01 FE 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 55 AA 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 0F F0 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 0C F3 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 0B F4 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 0A F5 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 08 F7 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 07 F8 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 06 F9 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 04 FB 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 03 FC 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 02 FD 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 41 BE 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 11 EE 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 1D E2 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 0D F2 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 47 B8 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 55 AA 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 41 BE 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 40 BF 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 55 AA 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 1E E1 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 1D E2 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 00 FF 00 00
+#
+name: Echo_down
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 15 EA 00 00
+#
+name: Echo_up
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 12 ED 00 00
+#
+name: Key_down
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 0E F1 00 00
+#
+name: Key_up
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 1A E5 00 00
+#
+name: Melody_down
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 58 A7 00 00
+#
+name: Melody_up
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 59 A6 00 00
+#
+name: My-mic
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 5F A0 00 00
+#
+name: Tempo_down
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 09 F6 00 00
+#
+name: Tempo_up
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 05 FA 00 00
+#
+name: Vocal_assist_down
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 5A A5 00 00
+#
+name: Vocal_assist_up
+type: parsed
+protocol: NECext
+address: 01 EE 00 00
+command: 13 EC 00 00

@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0D 33 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0B 33 00 00

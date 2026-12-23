@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 12 00 00 00
+command: 13 00 00 00
+#
+name: Auto
+type: parsed
+protocol: NEC
+address: 12 00 00 00
+command: 16 00 00 00
+#
+name: Fan_speed_down
+type: parsed
+protocol: NEC
+address: 12 00 00 00
+command: 10 00 00 00
+#
+name: Fan_speed_up
+type: parsed
+protocol: NEC
+address: 12 00 00 00
+command: 11 00 00 00
+#
+name: Power_Toggle
+type: parsed
+protocol: NEC
+address: 12 00 00 00
+command: 13 00 00 00
+#
+name: Turbo
+type: parsed
+protocol: NEC
+address: 12 00 00 00
+command: 12 00 00 00

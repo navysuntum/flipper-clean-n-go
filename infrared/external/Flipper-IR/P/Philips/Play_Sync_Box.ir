@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: FF 00 00 00
+#
+name: Brightness_+
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: 47 B8 00 00
+#
+name: Brightness_-
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: 87 78 00 00
+#
+name: Game_mode
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: CF 30 00 00
+#
+name: HDMI_1_-_Sony_4k_BD
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: 37 C8 00 00
+#
+name: HDMI_2_-_Apple_TV_4k
+type: raw
+frequency: 37090
+duty_cycle: 0.330000
+data: 96 13434 117 2085 277 107 384 1466 53 2192 522 1718 74 2166 522 1723 522 619 341 773 80 2165 240 1984 522 619 522 1723 522 619 496 618 368 773 522 1723 522 1723 522 1718 522 1718 522 619 496 1744 485 619 522 1718 522 1723 522 619 522 619 522 619 501 1744 496 618 522 1718 522 619 522 614 496 38085 8917 2299 496 96176 202 1024 629 235 1024 421 234 1392 576 261 2885 2299 101 341 48 96208
+#
+name: HDMI_3_-_XBox_One
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: 57 A8 00 00
+#
+name: HDMI_4_-_Switch
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: 97 68 00 00
+#
+name: Movie_mode
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: 2F D0 00 00
+#
+name: Music_mode
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: 4F B0 00 00

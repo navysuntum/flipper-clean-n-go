@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: raw
+frequency: 40679
+duty_cycle: 0.330000
+data: 106 934 106 2011 532 534 527 539 532 1590 532 534 532 1601 516 534 527 1595 532 534 527 539 532 1590 532 534 532 534 527 539 532 1590 532 534 532 534 527 1590 527 539 532 1601 516 1590 527 1595 532 534 527 1590 527 1595 522 200000
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 23 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 20 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 2C 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 2C 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 2C 00 00 00
+#
+name: Down
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 2C 00 00 00
+#
+name: Dvd
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 2A 00 00 00
+#
+name: Eject
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 2C 00 00 00
+#
+name: Enter
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 2C 00 00 00
+#
+name: Hdd
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 2A 00 00 00
+#
+name: Left
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 2C 00 00 00
+#
+name: Next
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 26 00 00 00
+#
+name: Previous
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 27 00 00 00
+#
+name: Right
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 2C 00 00 00
+#
+name: Skip_back
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 2C 00 00 00
+#
+name: Skip_forward
+type: raw
+frequency: 39219
+duty_cycle: 0.330000
+data: 8490 4256 532 1590 527 1590 527 539 532 1590 527 539 532 1590 527 534 308 113 52 1654 468 582 378 688 308 1814 527 539 532 1590 527 539 532 1590 532 534 532 534 527 539 532 1590 532 1590 527 539 527 1590 527 539 532 534 527 1590 532 1590 532 534 532 534 527 1590 527 539 532 1590 527 1590 527 25435 8495 4257 532 1590 532 1590 532 1590 527 1590 532 534 527 1590 527 539 532 1590 527 539 532 534 527 539 532 534 532 1590 532 534 527 1606 522 534 527 1590 527 539 532 534 532 1590 532 534 527 1595 532 1590 532 1590 532 540 532 1590 532 1590 527 539 532 1590 532 534 532 534 527 539 532 25430 8495 4257 532 1590 207 1937 2154 18064 47 1009 127 939 356 166 532 12 527 1590 532 1590 532 534 532 1596 516 534 527 539 532 1590 527 1590 532 534 527 539 532 1590 532 534 532 1590 532 1590 532 25436 8495 4257 532 1590 532 1601 516 1590 527 1590 527 539 532 1590 527 539 532 1590 527 539 532 534 527 539 532 534 527 1595 532 534 527 1606 522 534 527 1590 527 539 532 534 532 1590 532 534 527 1590 532 1590 532 1590 527 539 532 1590 532 1601 516 540 532 1590 532 534 532 534 527 539 522 200000
+#
+name: Top_menu
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 2C 00 00 00
+#
+name: Up
+type: parsed
+protocol: NEC
+address: AB 00 00 00
+command: 2C 00 00 00

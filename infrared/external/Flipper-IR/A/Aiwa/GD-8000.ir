@@ -1,0 +1,206 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 7F 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 57 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 5F 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 53 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 6B 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 2B 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 27 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 23 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 1F 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 1B 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 17 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 13 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 0F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 0B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 07 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 47 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 4B 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 67 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 6B 00 00
+#
+name: 10
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 2F 00 00
+#
+name: Counter_memory
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 0B 00 00
+#
+name: Counter_reset
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 07 00 00
+#
+name: Delete
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 3B 00 00
+#
+name: End_Mark
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 23 00 00
+#
+name: End_Search
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 0F 00 00
+#
+name: ID_Erase
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 17 00 00
+#
+name: Mem_check
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 37 00 00
+#
+name: open-close
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 33 00 00
+#
+name: RecMute
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 4F 00 00
+#
+name: Renumber
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 13 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 6F 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 63 00 00
+#
+name: Skip-ID_Mark
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 1F 00 00
+#
+name: StartID_Auto-Man
+type: parsed
+protocol: NECext
+address: 74 60 00 00
+command: F1 27 00 00

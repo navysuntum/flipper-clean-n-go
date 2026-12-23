@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 28 D7 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 0D F2 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 0D F2 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 0D F2 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 27 D8 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 25 DA 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 28 D7 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 28 D7 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 1B E4 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 26 D9 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 26 D9 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 0D F2 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 28 D7 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 27 D8 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 0D F2 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 25 DA 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 26 D9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 53 AC 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 6D 92 00 00
+#
+name: Bt_pair
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 0D F2 00 00
+#
+name: Dflt
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 6B 94 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 4D B2 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 20 DF 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: AD 52 00 00

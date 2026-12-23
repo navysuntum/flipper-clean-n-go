@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 83 21 00 00
+command: 17 E8 00 00
+#
+name: Mute
+type: raw
+frequency: 42889
+duty_cycle: 0.330000
+data: 3349 10219
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 83 21 00 00
+command: 16 E9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 21 00 00
+command: 00 FF 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: 83 21 00 00
+command: 03 FC 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 83 21 00 00
+command: D1 2E 00 00
+#
+name: Cd
+type: parsed
+protocol: NECext
+address: 83 21 00 00
+command: 01 FE 00 00
+#
+name: Optical_Coax
+type: parsed
+protocol: NECext
+address: 83 21 00 00
+command: CE 31 00 00
+#
+name: Phono
+type: parsed
+protocol: NECext
+address: 83 21 00 00
+command: 0A F5 00 00
+#
+name: Tuner
+type: parsed
+protocol: NECext
+address: 83 21 00 00
+command: 02 FD 00 00

@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: hdmi_1
+type: parsed
+protocol: NECext
+address: CD AB 00 00
+command: 02 FD 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NECext
+address: CD AB 00 00
+command: 09 F6 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NECext
+address: CD AB 00 00
+command: 00 FF 00 00
+#
+name: HDMI_4
+type: parsed
+protocol: NECext
+address: CD AB 00 00
+command: 12 ED 00 00
+#
+name: HDMI_5
+type: parsed
+protocol: NECext
+address: CD AB 00 00
+command: 10 EF 00 00

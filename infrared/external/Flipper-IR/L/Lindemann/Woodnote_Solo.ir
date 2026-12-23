@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: SIRC
+address: 06 00 00 00
+command: 31 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: SIRC
+address: 06 00 00 00
+command: 32 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC
+address: 06 00 00 00
+command: 30 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 06 00 00 00
+command: 7B 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 06 00 00 00
+command: 7A 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 06 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 06 00 00 00
+command: 7C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 06 00 00 00
+command: 79 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC
+address: 06 00 00 00
+command: 0B 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 06 00 00 00
+command: 15 00 00 00

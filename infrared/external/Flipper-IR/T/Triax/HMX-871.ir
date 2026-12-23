@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 41 BE 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 03 FC 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 02 FD 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 43 BC 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 5A A5 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 47 B8 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 46 B9 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 04 FB 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 1B E4 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 44 BB 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 0E F1 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 20000
+duty_cycle: 0.330000
+data: 50 2185 395 1811 485 1731 477 1730 470 39484 8542 2290 531 97292 9056 2285 531 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 00 FF 00 00
+#
+name: All
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 06 F9 00 00
+#
+name: Clear
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 45 BA 00 00
+#
+name: Edid
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 07 F8 00 00
+#
+name: OUT_1
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 1F E0 00 00
+#
+name: OUT_2
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 5D A2 00 00
+#
+name: OUT_3
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 0F F0 00 00
+#
+name: OUT_4
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 58 A7 00 00
+#
+name: OUT_5
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 59 A6 00 00
+#
+name: OUT_6
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 15 EA 00 00
+#
+name: OUT_7
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 54 AB 00 00
+#
+name: OUT_8
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: 0A F5 00 00

@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: raw
+frequency: 39002
+duty_cycle: 0.330000
+data: 213 107 21 107 128 1690 554 571 549 576 554 1691 554 571 554 1691 554 571 554 1691 554 571 554 1691 554 200000
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 53 AC 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 54 AB 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 39020
+duty_cycle: 0.330000
+data: 8992 4490 549 576 554 1691 554 571 549 576 554 1691 554 571 549 1696 554 1691 554 1691 549 576 554 1691 554 1691 554 571 549 1696 549 114960 53 261 208 570 549 576 554 571 554 571 554 571 549 1696 554 571 554 571 549 1691 554 1691 554 1691 554 1691 549 1696 554 571 554 200000
+#
+name: Navigate_right
+type: raw
+frequency: 38246
+duty_cycle: 0.330000
+data: 8986 152603 554 571 554 1696 554 571 554 1691 554 1691 549 1696 554 1691 554 571 549 200000
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 97 68 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 34359
+duty_cycle: 0.330000
+data: 634 1611 533 1691 549 571 549 1696 554 1691 554 1696 554 1691 554 571 554 200000
+#
+name: Navigate_up
+type: raw
+frequency: 36921
+duty_cycle: 0.330000
+data: 8986 4496 554 571 554 1696 554 571 554 571 554 1691 549 576 554 1691 554 1691 448 101 549 1141 53 200000
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: CB 34 00 00
+#
+name: Input_-_Aux
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: Input_-_BR_DVD
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00
+#
+name: Input_-_CBL_SAT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: Input_-_CD
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: Input_-_Game
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: Input_-_Net
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 87 78 00 00
+#
+name: Input_-_PC
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9C 63 00 00
+#
+name: Input_-_Phono
+type: raw
+frequency: 36218
+duty_cycle: 0.330000
+data: 634 1611 533 1691 554 1691 554 38480 8938 2246 549 200000
+#
+name: Input_-_Strmbox
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0C F3 00 00
+#
+name: Input_-_TUNER
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: Input_-_TV
+type: raw
+frequency: 38747
+duty_cycle: 0.330000
+data: 8970 4486 544 570 554 1691 554 571 554 571 554 1691 554 571 554 1691 554 1691 554 1691 554 571 554 1691 554 1691 554 571 554 1691 554 1691 554 571 554 571 554 571 554 571 554 1691 554 571 554 571 554 1691 554 571 554 1691 549 1691 549 1691 549 571 549 1691 549 1691 261 885 21 2219 48 146576 8944 2250 554 200000
+#
+name: Settings
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: DB 24 00 00

@@ -1,0 +1,170 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 05 FA 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 06 F9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 14 EB 00 00
+#
+name: EDID_1080i
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 18 E7 00 00
+#
+name: EDID_1080p
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 44 BB 00 00
+#
+name: EDID_2_0ch
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 0A F5 00 00
+#
+name: EDID_3D
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 0F F0 00 00
+#
+name: EDID_4K
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 51 AE 00 00
+#
+name: EDID_5_1ch
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 1E E1 00 00
+#
+name: EDID_7_1ch
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 0E F1 00 00
+#
+name: EDID_Copy
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 1A E5 00 00
+#
+name: EDID_FN1
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 01 FE 00 00
+#
+name: EDID_FN2
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 45 BA 00 00
+#
+name: EDID_User1
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 53 AC 00 00
+#
+name: EDID_User2
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 52 AD 00 00
+#
+name: Input_1
+type: raw
+frequency: 28156
+duty_cycle: 0.330000
+data: 1172 10154 543 96421 1033 10191 479 96431 28 11435 27 200000
+#
+name: Input_2
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 55 AA 00 00
+#
+name: Input_3
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 48 B7 00 00
+#
+name: Input_4
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 4A B5 00 00
+#
+name: Input_All
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 5E A1 00 00
+#
+name: Input_Left_scroll
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 06 F9 00 00
+#
+name: Input_Right_scroll
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 05 FA 00 00
+#
+name: Output_1
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 09 F6 00 00
+#
+name: Output_2
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 1D E2 00 00
+#
+name: Output_3
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 1F E0 00 00
+#
+name: Output_4
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 0D F2 00 00
+#
+name: Output_all
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 19 E6 00 00
+#
+name: Output_PTP
+type: parsed
+protocol: NECext
+address: 18 98 00 00
+command: 1B E4 00 00

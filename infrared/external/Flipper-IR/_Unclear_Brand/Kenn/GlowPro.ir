@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 2_uur
+type: raw
+frequency: 21423
+duty_cycle: 0.330000
+data: 4621 156 249 104 75 183 97 553 2000 4516 469 571 449 573 452 573 450 574 448 573 453 574 454 574 456 574 457 1699 452 1697 448 1698 443 1698 443 1699 442 1698 465 1697 436 1698 450 573 463 573 417 573 463 1697 495 1697 478 573 451 574 445 573 445 1698 462 1698 486 1699 444 573 460 573 387 1697 478 1696 486 1697 434 39427 7857 2271 461 95539 8949 2270 554 200000
+#
+name: 4_uur
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: 6_uur
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: 8_uur
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: aan
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 00 00 00 00
+#
+name: Flikkering_+
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 43 00 00 00
+#
+name: Flikkering_-
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00
+#
+name: Licht_+
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: Licht_-
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: Uit
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 02 00 00 00

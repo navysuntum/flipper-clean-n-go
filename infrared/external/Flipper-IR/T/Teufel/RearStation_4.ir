@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 01 00 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 00 00 00 00
+#
+name: Volume_down
+type: raw
+frequency: 36167
+duty_cycle: 0.330000
+data: 8970
+#
+name: Mute
+type: raw
+frequency: 35113
+duty_cycle: 0.330000
+data: 9002 2278 506 95670 8922 2262 549 95675
+#
+name: Volume_up
+type: raw
+frequency: 34682
+duty_cycle: 0.330000
+data: 101 13392 512 570 549 576 549 571 544 576 549 1691 549 576 549 571 544 581 549 1691 549 1691 549 1691 544 1696 549 571 549 1691 544 1690 549 1696 549 571 544 1690 549 1691 549 571 544 576 549 576 549 571 528 581 549 1691 549 576 549 571 549 1691 544 1690 549 1691 549 1691 549 1691 549 39600 8933 2261 549 95755
+#
+name: Zone_a
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 10 00 00 00
+#
+name: Zone_b
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 11 00 00 00
+#
+name: Zone_c
+type: raw
+frequency: 37659
+duty_cycle: 0.330000
+data: 570 1686 544 576 549 581 549 581 549 1685 554 1686 549 1685 554 1680 549 581 549 1685 554 1696 528 1685 549 581 554 1680 549 581 549 581 549 1685 549 576 549 581 549 581 549 1685 554 576 549 1685 544 1685 554 576 549 1685 549 1685 549 1685 549 40283 8922 2267 544 96122

@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: C0 3F 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: 40 BF 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: B0 4F 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: 20 DF 00 00
+#
+name: Mute_off
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: 60 9F 00 00
+#
+name: Mute_on
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: A0 5F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: 30 CF 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: 80 7F 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: 80 7F 00 00
+#
+name: Volume_10
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: C8 37 00 00
+#
+name: Night_mode_off
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: 10 EF 00 00
+#
+name: Night_mode_on
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: E0 1F 00 00
+#
+name: User_EQ_Flat
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: 90 6F 00 00
+#
+name: User_EQ_Movie
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: D0 2F 00 00
+#
+name: User_EQ_Music
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: 50 AF 00 00
+#
+name: Volume_100
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: 70 8F 00 00
+#
+name: Volume_25
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: 48 B7 00 00
+#
+name: Volume_50
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: 88 77 00 00
+#
+name: Volume_75
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: 08 F7 00 00
+#
+name: Volume_90
+type: parsed
+protocol: NECext
+address: 08 80 00 00
+command: F0 0F 00 00

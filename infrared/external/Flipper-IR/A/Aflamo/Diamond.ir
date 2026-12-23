@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00
+#
+name: Grond_helderheid
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 19 00 00 00
+#
+name: Grond_kleur
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 00 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: Temperatuur
+type: raw
+frequency: 38888
+duty_cycle: 0.330000
+data: 8743 4521 549 573 536 573 549 573 549 573 1098 573 549 573 549 1678 549 1678 549 1678 549 1678 549 1678 549 1678 549 1678 549 1678 549 573 549 1678 549 1678 549 1678 549 1678 549 1678 549 573 549 573 549 573 549 573 549 573 549 573 549 573 549 573 549 1678 549 1678 549 1678 549 40266 7482 2259 465 95574 3083 4104 445 96135 8870 2257 549 200000
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Verwarming
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1E 00 00 00
+#
+name: Vlam_helderheid
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0A 00 00 00
+#
+name: Vlam_kleur
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: Vlam_snelheid
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00

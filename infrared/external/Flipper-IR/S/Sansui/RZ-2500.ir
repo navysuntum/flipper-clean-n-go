@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 1B 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 02 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 03 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 00 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 00 00 00 00
+#
+name: Am_Fm_Toggle
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 07 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 1B 00 00 00
+#
+name: Input_Deck_A
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 0B 00 00 00
+#
+name: Input_Deck_B
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 13 00 00 00
+#
+name: Input_program
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 06 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 06 00 00 00
+#
+name: Input_VCR_A
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 0E 00 00 00
+#
+name: Input_VCR_B
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 0F 00 00 00

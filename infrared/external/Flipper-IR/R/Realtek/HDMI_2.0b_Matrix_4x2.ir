@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input_1_Monitor_1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: Input_1_Monitor_2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 07 00 00 00
+#
+name: Input_2_Monitor_1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: Input_2_Monitor_2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 09 00 00 00
+#
+name: Input_3_Monitor_1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: Input_3_Monitor_2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0A 00 00 00
+#
+name: Input_4_Monitor_1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Input_4_Monitor_2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1F 00 00 00

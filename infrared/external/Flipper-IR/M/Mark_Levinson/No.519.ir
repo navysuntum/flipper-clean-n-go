@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 84 44 00 00
+command: C7 38 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 84 44 00 00
+command: C7 38 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 84 44 00 00
+command: 37 C8 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 84 44 00 00
+command: 38 C7 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 84 44 00 00
+command: 36 C9 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 84 44 00 00
+command: D1 2E 00 00
+#
+name: Stop_Eject
+type: parsed
+protocol: NECext
+address: 84 44 00 00
+command: 3A C5 00 00

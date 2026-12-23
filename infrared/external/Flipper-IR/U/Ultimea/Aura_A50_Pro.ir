@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 2A D5 00 00
+#
+name: Game
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 8D 72 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 7E 81 00 00
+#
+name: MUSIK
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 8A 75 00 00
+#
+name: Night
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 8E 71 00 00
+#
+name: Sport
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 8C 73 00 00
+#
+name: Stimme
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 8B 74 00 00

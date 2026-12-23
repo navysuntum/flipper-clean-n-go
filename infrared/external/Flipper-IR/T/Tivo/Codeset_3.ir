@@ -1,0 +1,260 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 21 D3 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 23 D3 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 44 B3 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 36 C3 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 31 C3 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 30 C3 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2F D3 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2E D3 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2D D3 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2C D3 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2B D3 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2A D3 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 29 D3 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 28 D3 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 1F E3 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 1E E3 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: F0 03 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 8D 73 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 16 E3 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 15 E3 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 19 E3 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 17 E3 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 14 E3 00 00
+#
+name: Advance_-
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 27 D3 00 00
+#
+name: Blue_B
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 61 93 00 00
+#
+name: Clear
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 32 C3 00 00
+#
+name: Enter_last
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 33 C3 00 00
+#
+name: FBak
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 22 D3 00 00
+#
+name: FFWD
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 24 D3 00 00
+#
+name: Green_D
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 63 93 00 00
+#
+name: i
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 13 E3 00 00
+#
+name: List
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 46 B3 00 00
+#
+name: Live_Tv
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 11 E3 00 00
+#
+name: Netflix
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 70 83 00 00
+#
+name: Rec
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 20 D3 00 00
+#
+name: Red_C
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 62 93 00 00
+#
+name: Skip
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 8E 73 00 00
+#
+name: Skip_back
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 26 D3 00 00
+#
+name: Slow
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 25 D3 00 00
+#
+name: Thumb_down
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 18 E3 00 00
+#
+name: Thumb_up
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 1A E3 00 00
+#
+name: Tivo
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: F0 03 00 00
+#
+name: Yellow_A
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 60 93 00 00

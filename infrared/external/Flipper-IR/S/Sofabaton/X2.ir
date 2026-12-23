@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 10 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 02 FD 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 01 FE 00 00
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 03 FC 00 00
+#
+name: Menu
+type: raw
+frequency: 38287
+duty_cycle: 0.330000
+data: 4414 4510 548 1688 1115 1688 548 563 548 563 548 563 548 562 548 563 548 1688 548 1688 548 1687 548 562 548 562 548 562 548 562 548 562 548 562 548 1687 548 562 548 1687 548 1687 548 562 548 562 548 562 548 1687 548 562 548 1687 548 562 548 562 548 1687 548 1687 548 1687 548 200000
+#
+name: Back
+type: raw
+frequency: 23172
+duty_cycle: 0.330000
+data: 3625 4515 430 1693 431 1693 431 1693 432 568 433 568 434 568 434 568 435 568 435 1693 434 1693 433 1693 434 568 435 568 435 568 436 568 436 568 436 1693 435 1693 435 568 436 568 437 1693 436 568 437 568 438 568 438 568 438 568 438 1693 437 1693 437 568 438 1693 437 1693 437 1693 437 200000
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 51 AD 00 00
+command: 01 FE 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 51 AD 00 00
+command: 02 FD 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 51 AD 00 00
+command: 1F E0 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 51 AD 00 00
+command: 03 FC 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 51 AD 00 00
+command: 00 FF 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 51 AD 00 00
+command: 0A F5 00 00

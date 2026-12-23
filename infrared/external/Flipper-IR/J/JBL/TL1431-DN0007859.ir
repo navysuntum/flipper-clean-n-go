@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: AB 54 00 00
+#
+name: Yellow
+type: raw
+frequency: 38032
+duty_cycle: 0.330000
+data: 58 11104 564 95964 8938 2235 559 95969 8938 2235 549 200000
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: BA 45 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: B9 46 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 02 FD 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C8 37 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C1 3E 00 00
+#
+name: Volume_up
+type: raw
+frequency: 38008
+duty_cycle: 0.330000
+data: 271 10886 239 96209 8932 2241 564 95884 8932 2252 543 95894 8922 2235 559 95862 8938 2235 559 95857 8938 2235 559 95883 8922 2235 559 95878 8932 2236 564 95873 8932 2236 559 95873 8932 2236 559 95873 8932 2236 554 95867 8932 2236 549 200000
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: F2 0D 00 00
+#
+name: Power
+type: raw
+frequency: 38022
+duty_cycle: 0.330000
+data: 8922 2235 559 95921 8932 2236 559 95937 8938 2235 564 95926 8932 2252 548 95932 8922 2235 564 95921 8932 2236 564 95910 8938 2235 559 95910 8932 2236 559 95905 8932 2236 564 95900 8932 2236 559 95915 8927 2235 559 95910 8927 2251 543 95915 8927 2241 559 95921 8932 2236 559 95910 8927 2235 559 95910 8932 2236 559 95910 8927 2235 575 95889 8932 2236 559 95915 8927 2235 559 95905 8938 2235 559 95910 8927 2235 559 95915 8932 2236 559 95926 8927 2241 559 95931 8932 2236 554 200000

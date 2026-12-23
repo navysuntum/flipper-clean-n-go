@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 79 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 02 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 03 00 00 00
+#
+name: Input_Line
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 3A 00 00 00
+#
+name: Input_Tape3
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 77 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 79 00 00 00
+#
+name: Input_Digi1
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 70 00 00 00
+#
+name: Input_Digi2
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 71 00 00 00
+#
+name: Input_Digi3
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 72 00 00 00
+#
+name: Input_Digi4
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 73 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 04 00 00 00
+#
+name: Input_source
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 74 00 00 00
+#
+name: Input_tape1
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 75 00 00 00
+#
+name: Input_tape2
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 76 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 78 00 00 00

@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: raw
+frequency: 38064
+duty_cycle: 0.330000
+data: 629 1584 512 1690 544 1696 549 576 549 571 549 571 544 576 549 1696 549 1691 544 576 549 571 549 1696 549 1696 549 1691 544 1696 549 571 549 1691 544 38725 8944 2266 544 200000
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C2 BD 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C1 BE 00 00
+#
+name: Red
+type: raw
+frequency: 33707
+duty_cycle: 0.330000
+data: 8485 5008 522 598 154 2112 2266 304011 8944 2266 544 200000
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6D 92 00 00
+#
+name: Play_pause
+type: raw
+frequency: 38446
+duty_cycle: 0.330000
+data: 8992 4512 544 1696 549 1696 549 1691 544 1696 549 1696 549 1691 544 1696 341 200000
+#
+name: Reverse
+type: raw
+frequency: 39227
+duty_cycle: 0.330000
+data: 8976 4512 549 1691 549 1691 544 1696 549 1696 549 1691 544 1696 549 1696 549 571 544 1696 549 571 544 576 549 571 549 571 549 571 549 571 549 571 549 571 549 571 549 1696 549 1696 549 571 549 1696 549 1691 544 576 549 1691 522 200000
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: A4 DB 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00

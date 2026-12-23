@@ -1,0 +1,224 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 08 F7 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 05 FA 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 09 F6 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 42 BD 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 43 BC 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 06 F9 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 08 F7 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 05 FA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 07 F8 00 00
+#
+name: Amp1
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 80 7F 00 00
+#
+name: Amp2
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 81 7E 00 00
+#
+name: Call
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 0C F3 00 00
+#
+name: Cd
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 02 FD 00 00
+#
+name: Digital_2
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 45 BA 00 00
+#
+name: Fm
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 4E B1 00 00
+#
+name: Fm_am
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 0A F5 00 00
+#
+name: Next
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 00 FF 00 00
+#
+name: Phono
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 01 FE 00 00
+#
+name: Preset
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 0D F2 00 00
+#
+name: Previous
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 04 FB 00 00
+#
+name: Radios
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 01 FE 00 00
+#
+name: Rgb1
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 8A 75 00 00
+#
+name: Rgb2
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 8B 74 00 00
+#
+name: Scanning
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 0F F0 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 41 BE 00 00
+#
+name: Tape1
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 13 EC 00 00
+#
+name: Tape2
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 04 FB 00 00
+#
+name: Tapemonitor
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 04 FB 00 00
+#
+name: Tuner
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 03 FC 00 00
+#
+name: Tuner_band
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 0A F5 00 00
+#
+name: Tuner_input
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 03 FC 00 00
+#
+name: Tuning
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 4D B2 00 00
+#
+name: Video_aux
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 10 EF 00 00
+#
+name: Video1
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 10 EF 00 00
+#
+name: Video2
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 11 EE 00 00
+#
+name: Video3
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 12 ED 00 00
+#
+name: Video4
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 09 F6 00 00

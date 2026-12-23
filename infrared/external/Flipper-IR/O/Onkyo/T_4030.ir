@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_right
+type: raw
+frequency: 39245
+duty_cycle: 0.330000
+data: 8976 4485 544 576 549 1680 549 576 549 576 549 1680 549 576 549 1675 549 1675 549 1675 549 576 549 1680 549 576 549 581 549 1675 549 576 549 576 549 1675 549 576 549 1680 549 576 549 581 549 576 549 576 549 1675 549 576 549 1680 549 576 549 1680 549 1680 549 1680 549 200000
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 25 00 00
+command: 4D B2 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: D2 25 00 00
+command: 84 7B 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 25 00 00
+command: 04 FB 00 00

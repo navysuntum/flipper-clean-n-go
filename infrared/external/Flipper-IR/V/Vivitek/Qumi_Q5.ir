@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C2 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C5 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C5 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C2 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 8F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 89 00 00 00
+#
+name: Channel
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C1 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 8C 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 87 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C5 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: CD 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C2 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C4 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C5 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C3 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C1 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 81 00 00 00

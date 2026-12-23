@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 12 36 00 00
+command: 0B F4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 12 36 00 00
+command: 09 F6 00 00
+#
+name: Volume_up
+type: raw
+frequency: 44232
+duty_cycle: 0.330000
+data: 7325 2267 507 96278 8981 2266 553 96303 8980 2262 553 96290 8980 2261 552 96290 8982 2261 553 96289 8980 2261 552 96284 8980 2261 553 96286 8980 2261 552 96277 8978 2261 553 96271 8979 2261 552 96278 8978 2260 553 96282 8979 2261 552 96284 8979 2260 553 96284 8978 2261 552 96286 8980 2260 552 200000
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 12 36 00 00
+command: 04 FB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 12 36 00 00
+command: 01 FE 00 00

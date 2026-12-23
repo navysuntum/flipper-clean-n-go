@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 54 00 00 00
+#
+name: Play_pause
+type: raw
+frequency: 37976
+duty_cycle: 0.330000
+data: 1658 11931 549 576 554 571 554 576 554 1696 549 576 554 571 554 571 554 576 554 1696 549 1701 554 1702 554 571 549 1701 554 1702 554 1696 549 1707 544 570 549 576 554 1696 549 1701 554 1702 554 571 549 576 554 576 554 1702 554 1696 549 576 554 571 554 576 549 1696 549 1701 554 1702 549 40293 9002 2278 560 96672
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 4A 00 00 00
+#
+name: Volume_down
+type: raw
+frequency: 37789
+duty_cycle: 0.330000
+data: 9029 4565 554 571 554 571 549 576 554 1702 549 576 421 704 234 891 101 1056 1157 1072 101 2176 2277 186560
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: raw
+frequency: 37953
+duty_cycle: 0.330000
+data: 9061 4549 533 571 554 571 554 571 554 1702 554 571 554 571 549 576 421 704 74 193296
+#
+name: Menu
+type: raw
+frequency: 32132
+duty_cycle: 0.330000
+data: 9056 2277 554 96704 8981 2277 544 96677 8997 2277 554 96678 9002 2272 549 146576
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1A 00 00 00
+#
+name: Back
+type: raw
+frequency: 37871
+duty_cycle: 0.330000
+data: 634 1616 144 2069 394 1862 554 1702 549 576 554 1702 554 576 522 1702 554 571 554 576 554 576 554 571 554 1702 554 571 549 1701 554 571 522 1728 554 1702 528 1728 320 257578
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 53 00 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 37547
+duty_cycle: 0.330000
+data: 565 96677 8970 2278 554 96656
+#
+name: Ok
+type: raw
+frequency: 37941
+duty_cycle: 0.330000
+data: 1626 9718 528 96661 176 11098 544 96661 8997 2272 544 96661 8997 2277 554 96656 8997 2272 549 96661 9002 2272 549 96667 8997 2277 554 96662 1893 9392 74 97110 437 108053
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 51 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 50 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0B 00 00 00
+#
+name: 6D
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0F 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0C 00 00 00

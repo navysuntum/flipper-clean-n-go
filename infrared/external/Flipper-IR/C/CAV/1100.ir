@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 13 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 12 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 11 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 4A 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 50 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 57 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 51 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 5F 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 4F 00 00 00

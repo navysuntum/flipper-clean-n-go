@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 19 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 19 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 0E 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 5B 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 16 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 06 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 1D 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 1E 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 44 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 5B 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 14 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 14 00 00 00
+#
+name: Album_down
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 1B 00 00 00
+#
+name: Album_up
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 17 00 00 00
+#
+name: Band
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 0E 00 00 00
+#
+name: Chapter_Down
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 13 00 00 00
+#
+name: Equalizer
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 1C 00 00 00
+#
+name: Function
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 18 00 00 00
+#
+name: Ipod
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 1A 00 00 00
+#
+name: Playlist_Down
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 4A 00 00 00
+#
+name: Playlist_Up
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 45 00 00 00
+#
+name: Program
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 44 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 0A 00 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 01 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 04 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: NEC
+address: FF 00 00 00
+command: 0F 00 00 00

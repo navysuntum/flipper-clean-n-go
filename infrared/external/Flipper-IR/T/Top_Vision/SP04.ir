@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: B0 01 00 00
+command: B7 48 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: B0 01 00 00
+command: B2 4D 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: B0 01 00 00
+command: B8 47 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: B0 01 00 00
+command: B0 4F 00 00

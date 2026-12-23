@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 944 858 919 854 919 858 1808 854 919 858 919 854 919 1748 1832 858 919 854 919 858 919 854 920 90643 944 854 944 833 944 808 1858 829 944 829 948 829 944 1747 1808 854 923 854 919 854 919 833 944 93000
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 16 E9 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 15 EA 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 14 EB 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 17 E8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 18 E7 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 0F F0 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 10 EF 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 11 EE 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 13 EC 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 86 61 00 00
+command: 12 ED 00 00
+#
+name: Volume_down
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 940 862 915 858 919 858 1803 858 919 887 940 833 919 858 915 1747 1807 858 915 858 915 1747 919 93000
+#
+name: Mute
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 944 858 944 829 919 858 1833 858 915 862 940 833 915 858 919 858 919 1743 944 833 1808 854 973 90616 915 858 915 887 915 862 1803 858 919 858 915 858 920 857 915 858 919 1743 919 858 1858 833 919 93000
+#
+name: Volume_up
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 944 858 919 854 919 858 1803 858 919 858 919 858 944 858 919 1743 1808 858 915 858 919 858 919 93000
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 20 9F 00 00
+command: 1A E5 00 00
+#
+name: Input_next
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 944 858 944 829 949 824 1837 829 919 854 923 854 948 1743 1808 855 918 858 944 829 919 859 944 90614 973 829 944 829 919 833 1833 833 940 883 919 858 944 1719 1808 854 948 829 919 833 940 858 919 93000
+#
+name: Input_previous
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 940 858 919 858 915 858 1808 858 915 887 919 854 919 1743 1808 858 919 854 919 858 919 1743 919 89781 940 833 915 858 919 858 1833 858 944 830 919 858 915 1747 1833 829 944 833 919 858 915 1772 919 93000
+#
+name: Power_Toggle
+type: parsed
+protocol: NECext
+address: 20 9F 00 00
+command: 1A E5 00 00

@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 12 1E 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 42 17 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 56 1C 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 54 17 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 40 13 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 47 1F 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 02 A2 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 04 A4 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 05 A5 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 03 A3 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 01 A1 00 00
+#
+name: CISZEJ
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 15 0C 00 00
+#
+name: DWOJKA
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 02 A2 00 00
+#
+name: GLOSNIEJ
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 1F 00 00 00
+#
+name: JEDYNKA
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 01 A1 00 00
+#
+name: RADIO_DAB
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 53 14 00 00
+#
+name: Radio_FM
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 41 1B 00 00
+#
+name: RADIO_INTERNET
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 1F 06 00 00
+#
+name: RADIO_KATOWICE
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 05 A5 00 00
+#
+name: RADIO_KRAKOW
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 04 A4 00 00
+#
+name: TROJKA
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 03 A3 00 00
+#
+name: WEJSCIE_AUX
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 53 0A 00 00
+#
+name: WYCISZ
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 0B 2A 00 00
+#
+name: ZAL_WYL
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 17 15 00 00

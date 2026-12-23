@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 16 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 15 00 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 37897
+duty_cycle: 0.330000
+data: 9098 2278 549 96357 9029 2277 549 96336 48 11274 16 200000
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 00 00 00 00

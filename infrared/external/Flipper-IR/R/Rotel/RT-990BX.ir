@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 6B 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 7B 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 6F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 7F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 03 00 00
+#
+name: 10
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 4B 00 00
+#
+name: 11
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 4F 00 00
+#
+name: 12
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 53 00 00
+#
+name: 13
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 57 00 00
+#
+name: 14
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 5F 00 00
+#
+name: 15
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 63 00 00
+#
+name: 16
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 67 00 00
+#
+name: Auto_Tune
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 0B 00 00
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 0F 00 00
+#
+name: Power_Toggle
+type: parsed
+protocol: NECext
+address: 52 A0 00 00
+command: F5 03 00 00

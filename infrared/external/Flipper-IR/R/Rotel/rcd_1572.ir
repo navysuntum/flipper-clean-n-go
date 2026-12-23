@@ -1,0 +1,194 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 13 EC 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 0F F0 00 00
+#
+name: 0
+type: raw
+frequency: 38049
+duty_cycle: 0.330000
+data: 245 128 293 106437 8901 2251 544 95424 8906 2256 544 95429 3152 106 101 155 21 200000
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 17 E8 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 15 EA 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 11 EE 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 1B E4 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 19 E6 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 0D F2 00 00
+#
+name: 3
+type: raw
+frequency: 38378
+duty_cycle: 0.330000
+data: 8912 2250 549 95381 8885 2251 544 95402 53 200000
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 1D E2 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 09 F6 00 00
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 80 7F 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 98 67 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 1E E1 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 0A F5 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 0E F1 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 1A E5 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 87 78 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 88 77 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 4C B3 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 4E B1 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 4A B5 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 4F B0 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38876
+duty_cycle: 0.330000
+data: 288 106 106 646 362 160 522 70 389 101 21 1685 544 576 549 571 544 570 544 1685 544 570 549 1680 549 1680 549 571 544 1680 544 42896 8896 2250 544 95354 8906 2251 544 95365 8906 2251 549 95360 8901 2256 544 95360 8912 2245 544 95365 8906 2251 544 95365 8906 2251 549 95355 8906 2251 544 95354 8906 2251 544 95344 8901 2251 544 95344 8906 2251 544 307621 8912 4474 544 1680 544 1685 544 570 549 565 544 570 544 570 544 570 544 1690 544 570 549 1680 544 570 544 570 544 1680 544 570 544 570 549 576 544 1685 544 1685 544 570 549 1680 549 571 544 570 544 1685 544 576 544 570 544 570 544 1680 544 570 544 1685 544 1685 544 570 549 1680 544 42901 8912 2250 544 95370 8906 2251 544 314506 8906 4480 544 1680 544 1680 544 570 544 570 549 565 544 570 544 570 549 1685 549 565 544 1685 544 570 544 570 544 1680 544 570 544 570 549 571 544 1680 544 1680 544 570 544 1685 544 570 549 565 544 1680 544 576 544 570 544 570 544 1685 544 570 549 1680 544 1685 544 570 549 1680 544 42896 8906 2251 549 95355 8906 2251 544 95354 8906 2251 544 95344 8906 2251 544 306048 8906 4480 544 1680 544 1680 544 570 544 570 544 570 544 570 549 571 544 1690 544 570 544 1685 544 570 544 570 544 1685 544 570 549 565 544 576 544 1685 544 1685 549 565 544 1680 544 570 544 570 549 1680 549 576 544 570 549 565 544 1680 544 570 544 1685 544 1685 544 570 549 1680 544 42901 8906 2251 549 95371 8906 2256 544 95365 8906 2251 549 95360 8906 2256 544 95354 8906 2251 544 95354 8901 2251 544 95354 8901 2251 544 200000
+#
+name: 10
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 16 E9 00 00
+#
+name: Open_Close
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 10 EF 00 00
+#
+name: pauze
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 0B F4 00 00
+#
+name: Program
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 03 FC 00 00
+#
+name: Random
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 00 FF 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 01 FE 00 00
+#
+name: Time
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 02 FD 00 00

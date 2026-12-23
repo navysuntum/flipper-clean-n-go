@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: raw
+frequency: 39223
+duty_cycle: 0.330000
+data: 4522 939 784 234 1696 106 106 4576 549 1680 549 565 544 565 544 565 544 570 549 565 549 565 549 571 544 570 549 1680 549 1680 544 1685 549 1680 549 1680 544 1685 549 1685 549 1680 549 1680 544 1685 549 1680 549 1680 544 565 544 570 544 570 544 565 544 570 544 570 549 565 549 565 549 1680 544 1685 544 1685 544 40192 8933 2256 544 200000
+#
+name: Power_on
+type: raw
+frequency: 37337
+duty_cycle: 0.330000
+data: 629 571 7653 4528 544 1685 549 565 544 565 544 570 544 570 549 565 549 565 416 704 154 960 26 390 128 200000
+#
+name: Blue
+type: raw
+frequency: 38335
+duty_cycle: 0.330000
+data: 8976 2256 549 95973 8928 2256 549 95995 8944 2256 549 95989 8949 2251 544 203738 8938 2256 549 200000
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0D 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1E 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1B 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 05 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0C 00 00 00

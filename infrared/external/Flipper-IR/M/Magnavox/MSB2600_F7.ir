@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 84 F3 00 00
+command: F1 0E 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 84 F3 00 00
+command: 13 EC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 84 F3 00 00
+command: 0F F0 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 84 F3 00 00
+command: 12 ED 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 84 F3 00 00
+command: 01 FE 00 00
+#
+name: Bt_pair
+type: parsed
+protocol: NECext
+address: 84 F3 00 00
+command: 1F E0 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 84 F3 00 00
+command: FB 04 00 00
+#
+name: Input_line_in
+type: parsed
+protocol: NECext
+address: 84 F3 00 00
+command: F2 0D 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 84 F3 00 00
+command: F3 0C 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NECext
+address: 84 F3 00 00
+command: F1 0E 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: 84 F3 00 00
+command: F5 0A 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: 84 F3 00 00
+command: F0 0F 00 00
+#
+name: News
+type: parsed
+protocol: NECext
+address: 84 F3 00 00
+command: FA 05 00 00
+#
+name: Standard
+type: parsed
+protocol: NECext
+address: 84 F3 00 00
+command: FC 03 00 00

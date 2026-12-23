@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Dreambox
+type: parsed
+protocol: NECext
+address: 82 FF 00 00
+command: 07 F8 00 00
+#
+name: DVD_Player
+type: raw
+frequency: 38299
+duty_cycle: 0.330000
+data: 2239 11222 527 566 554 1670 559 566 554 571 532 566 559 593 527 571 532 1697 532 1692 532 1697 532 1697 532 1692 527 1697 532 1697 532 1697 532 1697 532 1697 532 593 532 572 532 1697 554 571 559 593 506 603 516 598 532 593 506 1696 532 1697 527 598 532 1697 527 1697 532 1697 532 1697 532 38038 8943 2246 559 96107 8964 2252 532 96118 8948 2262 533 200000
+#
+name: EliteDesk
+type: parsed
+protocol: NECext
+address: 82 FF 00 00
+command: 08 F7 00 00
+#
+name: MiniPC_TV
+type: parsed
+protocol: NECext
+address: 82 FF 00 00
+command: 0A F5 00 00

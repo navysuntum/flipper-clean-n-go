@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 5A A5 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 6B 94 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 9C 63 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 7E 81 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 2E D1 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 4D B2 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 3B C4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 2B D4 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 4A B5 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 2C D3 00 00
+#
+name: Menu
+type: raw
+frequency: 39041
+duty_cycle: 0.330000
+data: 9024 4522 554 576 554 587 544 576 554 576 554 571 554 571 554 571 549 576 554 1696 554 1696 554 576 554 1696 554 1696 549 1701 554 571 549 1701 554 1696 554 576 554 1696 549 1696 554 1696 554 1696 554 576 554 576 554 571 549 1701 554 576 554 571 368 757 288 837 186 2064 341 1909 314 200000
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 3A C5 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 38687
+duty_cycle: 0.330000
+data: 4469 101 128 8837 554 576 554 576 554 576 554 576 554 576 554 571 554 571 549 576 549 1701 554 1696 554 576 554 1696 549 1701 554 1696 549 576 554 1696 554 1696 554 576 554 1696 554 1702 554 571 554 1696 554 576 554 576 554 576 554 1696 554 576 554 576 554 1696 549 576 549 1701 554 1696 554 42411 8997 2272 554 96528 8997 2272 554 200000
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 2A D5 00 00

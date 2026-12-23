@@ -1,0 +1,308 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 1D E2 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 19 E6 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 18 E7 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 1D E2 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 16 E9 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 15 EA 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 01 FE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 17 E8 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 09 F6 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 1D E2 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 08 F7 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 0A F5 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 01 FE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 05 FA 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 05 FA 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 2B D4 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 93 6C 00 00
+#
+name: BASS_-
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 8F 70 00 00
+#
+name: Bypass
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 1F E0 00 00
+#
+name: Cd
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 26 D9 00 00
+#
+name: Direction_select
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 09 F6 00 00
+#
+name: Dvd-1
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 20 DF 00 00
+#
+name: Dvd-2
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 21 DE 00 00
+#
+name: Effect_down
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 1B E4 00 00
+#
+name: Effect_up
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 1A E5 00 00
+#
+name: Game
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 28 D7 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 0F F0 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 0E F1 00 00
+#
+name: Input_cd_dts
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 0F F0 00 00
+#
+name: Input_dss
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 12 ED 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 11 EE 00 00
+#
+name: Input_Input_1
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 309 747 305 772 284 1746 305 1770 309 1746 283 1771 280 722 305 1746 309 1746 330 747 309 1725 300 751 330 1746 280 751 305 747 305 40931 313 747 304 747 334 1721 305 1771 284 1771 284 718 334 1720 305 772 280 751 305 1750 305 747 305 1750 305 747 305 1750 305 1771 280 40963 305 747 308 722 305 1745 309 1766 309 1725 330 1696 305 747 334 1721 305 1771 280 772 284 1746 309 747 305 1745 309 747 305 722 359 40905 334 723 333 722 330 1721 309 1746 330 1696 334 722 305 1770 284 747 330 722 334 1720 305 747 309 1746 305 772 284 1746 305 1745 280 93000
+#
+name: Input_INPUT_2
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 309 751 301 747 309 1741 284 1770 284 1746 305 752 330 1745 309 1741 284 1750 305 772 280 1750 330 718 284 1770 309 722 305 746 330 40936 305 776 305 718 284 1771 309 1746 280 1771 309 1725 305 747 330 722 305 772 284 1771 309 718 309 1741 284 774 279 1770 284 1771 284 40961 305 747 309 722 300 1750 330 1746 284 1771 309 743 284 1771 305 1746 284 1746 334 747 280 1741 313 743 284 1771 305 747 309 747 280 40962 330 697 330 726 305 1771 280 1750 305 1746 333 1742 284 747 309 747 305 771 284 1717 305 751 305 1771 309 722 305 1750 330 1721 334 93000
+#
+name: Input_Input_3
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 309 772 280 773 283 1771 280 1775 280 1771 284 1771 280 1771 309 1717 280 1775 304 747 309 1746 280 772 309 1745 309 743 309 747 280 39938 305 772 305 747 309 1746 283 1771 280 1771 309 747 280 747 280 772 280 776 304 1746 284 772 280 1771 309 747 280 1771 284 1771 280 41962 280 772 280 772 284 1771 284 1770 305 1746 284 1771 280 1746 280 1771 285 1770 280 772 309 1746 280 751 305 1750 300 773 283 747 305 39934 334 726 305 747 305 1750 304 1746 305 1750 305 743 284 768 284 772 284 747 305 1771 284 747 330 1721 334 722 334 1742 284 1721 305 93000
+#
+name: Input_Input_4
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 338 722 305 747 334 1691 330 1725 305 1746 309 747 330 722 305 751 305 772 280 1771 284 1746 309 722 301 1750 305 751 305 747 305 42958 334 747 280 722 359 1692 309 1747 332 1721 330 1725 305 1746 305 1750 305 1746 309 743 334 747 309 1721 305 743 284 1771 309 1721 330 38938 334 743 284 743 284 1771 280 1750 330 1746 284 747 305 772 284 747 305 746 334 1721 305 1721 330 747 309 1721 334 743 284 768 309 42933 334 697 359 693 305 1750 331 1744 284 1745 330 1721 309 1746 305 1750 330 1720 305 751 305 722 359 1692 334 743 284 1746 305 1750 305 93000
+#
+name: Input_laserdisc
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 11 EE 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 0C F3 00 00
+#
+name: Input_television
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 10 EF 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 0D F2 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 10 EF 00 00
+#
+name: Input_vcr
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 13 EC 00 00
+#
+name: Input_video1
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 0D F2 00 00
+#
+name: Ld
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 22 DD 00 00
+#
+name: Pvr
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 27 D8 00 00
+#
+name: Sat
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 24 DB 00 00
+#
+name: Tape
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 29 D6 00 00
+#
+name: Treble
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 92 6D 00 00
+#
+name: Treble-
+type: parsed
+protocol: NECext
+address: 85 02 00 00
+command: 8E 71 00 00
+#
+name: Tuner
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 2A D5 00 00
+#
+name: Tv
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 23 DC 00 00
+#
+name: Vcr
+type: parsed
+protocol: NECext
+address: 82 0B 00 00
+command: 25 DA 00 00

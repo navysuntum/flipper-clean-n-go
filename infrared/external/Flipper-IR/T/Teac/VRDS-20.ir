@@ -1,0 +1,248 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 08 F7 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 05 FA 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 09 F6 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 16 E9 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 15 EA 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 14 EB 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 17 E8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 18 E7 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 0F F0 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 10 EF 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 11 EE 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 13 EC 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 12 ED 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 05 FA 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 09 F6 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 08 F7 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 43 BC 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 04 FB 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 07 F8 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 06 F9 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 00 FF 00 00
+#
+name: +10
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 1C E3 00 00
+#
+name: A-b
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 0E F1 00 00
+#
+name: Auto_space
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 0B F4 00 00
+#
+name: Check
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 1D E2 00 00
+#
+name: Clear
+type: raw
+frequency: 47631
+duty_cycle: 0.330000
+data: 26 155 191 -63 26 91 79 470 1546 310 148 422 101 200000
+#
+name: Delete
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 1B E4 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 5D A2 00 00
+#
+name: F_FWD
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 07 F8 00 00
+#
+name: F_REW
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 06 F9 00 00
+#
+name: Fader
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 43 BC 00 00
+#
+name: Fader_1
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 43 BC 00 00
+#
+name: Next_Index
+type: raw
+frequency: 38525
+duty_cycle: 0.330000
+data: 452 13004 516 572 506 624 426 699 479 619 532 598 532 598 532 572 564 1702 532 566 559 1702 532 572 564 577 527 1707 548 1702 532 1702 554 571 532 566 559 1702 532 1702 548 1681 559 1697 532 572 559 571 554 582 522 1712 543 582 522 566 559 571 554 582 522 1702 554 1675 559 1702 532 43238 1460 9745 548 95964 8938 2251 549 200000
+#
+name: Next_track
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 00 FF 00 00
+#
+name: Open_Close
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 0D F2 00 00
+#
+name: Prev_Index
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 1F E0 00 00
+#
+name: Previous_track
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 04 FB 00 00
+#
+name: Program
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 1A E5 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 0C F3 00 00
+#
+name: Single
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 40 BF 00 00
+#
+name: Time
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 0A F5 00 00

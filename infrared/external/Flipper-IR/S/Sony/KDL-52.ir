@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 24 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 27 00 00 00
+#
+name: Green
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 26 00 00 00
+#
+name: Red
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 25 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 1C 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 19 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 1B 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 75 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 74 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 13 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: C4 00 00 00
+command: 4B 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 60 00 00 00
+#
+name: Back
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 23 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 75 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 33 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 65 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 34 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 74 00 00 00
+#
+name: Power
+type: raw
+frequency: 20744
+duty_cycle: 0.330000
+data: 1639 123 277 649 995 649 458 649 922 624 485 624 971 649 415 624 512 649 743 675 468 650 419 650 495 649 372 25816 351 44616 1363 524 187 700 489 173 587 123 186 625 790 750 467 649 460 123 377 649 461 649 486 649 949 675 506 624 504 624 504 649 483 25791 584 447058 46 123 94 2630 122 1653 187 925 305 173 188 1051 539 649 952 649 502 624 497 624 1037 624 487 623 486 624 480 624 477 25788 2343 621 1172 621 574 621 1159 621 573 621 1118 620 547 621 522 621 1119 621 573 620 573 620 574 620 573 25786 2371 620 1160 620 574 620 1173 620 573 620 1172 620 573 620 574 620 1173 620 573 620 573 620 573 620 573 25785 2371 618 1173 618 574 618 1173 618 573 618 1172 617 573 618 573 617 1173 617 573 592 573 617 573 617 573 25783 2371 616 1172 616 573 616 1173 616 573 616 1172 616 573 616 573 616 1172 616 573 616 569 616 573 616 573 25782 2371 615 1172 615 573 615 1172 615 573 615 1172 615 573 615 573 615 1173 615 573 615 573 615 573 615 573 25782 2371 615 1172 615 573 615 1172 615 573 615 1172 615 573 615 573 615 1172 615 574 615 573 615 573 615 573 25756 2371 614 1173 614 574 614 1173 614 574 614 1173 614 573 614 574 614 1173 614 574 614 574 614 573 614 574 25781 2371 615 1173 615 573 615 1173 615 574 615 1173 615 574 615 574 615 1173 615 573 615 574 615 574 615 574 25782 2371 616 1173 616 574 616 1173 616 574 616 1173 616 574 616 574 616 1173 616 574 616 574 616 574 616 574 25784 2371 618 1173 618 573 618 1173 618 574 619 1173 619 574 619 573 619 1173 619 574 620 574 620 574 620 573 200000

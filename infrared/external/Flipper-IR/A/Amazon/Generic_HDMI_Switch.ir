@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: HDMI_4
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1F 00 00 00
+#
+name: HDMI_5
+type: raw
+frequency: 38409
+duty_cycle: 0.330000
+data: 629 1664 533 1707 549 1707 549 1707 549 1707 544 1706 544 1706 544 1706 544 581 549 576 549 576 549 1701 549 1701 544 581 549 576 549 581 549 576 549 1707 549 1707 549 576 544 581 549 1707 549 1707 549 1707 549 1701 549 39019 8944 2282 544 200000
+#
+name: HDMI_6
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: hdmi_7
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0E 00 00 00
+#
+name: Linux_PC
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Playstation_5
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0A 00 00 00
+#
+name: Windows_PC
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1B 00 00 00

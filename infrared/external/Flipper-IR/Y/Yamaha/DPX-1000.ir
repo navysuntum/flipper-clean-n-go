@@ -1,0 +1,272 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CD 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D0 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D0 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D5 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D0 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: E6 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: E5 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: E4 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: E3 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: E2 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: E1 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C0 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C1 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CD 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CC 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D3 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CD 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CF 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D0 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CE 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: CC 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C2 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C2 00 00 00
+#
+name: 2XPowerToggle
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C2 00 00 00
+#
+name: Aspect_Auto
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F0 00 00 00
+#
+name: Aspect_normal
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: EB 00 00 00
+#
+name: ASPECT_SMART_ZOOM
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F2 00 00 00
+#
+name: Aspect_Squeeze
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: EE 00 00 00
+#
+name: ASPECT_THROUGH
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: EF 00 00 00
+#
+name: Aspect_Thru_Squeeze
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F1 00 00 00
+#
+name: Aspect_zoom
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: EC 00 00 00
+#
+name: Input_a
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DA 00 00 00
+#
+name: Input_b
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DB 00 00 00
+#
+name: Input_component1
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F3 00 00 00
+#
+name: Input_component2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F6 00 00 00
+#
+name: Input_d4
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DD 00 00 00
+#
+name: Input_dvi
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: DC 00 00 00
+#
+name: Input_pc1
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F4 00 00 00
+#
+name: Input_pc2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F7 00 00 00
+#
+name: Input_s-video
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D8 00 00 00
+#
+name: Input_Tv1
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F5 00 00 00
+#
+name: Input_tv2
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: F8 00 00 00
+#
+name: Input_video
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: D9 00 00 00
+#
+name: Pattern
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: C9 00 00 00
+#
+name: Screen16_9
+type: parsed
+protocol: NEC
+address: D1 00 00 00
+command: EA 00 00 00

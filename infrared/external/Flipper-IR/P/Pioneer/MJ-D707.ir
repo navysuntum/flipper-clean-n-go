@@ -1,0 +1,230 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 90 00 00 00
+#
+name: Record
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: A-b
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Check
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Clear
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Edit_No
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Enter
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Fader
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Greater_ten
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Hi_Lite
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Medley
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Name
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Nameclip
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Next_track
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Pgm
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Prev_track
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Random
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: SynchroRec
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00
+#
+name: Timeskip
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 91 00 00 00

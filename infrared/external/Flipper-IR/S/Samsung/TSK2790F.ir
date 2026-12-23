@@ -1,0 +1,302 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 61 00 00 00
+#
+name: Info
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 1F 00 00 00
+#
+name: 0
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 11 00 00 00
+#
+name: 9
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0E 00 00 00
+#
+name: 8
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0D 00 00 00
+#
+name: 7
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0C 00 00 00
+#
+name: 6
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0A 00 00 00
+#
+name: 5
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 09 00 00 00
+#
+name: 4
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 08 00 00 00
+#
+name: 3
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 06 00 00 00
+#
+name: 2
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 05 00 00 00
+#
+name: 1
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 04 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 10 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0F 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 07 00 00 00
+#
+name: Menu
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 1A 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 13 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 02 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 02 00 00 00
+#
+name: Add
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 19 00 00 00
+#
+name: Aspect
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 3E 00 00 00
+#
+name: Auto-Program
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 3A 00 00 00
+#
+name: Caption
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 25 00 00 00
+#
+name: Dtv
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 43 00 00 00
+#
+name: Erase
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 18 00 00 00
+#
+name: F-Set
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 27 00 00 00
+#
+name: Fine_tune
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 17 00 00 00
+#
+name: Fine_Tune-
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 1B 00 00 00
+#
+name: Greater_100
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 23 00 00 00
+#
+name: Input_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 61 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 01 00 00 00
+#
+name: Input_select
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 68 00 00 00
+#
+name: Input_toggle
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 43 00 00 00
+#
+name: Input_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 60 00 00 00
+#
+name: Mode
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 1D 00 00 00
+#
+name: Mode-
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 1C 00 00 00
+#
+name: P-mode
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 1E 00 00 00
+#
+name: P-Std
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 28 00 00 00
+#
+name: Pip_input
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 24 00 00 00
+#
+name: Pip_move
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 22 00 00 00
+#
+name: Pip_size
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 2F 00 00 00
+#
+name: Pip_swap
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 21 00 00 00
+#
+name: Pip_toggle
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 20 00 00 00
+#
+name: Recall
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 1F 00 00 00
+#
+name: S-mode
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 29 00 00 00
+#
+name: S-Std
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 2B 00 00 00
+#
+name: Timer
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 16 00 00 00
+#
+name: Tv_video
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 01 00 00 00

@@ -1,0 +1,236 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 20 DF 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 93 6C 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 97 68 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: FA 05 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 9E 61 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 99 66 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 8F 70 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 9F 60 00 00
+#
+name: Am_Fm_Toggle
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: F9 06 00 00
+#
+name: Delay_Back
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 59 A6 00 00
+#
+name: Delay_center
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 30 CF 00 00
+#
+name: Delay_rear
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 2F D0 00 00
+#
+name: Input_6ch
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 20 DF 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 24 DB 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 8C 73 00 00
+#
+name: Input_digital
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 3F C0 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 0F F0 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 95 6A 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 91 6E 00 00
+#
+name: Input_video1
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 26 D9 00 00
+#
+name: Input_video2
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 90 6F 00 00
+#
+name: Input_video3
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 28 D7 00 00
+#
+name: Memory_scan
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: A4 5B 00 00
+#
+name: Night_Mode
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 3A C5 00 00
+#
+name: Pty
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 9A 65 00 00
+#
+name: Rds
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: CE 31 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 9B 64 00 00
+#
+name: Stereo
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 2C D3 00 00
+#
+name: Subwoofer_Toggle
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 96 69 00 00
+#
+name: Surround_Toggle
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 2D D2 00 00
+#
+name: Test_tone
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: EF 10 00 00
+#
+name: Volume_Back_Down
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 5B A4 00 00
+#
+name: Volume_Back_Up
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 5A A5 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: A1 5E 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: A0 5F 00 00
+#
+name: Volume_rear_down
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: A3 5C 00 00
+#
+name: Volume_rear_up
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: A2 5D 00 00
+#
+name: Volume_subdown
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 33 CC 00 00
+#
+name: Volume_subup
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 32 CD 00 00

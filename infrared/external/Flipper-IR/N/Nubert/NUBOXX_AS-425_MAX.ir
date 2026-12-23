@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 24 DB 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 02 FD 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 23 DC 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 14 EB 00 00
+#
+name: Hdmi
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 13 EC 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 22 DD 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 21 DE 00 00
+#
+name: Pair
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 15 EA 00 00
+#
+name: Tone
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 21 DE 00 00
+#
+name: Wide
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 22 DD 00 00

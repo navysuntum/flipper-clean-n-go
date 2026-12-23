@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: F_o_r_w_a_r_d
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 8E 71 00 00
+#
+name: M_e_n_u
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: C1 3E 00 00
+#
+name: N_a_v_i_g_a_t_e_d_o_w_n
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 90 6F 00 00
+#
+name: N_a_v_i_g_a_t_e_l_e_f_t
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 8D 72 00 00
+#
+name: N_a_v_i_g_a_t_e_r_i_g_h_t
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 8C 73 00 00
+#
+name: N_a_v_i_g_a_t_e_u_p
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: C5 3A 00 00
+#
+name: O_k
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 92 6D 00 00
+#
+name: P_l_a_y_P_a_u_s_e
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 91 6E 00 00
+#
+name: P_o_w_e_r
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: DC 23 00 00
+#
+name: R_e_v_e_r_s_e
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 8F 70 00 00

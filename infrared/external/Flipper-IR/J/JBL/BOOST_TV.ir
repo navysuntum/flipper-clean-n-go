@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C8 37 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C1 3E 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C7 38 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 84 74 00 00
+command: FF 00 00 00
+#
+name: Connect
+type: raw
+frequency: 32249
+duty_cycle: 0.330000
+data: 640 1664 2224 1157 3381 42272 9061 2283 554 96208
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: BA 45 00 00
+#
+name: feedback
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: EA 15 00 00
+#
+name: Tv
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: B1 4E 00 00
+#
+name: Virtual_surround
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: AE 51 00 00

@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 9C 63 00 00
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 80 7F 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C2 3D 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: D2 2D 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C3 3C 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: CE 31 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DE 21 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 9D 62 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DA 25 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 99 66 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 98 67 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DB 24 00 00
+#
+name: All_stereo
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 95 6A 00 00
+#
+name: Direct
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 94 6B 00 00
+#
+name: Input_1
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 85 7A 00 00
+#
+name: Input_2
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C7 38 00 00
+#
+name: Input_3
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C6 39 00 00
+#
+name: Mode_down
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 90 6F 00 00
+#
+name: Mode_up
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 8C 73 00 00
+#
+name: Spkr_presets
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: D6 29 00 00

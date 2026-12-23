@@ -1,0 +1,200 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 91 EF 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 99 E6 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 99 E6 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 69 96 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 56 A9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 55 AA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 54 AB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 53 AC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 52 AD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 51 AE 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: 7F 81 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: 7E 80 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 69 96 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00
+#
+name: Input_airplay
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 91 EF 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: BE C1 00 00
+#
+name: Input_neradio
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6F 11 00 00
+#
+name: Input_network
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 3F C0 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 65 1A 00 00
+#
+name: Input_pandora
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 85 FB 00 00
+#
+name: Input_qobuz
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 9E E0 00 00
+#
+name: Input_radiko
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 9A E4 00 00
+#
+name: Input_rhapsody
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 75 0B 00 00
+#
+name: Input_server
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6C 12 00 00
+#
+name: Input_spotify
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 8D F3 00 00
+#
+name: Input_suris_xm
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 81 FF 00 00
+#
+name: Input_unke
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 95 EB 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 55 00 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 72 0D 00 00
+#
+name: Mc_link
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: D5 AB 00 00

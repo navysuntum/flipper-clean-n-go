@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 8E 71 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: C3 3C 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 8F 70 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: C2 3D 00 00

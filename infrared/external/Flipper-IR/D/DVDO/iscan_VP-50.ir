@@ -1,0 +1,278 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 56 A9 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 40 BF 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 0B F4 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 0B F4 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 5B A4 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 02 FD 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 01 FE 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 43 BC 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 0B F4 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 02 FD 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 13 EC 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 0B F4 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 05 FA 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 01 FE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 42 BD 00 00
+#
+name: Aspect
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 55 AA 00 00
+#
+name: Aspect_4_3
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 45 BA 00 00
+#
+name: Aspect16_9
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 47 B8 00 00
+#
+name: Border
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 53 AC 00 00
+#
+name: Config
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 12 ED 00 00
+#
+name: Crop
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 54 AB 00 00
+#
+name: Curtain
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 08 F7 00 00
+#
+name: Display_profile
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 50 AF 00 00
+#
+name: Input_adjust
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 00 FF 00 00
+#
+name: Input_aspect_ratio
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 52 AD 00 00
+#
+name: Input_auto
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 4B B4 00 00
+#
+name: Input_comp1
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 4F B0 00 00
+#
+name: Input_comp2
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 14 EB 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 56 A9 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 57 A8 00 00
+#
+name: Input_hdmi3
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 58 A7 00 00
+#
+name: Input_hdmi4
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 59 A6 00 00
+#
+name: Input_rgbhv
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 5A A5 00 00
+#
+name: Input_s-video1
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 4E B1 00 00
+#
+name: Input_s-video2
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 04 FB 00 00
+#
+name: Input_sd1
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 10 EF 00 00
+#
+name: Input_video1
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 4A B5 00 00
+#
+name: Input_video2
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 0A F5 00 00
+#
+name: Output_setup
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 0E F1 00 00
+#
+name: Pan
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 07 F8 00 00
+#
+name: Picture_control
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 1A E5 00 00
+#
+name: Test_patterns
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 41 BE 00 00
+#
+name: Test_patterns_left
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 1B E4 00 00
+#
+name: Test_patterns_right
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 11 EE 00 00
+#
+name: Viewing_modes
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 51 AE 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 0C F3 00 00

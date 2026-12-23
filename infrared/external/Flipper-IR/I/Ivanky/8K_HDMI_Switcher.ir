@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: APPLE_TV
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 01 00 00 00
+#
+name: Organ
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00

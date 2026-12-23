@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 6A 00 00 00
+#
+name: Info
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2373 626 1170 626 570 626 570 626 570 626 1170 626 1170 626 1170 626 595 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 570 626 570 14426 2370 626 1170 626 570 626 570 626 570 626 1170 626 1170 626 1170 626 570 626 570 626 570 626 570 626 1195 626 570 626 570 626 570 626 1170 626 570 626 1170 626 570 626 570 14426
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 12 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00

@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 15 00 00 00
+#
+name: PowerOn
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 15 00 00 00
+#
+name: Blue
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 24 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 27 00 00 00
+#
+name: Green
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 26 00 00 00
+#
+name: Red
+type: raw
+frequency: 41064
+duty_cycle: 0.330000
+data: 608 224 122 326 69 277 149 224 224 122 53 624 1173 624 576 624 1178 619 570 630 570 624 1173 624 576 624 1173 624 1173 624 1178 619 570 624 1173 624 576 624 576 624 1173 19840 2373 624 1173 624 576 624 1173 624 576 624 570 624 1178 624 576 618 1173 624 1178 624 1173 624 570 624 1173 624 576 624 576 624 1173 19845 2378 624 1173 624 570 624 1178 624 576 624 576 624 1173 624 576 624 1178 624 1173 624 1173 624 576 624 1178 619 570 630 576 624 1173 19840 2373 624 1173 624 576 624 1173 624 570 624 570 624 1173 624 576 624 1173 624 1173 624 1173 624 570 624 1173 624 576 624 576 624 1173 19840 2378 624 1178 624 570 624 1173 624 576 624 576 624 1173 624 576 624 1173 624 1173 624 1178 619 570 624 1173 624 576 624 576 624 1173 200000
+#
+name: Forward
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 1C 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 19 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 1B 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: raw
+frequency: 40319
+duty_cycle: 0.330000
+data: 656 1173 677 176 245 651 576 624 576 624 1173 624 570 624 570 624 1173 624 576 624 576 624 576 624 576 25840 2373 629 1173 624 1173 624 576 624 576 624 1173 624 576 624 576 624 1178 619 570 624 570 630 570 630 570 25846 2373 624 1173 624 1178 624 570 630 576 618 1173 624 576 624 576 624 1173 624 576 624 576 624 576 624 576 200000
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: 1A 00 00 00
+command: 75 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 60 00 00 00
+#
+name: Back
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 23 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 75 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 33 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 65 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 34 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 74 00 00 00
+#
+name: Hdmi
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 25 00 00 00
+#
+name: Turn_on_off
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 15 00 00 00
+#
+name: YouView
+type: parsed
+protocol: SIRC15
+address: A4 00 00 00
+command: 5B 00 00 00

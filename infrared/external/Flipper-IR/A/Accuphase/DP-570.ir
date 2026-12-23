@@ -1,0 +1,194 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: CF 30 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 8F 70 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 83 7C 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: CE 31 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 86 79 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 8A 75 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 8E 71 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 85 7A 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 89 76 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 8D 72 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 84 7B 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 88 77 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 8C 73 00 00
+#
+name: Yellow
+type: raw
+frequency: 41489
+duty_cycle: 0.330000
+data: 8490 4251 522 1595 517 544 517 1595 517 539 517 539 512 1594 522 539 522 1590 517 544 517 1595 522 539 522 1595 522 1590 517 539 517 1595 522 539 522 1590 512 1594 522 1595 522 539 517 1595 517 539 517 1595 522 590093 0 3682304 0 0 0 0 0 0 0 17825792 39347 8960 4485 549 1707 549 1675 549 603 549 603 549 603 549 603 549 576 528 1706 549 1680 549 1680 549 603 549 1707 549 603 549 1680 549 1680 549 603 549 1680 533 619 538 608 549 603 549 603 544 602 549 603 549 1680 549 603 549 1680 549 1707 549 1680 549 1675 549 1701 544 1674 549 603 549 40123
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 87 78 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 8F 70 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 8B 74 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 8F 70 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: C3 3C 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: 8E 71 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 84 6C 00 00
+command: C2 3D 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: CF 30 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 8B 74 00 00
+#
+name: Clear
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: C3 3C 00 00
+#
+name: Level_+
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: D2 2D 00 00
+#
+name: Level_-
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: D3 2C 00 00
+#
+name: Next
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: 87 78 00 00
+#
+name: Open_Close
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: CD 32 00 00
+#
+name: Program
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: CB 34 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: CA 35 00 00
+#
+name: Sacd_cd
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: D1 2E 00 00
+#
+name: Time
+type: parsed
+protocol: NECext
+address: 83 6B 00 00
+command: C0 3F 00 00

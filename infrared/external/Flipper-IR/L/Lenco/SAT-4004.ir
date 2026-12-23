@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 0B 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 17 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 1B 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 1F 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 27 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 2B 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 2F 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 37 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 3B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 3F 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 5B 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 6B 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 73 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 73 00 00
+#
+name: Greater_100
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 33 00 00

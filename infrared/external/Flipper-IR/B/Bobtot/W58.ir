@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 5B A4 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 1A E5 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 07 F8 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 0E F1 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 0E F1 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 42 BD 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 1C E3 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 1A E5 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 41 BE 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 0E F1 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 02 FD 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 38100
+duty_cycle: 0.330000
+data: 9018 2294 549 95989 8997 2288 554 95984 8997 2288 549 95995 9002 2288 549 200000
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 07 F8 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 38100
+duty_cycle: 0.330000
+data: 9013 2293 549 96011 9002 2288 554 96011 8997 2293 549 95995 8997 2288 554 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 03 FC 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 14 EB 00 00
+#
+name: Center
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 5D A2 00 00
+#
+name: Echo_+
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 40 BF 00 00
+#
+name: Echo
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 05 FA 00 00
+#
+name: Front
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 01 FE 00 00
+#
+name: Mic_+
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 51 AE 00 00
+#
+name: Mic_-
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 56 A9 00 00
+#
+name: Sub
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 13 EC 00 00
+#
+name: Surround
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 00 FF 00 00

@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Off
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 2E 00 00 00
+#
+name: On
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 02 00 00 00

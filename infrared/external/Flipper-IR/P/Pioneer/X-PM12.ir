@@ -1,0 +1,230 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 0E 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 9E 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 44 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 44 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 90 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 91 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 92 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 92 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 92 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 1E 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 91 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 0A 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 4B 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 91 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 90 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 92 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 4A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 1C 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 1C 00 00 00
+#
+name: Album_down
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 4B 00 00 00
+#
+name: Album_up
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 4A 00 00 00
+#
+name: Clock
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 9D 00 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 9E 00 00 00
+#
+name: Eq
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: D7 00 00 00
+#
+name: Fm
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 0D 00 00 00
+#
+name: Input_Disc_Bt
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 0E 00 00 00
+#
+name: Input_usb_audio_in
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 38 00 00 00
+#
+name: Open_Close
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 53 00 00 00
+#
+name: P_bass
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 76 00 00 00
+#
+name: Preset_next
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 4A 00 00 00
+#
+name: Preset_Prev
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 4B 00 00 00
+#
+name: Program
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 97 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 95 00 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 95 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 91 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 19 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: A6 00 00 00
+command: 19 00 00 00

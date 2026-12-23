@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Power
+type: raw
+frequency: 24812
+duty_cycle: 0.330000
+data: 7335 4469 468 543 426 1658 468 543 469 543 470 1658 469 542 470 1658 427 1658 469 543 470 542 470 1658 469 1658 468 543 427 1658 469 1658 469 543 471 1658 470 1658 427 543 470 1658 470 543 470 542 471 1658 470 1658 470 542 471 543 472 1658 428 542 471 1658 470 1658 470 543 471 543 471 39938 7265 2238 465 95731 7336 2238 483 95729 7384 2238 413 95725 7621 2238 499 95728 7540 2238 455 200000

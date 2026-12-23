@@ -1,0 +1,344 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 9B 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 23 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 6F 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 6F 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 1B 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 1B 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 63 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF AF 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 0F 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 53 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 4F 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 4B 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 47 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 43 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 3F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 3B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 37 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF B3 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 1F 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 7B 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 77 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 77 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 5F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 2F 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 73 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 67 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 33 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 2B 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 63 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 1B 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 1B 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 6B 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 67 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 63 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 5F 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 5B 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 1F 00 00
+#
+name: 10
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF AF 00 00
+#
+name: Auto_scan
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 0B 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 13 00 00
+#
+name: Directory
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF BB 00 00
+#
+name: Favorite
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF B7 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 9B 00 00
+#
+name: Input_dab
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 8B 00 00
+#
+name: Input_fm
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 27 00 00
+#
+name: Input_Internet_Radio
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 8F 00 00
+#
+name: Input_ipod
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 9F 00 00
+#
+name: Input_music
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 93 00 00
+#
+name: Input_spotify
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF A3 00 00
+#
+name: Preset_next
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF CB 00 00
+#
+name: Preset_Prev
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF BF 00 00
+#
+name: Recall_Favorite
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF B3 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 07 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 83 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 7B 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 03 00 00
+#
+name: Snooze
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 97 00 00

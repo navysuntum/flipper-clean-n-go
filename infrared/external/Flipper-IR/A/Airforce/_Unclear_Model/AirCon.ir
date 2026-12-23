@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 09 00 00 00
+command: 00 50 00 00
+#
+name: Air
+type: parsed
+protocol: NECext
+address: DA 0D 00 00
+command: 20 51 00 00
+#
+name: Anion
+type: parsed
+protocol: NECext
+address: DA 9D 00 00
+command: 70 51 00 00
+#
+name: Down
+type: parsed
+protocol: NECext
+address: 5A 0D 00 00
+command: 00 50 00 00
+#
+name: Fan
+type: parsed
+protocol: NECext
+address: 5A 0E 00 00
+command: 00 50 00 00
+#
+name: Humid
+type: parsed
+protocol: NECext
+address: DA 0D 00 00
+command: 30 51 00 00
+#
+name: Light
+type: parsed
+protocol: NECext
+address: DA 0D 00 00
+command: 20 50 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 0A 0E 00 00
+command: 00 50 00 00
+#
+name: Save
+type: parsed
+protocol: NECext
+address: DA 9D 00 00
+command: F0 51 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: DA 0D 00 00
+command: 00 50 00 00
+#
+name: Swing
+type: raw
+frequency: 20618
+duty_cycle: 0.330000
+data: 97 13264 509 575 511 1706 475 601 475 1706 509 574 509 574 492 1679 534 573 534 573 511 1678 588 1704 562 1704 603 572 603 572 590 572 603 572 589 572 603 572 577 598 577 598 577 598 577 598 577 598 564 598 577 598 577 571 603 571 603 571 603 1703 603 571 603 1677 603 571 603 571 603 1677 603 571 603 200000
+#
+name: Up
+type: parsed
+protocol: NECext
+address: 5A 0E 00 00
+command: 00 50 00 00

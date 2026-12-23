@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 16 E9 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 06 F9 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 46 B9 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 47 B8 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 55 AA 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 15 EA 00 00
+#
+name: Power
+type: raw
+frequency: 38168
+duty_cycle: 0.330000
+data: 506 592 532 1729 532 598 532 598 532 1729 532 598 538 592 532 593 532 609 516 593 532 1724 532 593 532 1734 527 1729 532 593 532 598 532 598 532 598 532 598 532 1729 532 1729 538 592 532 593 532 593 532 1724 532 1724 532 1724 532 593 532 593 532 1729 532 1729 532 1729 532 43190 8959 2278 538 96155 8959 2278 532 96156 8959 2278 538 96150 8959 2278 532 96156 8959 2278 522 200000
+#
+name: Auto
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 10 EF 00 00
+#
+name: C1
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 04 FB 00 00
+#
+name: C2
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 40 BF 00 00
+#
+name: Fir
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 54 AB 00 00
+#
+name: Light
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 14 EB 00 00
+#
+name: Line
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 50 AF 00 00

@@ -1,0 +1,170 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: DA 25 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 86 79 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 8C 73 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 94 6B 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 88 77 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 28 D7 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 2A D5 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 29 D6 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 27 D8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 80 7F 00 00
+#
+name: Cbl_sat
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C0 3F 00 00
+#
+name: Cd
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 85 7A 00 00
+#
+name: Cd-r
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 85 7A 00 00
+#
+name: Dvd
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C2 3D 00 00
+#
+name: Ext1
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 2E D1 00 00
+#
+name: Fm
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 81 7E 00 00
+#
+name: Sat_input
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C0 3F 00 00
+#
+name: Tape1
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 8D 72 00 00
+#
+name: Tape2
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 91 6E 00 00
+#
+name: Tuning
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 82 7D 00 00
+#
+name: Vcr
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C1 3E 00 00
+#
+name: Video
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 84 7B 00 00
+#
+name: Video1
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: DD 22 00 00
+#
+name: Video2
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 8D 72 00 00
+#
+name: Video3
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C1 3E 00 00
+#
+name: Video4
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 30 CF 00 00
+#
+name: Video5
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 31 CE 00 00
+#
+name: Video6
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 1E E1 00 00

@@ -1,0 +1,314 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 0D F2 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 3F C0 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 3E C1 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 3D C2 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 5A A5 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 4C B3 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 0F F0 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 5F A0 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 4B B4 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 4D B2 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 49 B6 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 4A B5 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 4E B1 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 48 B7 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 46 B9 00 00
+#
+name: An1
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 54 AB 00 00
+#
+name: An2
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 59 A6 00 00
+#
+name: An3
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 3A C5 00 00
+#
+name: Arc
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 07 F8 00 00
+#
+name: Bt
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 5E A1 00 00
+#
+name: Co1
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 00 FF 00 00
+#
+name: Co2
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 41 BE 00 00
+#
+name: Direct
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 57 A8 00 00
+#
+name: Dolby
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 16 E9 00 00
+#
+name: DTS_dialog+
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 47 B8 00 00
+#
+name: DTS_dialog-
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 43 BC 00 00
+#
+name: DTS_neural
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 44 BB 00 00
+#
+name: Echo
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 56 A9 00 00
+#
+name: fb_ex
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 51 AE 00 00
+#
+name: Hd1
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 01 FE 00 00
+#
+name: Hd2
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 02 FD 00 00
+#
+name: Hd3
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 03 FC 00 00
+#
+name: HD4
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 04 FB 00 00
+#
+name: HD5
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 05 FA 00 00
+#
+name: HD6
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 06 F9 00 00
+#
+name: Karaoke
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 4F B0 00 00
+#
+name: mic_delay
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 12 ED 00 00
+#
+name: mic_effect
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 17 E8 00 00
+#
+name: Mic_mode
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 53 AC 00 00
+#
+name: mic_setup
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 14 EB 00 00
+#
+name: mic_volume_+
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 0C F3 00 00
+#
+name: mic_volume_-
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 19 E6 00 00
+#
+name: Multi_channel
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 55 AA 00 00
+#
+name: Op1
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 08 F7 00 00
+#
+name: Op2
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 09 F6 00 00
+#
+name: Pc
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 42 BD 00 00
+#
+name: Reverberation
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 10 EF 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 45 BA 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 18 E7 00 00
+#
+name: Stereo
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 40 BF 00 00
+#
+name: Tf
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 3C C3 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 02 7D 00 00
+command: 3B C4 00 00

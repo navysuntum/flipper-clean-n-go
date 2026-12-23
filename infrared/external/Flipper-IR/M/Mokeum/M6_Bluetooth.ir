@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 43 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00
+#
+name: Channel_up
+type: raw
+frequency: 38084
+duty_cycle: 0.330000
+data: 4463 4897 559 566 191 939 559 566 559 571 559 571 564 588 538 566 559 566 559 1670 564 1670 559 1670 559 1670 559 1670 559 1670 559 1670 559 1686 548 1670 564 566 564 1670 564 1670 564 566 559 566 559 566 559 566 559 566 559 1670 559 571 559 571 559 1686 543 1670 559 1670 559 1670 564 39692 9023 2246 559 95654 9039 2246 554 200000
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: Aux
+type: raw
+frequency: 38085
+duty_cycle: 0.330000
+data: 559 4257 159 102577 68 598 431 10475 234 95638 8991 2246 559 95681 9018 2251 559 95713 9012 2246 549 200000
+#
+name: Bt
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: COA
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4A 00 00 00
+#
+name: Fm
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: Opt
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 52 00 00 00
+#
+name: RX
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Tf
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 42 00 00 00
+#
+name: tx
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+name: Usb
+type: raw
+frequency: 37993
+duty_cycle: 0.330000
+data: 9018 2251 559 95697 9023 2246 564 95740 8996 2246 564 95686 9007 2246 559 95707 9034 2246 549 200000

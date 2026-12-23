@@ -1,0 +1,206 @@
+Filetype: IR signals file
+Version: 1
+#
+name: E
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 38 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 1C 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 1C 00 00 00
+#
+name: 125khz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2A 00 00 00
+#
+name: 16khz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2A 00 00 00
+#
+name: 1khz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2A 00 00 00
+#
+name: 250khz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2A 00 00 00
+#
+name: 2khz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2A 00 00 00
+#
+name: 32khz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2A 00 00 00
+#
+name: 4khz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2A 00 00 00
+#
+name: 500khz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2A 00 00 00
+#
+name: 83hz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2A 00 00 00
+#
+name: -125hz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2B 00 00 00
+#
+name: -16khz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2B 00 00 00
+#
+name: -1khz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2B 00 00 00
+#
+name: -250hz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2B 00 00 00
+#
+name: -2hz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2B 00 00 00
+#
+name: -32HZ
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2B 00 00 00
+#
+name: -4KHZ
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2B 00 00 00
+#
+name: -500HZ
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2B 00 00 00
+#
+name: -63HZ
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2B 00 00 00
+#
+name: -8khz
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 2B 00 00 00
+#
+name: A
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 34 00 00 00
+#
+name: B
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 35 00 00 00
+#
+name: C
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 36 00 00 00
+#
+name: D
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 37 00 00 00
+#
+name: Equalizer
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 3D 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 4C 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 55 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 4D 00 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 4E 00 00 00
+#
+name: Input_vcr
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0F 00 00 00
+#
+name: Inputtuner
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 47 00 00 00
+#
+name: Preset_program
+type: parsed
+protocol: NEC
+address: A0 00 00 00
+command: 33 00 00 00

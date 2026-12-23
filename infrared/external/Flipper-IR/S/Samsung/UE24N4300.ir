@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: raw
+frequency: 38329
+duty_cycle: 0.330000
+data: 111 8913 324 1921 484 1761 532 1724 522 587 538 587 538 587 538 587 538 587 538 1707 532 1713 532 1713 538 587 538 587 538 582 538 582 538 582 532 588 532 1724 522 1712 532 588 538 1712 538 587 538 582 538 582 532 1713 532 588 532 588 532 1713 538 587 538 1707 532 1708 532 1713 538 47046 4490 4555 516 1713 532 1713 538 1712 538 582 538 582 532 588 532 588 532 588 532 1713 538 1707 538 1723 516 588 532 588 532 588 538 587 538 587 538 587 538 1707 532 1713 532 588 538 1712 538 582 538 582 532 588 532 1724 522 587 538 587 538 1707 538 582 538 1707 532 1713 538 1707 528 200000
+#
+name: Yellow
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 15 00 00 00
+#
+name: Green
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 14 00 00 00
+#
+name: Red
+type: raw
+frequency: 38206
+duty_cycle: 0.330000
+data: 20 8993 527 1713 538 1712 538 1712 538 587 538 587 538 587 538 587 538 587 538 1707 554 1691 527 1713 532 588 532 588 538 587 532 588 538 587 538 587 538 587 538 1712 538 1712 538 582 538 1707 538 1718 527 587 532 1713 532 1713 538 587 538 587 538 1712 538 587 538 587 538 1712 528 200000
+#
+name: Forward
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 48 00 00 00
+#
+name: Play_pause
+type: raw
+frequency: 18081
+duty_cycle: 0.330000
+data: 532 1697 2239 -1130 1119 6 36 2214 58 2187 84 2161 164 956 164 2081 324 47254 42 200000
+#
+name: Reverse
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 45 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 10 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0F 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 07 00 00 00
+#
+name: Menu
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 1A 00 00 00
+#
+name: Home
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 79 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 61 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 62 00 00 00
+#
+name: Ok
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 68 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 65 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 60 00 00 00
+#
+name: Power
+type: raw
+frequency: 33197
+duty_cycle: 0.330000
+data: 4490 4539 532 1713 532 1713 538 1712 538 587 538 587 538 582 538 598 522 582 538 1707 532 1713 532 1713 538 587 538 587 538 587 538 587 538 587 538 587 538 1712 538 582 538 582 538 598 527 582 532 588 532 588 532 1713 532 588 532 1713 538 1712 218 2027 2245 200000
+#
+name: Source
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 01 00 00 00

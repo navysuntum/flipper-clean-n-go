@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CE 31 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8E 71 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8D 72 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8C 73 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8B 74 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8A 75 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 89 76 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 88 77 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 87 78 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 85 7A 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C8 37 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 84 7B 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C7 38 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C0 3F 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C0 3F 00 00
+#
+name: Am
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 82 7D 00 00
+#
+name: Fm
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 81 7E 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CE 31 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C4 3B 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C2 3D 00 00
+#
+name: Input_tape1
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CC 33 00 00
+#
+name: Input_tape2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CD 32 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C3 3C 00 00
+#
+name: Input_video
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C6 39 00 00
+#
+name: Seek
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 91 6E 00 00
+#
+name: Shift
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8F 70 00 00

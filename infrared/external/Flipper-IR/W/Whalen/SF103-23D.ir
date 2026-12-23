@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 0D 00 00 00
+#
+name: Flame
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 09 00 00 00
+#
+name: Heating
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 11 00 00 00

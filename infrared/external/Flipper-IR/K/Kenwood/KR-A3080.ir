@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9A 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9B 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9D 00 00 00
+#
+name: Cd
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 92 00 00 00
+#
+name: Phono
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 90 00 00 00
+#
+name: Tuner
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 91 00 00 00
+#
+name: Video
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 96 00 00 00

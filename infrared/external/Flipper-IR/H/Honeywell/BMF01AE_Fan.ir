@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 84 00 00 00
+#
+name: Airflow
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 88 00 00 00
+#
+name: Fan_speed_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8C 00 00 00
+#
+name: Fan_speed_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 80 00 00 00
+#
+name: Misting
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 81 00 00 00
+#
+name: Oscillate
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 85 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8D 00 00 00

@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 17 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 18 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 00 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 09 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 08 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 07 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 06 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 05 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 04 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 03 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 02 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 01 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 58 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 59 00 00 00
+#
+name: Index_next
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 54 00 00 00
+#
+name: Index_prev
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 55 00 00 00
+#
+name: Program_memory
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 4C 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 44 00 00 00
+#
+name: Stop_Program_Clear
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 16 00 00 00
+#
+name: Time
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 43 00 00 00
+#
+name: Track_next
+type: parsed
+protocol: NEC
+address: A2 00 00 00
+command: 10 00 00 00
+#
+name: Track_prev
+type: raw
+frequency: 42137
+duty_cycle: 0.330000
+data: 3818 8438 490 539 484 1548 479 545 484 540 484 518 484 1574 484 518 484 1574 484 1548 484 545 490 1547 484 1553 506 1558 484 518 506 1552 479 518 506 1552 484 518 506 518 484 545 484 1548 484 545 490 518 511 518 484 545 484 1553 490 1547 506 1552 484 518 506 1552 484 1548 484 1553 511 36353 8170 4096 506 523 484 1548 506 523 474 539 484 518 506 1552 484 518 506 1552 484 1548 484 545 490 1547 484 1553 506 1531 511 518 506 1552 484 534 495 1553 484 518 506 518 484 545 490 1547 484 545 490 518 506 523 484 540 484 1553 490 1547 506 1526 511 518 506 1536 500 1548 484 1553 511 36353 8175 4091 506 523 484 1548 506 523 490 512 511 529 495 1526 511 518 511 1526 511 1547 484 518 516 1548 484 1548 506 1526 511 518 506 1526 511 518 506 1526 506 518 511 518 484 518 516 1548 484 518 511 518 506 523 490 518 511 1553 490 1547 506 1526 511 518 511 1526 511 1563 474 1547 506 36368 8159 4091 506 523 490 1547 506 518 484 545 484 518 511 1563 474 518 511 1553 490 1547 490 539 484 1553 490 1547 484 1574 484 518 490 1574 490 518 490 1568 484 534 474 544 490 539 484 1553 490 539 484 518 484 540 319 710 250 1787 367 1670 394 1670 340 662 175 1883 196 1841 175 1873 149 200000

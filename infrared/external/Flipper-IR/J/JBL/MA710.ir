@@ -1,0 +1,272 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9A 65 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 84 7B 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 84 7B 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 85 7A 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 85 7A 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 84 7B 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9A 65 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C8 37 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C3 3C 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 99 66 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C7 38 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 53 AC 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 85 7A 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9A 65 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C2 3D 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 84 7B 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C1 3E 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 99 66 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C0 3F 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C0 3F 00 00
+#
+name: Main_Zone_HDMI1
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 88 77 00 00
+#
+name: Dim
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 93 6C 00 00
+#
+name: Main_Zone_Analog_input_1
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C4 3B 00 00
+#
+name: Main_Zone_Analog_input_2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CC 33 00 00
+#
+name: Main_Zone_BT_input
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CA 35 00 00
+#
+name: Main_Zone_Coax
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 81 7E 00 00
+#
+name: Main_Zone_HDMI2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 89 76 00 00
+#
+name: Main_Zone_HDMI3
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8A 75 00 00
+#
+name: Main_Zone_HDMI4
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8B 74 00 00
+#
+name: Main_Zone_HDMI5
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8C 73 00 00
+#
+name: Main_Zone_HDMI6
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8D 72 00 00
+#
+name: Main_Zone_Network_input
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CB 34 00 00
+#
+name: Main_Zone_Optical
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: DB 24 00 00
+#
+name: Main_Zone_Phono_input
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D0 2F 00 00
+#
+name: Main_Zone_Power_Off
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9F 60 00 00
+#
+name: Main_Zone_Power_On
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9B 64 00 00
+#
+name: Main_Zone_TV
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8E 71 00 00
+#
+name: Next_Input
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 31 CE 00 00
+#
+name: Prev_input
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 31 CE 00 00
+#
+name: Surround_left
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 2E D1 00 00
+#
+name: Surround_right
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 2F D0 00 00
+#
+name: Zone_2_Party_mode_Off
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D1 2E 00 00
+#
+name: Zone_2_Party_mode_On
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CE 31 00 00
+#
+name: Zone_2_Party_mode_Vol_dn
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9D 62 00 00
+#
+name: Zone_2_Party_mode_Vol_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9C 63 00 00

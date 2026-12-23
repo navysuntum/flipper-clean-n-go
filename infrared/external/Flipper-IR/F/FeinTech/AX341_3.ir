@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 04 FB 00 00
+#
+name: Auto
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 00 FF 00 00
+#
+name: Input_1
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 17 E8 00 00
+#
+name: Input_2
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 1A E5 00 00
+#
+name: Input_3
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 59 A6 00 00
+#
+name: Input_4
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 1B E4 00 00
+#
+name: links
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 16 E9 00 00
+#
+name: rechts
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 0F F0 00 00
+#
+name: Wiederholen
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 42 BD 00 00

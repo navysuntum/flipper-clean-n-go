@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 1C E3 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 56 A9 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 4E B1 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 55 AA 00 00
+#
+name: Balanceleft
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 42 BD 00 00
+#
+name: Balanceright
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 5A A5 00 00
+#
+name: Input2_1
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 4F B0 00 00
+#
+name: Input5_1
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 4D B2 00 00
+#
+name: Inputaux1
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 4B B4 00 00
+#
+name: Inputaux2
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 47 B8 00 00
+#
+name: Inputoptical
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 49 B6 00 00
+#
+name: Volumecenterdown
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0D F2 00 00
+#
+name: Volumecenterup
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0C F3 00 00
+#
+name: VolumeRearLeftUp
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 04 FB 00 00
+#
+name: VolumeRearRightUp
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 08 F7 00 00
+#
+name: VolumeSubUp
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 10 EF 00 00
+#
+name: VoumeRealRearLeftDown
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 05 FA 00 00
+#
+name: VoumeRealRightDown
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 09 F6 00 00
+#
+name: VoumeSubDown
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 11 EE 00 00

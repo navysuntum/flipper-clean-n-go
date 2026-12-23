@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 86 00 00 00
+command: 09 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 86 00 00 00
+command: 4E 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 86 00 00 00
+command: 0A 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 86 00 00 00
+command: 0E 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 86 00 00 00
+command: 47 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 86 00 00 00
+command: 41 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 86 00 00 00
+command: 00 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 86 00 00 00
+command: 04 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 86 00 00 00
+command: 40 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 86 00 00 00
+command: 5F 00 00 00
+#
+name: Eject
+type: parsed
+protocol: NEC
+address: 86 00 00 00
+command: 5C 00 00 00
+#
+name: Ok_play
+type: parsed
+protocol: NEC
+address: 86 00 00 00
+command: 08 00 00 00

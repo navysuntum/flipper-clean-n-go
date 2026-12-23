@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 11 00 00 00
+#
+name: Color_A
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0D 00 00 00
+#
+name: Color_B
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0E 00 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 12 00 00 00
+#
+name: Heat
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 14 00 00 00
+#
+name: Speed
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 15 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 13 00 00 00

@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 10 EF 00 00
+#
+name: Forward
+type: raw
+frequency: 41428
+duty_cycle: 0.330000
+data: 8922 4502 319 795 164 2070 138 2096 48 200000
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 07 F8 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0F F0 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 02 FD 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 04 FB 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0A F5 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 09 F6 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 08 F7 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 07 F8 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 06 F9 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 05 FA 00 00
+#
+name: Power
+type: raw
+frequency: 39652
+duty_cycle: 0.330000
+data: 106 3211 164 2065 218 896 116 998 138 976 138 976 164 950 191 923 218 896 218 896 218 2016 372 1857 372 1857 319 1915 298 1942 228 886 100 1004 63 1051 21 200000
+#
+name: Alarm_1
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 12 ED 00 00
+#
+name: Alarm_2
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 14 EB 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0E F1 00 00
+#
+name: Equalizer
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0B F4 00 00
+#
+name: Favourite
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0D F2 00 00
+#
+name: Mode
+type: raw
+frequency: 38432
+duty_cycle: 0.330000
+data: 138 6144 2639 4502 559 555 559 1675 559 1691 548 556 559 555 559 555 559 561 559 555 559 555 559 555 559 555 559 1675 559 1670 559 1670 559 1675 559 1686 543 1675 559 555 559 555 559 555 559 561 559 555 559 555 559 555 559 555 554 1675 559 1670 559 1675 559 1686 543 1675 559 1675 559 1670 559 41137 8932 2252 549 200000
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 13 EC 00 00

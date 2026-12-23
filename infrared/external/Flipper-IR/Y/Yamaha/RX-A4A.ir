@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: A_I
+type: raw
+frequency: 37759
+duty_cycle: 0.330000
+data: 1780 106380 8959 2273 548 96396 8975 2262 554 200000
+#
+name: B_a_c_k
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: B_l_u_e
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C3 BC 00 00
+#
+name: C_h_a_n_n_e_l_d_o_w_n
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: CB B4 00 00
+#
+name: C_h_a_n_n_e_l_u_p
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: CA B5 00 00
+#
+name: E_n_h_a_n_c_e_r
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 94 00 00 00
+#
+name: F_o_r_w_a_r_d
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6D 92 00 00
+#
+name: G_r_e_e_n
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C1 BE 00 00
+#
+name: H_o_m_e
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 66 99 00 00
+#
+name: I_n_p_u_t
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 1F 60 00 00
+#
+name: M_e_n_u
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 6B 14 00 00
+#
+name: M_u_t_e
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: N_a_v_i_g_a_t_e_d_o_w_n
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: N_a_v_i_g_a_t_e_l_e_f_t
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: N_a_v_i_g_a_t_e_r_i_g_h_t
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: N_a_v_i_g_a_t_e_u_p
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: O_k
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: P_l_a_y_P_a_u_s_e
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 68 97 00 00
+#
+name: P_o_w_e_r
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00
+#
+name: R_e_d
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C0 BF 00 00
+#
+name: R_e_v_e_r_s_e
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6C 93 00 00
+#
+name: S_c_e_n_e
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: E4 9B 00 00
+#
+name: S_l_e_e_p
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 30 00 00 00
+#
+name: S_u_r_D_e_c_o_d_e
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8D 00 00 00
+#
+name: V_o_l_u_m_e_d_o_w_m
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: V_o_l_u_m_e_u_p
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Y_e_l_l_o_w
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C2 BD 00 00

@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: BE BA 00 00
+command: 2C D3 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: BE BA 00 00
+command: 2F D0 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: BE BA 00 00
+command: 2B D4 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: BE BA 00 00
+command: 29 D6 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: BE BA 00 00
+command: 28 D7 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: BE BA 00 00
+command: 27 D8 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: BE BA 00 00
+command: 26 D9 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: BE BA 00 00
+command: 24 DB 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: BE BA 00 00
+command: 22 DD 00 00
+#
+name: Home
+type: raw
+frequency: 26504
+duty_cycle: 0.330000
+data: 7395 4498 505 590 488 1689 504 1688 552 1688 505 1688 489 1688 552 589 489 1691 505 589 505 1688 490 589 505 1688 491 1688 521 1688 522 589 491 1691 537 1688 522 589 522 589 522 589 522 589 537 1688 508 589 523 592 538 589 537 1688 538 1688 538 1688 538 1688 552 589 552 1688 538 1688 552 35658 8948 2262 552 200000
+#
+name: Navigate_right
+type: raw
+frequency: 21881
+duty_cycle: 0.330000
+data: 457 591 458 1691 450 1690 445 1690 440 1689 436 1689 433 590 435 1692 433 590 434 1689 433 590 435 1689 434 1689 435 1690 437 591 440 1693 441 1690 442 591 445 1690 445 1690 445 591 448 1690 446 591 448 594 449 591 450 1690 447 591 448 591 449 1690 445 591 447 1690 444 1690 443 200000
+#
+name: Navigate_left
+type: raw
+frequency: 22620
+duty_cycle: 0.330000
+data: 7471 4496 433 590 435 1688 434 1688 433 1689 433 1689 432 1688 432 590 434 1691 432 590 433 1688 431 590 432 1689 431 1688 430 1688 430 590 432 1692 430 590 432 1689 431 590 432 1689 431 590 433 1689 432 590 434 593 434 1689 433 590 434 1689 433 590 435 1689 433 590 435 1689 434 1689 433 35647 7424 2265 433 200000
+#
+name: Power
+type: parsed
+protocol: NECext
+address: BE BA 00 00
+command: 20 DF 00 00

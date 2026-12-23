@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 12 0C 00 00
+command: 20 50 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 1A 0C 00 00
+command: 60 50 00 00
+#
+name: Cold
+type: parsed
+protocol: NECext
+address: 1A 04 00 00
+command: 60 50 00 00
+#
+name: Cold_Fanning
+type: parsed
+protocol: NECext
+address: 79 04 00 00
+command: 60 50 00 00
+#
+name: Warm
+type: parsed
+protocol: NECext
+address: 3C 0E 00 00
+command: 60 50 00 00

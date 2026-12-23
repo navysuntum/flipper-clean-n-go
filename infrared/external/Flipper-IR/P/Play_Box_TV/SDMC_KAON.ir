@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 43 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 42 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 55 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 54 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 23 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1A 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0E 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1F 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0D 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0A 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 11 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 14 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1C 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 15 00 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 38664
+duty_cycle: 0.330000
+data: 240 2021 522 1707 522 576 522 1712 522 1718 501 581 522 576 522 576 528 576 522 582 522 1707 522 582 522 576 522 1707 522 1707 528 1706 522 41184 8954 2283 522 96822
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0B 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 12 00 00 00
+#
+name: Canal+
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1D 00 00 00
+#
+name: Hbo
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 17 00 00 00
+#
+name: Netflix
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 16 00 00 00
+#
+name: Prime_video
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 2E 00 00 00
+#
+name: Program
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 13 00 00 00
+#
+name: viaplay
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 19 00 00 00
+#
+name: Youtube
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 18 00 00 00

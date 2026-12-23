@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A1 5E 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A2 5D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A0 5F 00 00
+#
+name: Coax
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A3 5C 00 00
+#
+name: Opt
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A4 5B 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: A5 5A 00 00

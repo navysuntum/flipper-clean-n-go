@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 02 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0F 00 00 00
+#
+name: Aux
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: AA 00 00 00
+#
+name: Bal
+type: raw
+frequency: 44457
+duty_cycle: 0.330000
+data: 36 13468 42 1078 52 1073 58 1072 58 1072 58 1072 31 1099 36 1100 36 1100 31 2214 58 2182 58 2182 58 2192 47 2182 58 2182 58 2187 58 2187 58 1072 58 1072 58 2182 58 1072 58 1072 52 1078 36 1100 36 1100 26 2203 58 2182 58 1072 58 2182 58 2182 58 2182 63 2182 58 2187 58 40374 31 11222 37 200000
+#
+name: Bt
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: Coax
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Optical
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: Wifi
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 01 00 00 00

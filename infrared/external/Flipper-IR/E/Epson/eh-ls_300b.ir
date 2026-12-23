@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 62 9D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 82 7D 00 00
+#
+name: Imput
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 9E 61 00 00

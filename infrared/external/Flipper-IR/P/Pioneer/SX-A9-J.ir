@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 4F 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 1C 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 1C 00 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 56 00 00 00
+#
+name: Direct
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5D 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 4F 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 4C 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 4D 00 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 4E 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 47 00 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Sound_Retriever
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5A 00 00 00

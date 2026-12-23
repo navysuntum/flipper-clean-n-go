@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: raw
+frequency: 37876
+duty_cycle: 0.330000
+data: 324 124 84 96086 8964 2246 564 96070 8964 2246 564 96076 8964 2241 564 96065 8964 2246 564 96065 8959 2246 564 96065 8964 2241 559 96065 8970 2240 559 96070 8959 2246 564 96060 8964 2246 564 96065 8964 2257 548 96044 8970 2246 564 96049 8964 2246 564 96054 8964 2241 559 96065 8959 2246 564 96070 8959 2257 548 96070 8964 2241 564 96065 8964 2246 564 96070 8964 2241 564 96076 8959 2246 559 96065 8959 2246 564 96054 8959 2246 564 96060 8959 2246 564 96060 8964 2241 564 96065 8959 2246 559 96075 8959 2246 559 96075 8964 2246 564 96060 8959 2246 559 96059 8959 2246 554 200000
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: DB 24 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: DB 24 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 54 AB 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 97 68 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 84 7B 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 82 7D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: CB 34 00 00
+#
+name: Auxiliary
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: Blu-ray
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00
+#
+name: STREAMBOX
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0C F3 00 00

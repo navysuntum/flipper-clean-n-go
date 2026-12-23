@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 13 EC 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 0B F4 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 0F F0 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 17 E8 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 15 EA 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 11 EE 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 1B E4 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 19 E6 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 0D F2 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 1F E0 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 1D E2 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 09 F6 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 1E E1 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 0A F5 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 0E F1 00 00
+#
+name: Volume_down
+type: raw
+frequency: 38095
+duty_cycle: 0.330000
+data: 839 919 1755 1811 1729 945 836 919 863 919 863 919 863 1811 1729 945 836 919 863 1837 836 92032 863 919 1729 1837 1729 919 836 945 836 945 836 919 863 1837 1729 919 863 919 836 1837 863 92032
+#
+name: Volume_up
+type: raw
+frequency: 38095
+duty_cycle: 0.330000
+data: 865 919 863 919 863 919 1729 919 863 919 863 919 863 919 863 1811 1729 945 836 919 863 919 863 92925 836 945 836 945 836 919 1755 919 836 945 836 945 836 919 863 1837 1729 919 836 945 836 945 836 92951
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 0F F0 00 00
+#
+name: 10
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 12 ED 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 10 EF 00 00
+#
+name: Greater_10
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 16 E9 00 00
+#
+name: Intro
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 04 FB 00 00
+#
+name: Program
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 03 FC 00 00
+#
+name: Remain
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 02 FD 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 01 FE 00 00
+#
+name: Repeat_A-B
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 06 F9 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 1A E5 00 00

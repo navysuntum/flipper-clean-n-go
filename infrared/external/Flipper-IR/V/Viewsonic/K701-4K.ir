@@ -1,0 +1,206 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 58 A7 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 97 68 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 15 EA 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 15 EA 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 4E B1 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0C F3 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0B F4 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 30 CF 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 15 EA 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0C F3 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0F F0 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 15 EA 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0E F1 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0B F4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 4F B0 00 00
+#
+name: Aspect
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 13 EC 00 00
+#
+name: Auto_sync
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 08 F7 00 00
+#
+name: Blank
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 07 F8 00 00
+#
+name: Bright_ness
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 60 9F 00 00
+#
+name: Color_temp
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 10 EF 00 00
+#
+name: Contrast
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 61 9E 00 00
+#
+name: Ecomode
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 2B D4 00 00
+#
+name: Hdr
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: A0 5F 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 59 A6 00 00
+#
+name: Input_vga
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 41 BE 00 00
+#
+name: Keystone_down
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0C F3 00 00
+#
+name: Keystone_left
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0E F1 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 64 9B 00 00
+#
+name: Pattern
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 55 AA 00 00
+#
+name: Silence
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: A1 5E 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 40 BF 00 00
+#
+name: Standard
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 62 9D 00 00
+#
+name: User1
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 84 7B 00 00
+#
+name: User2
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 85 7A 00 00

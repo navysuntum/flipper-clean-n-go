@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: raw
+frequency: 37860
+duty_cycle: 0.330000
+data: 9002 4534 528 592 533 592 528 624 48 199445 8986 2278 528 200000
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 08 F7 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 49 B6 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 47 B8 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 48 B7 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 46 B9 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 25 DA 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: BC 43 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 38688
+duty_cycle: 0.330000
+data: 560 592 528 592 533 592 528 1717 528 1717 528 592 528 592 533 592 528 1717 528 597 528 592 528 1712 528 592 528 1717 528 1717 528 1717 528 597 528 1712 528 592 533 1712 528 1717 528 1717 528 597 528 1717 528 1717 528 592 528 1712 533 592 528 597 528 592 528 1712 528 592 528 592 528 597 528 597 528 592 528 592 533 592 528 597 528 592 528 1712 528 1712 533 1712 533 1712 528 1717 528 1717 528 1717 528 1717 528 14506 8992 2277 528 96352 8970 2278 528 96341 8976 2282 528 200000
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 17 E8 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: BE 41 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: B8 47 00 00
+#
+name: Hdmi1
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 54 AB 00 00
+#
+name: Hdmi2
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 31 CE 00 00

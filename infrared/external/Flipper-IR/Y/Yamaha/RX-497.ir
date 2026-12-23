@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: B1 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: B2 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 8E 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 94 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 8D 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 87 00 00 00
+#
+name: Input_dtv_cbl
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 84 00 00 00
+#
+name: Input_dvd
+type: raw
+frequency: 38174
+duty_cycle: 0.330000
+data: 8986 2267 549 96245 8970 2272 549 96245 8976 2272 554 96246 8981 2272 549 200000
+#
+name: Input_md_tape
+type: raw
+frequency: 38876
+duty_cycle: 0.330000
+data: 7488 4528 549 1701 549 565 549 1707 549 1707 549 1707 554 1702 549 1707 549 571 549 571 549 1707 549 571 549 571 549 571 554 566 549 565 549 1707 549 1707 549 1707 549 571 549 1707 549 565 549 565 549 565 549 1707 549 571 549 571 549 1707 549 571 554 1702 549 1707 549 1707 549 571 549 39957 8960 2272 549 96245 8976 2272 549 200000
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 88 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 89 00 00 00
+#
+name: Input_vcr
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 81 00 00 00
+#
+name: Input_xm
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 29 00 00 00

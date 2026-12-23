@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 18 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4C 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 19 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1A 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 50 00 00 00
+#
+name: Ok
+type: raw
+frequency: 34527
+duty_cycle: 0.330000
+data: 1146 12352 538 1712 554 576 549 581 549 581 549 581 549 581 554 576 549 576 549 581 549 1712 554 1707 549 1712 549 1712 549 1712 549 1707 549 1712 549 1712 554 1707 549 576 549 576 549 1712 549 581 549 581 549 581 554 576 554 576 554 1707 549 1712 549 581 549 1712 554 1707 549 1712 549 39557 8922 2267 549 96112
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 51 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 16 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 40 00 00 00
+#
+name: Mouse
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 00 00 00 00

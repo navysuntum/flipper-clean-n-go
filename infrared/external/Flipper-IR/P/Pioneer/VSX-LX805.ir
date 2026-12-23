@@ -1,0 +1,266 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0A 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9B 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5D 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 81 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 82 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 83 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 80 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 1C 00 00 00
+#
+name: +Fav
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00
+#
+name: Av_adjust
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5A 00 00 00
+#
+name: Ch_level
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 56 00 00 00
+#
+name: Dialog
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5A 00 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 56 00 00 00
+#
+name: Dirac
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5A 00 00 00
+#
+name: Enter
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 84 00 00 00
+#
+name: HDMI_MAIN_SUB
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 56 00 00 00
+#
+name: Input_blu-ray
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5C 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5C 00 00 00
+#
+name: Input_cbl_sat
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 10 00 00 00
+#
+name: Input_Cycle
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 55 00 00 00
+#
+name: Input_Game_Console
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5C 00 00 00
+#
+name: Input_net
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5C 00 00 00
+#
+name: Input_Streaming_Box
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 47 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0C 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00
+#
+name: Preset_1
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5A 00 00 00
+#
+name: Preset_2
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5A 00 00 00
+#
+name: Preset_3
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5A 00 00 00
+#
+name: Repeat_Shuffle
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00
+#
+name: S_Retriever
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5A 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 48 00 00 00
+#
+name: Status
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9B 00 00 00
+#
+name: Stereo
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9F 00 00 00
+#
+name: Subwoofer
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5A 00 00 00
+#
+name: Surround
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5E 00 00 00
+#
+name: Tone
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5A 00 00 00
+#
+name: Zone_2_Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00
+#
+name: ZONE_3_Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00

@@ -1,0 +1,188 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 07 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 83 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 C3 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 8B 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 93 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 6F 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 7B 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 73 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 7F 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 63 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 5F 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 2F 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 93 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 57 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 63 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 67 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 6F 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 6B 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 5F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 47 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 47 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 6B 00 00
+#
+name: Bookmark
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 A7 00 00
+#
+name: Disc_menu
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 53 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 33 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 77 00 00
+#
+name: Repeat_A-B
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 A3 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 87 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 5F 00 00
+#
+name: Title_Menu
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 67 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FF 00 00

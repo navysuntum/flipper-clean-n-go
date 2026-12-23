@@ -1,0 +1,716 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: C2 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: A1 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: A9 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: A8 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 97 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 96 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8D 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8C 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8B 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8A 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 89 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 88 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1E 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1D 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 84 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: Adventure
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: FB 00 00 00
+#
+name: Audio_Select
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: C3 00 00 00
+#
+name: Band
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AE 00 00 00
+#
+name: Classical_Opera
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: F5 00 00 00
+#
+name: Disco
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: F0 00 00 00
+#
+name: Dolby
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: DC 00 00 00
+#
+name: DTS6_1_ESAuto
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 7C 00 00 00
+#
+name: DTS6_1_ESDiscreteOn
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 7D 00 00 00
+#
+name: DTS6_1_ESMatrixOn
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: B8 00 00 00
+#
+name: enhanced
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: FE 00 00 00
+#
+name: Game
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: F2 00 00 00
+#
+name: General
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: FC 00 00 00
+#
+name: GUITop
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: A0 00 00 00
+#
+name: Input_cbl_sat
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: C0 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 15 00 00 00
+#
+name: Input_cd-r
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 19 00 00 00
+#
+name: Input_dtv
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 54 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: C1 00 00 00
+#
+name: Input_dvr_vcr2
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 13 00 00 00
+#
+name: Input_md_tape
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 18 00 00 00
+#
+name: Input_Multi_Channel
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 87 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 14 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 16 00 00 00
+#
+name: Input_v-aux
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 55 00 00 00
+#
+name: Input_vcr1
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 0F 00 00 00
+#
+name: Input_xm
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: B4 00 00 00
+#
+name: Memory1
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: A8 00 00 00
+#
+name: Memory2
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: A9 00 00 00
+#
+name: Mono_movie
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: F7 00 00 00
+#
+name: NEO_6Movie
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 69 00 00 00
+#
+name: NEO_6Music
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 6A 00 00 00
+#
+name: Night
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 95 00 00 00
+#
+name: Pop_Rock
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: F3 00 00 00
+#
+name: Power_off-zone1
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 7F 00 00 00
+#
+name: Power_on-zone1
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 7E 00 00 00
+#
+name: Preset0
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: B2 00 00 00
+#
+name: Preset1
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: E5 00 00 00
+#
+name: Preset2
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: E6 00 00 00
+#
+name: Preset3
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: E7 00 00 00
+#
+name: Preset4
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: E8 00 00 00
+#
+name: Preset5
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: E9 00 00 00
+#
+name: Preset6
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: EA 00 00 00
+#
+name: Preset7
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: EB 00 00 00
+#
+name: Preset8
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: EC 00 00 00
+#
+name: Preset9
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: B1 00 00 00
+#
+name: Prologic
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: C9 00 00 00
+#
+name: ProLogicIIGame
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: C7 00 00 00
+#
+name: ProLogicIIMusic
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 68 00 00 00
+#
+name: Pure_direct
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DD 00 00 00
+#
+name: SciFi
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: FA 00 00 00
+#
+name: Sf-classical
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 88 00 00 00
+#
+name: Sf-entertain
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8A 00 00 00
+#
+name: SF-Extd_Surround
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 97 00 00 00
+#
+name: Sf-movie
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8B 00 00 00
+#
+name: Sf-music
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 89 00 00 00
+#
+name: Sf-select
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 96 00 00 00
+#
+name: SF-Surround
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8D 00 00 00
+#
+name: SF-THX
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8C 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 57 00 00 00
+#
+name: Speakera
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9A 00 00 00
+#
+name: Speakerb
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9B 00 00 00
+#
+name: Spectacle
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: F9 00 00 00
+#
+name: Standard
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: FD 00 00 00
+#
+name: Straight
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 56 00 00 00
+#
+name: The_Bottom_Line
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: EC 00 00 00
+#
+name: The_Roxy_Theater
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: ED 00 00 00
+#
+name: TunerA-E_Cat
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 12 00 00 00
+#
+name: TunerA-E_Cat-
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AC 00 00 00
+#
+name: Tv_sports
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: F8 00 00 00
+#
+name: Xm_Category_Down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 6E 00 00 00
+#
+name: Xm_Category_Up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 6C 00 00 00
+#
+name: Xm_channel_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 6B 00 00 00
+#
+name: Xm_channel_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 6A 00 00 00
+#
+name: Xm_display
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 72 00 00 00
+#
+name: Xm_enter
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: BF 00 00 00
+#
+name: Xm_memory
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 71 00 00 00
+#
+name: Xm_search
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 6D 00 00 00
+#
+name: Xm_Select
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 6F 00 00 00
+#
+name: Xm0
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 60 00 00 00
+#
+name: Xm1
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 61 00 00 00
+#
+name: Xm2
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 62 00 00 00
+#
+name: Xm3
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 63 00 00 00
+#
+name: Xm4
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 64 00 00 00
+#
+name: Xm5
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 65 00 00 00
+#
+name: Xm6
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 66 00 00 00
+#
+name: Xm7
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 67 00 00 00
+#
+name: Xm8
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 68 00 00 00
+#
+name: Xm9
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 69 00 00 00

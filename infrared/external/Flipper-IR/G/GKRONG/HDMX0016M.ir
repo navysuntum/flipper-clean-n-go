@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 4A B5 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 55 AA 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 59 A6 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 12 ED 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 17 E8 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 1B E4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 14 EB 00 00
+#
+name: Audio_2CH
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 1D E2 00 00
+#
+name: Audio_5_1ch
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 1F E0 00 00
+#
+name: Audio_A_B
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 46 B9 00 00
+#
+name: Audio_Arc
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 0D F2 00 00
+#
+name: Audio_Pass
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 09 F6 00 00
+#
+name: Output_A_IN1
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 47 B8 00 00
+#
+name: Output_A_IN2
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 07 F8 00 00
+#
+name: Output_A_IN3
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 40 BF 00 00
+#
+name: Output_A_IN4
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 02 FD 00 00
+#
+name: Output_a_on_off
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 03 FC 00 00
+#
+name: Output_B_IN1
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 0A F5 00 00
+#
+name: Output_B_IN2
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 1E E1 00 00
+#
+name: Output_B_IN3
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 0E F1 00 00
+#
+name: Output_B_IN4
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 1A E5 00 00
+#
+name: Output_b_on_off
+type: parsed
+protocol: NECext
+address: 28 23 00 00
+command: 51 AE 00 00

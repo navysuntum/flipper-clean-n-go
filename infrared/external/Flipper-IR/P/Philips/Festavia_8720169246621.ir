@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 00 00 00 00
+#
+name: PowerOn
+type: raw
+frequency: 32846
+duty_cycle: 0.330000
+data: 640 1632 2192 32 2224 16 549 1685 554 1691 560 1685 560 1685 554 1707 522 608 560 602 554 608 554 608 560 608 560 608 560 608 560 608 560 1685 560 1685 560 1685 560 1685 560 1685 554 1686 560 1685 560 39525 9098 2267 560 96122
+#
+name: 4_Stunden
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: 8_Stunden
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Dunkler
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: heller
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: Kerzenlicht
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0A 00 00 00
+#
+name: Licht
+type: raw
+frequency: 33934
+duty_cycle: 0.330000
+data: 640 1632 2192 10 549 1691 560 1690 560 1696 528 1690 560 1690 560 608 560 1690 560 608 560 1690 560 608 560 608 560 608 560 608 560 1685 560 608 560 1685 560 608 560 1685 560 1685 560 1685 560 39568

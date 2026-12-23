@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: raw
+frequency: 39210
+duty_cycle: 0.330000
+data: 1210 12230 549 576 549 576 549 576 544 581 549 576 549 576 549 576 544 581 362 1888 544 1706 522 1734 416 1861 208 2042 160 200000
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1A 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 29 00 00 00
+#
+name: 8
+type: raw
+frequency: 39405
+duty_cycle: 0.330000
+data: 8928 4512 549 576 544 576 544 581 549 576 549 576 549 576 549 576 544 576 549 1701 549 1707 549 1701 544 1706 549 1707 549 1701 544 1706 549 1701 544 581 549 576 549 576 549 1707 549 576 549 1701 544 581 544 581 549 1701 544 1706 549 1701 544 581 549 1701 549 603 181 2075 26 200000
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 27 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 26 00 00 00
+#
+name: 5
+type: raw
+frequency: 39390
+duty_cycle: 0.330000
+data: 736 12698 549 576 469 656 341 811 202 918 181 939 101 1024 101 1024 101 1024 80 2149 549 1701 544 1706 549 1701 544 1706 549 1707 549 1701 549 1707 549 1701 544 581 544 1706 549 576 549 576 544 1706 549 576 549 576 544 576 544 1706 549 576 549 1707 549 1701 544 576 544 1706 549 1707 549 39632 8922 2283 549 200000
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 24 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 23 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 22 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 21 00 00 00
+#
+name: Rew
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 02 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 12 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 11 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 00 00 00 00
+#
+name: Ff
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0A 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0E 00 00 00

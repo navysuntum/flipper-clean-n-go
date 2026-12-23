@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 19 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 18 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1C 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1B 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 11 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 10 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 18 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 15 00 00 00
+#
+name: Audio_monitor
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 17 00 00 00
+#
+name: Counter_reset
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 46 00 00 00
+#
+name: Eject
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 16 00 00 00
+#
+name: Frame
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 31 00 00 00
+#
+name: Frame-
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 30 00 00 00
+#
+name: High_speed_rewind
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 7D 00 00 00
+#
+name: Search_backward
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 28 00 00 00
+#
+name: Search_forward
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 29 00 00 00
+#
+name: Skip
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 5D 00 00 00
+#
+name: Slow
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 23 00 00 00
+#
+name: Tape_Return
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 59 00 00 00
+#
+name: Tv_vcr
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 2A 00 00 00
+#
+name: X2
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 14 00 00 00

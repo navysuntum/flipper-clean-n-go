@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 04 FB 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 00 FF 00 00
+#
+name: Speed
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 07 F8 00 00
+#
+name: Temperature_dowm
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 06 F9 00 00
+#
+name: Temperature_Up
+type: raw
+frequency: 38506
+duty_cycle: 0.330000
+data: 271 13201 239 886 191 945 164 940 164 966 191 939 164 940 170 966 191 939 164 940 191 2075 239 1995 319 1915 346 1931 335 1889 378 1862 372 1889 372 1862 372 758 244 1996 292 838 218 886 218 912 244 886 218 896 180 940 164 2076 244 886 191 2049 218 2048 218 2022 186 2048 191 2070 164 41446 175 11067 111 96625 8975 2262 522 200000

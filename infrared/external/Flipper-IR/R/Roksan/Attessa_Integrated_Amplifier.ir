@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 71 8E 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 2C D3 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 2D D2 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 1D E2 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 44 BB 00 00
+#
+name: Input_a1
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 71 8E 00 00
+#
+name: Input_a2
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 72 8D 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 77 88 00 00
+#
+name: Input_BluOs
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 78 87 00 00
+#
+name: Input_d1
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 73 8C 00 00
+#
+name: Input_d2
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 74 8B 00 00
+#
+name: Input_d3
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 75 8A 00 00
+#
+name: Input_d4
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 76 89 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 70 8F 00 00
+#
+name: Input_Preset1
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 79 86 00 00
+#
+name: Input_Preset2
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 7A 85 00 00
+#
+name: Input_Preset3
+type: parsed
+protocol: NECext
+address: 9F 20 00 00
+command: 7B 84 00 00

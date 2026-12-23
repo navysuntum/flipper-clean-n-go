@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 1C 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 474 93000
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 12 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 15 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 1C 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 25 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 20 00 00 00
+#
+name: Input_tape1
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 23 00 00 00
+#
+name: Input_tape2
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 24 00 00 00
+#
+name: Input_tape3
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 1B 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 21 00 00 00

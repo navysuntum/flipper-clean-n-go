@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 11 00 00 00
+#
+name: 5
+type: raw
+frequency: 29076
+duty_cycle: 0.330000
+data: 7463 4533 445 576 450 1711 454 577 459 577 463 577 466 577 469 1712 472 578 477 1712 480 578 484 1713 488 1713 1040 200000
+#
+name: 4
+type: raw
+frequency: 20161
+duty_cycle: 0.330000
+data: 496 578 481 1711 451 576 442 1710 456 575 446 1709 507 1708 523 1708 510 1708 538 200000
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 03 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 07 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 0B 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 5C 00 00 00
+#
+name: Back
+type: raw
+frequency: 21685
+duty_cycle: 0.330000
+data: 5257 4529 521 574 521 1708 522 574 537 574 551 574 551 573 551 1707 551 573 551 1706 551 572 540 1706 551 1705 551 1705 551 1705 551 571 551 1704 551 570 551 1704 551 570 551 570 552 570 551 570 551 1704 551 570 551 1704 552 570 551 1703 551 1703 551 1703 551 1703 551 569 551 1703 551 39569 8989 2283 551 96247 8989 2284 551 96247 8990 2284 551 96243 8989 2284 551 96235 8989 2283 551 96237 8994 2283 551 96228 8988 2283 551 96225 8988 2283 551 96233 8983 2283 551 96236 8987 2283 551 200000
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 10 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 4F 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 53 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 57 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 18 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 1A 00 00 00
+#
+name: 1080p
+type: raw
+frequency: 41110
+duty_cycle: 0.330000
+data: 8319 4529 551 573 551 1707 552 573 551 573 552 573 552 573 551 1707 552 573 551 1707 551 574 524 1708 537 1709 506 1709 445 1709 434 576 443 1710 459 577 471 578 733 200000
+#
+name: 1440p
+type: raw
+frequency: 38084
+duty_cycle: 0.330000
+data: 8980 4527 551 571 551 1705 551 571 551 571 552 571 551 571 552 1705 552 571 551 1705 551 571 551 1705 552 1706 551 1706 552 1705 551 571 542 1705 551 1705 551 571 551 571 551 571 1120 1705 551 571 551 571 551 571 552 1705 551 1705 551 1705 551 571 551 571 551 1705 551 1705 551 39579 8991 2286 552 200000
+#
+name: ADC
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 23 00 00 00
+#
+name: Auto_Gain
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 2B 00 00 00
+#
+name: Diag
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 28 00 00 00
+#
+name: Output
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 20 00 00 00
+#
+name: Profile
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 24 00 00 00
+#
+name: Scaler
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 21 00 00 00
+#
+name: Stat
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 29 00 00 00

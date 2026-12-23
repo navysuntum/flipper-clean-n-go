@@ -1,0 +1,458 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 2E 00 00 00
+#
+name: PowerOn
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 2F 00 00 00
+#
+name: Blue
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 2C 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 2A 00 00 00
+#
+name: Green
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 1F 00 00 00
+#
+name: Red
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 35 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 34 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 39 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 33 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 54 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 1A 00 00 00
+#
+name: Back
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 0E 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 56 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 55 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 0B 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 57 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 54 00 00 00
+#
+name: PS3_BD_Remote_-_0
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 09 00 00 00
+#
+name: PS3_BD_Remote_-_1
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 00 00 00 00
+#
+name: PS3_BD_Remote_-_2
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 01 00 00 00
+#
+name: PS3_BD_Remote_-_3
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 02 00 00 00
+#
+name: PS3_BD_Remote_-_4
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 03 00 00 00
+#
+name: PS3_BD_Remote_-_5
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 04 00 00 00
+#
+name: PS3_BD_Remote_-_6
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 05 00 00 00
+#
+name: PS3_BD_Remote_-_7
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 06 00 00 00
+#
+name: PS3_BD_Remote_-_8
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 07 00 00 00
+#
+name: PS3_BD_Remote_-_9
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 08 00 00 00
+#
+name: PS3_BD_Remote_-_Blue
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 2C 00 00 00
+#
+name: PS3_BD_Remote_-_Circle
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 5D 00 00 00
+#
+name: PS3_BD_Remote_-_Clear
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 0F 00 00 00
+#
+name: PS3_BD_Remote_-_Display
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 54 00 00 00
+#
+name: PS3_BD_Remote_-_Eject
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 16 00 00 00
+#
+name: PS3_BD_Remote_-_Enter
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 0B 00 00 00
+#
+name: PS3_BD_Remote_-_L1
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 5A 00 00 00
+#
+name: PS3_BD_Remote_-_L2
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 58 00 00 00
+#
+name: PS3_BD_Remote_-_L3
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 51 00 00 00
+#
+name: PS3_BD_Remote_-_M1
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 23 00 00 00
+#
+name: PS3_BD_Remote_-_M10
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 2C 00 00 00
+#
+name: PS3_BD_Remote_-_M2
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 24 00 00 00
+#
+name: PS3_BD_Remote_-_M3
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 25 00 00 00
+#
+name: PS3_BD_Remote_-_M4
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 26 00 00 00
+#
+name: PS3_BD_Remote_-_M5
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 27 00 00 00
+#
+name: PS3_BD_Remote_-_M6
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 28 00 00 00
+#
+name: PS3_BD_Remote_-_M7
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 29 00 00 00
+#
+name: PS3_BD_Remote_-_M8
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 2A 00 00 00
+#
+name: PS3_BD_Remote_-_M9
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 2B 00 00 00
+#
+name: PS3_BD_Remote_-_Next
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 31 00 00 00
+#
+name: PS3_BD_Remote_-_Off
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 2E 00 00 00
+#
+name: PS3_BD_Remote_-_On
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 2F 00 00 00
+#
+name: PS3_BD_Remote_-_Pause
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 39 00 00 00
+#
+name: PS3_BD_Remote_-_Play
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 32 00 00 00
+#
+name: PS3_BD_Remote_-_Popu
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 1B 00 00 00
+#
+name: PS3_BD_Remote_-_Previous
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 30 00 00 00
+#
+name: PS3_BD_Remote_-_PS
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 15 00 00 00
+#
+name: PS3_BD_Remote_-_R1
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 5B 00 00 00
+#
+name: PS3_BD_Remote_-_R2
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 59 00 00 00
+#
+name: PS3_BD_Remote_-_R3
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 52 00 00 00
+#
+name: PS3_BD_Remote_-_Red
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 35 00 00 00
+#
+name: PS3_BD_Remote_-_Return
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 0E 00 00 00
+#
+name: PS3_BD_Remote_-_Select
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 50 00 00 00
+#
+name: PS3_BD_Remote_-_Square
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 5F 00 00 00
+#
+name: PS3_BD_Remote_-_Start
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 53 00 00 00
+#
+name: PS3_BD_Remote_-_Stop
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 38 00 00 00
+#
+name: PS3_BD_Remote_-_Subt
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 63 00 00 00
+#
+name: PS3_BD_Remote_-_Time
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 28 00 00 00
+#
+name: PS3_BD_Remote_-_Top
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 1A 00 00 00
+#
+name: PS3_BD_Remote_-_X
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 5E 00 00 00
+#
+name: PS3_BD_Remote_-_Yellow
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 2A 00 00 00
+#
+name: PS3_BD_Remote_-Angle
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 65 00 00 00
+#
+name: PS3_BD_Remote_-Audio
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 64 00 00 00
+#
+name: PS3_BD_Remote_-Green
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 1F 00 00 00
+#
+name: PS3_BD_Remote_-Triangle
+type: parsed
+protocol: SIRC20
+address: 5A 1B 00 00
+command: 5C 00 00 00
+#
+name: PS3_BD_Remote-ScanFW
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 34 00 00 00
+#
+name: PS3_BD_Remote-ScanRe
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 33 00 00 00
+#
+name: PS3_BD_Remote-SlwFwd
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 61 00 00 00
+#
+name: PS3_BD_Remote-SlwRev
+type: parsed
+protocol: SIRC20
+address: 3A 09 00 00
+command: 60 00 00 00

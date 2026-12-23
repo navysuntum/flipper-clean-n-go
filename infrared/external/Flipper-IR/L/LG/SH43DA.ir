@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Exit
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: B0 00 00 00
+#
+name: --
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: B0 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 61 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 16 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1F 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A9 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 17 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1E 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1E 00 00 00
+#
+name: Drc
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 62 00 00 00
+#
+name: Equalizer
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 2F 00 00 00
+#
+name: Function
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 03 00 00 00
+#
+name: Level
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 66 00 00 00
+#
+name: Preset_next
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A7 00 00 00
+#
+name: Preset_Prev
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A6 00 00 00
+#
+name: Pty
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 71 00 00 00
+#
+name: Rds
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 60 00 00 00
+#
+name: Test_tone
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: D0 00 00 00
+#
+name: Vsm
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: CF 00 00 00

@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 30 CF 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 28 D7 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: B0 4F 00 00
+#
+name: Home
+type: raw
+frequency: 35182
+duty_cycle: 0.330000
+data: 634 518 1072 16 1088 42 26 2224 53 1077 53 2197 74 2171 101 1024 74 2171 128 2122 128 2122 160 970 128 2122 186 42763 8970 2267 549 96507 8992 2272 554 96518 8992 2272 554 200000
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 48 B7 00 00

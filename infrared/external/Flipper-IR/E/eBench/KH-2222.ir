@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 0E 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 18 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 4A 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 55 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 0A 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 0A 00 00 00
+#
+name: 5_1ext
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 16 00 00 00
+#
+name: Balance
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Equalizer_bass_down
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 19 00 00 00
+#
+name: Equalizer_bass_up
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 5B 00 00 00
+#
+name: Equalizer_treble_down
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 05 00 00 00
+#
+name: Equalizer_treble_up
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 57 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 0E 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 4C 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 4E 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 0F 00 00 00
+#
+name: Q-Sound
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 1E 00 00 00
+#
+name: Reset
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 56 00 00 00
+#
+name: Stereo_mode
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 1A 00 00 00
+#
+name: Surround_down
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 1F 00 00 00
+#
+name: Surround_up
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 1B 00 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 5C 00 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 58 00 00 00
+#
+name: Volume_sub_down
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 5E 00 00 00
+#
+name: Volume_sub_up
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 5A 00 00 00

@@ -1,0 +1,176 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: raw
+frequency: 38823
+duty_cycle: 0.330000
+data: 8922 4523 522 592 532 566 559 566 532 593 532 593 527 571 527 598 532 598 532 1702 532 1702 532 1724 532 1697 527 1697 527 1729 532 1702 479 1755 346 779 218 2011 191 934 138 987 90 1014 63 1067 63 1067 36 1068 36 2220 16 200000
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1A 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0E 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4A 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0E 00 00 00
+#
+name: Volume_up
+type: raw
+frequency: 38908
+duty_cycle: 0.330000
+data: 1167 211873 74 2144 154 2096 298 1931 532 1697 532 1724 527 1702 532 1702 522 200000
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 56 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: Power
+type: raw
+frequency: 38372
+duty_cycle: 0.330000
+data: 1343 118 1471 10486 527 593 532 593 532 566 532 593 527 598 527 571 527 598 532 598 522 1702 532 1702 532 1729 532 1697 532 1697 532 1724 532 1697 532 1697 532 593 527 603 522 1702 532 598 532 1702 532 598 532 572 532 598 532 1697 532 1724 532 566 532 1724 532 566 532 1729 522 1702 527 1702 527 39851 8927 2278 532 95916 8927 2278 532 95916 8927 2278 517 200000
+#
+name: Angle
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 43 00 00 00
+#
+name: Audio
+type: raw
+frequency: 38605
+duty_cycle: 0.330000
+data: 8922 4512 522 566 559 571 532 593 532 566 559 566 532 593 532 566 559 566 532 1697 559 1702 532 1702 532 1740 516 1702 532 1697 532 1724 532 1697 527 1702 527 1729 532 1702 479 646 319 1931 298 806 191 2038 212 913 164 934 138 987 111 1014 90 2144 138 992 58 2176 111 1014 58 2171 84 40294 255 10966 276 96140 8932 2252 549 200000
+#
+name: Goto
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Open_Close
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: Osd
+type: raw
+frequency: 38141
+duty_cycle: 0.330000
+data: 559 539 1108 1116 58 1072 58 2176 138 40246 8948 2257 527 95910 8954 2256 522 200000
+#
+name: Prog
+type: raw
+frequency: 34176
+duty_cycle: 0.330000
+data: 8922 4512 212 913 90 1014 36 1094 1140 197356 8938 2246 549 200000
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 55 00 00 00
+#
+name: Setup
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 50 00 00 00
+#
+name: Slow
+type: raw
+frequency: 28928
+duty_cycle: 0.330000
+data: 8922 4512 554 576 532 572 559 571 532 598 532 566 559 571 532 593 532 566 559 1697 532 1697 527 1729 532 1702 426 1808 191 2065 58 2171 2229 200000
+#
+name: Step
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 48 00 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 41 00 00 00
+#
+name: Title
+type: raw
+frequency: 38351
+duty_cycle: 0.330000
+data: 378 13056 399 731 346 758 426 704 532 593 532 566 532 593 532 593 532 566 532 1724 532 1697 532 1697 532 1697 559 1702 532 1702 532 1702 548 1702 532 572 559 1702 532 1697 554 1675 559 1697 532 566 559 566 554 571 532 1697 554 571 522 571 559 571 554 576 532 1702 554 1680 559 1702 532 39836 8938 2267 548 95900 8938 2251 549 200000
+#
+name: Video
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 01 00 00 00
+#
+name: Zoom
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00

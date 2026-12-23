@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 83 03 00 00
+command: 13 EC 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 83 03 00 00
+command: 0B F4 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 83 03 00 00
+command: 0B F4 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 83 01 00 00
+command: 80 7F 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 83 01 00 00
+command: 98 67 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 83 03 00 00
+command: 1E E1 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 83 03 00 00
+command: 0A F5 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 83 03 00 00
+command: 0E F1 00 00
+#
+name: Input_coaxial1
+type: parsed
+protocol: NECext
+address: 83 01 00 00
+command: 07 F8 00 00
+#
+name: Input_coaxial2
+type: parsed
+protocol: NECext
+address: 83 01 00 00
+command: 08 F7 00 00
+#
+name: Input_optical1
+type: parsed
+protocol: NECext
+address: 83 01 00 00
+command: CE 31 00 00
+#
+name: Input_optical2
+type: parsed
+protocol: NECext
+address: 83 01 00 00
+command: CF 30 00 00
+#
+name: Input_pc_usb
+type: parsed
+protocol: NECext
+address: 83 01 00 00
+command: D0 2F 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NECext
+address: 83 01 00 00
+command: 05 FA 00 00
+#
+name: Random
+type: parsed
+protocol: NECext
+address: 83 03 00 00
+command: 00 FF 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 83 03 00 00
+command: 01 FE 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 83 03 00 00
+command: 1A E5 00 00
+#
+name: Usb_Fastforward
+type: parsed
+protocol: NECext
+address: 83 02 00 00
+command: 1E E1 00 00
+#
+name: Usb_pause
+type: parsed
+protocol: NECext
+address: 83 02 00 00
+command: 0B F4 00 00
+#
+name: Usb_play
+type: parsed
+protocol: NECext
+address: 83 02 00 00
+command: 13 EC 00 00
+#
+name: Usb_random
+type: parsed
+protocol: NECext
+address: 83 02 00 00
+command: 00 FF 00 00
+#
+name: Usb_repeat
+type: parsed
+protocol: NECext
+address: 83 02 00 00
+command: 01 FE 00 00
+#
+name: Usb_rewind
+type: parsed
+protocol: NECext
+address: 83 02 00 00
+command: 0A F5 00 00
+#
+name: Usb_SkipBack
+type: parsed
+protocol: NECext
+address: 83 02 00 00
+command: 0E F1 00 00
+#
+name: UsbSkipForward
+type: parsed
+protocol: NECext
+address: 83 02 00 00
+command: 1A E5 00 00

@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 66 99 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 44 BB 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 44 BB 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 11 EE 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 66 99 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: AA 55 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 11 EE 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 11 EE 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 11 EE 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 66 99 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 22 DD 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 44 BB 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: CC 33 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: AA 55 00 00
+#
+name: Edge_cleaning
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 99 66 00 00
+#
+name: Max
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: 66 99 00 00
+#
+name: Spot_cleaning
+type: parsed
+protocol: NECext
+address: 40 55 00 00
+command: EE 11 00 00

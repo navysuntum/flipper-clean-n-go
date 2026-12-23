@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: raw
+frequency: 30065
+duty_cycle: 0.330000
+data: 3060 10209 556 576 556 576 542 576 527 576 509 576 499 576 483 576 474 577 490 1690 542 1690 543 1690 542 1689 542 1690 557 1690 529 1690 557 1690 543 576 510 576 530 1690 542 1690 542 576 526 576 525 576 500 576 448 1690 542 1690 557 576 527 576 525 1690 557 1689 557 1689 556 1689 543 40229 1100 10078 266 200000
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 52 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: Blue_Green
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Green_Red
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: LED_LASER
+type: raw
+frequency: 28461
+duty_cycle: 0.330000
+data: 4919 8136 557 575 556 575 556 575 556 575 556 575 556 575 556 575 556 575 556 1688 556 1688 556 1687 556 1688 546 1687 556 1687 556 1687 556 1687 556 1687 556 1687 556 1687 556 573 546 574 556 574 555 1687 556 574 556 574 556 574 556 574 556 1687 556 1687 556 1687 556 574 556 1687 556 40218 3194 7845 501 200000
+#
+name: Music_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: Music_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: Music_3
+type: raw
+frequency: 30497
+duty_cycle: 0.330000
+data: 1869 11587 543 576 557 576 537 576 511 576 488 577 488 577 476 577 460 577 490 1690 542 1690 556 1689 541 1689 556 1689 556 1689 556 1689 557 1688 556 1689 556 575 556 576 526 1689 556 575 556 576 541 576 541 576 525 576 540 1689 556 1689 556 575 556 1689 542 1689 556 1689 556 1688 556 40221 7007 3520 556 200000
+#
+name: Music_4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: Music_mode
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Red_Blue
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5A 00 00 00
+#
+name: tricolor
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 42 00 00 00

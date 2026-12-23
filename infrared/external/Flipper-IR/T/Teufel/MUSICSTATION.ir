@@ -1,0 +1,194 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C9 00 00 00
+#
+name: E
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: D2 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: D1 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: D0 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: CF 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: CE 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: CD 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C5 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C9 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C4 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C3 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C8 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C1 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C2 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C6 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: CC 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C4 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C3 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C5 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C9 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C4 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C2 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: C0 00 00 00
+#
+name: Amazon
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: 68 00 00 00
+#
+name: Aux
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: D9 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: D6 00 00 00
+#
+name: Cd
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: D4 00 00 00
+#
+name: Dab
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: 65 00 00 00
+#
+name: Internet_radio
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: 64 00 00 00
+#
+name: Radio
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: 66 00 00 00
+#
+name: Spotify
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: 67 00 00 00
+#
+name: Usb
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: D8 00 00 00

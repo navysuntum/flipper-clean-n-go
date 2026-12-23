@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 12 ED 00 00
+#
+name: B
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 0F F0 00 00
+#
+name: Eco
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 0F F0 00 00
+#
+name: Fan
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 0E F1 00 00
+#
+name: Fan_+
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 1A E5 00 00
+#
+name: Fan_-
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 13 EC 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 02 FD 00 00

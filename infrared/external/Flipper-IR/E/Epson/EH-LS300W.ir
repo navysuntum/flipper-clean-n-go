@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 85 7A 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 84 7B 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 60 9F 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 61 9E 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 65 9A 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 64 9B 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 62 9D 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 66 99 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 63 9C 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 82 7D 00 00
+#
+name: Apps
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 75 8A 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 71 8E 00 00
+#
+name: Hi_google
+type: raw
+frequency: 38390
+duty_cycle: 0.330000
+data: 532 1724 559 593 559 593 559 593 559 603 543 598 559 593 554 1723 559 1723 559 593 559 593 559 1723 554 1723 559 1718 559 593 554 598 559 593 554 1723 559 1723 559 593 554 598 559 593 559 1723 559 44049 8970 2272 549 200000
+#
+name: Screen_calibration
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 72 8D 00 00
+#
+name: Settings
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 70 8F 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 9E 61 00 00
+#
+name: Turn_off_screen_light
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 86 79 00 00
+#
+name: Youtube
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 74 8B 00 00

@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 07 F8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 02 FD 00 00
+#
+name: BUS1_Vol_+
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 05 FA 00 00
+#
+name: BUS1_Vol_-
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 12 ED 00 00
+#
+name: BUS2_Vol_+
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 0E F1 00 00
+#
+name: BUS2_Vol_-
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 0D F2 00 00

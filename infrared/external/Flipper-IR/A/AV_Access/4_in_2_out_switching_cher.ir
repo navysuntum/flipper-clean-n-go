@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: raw
+frequency: 37133
+duty_cycle: 0.330000
+data: 1136 12549 533 603 266 870 106 1035 186 950 106 2176 74 1035 282 848 320 1962 533 1744 421 1856 341 1936 346 1936 453 1829 314 1968 346 1915 421 1856 421 715 154 982 53 2229 528 602 154 982 186 950 106 1035 1141 2283 133 2149 272 858 69 2208 266 2016 208 2074 80 2202 128 40640 736 10640 464 97125
+#
+name: A1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 17 00 00 00
+#
+name: A2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 12 00 00 00
+#
+name: A3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: A4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: B1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: B2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: B3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: B4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 03 00 00 00

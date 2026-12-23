@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Ain1
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: DE 00 00 00
+#
+name: Ain2
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: DA 00 00 00
+#
+name: Ain3
+type: raw
+frequency: 37990
+duty_cycle: 0.330000
+data: 8976 2249 553 95952 8973 2250 553 95953 8975 2250 553 95948 8977 2251 554 95959 8977 2251 554 200000
+#
+name: Ain4
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: D9 00 00 00
+#
+name: Bin1
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: CB 00 00 00
+#
+name: Bin2
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: C3 00 00 00
+#
+name: Bin3
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 97 00 00 00
+#
+name: Bin4
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 99 00 00 00

@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0D 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0A 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0A 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0A 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0D 00 00 00
+#
+name: Channel
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 07 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0A 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0D 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0A 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 07 00 00 00

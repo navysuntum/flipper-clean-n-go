@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: raw
+frequency: 37753
+duty_cycle: 0.330000
+data: 9076 2273 564 96961 9076 2273 559 96955 9082 2272 564 96972 9076 2273 564 96972 9071 2273 564 96961 9071 2273 554 200000
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1B 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0A 00 00 00
+#
+name: Volume_dowm
+type: raw
+frequency: 25633
+duty_cycle: 0.330000
+data: 9066 4550 559 571 564 572 564 572 564 572 559 577 564 577 564 577 564 1686 564 1686 31 2219 2250 200000
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00

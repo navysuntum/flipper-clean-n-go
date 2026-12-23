@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 65 9A 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 62 9D 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 62 9D 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 61 9E 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 62 9D 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 65 9A 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 85 7A 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 88 77 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 63 9C 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 84 7B 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 61 9E 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 65 9A 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 64 9B 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 62 9D 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 66 99 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 63 9C 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 82 7D 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 82 7D 00 00
+#
+name: Apps
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 75 8A 00 00
+#
+name: Settings
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 67 98 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 9E 61 00 00

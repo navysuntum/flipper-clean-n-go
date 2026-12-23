@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: BA 4B 00 00
+command: B3 4C 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: BA 4B 00 00
+command: 0E F1 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: BA 4B 00 00
+command: 81 7E 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: BA 4B 00 00
+command: 02 FD 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: BA 4B 00 00
+command: 01 FE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: BA 4B 00 00
+command: 03 FC 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: BA 4B 00 00
+command: 4C B3 00 00

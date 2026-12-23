@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: raw
+frequency: 39028
+duty_cycle: 0.330000
+data: 1904 4490 522 592 522 592 528 1706 522 592 528 586 522 592 522 592 528 586 522 1707 528 1706 522 592 528 1706 522 1707 522 1707 522 1712 522 1707 522 1707 522 1712 522 592 522 1712 522 592 522 592 522 592 522 592 522 592 528 592 522 1707 522 587 522 1707 528 1706 522 1707 522 1707 528 40016 8944 2261 522 95824 8960 2256 522 200000
+#
+name: Blue
+type: raw
+frequency: 38217
+duty_cycle: 0.330000
+data: 4501 4491 522 592 522 96966 4453 4491 522 592 522 200000
+#
+name: Yellow
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 7E 00 00 00
+#
+name: Green
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 7D 00 00 00
+#
+name: Red
+type: raw
+frequency: 39111
+duty_cycle: 0.330000
+data: 522 1707 522 592 528 1706 522 1707 522 592 522 1707 522 592 522 592 528 586 522 592 522 1707 522 1707 522 1712 522 1707 528 1706 522 592 528 1706 522 1707 522 592 522 592 528 586 522 592 522 592 522 1712 522 44502 4453 4491 522 592 522 96960 4464 4490 522 592 522 200000
+#
+name: Forward
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 33 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 31 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 32 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 02 00 00 00
+#
+name: Menu
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 4B 00 00 00
+#
+name: Home
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 67 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 45 00 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 39226
+duty_cycle: 0.330000
+data: 4501 4491 522 1707 528 586 522 1707 522 1712 522 592 522 1707 522 592 522 592 522 1712 522 592 522 1707 522 1707 528 586 522 1707 522 592 528 586 522 592 522 592 106 200000
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 5A 00 00 00
+#
+name: Ok
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 59 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 47 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 30 00 00 00
+#
+name: Eject
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 36 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 53 00 00 00
+#
+name: Skip_back
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 35 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 34 00 00 00
+#
+name: TV_OFF
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00

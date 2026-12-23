@@ -1,0 +1,170 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 04 FB 00 00
+#
+name: Stop
+type: raw
+frequency: 37880
+duty_cycle: 0.330000
+data: 8975 2294 532 96577 8986 2304 516 96582 8980 2294 538 96571 9012 2273 538 96571 8991 2289 538 96571 8986 2294 532 96561 8996 2294 527 96577 9007 2273 532 96572 9012 2273 538 96571 9012 2273 528 200000
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 05 FA 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 06 F9 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 03 FC 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 07 F8 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 01 FE 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 1C E3 00 00
+#
+name: A-a
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 15 EA 00 00
+#
+name: A-b
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 15 EA 00 00
+#
+name: Auto_space
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 16 E9 00 00
+#
+name: Auto_space_1
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 16 E9 00 00
+#
+name: char_select
+type: raw
+frequency: 37901
+duty_cycle: 0.330000
+data: 186 2032 538 598 532 572 538 598 538 598 532 577 538 598 532 598 538 582 527 1734 538 1707 538 1707 532 42374 9018 2278 543 96566 9002 2267 554 96555 9012 2268 554 96550 9018 2267 559 96550 9018 2267 559 96550 9018 2267 559 96550 9018 2262 559 96561 9002 2294 532 96545 9018 2267 559 96555 9012 2268 554 96550 9018 2267 549 200000
+#
+name: Clear
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 1D E2 00 00
+#
+name: Delete
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 0C F3 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 0E F1 00 00
+#
+name: Edit_No
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 11 EE 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 01 FE 00 00
+#
+name: Insert
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 0A F5 00 00
+#
+name: Play_mode
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 0D F2 00 00
+#
+name: Play_mode_1
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 0D F2 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 13 EC 00 00
+#
+name: Scroll
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 0F F0 00 00
+#
+name: Sync_record
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 1B E4 00 00
+#
+name: Title_edit
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 1E E1 00 00
+#
+name: Track_Forward
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 08 F7 00 00
+#
+name: track_rev
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 09 F6 00 00
+#
+name: Yes
+type: parsed
+protocol: NECext
+address: 81 2D 00 00
+command: 12 ED 00 00

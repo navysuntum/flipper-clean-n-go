@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 04 61 00 00
+command: DF 6F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 04 61 00 00
+command: DF 67 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 04 61 00 00
+command: DF 67 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 04 61 00 00
+command: DF 6F 00 00

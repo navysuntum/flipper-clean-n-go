@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 59 A6 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 43 BC 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 12 ED 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 11 EE 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 54 AB 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 1D E2 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 1E E1 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 1E E1 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 58 A7 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 16 E9 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 11 EE 00 00
+#
+name: Ok
+type: raw
+frequency: 37852
+duty_cycle: 0.330000
+data: 9082 2272 554 95126 9013 2267 549 95125 9013 2272 549 95120 9008 2272 549 95115 9002 2272 554 95115 9013 2267 549 95115 9013 2267 549 95115 9013 2272 549 95109 9008 2272 549 95120 9013 2272 549 95115 9008 2272 549 95125 9008 2272 549 95120 9008 2272 554 95110 9002 2272 554 95110 9008 2272 549 95120 9013 2272 554 95115 9008 2272 549 95131
+#
+name: Navigate_left
+type: raw
+frequency: 37814
+duty_cycle: 0.330000
+data: 9013 2272 549 95141 9013 2272 554 95147
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 14 EB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 47 B8 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 43 BC 00 00
+#
+name: Stop_Eject
+type: raw
+frequency: 37827
+duty_cycle: 0.330000
+data: 9008 2272 554 95099 9008 2272 549 95088

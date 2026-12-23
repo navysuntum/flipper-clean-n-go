@@ -1,0 +1,170 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 4D B2 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 19 E6 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 19 E6 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 19 E6 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 4C B3 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 1A E5 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 15 EA 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0F F0 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 42 BD 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0D F2 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0D F2 00 00
+#
+name: Bass_Down
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 4E B1 00 00
+#
+name: Bass_Up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 08 F7 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 4D B2 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 14 EB 00 00
+#
+name: Input_coax1
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 44 BB 00 00
+#
+name: Input_coax2
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 55 AA 00 00
+#
+name: Input_fm
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 50 AF 00 00
+#
+name: Input_optical1
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 49 B6 00 00
+#
+name: Input_optical2
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 4A B5 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 45 BA 00 00
+#
+name: Pair
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 5A A5 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 5B A4 00 00
+#
+name: Skip_forward_1
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 4B B4 00 00
+#
+name: Treble_Down
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0C F3 00 00
+#
+name: Treble_Up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 04 FB 00 00
+#
+name: Volume_subdown
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 00 FF 00 00
+#
+name: Volume_subup
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 07 F8 00 00

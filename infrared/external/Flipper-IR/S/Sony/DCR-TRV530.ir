@@ -1,0 +1,218 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 5A 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 1A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 19 00 00 00
+#
+name: Record
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 1D 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 18 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 1C 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 1B 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: SIRC15
+address: D9 00 00 00
+command: 1B 00 00 00
+#
+name: Channel
+type: parsed
+protocol: SIRC15
+address: D9 00 00 00
+command: 1A 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 51 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 43 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 31 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 51 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 30 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 42 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: B9 00 00 00
+command: 19 00 00 00
+#
+name: Aud_dub
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 68 00 00 00
+#
+name: Data_code
+type: parsed
+protocol: SIRC15
+address: B9 00 00 00
+command: 4C 00 00 00
+#
+name: Direction_left2
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 62 00 00 00
+#
+name: Direction_right2
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 61 00 00 00
+#
+name: Memory_index
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2372 627 569 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 1169 627 569 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 1169 627 1169 627 1169 627 1169 13227 2369 627 569 627 569 627 569 652 569 627 569 627 1169 627 569 627 569 627 1169 627 569 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 1169 627 1169 627 1169 627 1169 13227
+#
+name: Memory_next
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2372 627 594 627 569 627 1169 627 1169 627 569 627 1169 627 569 627 569 627 1169 627 569 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 1169 627 1169 627 1169 627 1169 12027 2369 627 569 627 569 627 1169 627 1169 627 594 627 1169 627 569 627 569 627 1169 627 569 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 1169 627 1169 627 1169 627 1169 12027
+#
+name: Memory_play
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2372 627 569 627 1169 627 569 627 1169 627 569 627 1169 627 569 627 569 627 1169 652 569 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 1169 627 1169 627 1169 627 1169 12027 2369 627 569 627 1169 627 569 627 1169 627 569 627 1169 627 569 627 569 627 1169 627 569 627 1169 627 1169 627 1169 652 569 627 569 627 569 627 1169 627 1169 627 1169 627 1169 12027
+#
+name: Memory_previous
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2372 627 1169 627 1169 627 569 627 1169 627 569 627 1169 627 594 627 569 627 1169 627 569 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 1169 627 1169 627 1169 627 1169 11427 2369 627 1169 627 1169 627 569 627 1169 627 569 627 1169 627 569 627 569 627 1169 627 569 627 1194 627 1169 627 1169 627 569 627 569 627 569 627 1169 627 1169 627 1169 627 1169 11427
+#
+name: Mpg_play_ii
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2372 627 1169 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 1169 652 569 627 1169 627 1169 627 1169 627 569 627 569 627 569 627 1169 627 1169 627 1169 627 1169 12626 2369 627 1169 627 569 627 569 627 569 627 569 627 1169 627 569 627 569 627 1169 627 569 627 1169 627 1169 627 1169 652 569 627 569 627 569 627 1169 627 1169 627 1169 627 1169 12626
+#
+name: Multi_search
+type: parsed
+protocol: SIRC15
+address: B9 00 00 00
+command: 23 00 00 00
+#
+name: Photo
+type: parsed
+protocol: SIRC15
+address: B9 00 00 00
+command: 15 00 00 00
+#
+name: Reset
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 57 00 00 00
+#
+name: Search
+type: parsed
+protocol: SIRC15
+address: B9 00 00 00
+command: 2D 00 00 00
+#
+name: Search_next
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 56 00 00 00
+#
+name: Search_previous
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 57 00 00 00
+#
+name: Set_memory
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 47 00 00 00
+#
+name: Slow
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 23 00 00 00
+#
+name: Slow_forward
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 56 00 00 00
+#
+name: Tv_video
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 2A 00 00 00
+#
+name: X2
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 14 00 00 00

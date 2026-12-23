@@ -1,0 +1,284 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: --
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: AF 00 00 00
+command: 3E 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: AF 00 00 00
+command: 60 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Favorite
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: ALC
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Asr
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Direct
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Hi-Bit32
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Input_Digin1
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Input_Digin2
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Input_Favorites
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Input_music_server
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Input_Net_Service
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: AF 00 00 00
+command: 2A 00 00 00
+#
+name: Input_previous
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Input_Usb_dac_In
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Input_Usb_Front
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Input_Usb_Rear
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: iPod_Control
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Now_playing
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Setup
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Sort
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Sound
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: UP_SAMPLING
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00

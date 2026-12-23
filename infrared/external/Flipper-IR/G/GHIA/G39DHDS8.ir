@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: C7 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 89 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 8D 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: D5 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: D1 00 00 00
+#
+name: Play_pause
+type: raw
+frequency: 38474
+duty_cycle: 0.330000
+data: 58 2176 548 572 559 1697 559 1697 559 1697 559 1697 554 571 559 1697 559 566 559 566 559 1702 559 577 554 1696 559 1697 559 1697 554 571 559 1697 559 1697 554 571 559 1697 559 566 559 566 549 200000
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: D3 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 8E 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 86 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: DF 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 80 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 83 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: C3 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: C9 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: C8 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: D8 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 9F 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 9B 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 97 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 92 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: D7 00 00 00

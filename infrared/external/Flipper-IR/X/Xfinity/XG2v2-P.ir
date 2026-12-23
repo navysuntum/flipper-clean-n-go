@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0F 00 00 00
+#
+name: Volume_up
+type: raw
+frequency: 38223
+duty_cycle: 0.330000
+data: 4479 4497 559 1686 559 1686 559 1686 559 561 559 566 554 560 559 566 559 561 559 1686 559 1686 559 1686 559 561 559 561 559 561 554 566 559 561 559 1686 554 1734 192 200000
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 02 00 00 00

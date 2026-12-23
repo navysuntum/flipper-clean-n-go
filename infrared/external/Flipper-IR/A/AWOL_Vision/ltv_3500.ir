@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 5A A5 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 5B A4 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 5C A3 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 27 D8 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 25 DA 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 28 D7 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 38748
+duty_cycle: 0.330000
+data: 2464 128 181 128 309 10293 469 603 522 576 522 576 522 576 522 576 522 576 522 576 522 582 522 582 522 1712 522 1712 533 1701 512 581 522 582 522 1712 522 1712 528 576 528 576 528 1706 528 576 528 576 522 1707 522 576 522 576 522 1707 517 1707 522 582 522 1712 522 1712 522 582 522 1712 522 1712 522 43947 8928 2261 522 205568 8928 4522 522 582 528 576 528 576 528 576 528 576 528 576 528 576 528 576 522 576 501 1707 517 1707 522 1707 522 576 522 576 522 1707 522 1707 522 576 522 582 522 1712 522 582 522 582 501 1712 522 582 522 582 522 1712 522 1712 522 582 522 1712 528 1706 522 582 528 1706 528 1706 517 43947 8928 2261 528 185562
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 26 D9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 1A E5 00 00
+#
+name: Settings
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 0F F0 00 00
+#
+name: Source
+type: raw
+frequency: 38793
+duty_cycle: 0.330000
+data: 8992 2261 522 258832 485 581 522 582 528 576 528 592 490 576 522 576 522 576 522 576 522 582 522 1712 522 1712 522 1712 522 582 522 582 522 1712 522 1712 522 582 512 1712 528 576 528 576 528 1706 528 576 528 576 528 576 522 1707 522 576 522 1707 522 1707 522 576 522 1707 517 1707 522 1712 522 43947 8933 2261 517 265499

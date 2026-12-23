@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: raw
+frequency: 38109
+duty_cycle: 0.330000
+data: 8970 2240 554 95712 8938 2240 554 95702 8933 2240 549 95712 8933 2245 549 95707 8933 2245 549 95701 8933 2245 554 95707 8933 2245 554 95707 8938 2240 549 95707 8938 2240 554 95702 8933 2240 549 95701 8938 2240 554 95702 8938 2240 554 95702 8938 2240 554 95691 8933 2240 549 200000
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 36 00 00 00
+#
+name: Play_pause
+type: raw
+frequency: 37751
+duty_cycle: 0.330000
+data: 2826 10608 442 667 154 955 80 2144 106 1008 26 88315 48 200000
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 35 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 38 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 23 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 21 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 37 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 22 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 20 00 00 00
+#
+name: Movie
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 2E 00 00 00
+#
+name: Music
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 2D 00 00 00
+#
+name: News
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 2F 00 00 00
+#
+name: Night
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 33 00 00 00
+#
+name: Surround
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 31 00 00 00

@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 46 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 00 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 45 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 01 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 01 00 00 00
+#
+name: Center_Normal
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0F 00 00 00
+#
+name: Center_Phantom
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0B 00 00 00
+#
+name: Center_Wide
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 07 00 00 00
+#
+name: EQ_Classic
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4E 00 00 00
+#
+name: EQ_Flat
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4D 00 00 00
+#
+name: EQ_Jazz
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4F 00 00 00
+#
+name: EQ_Pop
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4B 00 00 00
+#
+name: EQ_Rock
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4A 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 44 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4C 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 48 00 00 00
+#
+name: Surround_3-Stereo
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0A 00 00 00
+#
+name: Surround_Prologic
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 06 00 00 00
+#
+name: Surround_Stereo
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0E 00 00 00
+#
+name: Test_tone
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 49 00 00 00
+#
+name: Trim_Center
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 08 00 00 00
+#
+name: Trim_Left
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0C 00 00 00
+#
+name: Trim_Right
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 04 00 00 00
+#
+name: Trim_Subwoofer
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 09 00 00 00
+#
+name: Trim_Surround_Left
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0D 00 00 00
+#
+name: Trim_Surround_Right
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 05 00 00 00

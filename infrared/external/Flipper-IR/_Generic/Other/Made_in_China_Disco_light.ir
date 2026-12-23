@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 52 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: A4
+type: raw
+frequency: 38211
+duty_cycle: 0.330000
+data: 9018 4507 559 593 559 598 564 593 564 593 559 598 559 598 564 593 559 593 559 1675 559 1675 564 1670 564 1670 559 1670 559 1670 559 1675 564 1670 564 593 559 1670 554 598 564 593 559 593 559 593 559 1675 564 593 564 1670 559 593 559 1670 559 1670 31 47825 9034 2251 554 200000
+#
+name: A7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 42 00 00 00
+#
+name: Flash
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: Music
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00

@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 40 00 00 00
+#
+name: Mute
+type: raw
+frequency: 37723
+duty_cycle: 0.330000
+data: 8992 4586 549 587 549 576 549 581 549 1712 549 581 549 581 549 576 549 581 549 1717 549 1717 549 1717 549 581 549 1723 554 1739 549 1883 106 288 154 1707 549 581 549 1712 549 581 549 576 549 1717 554 582 554 576 549 581 549 1717 549 581 554 1702 549 1707 549 576 549 1723 549 1819 549 1728 549 39920 8944 2293 554 96011
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 55 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 11 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 16 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 56 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0D 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 4E 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 4D 00 00 00
+#
+name: Audio_in
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 13 00 00 00
+#
+name: Switch_Layout
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 4B 00 00 00

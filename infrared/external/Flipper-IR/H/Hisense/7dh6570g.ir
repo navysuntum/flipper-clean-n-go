@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 55 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 54 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 53 00 00 00
+#
+name: Red
+type: raw
+frequency: 38132
+duty_cycle: 0.330000
+data: 266 806 399 1835 532 572 538 1696 532 1702 532 572 538 1696 532 566 559 1681 522 40496 8970 2251 532 96230 8959 2267 522 96224 8964 2252 522 200000
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5B 00 00 00
+#
+name: Play_pause
+type: raw
+frequency: 38540
+duty_cycle: 0.330000
+data: 479 598 532 1702 532 1697 532 1713 516 1702 532 1697 532 1702 538 1696 532 1697 532 1702 538 1696 532 1702 532 593 506 1702 532 566 532 572 532 572 538 566 532 566 532 572 532 1702 538 566 522 200000
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4F 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 01 00 00 00
+#
+name: Volume_dowm
+type: raw
+frequency: 37136
+duty_cycle: 0.330000
+data: 52 4518 532 577 527 571 532 1702 532 566 532 572 532 572 532 572 532 566 532 1702 532 1702 532 572 532 1697 532 1702 532 1702 527 1697 532 1702 532 1702 538 1696 532 566 532 572 532 572 511 593 372 726 271 827 218 886 164 966 90 2118 239 1990 324 1910 479 1750 346 123 479 1281 532 1702 532 40497 8964 2252 522 200000
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00
+#
+name: Channel_up
+type: raw
+frequency: 37234
+duty_cycle: 0.330000
+data: 8980 4518 532 572 532 566 532 1702 532 572 532 572 532 572 532 566 426 672 298 1936 298 1936 292 833 164 2044 271 1963 346 1883 506 1728 532 1702 532 566 532 572 532 572 532 572 532 566 532 572 532 572 538 566 527 1697 532 1702 532 1702 532 1697 532 1702 538 1696 532 1697 532 1702 532 46737 2724 2257 532 96230 4586 200000
+#
+name: Volume_up
+type: raw
+frequency: 38417
+duty_cycle: 0.330000
+data: 116 2044 532 1713 516 572 532 1702 532 1702 532 1702 532 1697 532 1702 532 572 532 1697 532 572 532 572 532 572 527 566 532 566 532 572 532 1702 532 566 532 1702 532 1702 532 1697 532 1702 532 1702 532 1697 527 40497 8964 2252 522 200000
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 43 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4A 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 04 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 57 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 59 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 56 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00

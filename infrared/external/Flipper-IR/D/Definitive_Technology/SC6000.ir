@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: CA 35 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: D1 2E 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 82 7D 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: D5 2A 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 80 7F 00 00
+#
+name: Eq
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 4C B3 00 00
+#
+name: Lp_down
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: C6 39 00 00
+#
+name: Lp_up
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: C5 3A 00 00
+#
+name: Night
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: DF 20 00 00
+#
+name: Phase
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: C7 38 00 00

@@ -1,0 +1,182 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 32 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 39 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 38 00 00 00
+#
+name: 9
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 08 00 00 00
+#
+name: 8
+type: raw
+frequency: 40785
+duty_cycle: 0.330000
+data: 746 2288 1162 624 1178 624 1173 629 576 624 576 624 570 630 570 630 1173 629 576 624 576 624 570 624 1173 25253 2346 630 1173 624 1173 624 1173 624 570 624 570 630 576 624 576 624 1178 624 576 624 565 629 570 630 1173 25248
+#
+name: 7
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 06 00 00 00
+#
+name: 6
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 00 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 34 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 33 00 00 00
+#
+name: 10
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 20 00 00 00
+#
+name: 10_1
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 27 00 00 00
+#
+name: A-b
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 2A 00 00 00
+#
+name: Check
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 0D 00 00 00
+#
+name: Clear
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 0F 00 00 00
+#
+name: Continue
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 1D 00 00 00
+#
+name: Display_On_Off
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 56 00 00 00
+#
+name: Fader
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 5F 00 00 00
+#
+name: Line-out_Level_down
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 13 00 00 00
+#
+name: Line-out_Level_up
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 12 00 00 00
+#
+name: Program
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 1F 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 2C 00 00 00
+#
+name: Shuffle
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 35 00 00 00
+#
+name: Time
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 28 00 00 00
+#
+name: Track_down
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 30 00 00 00
+#
+name: Track_up
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 31 00 00 00

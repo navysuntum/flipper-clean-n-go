@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: C5 3A 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 75 8A 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 45 BA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 85 7A 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 85 7A 00 00
+#
+name: Center
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 95 6A 00 00
+#
+name: Rear
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: E5 1A 00 00
+#
+name: Side
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: D5 2A 00 00
+#
+name: Subwoofer
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 65 9A 00 00
+#
+name: Treble
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 35 CA 00 00
+#
+name: Upmix
+type: parsed
+protocol: NECext
+address: C1 44 00 00
+command: 8D 72 00 00

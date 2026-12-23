@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Stop
+type: parsed
+protocol: Samsung32
+address: 05 00 00 00
+command: 15 00 00 00
+#
+name: Forward
+type: parsed
+protocol: Samsung32
+address: 05 00 00 00
+command: 95 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: Samsung32
+address: 05 00 00 00
+command: 19 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: Samsung32
+address: 05 00 00 00
+command: 94 00 00 00
+#
+name: Menu
+type: parsed
+protocol: Samsung32
+address: 05 00 00 00
+command: 68 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 05 00 00 00
+command: 1D 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: 05 00 00 00
+command: 2D 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 05 00 00 00
+command: 13 00 00 00
+#
+name: Ok
+type: parsed
+protocol: Samsung32
+address: 05 00 00 00
+command: 43 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 05 00 00 00
+command: 17 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: Samsung32
+address: 05 00 00 00
+command: 2C 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 05 00 00 00
+command: 48 00 00 00
+#
+name: Eject
+type: raw
+frequency: 38123
+duty_cycle: 0.330000
+data: 4433 4489 525 1698 525 566 525 1679 544 552 544 552 546 553 521 554 546 552 524 1698 525 566 525 1698 525 552 549 552 546 554 546 553 544 553 536 550 548 1681 525 566 525 566 1077 1676 521 553 523 568 524 1698 525 566 525 1681 549 1677 523 568 523 566 525 1698 525 1677 546 49163 4439 4472 546 1677 525 565 525 1697 525 565 525 565 525 565 525 566 525 551 550 1675 521 551 525 1697 525 565 525 565 525 565 525 565 525 565 525 565 525 1676 547 553 520 551 522 1682 525 1697 525 566 525 550 547 1677 523 550 525 1697 525 1682 548 551 547 549 545 1675 525 1697 551 49147 4440 4489 525 1679 544 551 546 1679 525 567 525 567 525 567 525 567 525 567 525 1698 526 552 547 1678 524 568 525 567 525 567 526 567 526 567 526 567 526 1699 526 567 526 567 526 1678 524 1699 526 567 526 568 526 1699 526 552 547 1677 526 1699 526 568 526 568 526 1680 546 1678 552 200000
+#
+name: Vcr
+type: parsed
+protocol: Samsung32
+address: 05 00 00 00
+command: 28 00 00 00

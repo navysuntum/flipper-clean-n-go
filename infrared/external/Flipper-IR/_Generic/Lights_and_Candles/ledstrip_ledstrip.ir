@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: GEEL
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00

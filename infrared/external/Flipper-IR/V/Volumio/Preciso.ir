@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 45 BA 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: D0 2F 00 00

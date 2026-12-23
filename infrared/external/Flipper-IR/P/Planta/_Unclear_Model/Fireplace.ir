@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: C_h_a_n_n_e_l_d_o_w_n
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C1 00 00 00
+#
+name: C_h_a_n_n_e_l_u_p
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C5 00 00 00
+#
+name: P_l_a_y_P_a_u_s_e
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C0 00 00 00
+#
+name: P_o_w_e_r
+type: raw
+frequency: 38207
+duty_cycle: 0.330000
+data: 692 6652 319 5782 548 566 559 566 559 566 559 566 559 566 559 566 559 566 559 566 559 1686 559 1691 559 1691 559 1686 554 1691 559 1691 559 1686 559 1691 564 1686 559 566 559 566 559 1686 559 566 559 566 559 1691 559 1691 564 566 564 1686 559 1691 559 571 559 1691 559 1691 559 571 559 571 559 39649 8938 2267 559 95697 8948 2262 549 200000
+#
+name: V_o_l_u_m_e_d_o_w_m
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C8 00 00 00
+#
+name: V_o_l_u_m_e_u_p
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C4 00 00 00

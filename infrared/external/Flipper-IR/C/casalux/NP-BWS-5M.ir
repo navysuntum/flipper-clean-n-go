@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 02 FD 00 00
+#
+name: blau
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 06 F9 00 00
+#
+name: Blau_1
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0A F5 00 00
+#
+name: Blau_2
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0E F1 00 00
+#
+name: Blau_3
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 12 ED 00 00
+#
+name: Dunkelblau
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 15 EA 00 00
+#
+name: Dunkler
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 01 FE 00 00
+#
+name: Fade
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 13 EC 00 00
+#
+name: Flash
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0B F4 00 00
+#
+name: gelb
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 14 EB 00 00
+#
+name: gr_n
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 05 FA 00 00
+#
+name: Gr_n_1
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 09 F6 00 00
+#
+name: heller
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 00 FF 00 00
+#
+name: RGB_ON
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 02 FD 00 00
+#
+name: Rot
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 04 FB 00 00
+#
+name: Rot_1
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 08 F7 00 00
+#
+name: Rot_2
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0C F3 00 00
+#
+name: Rot_3
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 10 EF 00 00
+#
+name: Smooth
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 17 E8 00 00
+#
+name: Strobe
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0F F0 00 00
+#
+name: T_rkies
+type: raw
+frequency: 37586
+duty_cycle: 0.330000
+data: 9099 2257 559 96394 9095 2256 559 96397 9094 2256 559 96397 9091 2256 558 200000
+#
+name: T_rkies_2
+type: raw
+frequency: 37669
+duty_cycle: 0.330000
+data: 9079 4530 559 569 559 570 559 570 559 570 559 570 559 570 559 570 559 570 559 1679 559 1679 559 1679 559 1679 559 570 559 1679 559 1679 559 1679 559 1679 560 571 560 571 560 571 560 1680 560 571 560 571 559 572 560 572 560 1681 501 1681 379 1682 480 574 472 1683 407 1763 148 2030 75 41637 9076 2259 559 200000
+#
+name: Violett
+type: raw
+frequency: 35941
+duty_cycle: 0.330000
+data: 8820 2263 450 96413 9084 2263 496 96401 9104 2258 560 96398 9100 2257 560 200000
+#
+name: Wechsel_sanft
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 07 F8 00 00
+#
+name: Weiss_ON
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 03 FC 00 00

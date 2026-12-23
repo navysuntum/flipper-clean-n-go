@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: D1 2E 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: D2 2D 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: CD 32 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: E4 1B 00 00
+#
+name: Blue
+type: raw
+frequency: 38251
+duty_cycle: 0.330000
+data: 104 24 31 26 38 96229 9018
+#
+name: Yellow
+type: raw
+frequency: 38127
+duty_cycle: 0.330000
+data: 629 581
+#
+name: Green
+type: raw
+frequency: 37924
+duty_cycle: 0.330000
+data: 554 576 549 576 549 1712
+#
+name: Red
+type: raw
+frequency: 37970
+duty_cycle: 0.330000
+data: 549 1712 549 1712
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: CC 33 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: DA 25 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: DD 22 00 00
+#
+name: Channel_down
+type: raw
+frequency: 38674
+duty_cycle: 0.330000
+data: 261 24
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: DE 21 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: D9 26 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: D9 26 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: D5 2A 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: C4 3B 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: C3 3C 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: 38 C7 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: C1 3E 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: C2 3D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 64 46 00 00
+command: 5D A2 00 00
+#
+name: Apps
+type: raw
+frequency: 37973
+duty_cycle: 0.330000
+data: 80 9024 4538 554 576 554 576 554 1712 554 576 554 576 554 1712 554 1712 554 587 549 576 549 1712 549 1712 554 576 554 576 554 576 549 1712 554 592 549 1696 549 1712 549 576 549 581 549 1712 549 1712 549 576 549 592 554 576 554 576 554 1712 554 1712 554 576 554 576 554 1712 554 1707
+#
+name: Search
+type: raw
+frequency: 37900
+duty_cycle: 0.330000
+data: 9013 2272 554 96235 9013 2277 554 23

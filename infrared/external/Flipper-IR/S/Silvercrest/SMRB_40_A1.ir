@@ -1,0 +1,242 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 07 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 17 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 4E 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 4E 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 4E 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 4E 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 17 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 17 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 0C 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 0D 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 0D 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 17 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 4F 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 4E 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 4C 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 0D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 10 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 10 00 00 00
+#
+name: 3d_surround
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 4B 00 00 00
+#
+name: Bass_boost
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 1D 00 00 00
+#
+name: Bass_Down
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 0F 00 00 00
+#
+name: Bass_Up
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 0E 00 00 00
+#
+name: BT_Pair
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 54 00 00 00
+#
+name: Favorite
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 05 00 00 00
+#
+name: Flat
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 11 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 07 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 1B 00 00 00
+#
+name: Input_Internet_Radio
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 01 00 00 00
+#
+name: Input_Music_Player
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 02 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 08 00 00 00
+#
+name: Input_spotify
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 06 00 00 00
+#
+name: Low_Bass
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 18 00 00 00
+#
+name: Low_Treble
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 1E 00 00 00
+#
+name: Movie
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 1C 00 00 00
+#
+name: Music
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 12 00 00 00
+#
+name: MyEQ
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 1F 00 00 00
+#
+name: Normal
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 16 00 00 00
+#
+name: Treble_Boost
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 13 00 00 00
+#
+name: Treble_Down
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 0B 00 00 00
+#
+name: Treble_Up
+type: parsed
+protocol: NEC
+address: 3E 00 00 00
+command: 0A 00 00 00

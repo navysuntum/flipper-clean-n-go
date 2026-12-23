@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 03 FC 00 00
+#
+name: Clear
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 1F E0 00 00
+#
+name: Fan_power
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 03 FC 00 00
+#
+name: Fan_speed_down
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 41 BE 00 00
+#
+name: Fan_speed_up
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 50 AF 00 00
+#
+name: Light_Brightness_DOWN
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 51 AE 00 00
+#
+name: Light_Brightness_UP
+type: raw
+frequency: 37693
+duty_cycle: 0.330000
+data: 634 518 1072 1162 384 1893 506 1712 549 1717 549 581 554 1712 549 38443 8922 2267 549 96160
+#
+name: Light_Power
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 43 BC 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 53 AC 00 00
+#
+name: Timer
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 40 BF 00 00
+#
+name: Whoosh
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 04 FB 00 00

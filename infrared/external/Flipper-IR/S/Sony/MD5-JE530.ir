@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: raw
+frequency: 45060
+duty_cycle: 0.330000
+data: 250 2736 144 1642 117 1669 122 1072 149 1643 122 1072 122 1670 122 1072 122 1680 112 1642 117 1664 149 1643 149 23755
+#
+name: Play_pause
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 2A 00 00 00
+#
+name: Reverse
+type: raw
+frequency: 41876
+duty_cycle: 0.330000
+data: 101 2923 42 1718 112 1669 149 1045 170 1622 245 949 272 1520 368 826 768 1018 1168 618 1162 624 1162 624 565 23339 2341 624 1168 624 1168 624 570 624 1168 624 570 624 1168 624 570 624 1168 618 1168 618 1157 624 1162 624 570 23323
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 11 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 10 00 00 00
+#
+name: Back
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 6A 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 6B 00 00 00

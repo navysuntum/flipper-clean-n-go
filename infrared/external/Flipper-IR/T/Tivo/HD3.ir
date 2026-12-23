@@ -1,0 +1,182 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 46 B0 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 13 E0 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 21 D0 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 23 D0 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 20 D0 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 48 B0 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 31 C0 00 00
+#
+name: -
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 27 D0 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 30 C0 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2F D0 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2E D0 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2D D0 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2C D0 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2B D0 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2A D0 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 29 D0 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 28 D0 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 24 D0 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 22 D0 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 1F E0 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 1E E0 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 00 F0 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 36 C0 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 8D 70 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 16 E0 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 15 E0 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 19 E0 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 17 E0 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 14 E0 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 0F F0 00 00

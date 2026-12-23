@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A5 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 2F 00 00 00
+#
+name: Green
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1F 00 00 00
+#
+name: Red
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 8A 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 16 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 17 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 8A 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A6 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A9 00 00 00
+#
+name: Ok
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: AA 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A8 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38488
+duty_cycle: 0.330000
+data: 1434 7547 532 582 532 593 522 1702 532 1708 554 566 532 1702 548 566 554 566 554 566 554 566 548 1686 554 1680 554 566 554 1686 543 566 548 566 554 1686 554 1686 554 1686 548 566 554 566 554 1686 554 566 548 1686 554 566 554 566 543 577 548 1686 554 1686 554 566 554 1686 554 560 554 46939 4479 4507 554 1686 554 96278 4479 4513 554 1686 554 96304 4479 4523 538 1686 554 96288 4479 4513 554 1680 554 96278 4479 4507 554 1680 544 200000
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1E 00 00 00

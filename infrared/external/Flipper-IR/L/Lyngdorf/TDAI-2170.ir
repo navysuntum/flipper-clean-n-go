@@ -1,0 +1,362 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 33 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 50 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 50 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 19 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 30 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 08 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 07 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 06 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 00 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 81 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 80 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 57 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 31 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 10 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 13 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 32 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 16 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0B 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0C 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 19 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0D 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0F 00 00 00
+#
+name: InputAnalog1Rca
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 9D 00 00 00
+#
+name: InputAnalog2Rca
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 9E 00 00 00
+#
+name: InputBluetooth
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: BE 00 00 00
+#
+name: InputDigital1Coaxial
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 91 00 00 00
+#
+name: InputDigital2Coaxial
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 92 00 00 00
+#
+name: InputDigital3Optical
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 93 00 00 00
+#
+name: InputDigital4Optical
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 94 00 00 00
+#
+name: InputGooglecast
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: BF 00 00 00
+#
+name: InputHdmiArc
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 9C 00 00 00
+#
+name: InputPreset0
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: A3 00 00 00
+#
+name: InputPreset1
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: A4 00 00 00
+#
+name: InputPreset3
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: A6 00 00 00
+#
+name: InputPreset4
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: A7 00 00 00
+#
+name: InputPreset5
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: A8 00 00 00
+#
+name: InputPreset6
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: A9 00 00 00
+#
+name: InputPreset7
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: AA 00 00 00
+#
+name: InputPreset8
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: AB 00 00 00
+#
+name: InputPreset9
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: AC 00 00 00
+#
+name: InputRoomReady
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: BB 00 00 00
+#
+name: InputSpotify
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: B9 00 00 00
+#
+name: InputuPnP
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: BC 00 00 00
+#
+name: InputUSBFile
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: BD 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 54 00 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 56 00 00 00
+#
+name: SourceDown
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 31 00 00 00
+#
+name: SourceUp
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 32 00 00 00
+#
+name: Inputairplay
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: BA 00 00 00
+#
+name: InputPreset2
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: A5 00 00 00
+#
+name: InputVtuner
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: B8 00 00 00
+#
+name: PowerToggle
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0F 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 58 00 00 00

@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 18 00 00 00
+#
+name: Forward
+type: raw
+frequency: 40089
+duty_cycle: 0.330000
+data: 1983 113 58 816 586 614 580 620 1188 614 1183 614 1183 619 586 614 580 620 586 614 1183 619 1183 619 1188 614 580 24636 2372 614 580 620 586 614 1183 619 1172 620 1188 614 580 620 586 614 580 620 1183 619 624 200000
+#
+name: Play_pause
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 1A 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 1B 00 00 00
+#
+name: Eject
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 16 00 00 00
+#
+name: Monitor
+type: raw
+frequency: 37057
+duty_cycle: 0.330000
+data: 607 9009 9626 -6624 234 966 383 790 554 118 31 1089 506 118 36 1153 442 118 58 1195 522 200000

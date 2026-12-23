@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C8 37 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C3 3C 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C7 38 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 53 AC 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 85 7A 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9A 65 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C2 3D 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 84 7B 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C1 3E 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 99 66 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C0 3F 00 00
+#
+name: Dim_Light
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 93 6C 00 00
+#
+name: Input_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 30 CF 00 00
+#
+name: Input_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 31 CE 00 00
+#
+name: Surround_Mode_Left
+type: raw
+frequency: 38502
+duty_cycle: 0.330000
+data: 2858 4507 532 598 532 598 532 598 532 593 532 593 527 598 527 598 532 1729 527 598 527 598 527 598 532 609 511 1718 527 1718 527 1723 532 609 532 593 532 1718 532 1718 532 1718 527 598 527 1718 527 598 516 609 527 1723 532 593 532 593 527 598 527 1723 532 593 527 1723 532 1718 527 44139 8943 2203 532 96081 8938 2203 517 200000
+#
+name: Surround_Mode_Right
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 2F D0 00 00

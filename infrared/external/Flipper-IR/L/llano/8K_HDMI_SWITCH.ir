@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: hdmi_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: HDMI_2
+type: raw
+frequency: 37622
+duty_cycle: 0.330000
+data: 9114 4528 554 582 560 581 560 581 560 576 554 582 560 581 560 581 554 582 533 1685 21 191493
+#
+name: HDMI_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00

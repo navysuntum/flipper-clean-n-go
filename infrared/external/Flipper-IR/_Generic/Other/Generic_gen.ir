@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 4
+type: raw
+frequency: 25400
+duty_cycle: 0.330000
+data: 9242 4518 560 602 560 608 560 608
+#
+name: 3
+type: raw
+frequency: 37359
+duty_cycle: 0.330000
+data: 9152 2261 560 95930 9146 2262 560 95946
+#
+name: 2
+type: raw
+frequency: 36764
+duty_cycle: 0.330000
+data: 104 24 24
+#
+name: 1
+type: raw
+frequency: 36285
+duty_cycle: 0.330000
+data: 992 10490 154 24
+#
+name: 1_1
+type: raw
+frequency: 37399
+duty_cycle: 0.330000
+data: 43322 2112 122 2112 261 1979 208 39786 9152 2261 560 95909
+#
+name: Ok
+type: raw
+frequency: 37174
+duty_cycle: 0.330000
+data: 104 24 24
+#
+name: Cycle
+type: raw
+frequency: 37186
+duty_cycle: 0.330000
+data: 640 10832 128 24

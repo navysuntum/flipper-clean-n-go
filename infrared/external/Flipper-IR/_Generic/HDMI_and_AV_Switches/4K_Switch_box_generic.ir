@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1E 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 08 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1F 00 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 35496
+duty_cycle: 0.330000
+data: 9280 4554 565 613 565 613 565 613 565 608 592 581 565 608 570 608 565 1696 565 1696 432 1829 154 2107 160 272 138 1696 565 1696 565 1696 320 245 565 1141 533 608 272 240 48 613 565 1691 565 608 560 1696 565 608 565 613 565 608 560 613 565 1696 565 608 560 1696 560 613 565 1696 565 1691 565 1691 565 1691 565 39717
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00

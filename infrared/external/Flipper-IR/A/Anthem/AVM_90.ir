@@ -1,0 +1,278 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 9B 64 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 37 C8 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 89 76 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 88 77 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 87 78 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 86 79 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 85 7A 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 84 7B 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 83 7C 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 82 7D 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 81 7E 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 80 7F 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 93 6C 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 97 68 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: 9C 63 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 9E 61 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 99 66 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: 9B 64 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 9F 60 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 5E A1 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 5F A0 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 96 69 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 60 9F 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 5D A2 00 00
+#
+name: Balance
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: 72 8D 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 6F 90 00 00
+#
+name: Clear
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: 96 69 00 00
+#
+name: Dim
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: F3 0C 00 00
+#
+name: Dyn
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 3D C2 00 00
+#
+name: Last
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: 94 6B 00 00
+#
+name: Level
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 39 C6 00 00
+#
+name: Lip-sync
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: 92 6D 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 2D D2 00 00
+#
+name: PG_PR_DOWN
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: 9C 63 00 00
+#
+name: PG_PR_UP
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: 9B 64 00 00
+#
+name: Preset
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 6E 91 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 3E C1 00 00
+#
+name: Treble
+type: parsed
+protocol: NECext
+address: 85 6A 00 00
+command: 70 8F 00 00
+#
+name: Zone_2_INPUT
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: 97 68 00 00
+#
+name: Zone_2_mute
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: E9 16 00 00
+#
+name: Zone_2_power_off
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: D1 2E 00 00
+#
+name: Zone_2_power_on
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: D0 2F 00 00
+#
+name: Zone_2_PR_Down
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: E1 1E 00 00
+#
+name: Zone_2_PR_Up
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: E2 1D 00 00
+#
+name: zone_2_vol_down
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: E8 17 00 00
+#
+name: zone_2_vol_up
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: E7 18 00 00

@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0A 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9B 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5D 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 81 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 82 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 84 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 83 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 84 00 00 00
+#
+name: Power
+type: raw
+frequency: 23829
+duty_cycle: 0.330000
+data: 7218 4314 418 1622 443 558 404 1622 412 558 443 558 443 1621 436 558 426 1621 445 557 435 1621 454 557 469 1621 499 1621 499 557 499 1621 499 557 499 557 484 557 485 1621 499 1621 499 1621 499 557 499 557 499 557 499 1621 499 1621 499 557 485 557 499 557 499 1621 499 1620 499 1620 499 25732 8416 4312 499 1620 498 557 498 1620 499 557 485 557 485 1620 499 557 499 1620 486 557 499 1620 499 557 499 1620 498 1621 499 557 499 1620 499 557 499 557 485 557 458 1620 499 1621 499 1620 499 557 499 557 499 557 498 1621 499 1621 499 557 485 557 499 557 499 1621 498 1621 499 1621 499 25732 7174 4313 499 1621 499 557 464 1621 474 557 454 557 420 1621 454 557 431 1621 469 557 460 1621 470 557 460 1621 445 1621 444 557 435 1621 446 557 451 557 451 558 428 1621 435 1621 435 1621 460 557 451 557 426 558 402 1621 451 1621 410 558 427 558 443 558 404 1621 427 1621 452 1621 426 200000
+#
+name: Bd_dvd
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5C 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5C 00 00 00
+#
+name: Game
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5C 00 00 00
+#
+name: Input_Selector
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 55 00 00 00
+#
+name: Network
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5C 00 00 00
+#
+name: Tivo
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 10 00 00 00
+#
+name: Tuner
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 47 00 00 00
+#
+name: Tv
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0C 00 00 00
+#
+name: Xfinity
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00

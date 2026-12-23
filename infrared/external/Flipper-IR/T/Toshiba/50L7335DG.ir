@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 4B 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 4A 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 49 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 48 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 0D 00 00 00
+#
+name: Play_pause
+type: raw
+frequency: 31489
+duty_cycle: 0.330000
+data: 559 534 1103 11 1124 1137 111 2150 271 854 63 97 111 854 63 97 111 854 116 97 58 854 111 150 271 1697 351 97 111 1697 559 561 346 96 111 561 351 91 111 1697 559 40369 1972 97 111 97 111 150 111 150 63 198 271 7921 564 96854 9012 2257 564 96860 8746 96 170 2256 559 96870 5887 97 170 102 159 97 111 150 116 145 111 150 63 198 58 3638 554 200000
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 53 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1E 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 10 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1B 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 45 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 43 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 64 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1D 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 40 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 21 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 42 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 19 00 00 00
+#
+name: TV_vstupy
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 14 00 00 00
+#
+name: TV_Zap_Vyp
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 12 00 00 00

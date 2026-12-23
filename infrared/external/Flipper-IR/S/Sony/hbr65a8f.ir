@@ -1,0 +1,224 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 25 00 00 00
+#
+name: 9
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 08 00 00 00
+#
+name: 8
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 07 00 00 00
+#
+name: 7
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 06 00 00 00
+#
+name: 6
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 00 00 00 00
+#
+name: Blue
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 24 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 27 00 00 00
+#
+name: Green
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 26 00 00 00
+#
+name: Red
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 25 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 12 00 00 00
+#
+name: Popmenu
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 60 00 00 00
+#
+name: Back
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 23 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 50 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 4E 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 4A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 4D 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 4F 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 15 00 00 00
+#
+name: -_--
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 0C 00 00 00
+#
+name: 10
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 09 00 00 00
+#
+name: 11
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 0A 00 00 00
+#
+name: 12
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 0B 00 00 00
+#
+name: Bs
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 2C 00 00 00
+#
+name: Cs
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 2B 00 00 00
+#
+name: D-data
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 15 00 00 00
+#
+name: Program_list
+type: parsed
+protocol: SIRC15
+address: A4 00 00 00
+command: 5B 00 00 00
+#
+name: Sound_switch
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 17 00 00 00
+#
+name: Terrestrial_digital
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 32 00 00 00

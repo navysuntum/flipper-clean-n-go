@@ -1,0 +1,224 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 0F 0F 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 19 6E 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 1D 2E 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 1C 3E 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 1B 4E 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 0E 1F 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 30 FC 00 00
+#
+name: Dvr
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 07 8F 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 29 6D 00 00
+#
+name: -
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 1E 1E 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 28 7D 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 07 8F 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 26 9D 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 25 AD 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 24 BD 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 23 CD 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 32 DC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 21 ED 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 20 FD 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 34 BC 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 1A 5E 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 04 BF 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 03 CF 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 09 6F 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 30 FC 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 31 EC 00 00
+#
+name: Back_1
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 31 EC 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 13 CE 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 15 AE 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 16 9E 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 14 BE 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 12 DE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 01 EF 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 02 DF 00 00
+#
+name: Closed_caption
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 08 7F 00 00
+#
+name: Live
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 2D 2D 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 01 FE 00 00
+command: 1F 0E 00 00

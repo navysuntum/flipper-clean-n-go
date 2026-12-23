@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 3
+type: raw
+frequency: 23976
+duty_cycle: 0.330000
+data: 7549 4526 485 1705 488 572 467 572 457 572 458 572 460 572 461 1706 485 572 491 573 480 1705 487 1706 488 1706 464 1706 507 1706 464 573 489 1706 513 1706 486 1706 488 573 417 626 321 732 342 758 297 784 294 811 246 811 246 837 247 1970 272 1917 259 1917 322 1917 273 1943 273 1943 274 39865 198 10993 153 200000
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 41 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 41 00 00 00
+command: 02 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 41 00 00 00
+command: 15 00 00 00
+#
+name: Vol
+type: parsed
+protocol: NEC
+address: 41 00 00 00
+command: 53 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 41 00 00 00
+command: 4F 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 41 00 00 00
+command: 1A 00 00 00
+#
+name: Cinema_HIFI
+type: parsed
+protocol: NEC
+address: 41 00 00 00
+command: 16 00 00 00
+#
+name: Freq
+type: parsed
+protocol: NEC
+address: 41 00 00 00
+command: 12 00 00 00
+#
+name: Phase
+type: raw
+frequency: 31496
+duty_cycle: 0.330000
+data: 127 13371 81 2155 100 1022 54 1049 73 1049 73 1049 54 1049 73 2182 81 1023 54 1049 54 2182 82 2155 128 2129 128 2129 128 2129 81 1023 54 2182 81 2156 100 2156 56 1023 73 1050 27 2209 54 1049 27 1076 27 1076 27 1076 27 1076 27 2209 54 2183 54 1076 27 2235 27 2209 27 2209 27 40118 54 11182 54 200000

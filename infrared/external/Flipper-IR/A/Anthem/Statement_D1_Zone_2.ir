@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 0A 1A 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 4D D7 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 4B D9 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 4A DA 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 49 DB 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 48 DC 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 47 DD 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 46 DE 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 45 DF 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 44 E0 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 43 E1 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 51 D3 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 41 E3 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 55 CF 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 50 D4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 4C D8 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 54 D0 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 4F D5 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 6A BA 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 69 BB 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 6D B7 00 00
+#
+name: Input_sat
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 6F B5 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 6B B9 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 6C B8 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 6E B6 00 00
+#
+name: Input_vcr
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 70 B4 00 00
+#
+name: Surround_mode
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 0E 16 00 00

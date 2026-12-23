@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 15 EA 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 14 EB 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 14 EB 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: D4 2B 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 14 EB 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 14 EB 00 00
+#
+name: Option
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 12 ED 00 00
+#
+name: Tv_g_mode
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 11 EE 00 00

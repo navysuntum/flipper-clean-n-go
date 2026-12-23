@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0C 00 00 00
+#
+name: AUX1_View
+type: parsed
+protocol: NECext
+address: D5 60 00 00
+command: 0A F5 00 00
+#
+name: AUX2_View
+type: parsed
+protocol: NECext
+address: D5 60 00 00
+command: 07 F8 00 00
+#
+name: DVD_View
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 19 00 00 00
+#
+name: SAT_View
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00
+#
+name: VCR_DVD-R_View
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 14 00 00 00
+#
+name: VCT_DVD-R_Record_On
+type: parsed
+protocol: NECext
+address: D5 60 00 00
+command: 03 FC 00 00

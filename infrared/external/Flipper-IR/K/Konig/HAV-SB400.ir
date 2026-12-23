@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 16 E9 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 32 CD 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 08 F7 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 6E 91 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 66 99 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 66 99 00 00
+#
+name: Input_Optical
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 35 CA 00 00
+#
+name: Treble_Down
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 60 9F 00 00
+#
+name: Bass_Down
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 17 E8 00 00
+#
+name: Bass_Up
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 1F E0 00 00
+#
+name: Input_aux1
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 16 E9 00 00
+#
+name: Input_aux2
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 2A D5 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 19 E6 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 6C 93 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 61 9E 00 00
+#
+name: Night
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 09 F6 00 00
+#
+name: Reset
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 88 77 00 00
+#
+name: Treble_Up
+type: parsed
+protocol: NECext
+address: 04 E6 00 00
+command: 1C E3 00 00

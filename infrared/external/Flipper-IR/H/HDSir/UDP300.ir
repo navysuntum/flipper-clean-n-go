@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 53 AC 00 00
+#
+name: Pause
+type: raw
+frequency: 37304
+duty_cycle: 0.330000
+data: 608 37008 165 6592 26 134 48 106 1882 2278 533 96501 8997 2277 528 96501 9008 2272 528 96501 9008 2277 528 313162 9002 2278 528 200000
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 19 E6 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 1C E3 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 57 A8 00 00
+#
+name: Reverse
+type: raw
+frequency: 37811
+duty_cycle: 0.330000
+data: 9050 2278 528 96512 9002 2272 528 96496 9008 2277 528 96506 9008 2277 528 96506 9008 2277 528 96506 9008 2277 528 96496 9008 2272 528 96490 9002 2278 533 96491 9002 2278 533 96501 9008 2277 528 200000
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 44 BB 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 45 BA 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 42 BD 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 0E F1 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 11 EE 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 0D F2 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 10 EF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 0B F4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 4D B2 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 48 B7 00 00
+#
+name: Info_Long
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 53 AC 00 00
+#
+name: Open_Close
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 40 BF 00 00
+#
+name: Page_down
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 1F E0 00 00
+#
+name: Page_up
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 1E E1 00 00
+#
+name: Pop_Up_Menu
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 13 EC 00 00
+#
+name: Sub_Move
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 1A E5 00 00
+#
+name: Sub_title
+type: parsed
+protocol: NECext
+address: 17 EF 00 00
+command: 1A E5 00 00

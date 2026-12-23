@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 27 D8 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 0D F2 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 25 DA 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 28 D7 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: AD 52 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 26 D9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 53 AC 00 00
+#
+name: Bluetooth_Input
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 1B E4 00 00
+#
+name: Movie_mode
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 08 F7 00 00
+#
+name: Music_mode
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 20 DF 00 00
+#
+name: Speech_Mode
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 16 E9 00 00
+#
+name: Subwoofer
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 18 E7 00 00
+#
+name: Tv_input
+type: parsed
+protocol: NECext
+address: 02 DB 00 00
+command: 6D 92 00 00

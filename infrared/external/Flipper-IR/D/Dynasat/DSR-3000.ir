@@ -1,0 +1,206 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: BE 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: BC 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: BC 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: A2 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: BC 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: 01 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: 91 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: 81 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: 71 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: 61 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: 51 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: 41 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: 31 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: 21 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: 11 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: BC 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: C2 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: C0 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: B5 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: C1 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: BF 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: AB 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: B4 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: BE 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: BD 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: BC 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: B8 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: BA 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: A3 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: A3 00 00 00
+#
+name: Aspect
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: A4 00 00 00
+#
+name: Closed_caption
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: A7 00 00 00
+#
+name: Program_Info
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: A6 00 00 00
+#
+name: Tv_guide
+type: parsed
+protocol: NEC
+address: 23 00 00 00
+command: A5 00 00 00

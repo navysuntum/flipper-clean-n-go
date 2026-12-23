@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 41 BE 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 42 BD 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 51 AE 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 50 AF 00 00
+#
+name: Fan_power
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 03 FC 00 00
+#
+name: fan_speed_+
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 50 AF 00 00
+#
+name: Fan_speed_-
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 41 BE 00 00
+#
+name: light_+
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 42 BD 00 00
+#
+name: Light_-
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 51 AE 00 00
+#
+name: Light_Power
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 43 BC 00 00
+#
+name: Whoosh
+type: parsed
+protocol: NECext
+address: BA F0 00 00
+command: 04 FB 00 00

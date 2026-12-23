@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 20 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 10 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 11 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 25 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 2A 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 13 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 12 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 15 00 00 00
+#
+name: BookMarks_Add
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 0D 00 00 00
+#
+name: BookMarks_Call
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 0C 00 00 00
+#
+name: BookMarks_Del
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 0F 00 00 00
+#
+name: Dimmer
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 17 00 00 00
+#
+name: Party
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 73 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: SIRC15
+address: FF 00 00 00
+command: 29 00 00 00

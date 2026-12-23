@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 17 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 11 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 13 00 00 00

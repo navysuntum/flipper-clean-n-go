@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 16 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 19 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 19 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 48 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 60 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 19 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 16 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 24 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 25 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 15 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 23 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 47 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 47 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 48 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 60 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 16 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 18 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 19 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 17 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 15 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 21 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 21 00 00 00
+#
+name: Netflix
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 63 00 00 00
+#
+name: Settings
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 0F 00 00 00
+#
+name: Youtube
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 64 00 00 00

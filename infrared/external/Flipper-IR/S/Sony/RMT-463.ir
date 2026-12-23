@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 1A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 19 00 00 00
+#
+name: Record
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 1D 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 18 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 1C 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 1B 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 15 00 00 00
+#
+name: Frame
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 31 00 00 00
+#
+name: Counter_reset
+type: raw
+frequency: 38261
+duty_cycle: 0.330000
+data: 154 2854 197 1003 298 1504 373 1429 576 629 576 624 570 630 1178 624 1173 629 1178 624 1130 672 576 624 576 24741 96 200000
+#
+name: Go_to_Zero
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 59 00 00 00
+#
+name: X2
+type: raw
+frequency: 38353
+duty_cycle: 0.330000
+data: 1909 43227 1744 128 21 1104 400 805 448 752 373 1429 250 123 373 453 320 128 26 1328 325 875 272 149 421 352 474 1328 346 1456 250 1552 272 928 373 128 21 25349 2378 630 576 624 570 630 1178 624 570 630 1178 624 570 630 576 624 1173 629 1178 624 1173 629 576 624 570 25323 2357 651 549 651 549 651 1152 650 549 651 1152 650 549 651 549 656 1152 650 1152 656 1152 650 549 656 549 25317 2378 624 570 630 576 629 1173 629 576 629 1173 629 576 629 576 624 1178 630 1173 629 1178 624 570 630 576 25344 250 200000

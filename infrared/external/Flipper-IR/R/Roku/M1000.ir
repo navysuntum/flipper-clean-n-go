@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 1C 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 1A 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 19 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 1B 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 13 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 41 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 40 00 00 00
+#
+name: Menu
+type: raw
+frequency: 37973
+duty_cycle: 0.330000
+data: 922 12662 474 1718 368 1877 336 1904 309 1931 309 795 74 2187 256 1957 309 821 96 1008 26 1110 26 1083 1109 27 26 2219 282 822 74 1056 21 2224 288 1957 336 1904 320 1904 357 747 128 2117 336 800 128 981 74 1062 74 1035 48 1088 74 1035 48 2197 341 795 154 2091 368 1877 373 1851 394 40363 912 10330 416 96458 1152 10096 517 96352 1904 9360 528 96346 1573 9675 528 96352 1045 10208 437 96405 944 10304 410 96459 805 10453 256 96586 858 10384 368 96512 885 10363 394 96480 373 107760
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 17 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 15 00 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 39350
+duty_cycle: 0.330000
+data: 1504 12053 528 1717 528 1717 528 1722 522 1718 528 581 469 1776 528 1717 528 608 442 667 362 774 341 768 314 822 314 1931 528 581 394 742 336 1909 506 1718 517 1717 528 581 368 768 288 1957 528 581 341 795 261 848 234 902 234 875 208 2037 522 1723 528 608 293 1931 501 1744 528 1717 528 40229 1018 10224 469 96405
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 11 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 14 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 10 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 40129
+duty_cycle: 0.330000
+data: 1216 12346 490 1718 522 1718 522 1718 496 1744 496 608 256 1984 442 1798 469 661 229 875 154 976 128 976 122 1003 128 2117 416 688 202 928 128 2117 389 720 181 2064 389 747 181 923 101 2144 389 747 181 928 101 1035 80 2165 357 747 154 2091 368 1877 389 747 154 2091 368 1877 389 1856 389 40368 944 10314 330 96507 730 10518 181 96693 624 10624 69 96800 517 107605
+#
+name: Power
+type: raw
+frequency: 30347
+duty_cycle: 0.330000
+data: 1221 12315 517 1717 522 1718 522 1718 522 1718 522 582 282 1958 496 1744 522 608 282 822 181 949 176 928 133 976 149 2085 469 640 234 902 181 2064 442 667 234 2011 442 1803 469 667 234 2011 442 667 208 933 149 955 122 2118 416 720 208 901 154 2091 442 694 234 2011 442 1803 469 1776 469 40283 1125 10123 517 96347
+#
+name: Add
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 1D 00 00 00
+#
+name: Brightness
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 42 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 1F 00 00 00
+#
+name: Search
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 18 00 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NEC
+address: 6F 00 00 00
+command: 1E 00 00 00

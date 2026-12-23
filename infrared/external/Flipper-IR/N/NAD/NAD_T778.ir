@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 7D 82 00 00
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C8 37 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 25 DA 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 8C 73 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 94 6B 00 00
+#
+name: Volume_up
+type: raw
+frequency: 38232
+duty_cycle: 0.330000
+data: 2106 4496 559 1681 559 1681 559 1681 559 561 580 540 559 561 559 561 559 1681 559 561 559 561 559 1681 559 1675 559 1681 559 1681 559 1681 559 582 527 561 559 561 559 561 559 1675 559 561 559 561 559 561 559 1675 559 1681 559 1681 559 1675 559 555 559 1691 543 1681 559 1675 559 555 559 39062 8970 2246 554 96203 8970 2240 559 96198 8970 2246 559 96198 8970 2256 543 96198 8970 2246 559 96198 8970 2246 559 96198 8970 2246 559 96203 8964 2246 549 200000
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 7F 80 00 00
+#
+name: Back
+type: raw
+frequency: 32215
+duty_cycle: 0.330000
+data: 8970 4502 559 1691 543 1681 559 1675 559 561 559 555 559 555 559 555 554 1680 559 555 559 555 554 1680 559 1681 554 1696 543 1681 559 1681 559 561 554 1680 138 256 164 1708 1872 200000
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 32 CD 00 00
+#
+name: Int_1
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C2 3D 00 00
+#
+name: Int_2
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C0 3F 00 00
+#
+name: Int_3
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C1 3E 00 00
+#
+name: Surr_mode
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: CC 33 00 00

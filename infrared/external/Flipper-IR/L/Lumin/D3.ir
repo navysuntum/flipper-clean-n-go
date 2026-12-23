@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 40 BF 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 3B C4 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 3F C0 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 1B E4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 41 BE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 1A E5 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D8 2A 00 00
+command: 47 B8 00 00

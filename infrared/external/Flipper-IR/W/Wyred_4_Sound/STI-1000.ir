@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 57 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 5D 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 5C 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 49 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 44 00 00 00
+#
+name: Mute_off
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 5F 00 00 00
+#
+name: Mute_on
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 5E 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 48 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 40 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 40 00 00 00
+#
+name: Balance_left
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 4C 00 00 00
+#
+name: Balance_right
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 4D 00 00 00
+#
+name: Dim_high
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 66 00 00 00
+#
+name: Dim_med
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 65 00 00 00
+#
+name: Dim_off
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 64 00 00 00
+#
+name: Dim_toggle
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 47 00 00 00
+#
+name: Ht_bypass
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 4F 00 00 00
+#
+name: Input_down
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 51 00 00 00
+#
+name: Input_up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 50 00 00 00
+#
+name: Input1
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 57 00 00 00
+#
+name: Input2
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 58 00 00 00
+#
+name: Input3
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 52 00 00 00
+#
+name: Input4
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 53 00 00 00
+#
+name: Input5
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 54 00 00 00
+#
+name: Phase_toggle
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 4E 00 00 00

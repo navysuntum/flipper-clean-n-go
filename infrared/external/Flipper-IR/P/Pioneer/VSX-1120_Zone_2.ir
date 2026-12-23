@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00
+#
+name: Input_Adapter_Port
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9C 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Input_cd-r_tape
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Input_dvr_bdr
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Input_Internet_Radio
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9C 00 00 00
+#
+name: Input_ipod_usb
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Input_prev
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00
+#
+name: Input_sirius
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9C 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Input_tv_sat
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Input_video
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Input_xm
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00

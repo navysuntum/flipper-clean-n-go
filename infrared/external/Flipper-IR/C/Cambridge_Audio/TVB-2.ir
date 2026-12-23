@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 89 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: C5 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: D4 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: C6 00 00 00
+#
+name: Arc
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: D8 00 00 00
+#
+name: Aux
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: DA 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 85 00 00 00
+#
+name: Film
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: C8 00 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 87 00 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: D9 00 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 8D 00 00 00
+#
+name: Music
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: D3 00 00 00
+#
+name: Opt
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: CA 00 00 00
+#
+name: SUB_+
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: D7 00 00 00
+#
+name: SUB_-
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: FF 00 00 00
+#
+name: Tv
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 8B 00 00 00
+#
+name: Voice
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: CD 00 00 00

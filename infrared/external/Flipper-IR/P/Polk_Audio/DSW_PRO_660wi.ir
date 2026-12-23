@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 1F E0 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 20 DF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 1E E1 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 00 FF 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 00 FF 00 00
+#
+name: Cabinet
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 60 9F 00 00
+#
+name: Comer
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 61 9E 00 00
+#
+name: Led
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 72 8D 00 00
+#
+name: Mid-Room
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 63 9C 00 00
+#
+name: Mid-Wall
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 62 9D 00 00
+#
+name: Night
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 71 8E 00 00
+#
+name: Phase_0
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 5C A3 00 00
+#
+name: Phase_180
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 5E A1 00 00
+#
+name: Phase_270
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 5F A0 00 00
+#
+name: Phase_90
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 5D A2 00 00
+#
+name: Reset
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 70 8F 00 00

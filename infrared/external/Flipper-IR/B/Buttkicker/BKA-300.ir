@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 05 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 04 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 00 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 00 00 00 00
+#
+name: Input_game
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 02 00 00 00
+#
+name: Input_movie
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 01 00 00 00
+#
+name: Input_music
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 03 00 00 00

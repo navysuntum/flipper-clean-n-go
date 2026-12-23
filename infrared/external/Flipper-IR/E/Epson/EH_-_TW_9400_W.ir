@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 40 BF 00 00
+#
+name: Ausschalten
+type: parsed
+protocol: NECext
+address: 81 03 00 00
+command: 40 BF 00 00

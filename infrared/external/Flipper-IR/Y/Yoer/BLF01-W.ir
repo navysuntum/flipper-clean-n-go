@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Czas
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 09 00 00 00
+#
+name: Jonizacja
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: Kat_obrotu
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: AA 00 00 00
+#
+name: Obrot
+type: raw
+frequency: 38960
+duty_cycle: 0.330000
+data: 1002 12512 549 581 554 576 544 581 549 581 549 581 554 576 549 576 549 1712 554 1712 549 1712 549 1712 549 1712 549 1712 554 1707 549 1712 554 576 549 1712 554 1712 549 581 554 576 549 581 549 581 554 576 549 576 549 581 549 581 554 1707 549 1712 554 1707 549 1712 554 1707 549 1712 554 39568 8976 2266 549 96149 8970 2267 549 200000
+#
+name: Oswietlenie
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 5A 00 00 00
+#
+name: Tryb
+type: raw
+frequency: 39340
+duty_cycle: 0.330000
+data: 869 12635 544 576 442 683 309 821 261 869 234 896 234 896 261 869 282 1979 549 1712 549 1712 549 1712 549 1712 549 1712 554 1707 549 1712 549 581 549 581 554 1707 549 581 549 581 549 581 554 576 554 576 549 1712 549 1712 554 576 549 1712 549 1712 554 1707 549 1712 554 1707 554 576 549 39563 8970 2262 549 96117 730 10502 282 200000
+#
+name: Uv
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1D 00 00 00
+#
+name: Wentylator_+
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 05 00 00 00
+#
+name: Wentylator_-
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1B 00 00 00
+#
+name: Wyswietlacz
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: DD 00 00 00
+#
+name: Zasilanie
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00

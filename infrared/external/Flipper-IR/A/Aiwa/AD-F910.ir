@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 57 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 5F 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 6B 00 00
+#
+name: Display
+type: raw
+frequency: 38123
+duty_cycle: 0.330000
+data: 900 12529 532 93713 8927 4529 516 93708 8932 4513 532 93708 8932 4513 532 93708 8932 4524 522 93707 8932 4513 532 93713 8932 4513 522 93712 8938 4512 532 93713 8927 4513 532 93713 8927 4513 527 93707 8932 4513 532 93708 8932 4513 538 93707 8932 4513 532 93713 8932 4513 532 93713 8932 4508 527 93713 8927 4513 532 93708 8932 4513 532 93708 8932 4524 522 107168 506 200000
+#
+name: MS_Cue
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 47 00 00
+#
+name: MS_Rev
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 4B 00 00
+#
+name: Open_Close
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 37 00 00
+#
+name: Rec
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 53 00 00
+#
+name: Rec_mute
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 4F 00 00
+#
+name: Reset
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 3F 00 00
+#
+name: Source_Tape
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 23 00 00
+#
+name: Zero_return
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 6F 00 00

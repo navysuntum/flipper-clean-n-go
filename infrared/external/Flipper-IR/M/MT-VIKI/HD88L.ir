@@ -1,0 +1,188 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 92 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8D 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8E 00 00 00
+#
+name: 7
+type: raw
+frequency: 38065
+duty_cycle: 0.330000
+data: 1092 12438 554 571 559 577 564 572 559 577 564 572 559 577 564 572 559 577 564 1686 564 1686 564 1686 559 1686 559 1697 548 1686 559 1686 559 1686 564 1681 559 1686 564 1681 564 1681 564 572 564 572 564 582 548 1686 564 572 564 572 564 572 559 577 564 1686 564 1686 564 1686 564 572 559 39963 9018 2267 564 96444 9023 2267 554 200000
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 89 00 00 00
+#
+name: 5
+type: raw
+frequency: 36165
+duty_cycle: 0.330000
+data: 4351 9179 559 577 564 572 570 560 564 572 559 571 511 625 426 704 351 785 292 1953 479 1766 452 1793 372 1873 298 1947 244 2001 212 2044 180 2060 164 972 1146 1099 111 3275 138 998 1146 3376 164 2081 244 892 106 2134 319 817 164 2086 431 1819 564 1686 564 572 506 40022 9012 2273 564 96438 3668 7617 559 96459 9023 2267 559 96443 9028 2268 554 200000
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8B 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 85 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 86 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 87 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9A 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 99 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9E 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9B 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 95 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A8 00 00 00
+#
+name: All
+type: raw
+frequency: 36228
+duty_cycle: 0.330000
+data: 932 12598 271 865 79 1051 1140 7948 111 2134 138 2107 138 2107 111 2134 111 2150 68 2161 58 2192 36 11297 111 2134 218 2027 298 838 170 2080 399 1846 479 1766 559 1686 564 572 458 40064 3908 7377 559 96454 9018 2272 564 96454 122 324742 388 10897 538 200000
+#
+name: Cancel
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: A4 00 00 00
+#
+name: Edid
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 94 00 00 00
+#
+name: F1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 90 00 00 00
+#
+name: F2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 83 00 00 00
+#
+name: F3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 98 00 00 00
+#
+name: F4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 82 00 00 00
+#
+name: F5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 93 00 00 00
+#
+name: F6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9C 00 00 00
+#
+name: F7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8C 00 00 00
+#
+name: F8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: D6 00 00 00
+#
+name: Fun
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 91 00 00 00
+#
+name: Recall
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 96 00 00 00
+#
+name: Save
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 97 00 00 00
+#
+name: Tone
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 88 00 00 00

@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D8 27 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D8 27 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D8 27 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C7 38 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 9F 60 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C8 37 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DB 24 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C0 3F 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 9D 62 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 9D 62 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C3 3C 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CB 34 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C2 3D 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C2 3D 00 00
+#
+name: Bt_pair
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CA 35 00 00
+#
+name: Input_bt
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 9E 61 00 00
+#
+name: Input_line
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C6 39 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C1 3E 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C9 36 00 00
+#
+name: Input_wifi
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DC 23 00 00

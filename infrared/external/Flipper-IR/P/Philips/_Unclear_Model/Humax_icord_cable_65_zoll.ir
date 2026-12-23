@@ -1,0 +1,212 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 60 9F 00 00
+#
+name: Exit
+type: raw
+frequency: 22831
+duty_cycle: 0.330000
+data: 876 10125 240 96040 8703 2267 525 95932 8893 2266 525 95930 8929 2263 525 200000
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 0C F3 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 0B F4 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 0A F5 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 09 F6 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 08 F7 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 07 F8 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 06 F9 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 05 FA 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 04 FB 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 03 FC 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 1E E1 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 1A E5 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 1D E2 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 1C E3 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 64 9B 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 60 9F 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 65 9A 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 0F F0 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 40 BF 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 18 E7 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 10 EF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 1F E0 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 0E F1 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 41 BE 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 15 EA 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 14 EB 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 13 EC 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 12 ED 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 11 EE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 00 FF 00 00
+#
+name: Lautst_rke_auf
+type: raw
+frequency: 36094
+duty_cycle: 0.330000
+data: 2632 910 416 910 416 465 416 465 415 910 843 465 415 465 415 465 415 465 416 465 416 466 416 467 415 469 805 468 400 467 831 910 416 465 416 465 416 465 415 85008 2632 910 416 910 416 465 416 465 415 910 859 465 415 465 401 465 416 465 416 465 416 466 415 467 388 469 388 469 416 468 415 467 857 910 416 465 415 465 416 465 416 85011 2588 910 415 910 416 465 415 465 416 910 844 465 416 465 415 465 415 465 416 465 416 465 416 467 388 468 388 469 416 468 415 467 857 910 416 465 416 465 416 465 415 200000
+#
+name: Lautst_rke_Leiser
+type: raw
+frequency: 23043
+duty_cycle: 0.330000
+data: 2300 911 387 911 369 466 360 467 1126 1356 369 466 360 467 360 467 360 467 360 467 378 469 332 494 332 494 332 470 379 468 731 911 388 467 379 467 713 85449 2345 912 367 912 366 467 339 468 1169 1357 320 467 360 468 331 468 331 468 331 468 332 495 332 495 332 495 332 495 333 469 734 912 339 468 331 468 735 200000
+#
+name: power_Fernseher
+type: raw
+frequency: 36107
+duty_cycle: 0.330000
+data: 2631 910 416 910 416 465 416 465 415 910 859 465 415 465 416 465 415 465 416 465 415 466 416 467 416 469 388 493 388 468 415 467 415 466 842 466 415 910 416 465 416 85012 2281 911 388 911 416 466 406 466 406 911 785 466 378 466 378 466 378 466 378 466 378 467 396 469 316 494 351 494 350 469 396 468 368 467 722 467 369 911 406 466 396 200000

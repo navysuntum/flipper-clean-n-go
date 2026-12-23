@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: raw
+frequency: 38557
+duty_cycle: 0.330000
+data: 597 1632 170 3179 208 2053 202 4326 48 43013 8986 2267 544 96901 8981 2293 544 96741 938 10363 517 96741 9008 2293 522 96768 9008 2272 544 96746 9008 2293 522 96768 8986 2294 544 96746 9008 2266 549 96741 9013 2288 538 96747 9008 2266 549 96741 9013 2288 517 96768 8981 2293 549 96741 9008 2266 544 96741 9008 2293 544 96746 9008 2266 544 96741 9008 2293 517 96773 9002 2272 544 96741 9008 2266 544 96746 9008 2293 544 96746 9013 2267 544 96746 9008 2293 538 96752 9008 2272 544 96741 9008 2266 549 96741 9013 2288 544 96741 9008 2266 544 96746 9008 2293 533 96752 9008 2272 544 200000
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 14 EB 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 70 8F 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 15 EA 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 13 EC 00 00
+#
+name: Volume_dowm
+type: raw
+frequency: 35504
+duty_cycle: 0.330000
+data: 213 2059 384 1877 416 704 181 107 288 1690 522 1744 522 1718 544 200000
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 12 ED 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 10 EF 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 6F 90 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 6E 91 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 23 DC 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 1F E0 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 21 DE 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 22 DD 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 20 DF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 1E E1 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 64 9B 00 00
+#
+name: MyCanal
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 26 D9 00 00
+#
+name: Power_Choice
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 64 9B 00 00

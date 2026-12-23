@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 20 DF 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 09 F6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 08 F7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 07 F8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 06 F9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 05 FA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 04 FB 00 00
+#
+name: 3
+type: raw
+frequency: 20408
+duty_cycle: 0.330000
+data: 147 2000 291 1711 482 583 439 581 391 583 391 581 390 583 439 581 438 583 921 1711 467 1712 462 1710 459 1711 457 1710 456 1712 455 46939 434 107536 147 200000
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 02 FD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 01 FE 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0A F5 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 1D E2 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 45 BA 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 1C E3 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 15 EA 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0C F3 00 00
+#
+name: Home
+type: raw
+frequency: 21146
+duty_cycle: 0.330000
+data: 7992 4510 433 579 440 581 444 579 445 579 446 580 447 580 447 1709 438 580 443 581 445 579 446 579 447 581 447 581 447 579 447 1709 437 581 885 1709 435 581 440 1709 433 1709 431 579 436 581 438 579 439 1711 431 580 435 1708 386 581 433 581 435 1708 438 1708 397 1710 390 46935 8916 2283 549 98424 8697 2262 522 200000
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 42 BD 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0E F1 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 11 EE 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0D F2 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 10 EF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0B F4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 4D B2 00 00

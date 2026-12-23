@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: raw
+frequency: 15699
+duty_cycle: 0.330000
+data: 624 597 608 597 603 1194 603 592 608 1189 608 592 608 645 608 592 608 592 608 576 608 592 608 1189 608 1189 608 570 608 24928 624 597 608 597 608 1194 608 597 603 1194 603 597 603 645 608 597 608 597 603 570 614 597 608 1194 608 1194 608 554 630 24949
+#
+name: Volume_up
+type: raw
+frequency: 15104
+duty_cycle: 0.330000
+data: 624 597 608 1194 608 570 614 597 608 1194 608 597 608 645 608 597 608 597 608 570 614 597 608 1194 608 1194 608 570 614 24949 603 597 608 1194 608 570 614 597 608 1194 608 597 608 645 608 597 608 597 608 570 614 597 608 1194 608 1194 608 570 614 24949
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 77 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 53 00 00 00
+#
+name: Back
+type: raw
+frequency: 39988
+duty_cycle: 0.330000
+data: 2384 602 1194 608 597 608 1194 608 1141 608 1189 608 1189 608 1264 602 592 608 597 608 570 614 597 608 1194 608 597 608 570 614 597 608 1194 608 597 608 570 614 592 602 618 13659 2384 602 1194 608 597 603 1194 603 1141 608 1194 608 1194 608 1269 603 597 608 597 603 570 614 597 608 1194 608 597 603 570 614 597 603 1194 603 592 608 570 608 592 597 618 13659
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7B 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7A 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: GT_Media
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 03 00 00 00
+#
+name: Z11_Pro_Max
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 7C 00 00 00

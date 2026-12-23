@@ -1,0 +1,224 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 29 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 0A 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 09 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 08 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 07 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 06 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 05 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 04 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 03 00 00 00
+#
+name: 2
+type: raw
+frequency: 20833
+duty_cycle: 0.330000
+data: 48 5462 1519 4520 493 572 479 572 509 572 510 1703 510 571 524 571 524 571 524 1702 524 1702 524 1702 524 1701 524 570 524 1701 524 1700 524 1700 524 568 524 568 524 1699 524 568 524 568 524 568 524 567 524 567 524 567 524 1699 524 567 524 1698 524 1698 524 1698 524 1698 521 1698 524 1698 524 39492 7024 200000
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 01 00 00 00
+#
+name: Blue
+type: raw
+frequency: 21097
+duty_cycle: 0.330000
+data: 237 13127 427 575 380 576 285 707 285 1707 469 575 471 575 469 575 467 1706 410 1706 436 1706 459 1705 436 574 437 1705 426 1705 389 1705 466 573 428 573 428 573 454 1704 438 1704 449 573 449 573 441 1704 463 572 463 1704 465 1704 510 572 494 572 509 1703 494 1703 495 572 495 1703 496 39493 8123 2256 524 200000
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 49 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 4A 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 4B 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 34 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 33 00 00 00
+#
+name: Volume_up
+type: raw
+frequency: 20408
+duty_cycle: 0.330000
+data: 49 2182 48 2102 94 892 96 892 143 1970 284 655 285 602 382 549 429 549 476 549 473 549 469 1654 459 548 460 1653 481 1653 479 1653 478 1653 475 1653 476 1653 430 200000
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 0F 00 00 00
+#
+name: Home
+type: raw
+frequency: 21276
+duty_cycle: 0.330000
+data: 235 13154 188 813 191 839 142 865 142 1997 142 892 142 865 94 865 142 1997 189 1944 188 1944 188 1944 190 813 191 1997 188 1944 188 1944 188 813 191 1971 142 2023 188 1944 188 813 191 865 142 865 142 1997 188 813 142 865 142 865 142 865 142 1997 189 1944 188 1944 188 813 191 1997 142 39791 48 200000
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 48 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 16 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 18 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 19 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 17 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 15 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 21 00 00 00
+#
+name: Bookmark
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 74 00 00 00
+#
+name: Netflix
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 63 00 00 00
+#
+name: Prime_video
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 67 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 60 00 00 00
+#
+name: Stremio
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 68 00 00 00
+#
+name: Sub
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 58 00 00 00
+#
+name: Tv
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 32 00 00 00
+#
+name: Youtube
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 64 00 00 00

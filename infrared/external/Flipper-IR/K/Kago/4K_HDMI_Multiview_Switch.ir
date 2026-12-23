@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: raw
+frequency: 38175
+duty_cycle: 0.330000
+data: 58 40683 20 3372 84 2177 143 5542 191 950 36 2225 298 838 116 1025 63 2198 378 1883 511 1750 559 577 378 1899 548 40060 6095 5153 554 200000
+#
+name: 1080P_2K_4K
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: 2_x_2_Matrix
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5A 00 00 00
+#
+name: Full_screen
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Input_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Input_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: Input_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Input_4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: Picture_in_Picture
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: Sound
+type: raw
+frequency: 38411
+duty_cycle: 0.330000
+data: 58 2171 218 2043 378 1883 559 1702 564 1697 559 1697 554 576 559 577 559 1702 564 1697 559 577 564 577 564 572 559 577 559 1702 564 1697 559 577 564 577 564 1708 548 1697 559 1702 564 1697 549 200000

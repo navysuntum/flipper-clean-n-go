@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 69 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: Bass+
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 5C 00 00 00
+#
+name: Bass-
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 5D 00 00 00
+#
+name: Night
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 20 00 00 00
+#
+name: Sound_field
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 6E 00 00 00
+#
+name: Voice
+type: raw
+frequency: 40084
+duty_cycle: 0.330000
+data: 2370 610 1162 612 574 612 574 612 1172 613 1172 613 1172 612 573 611 574 612 573 613 573 613 573 612 1172 614 573 612 573 612 573 612 1172 614 573 613 1172 614 573 613 573 14378 2370 613 1172 615 573 613 573 612 1172 613 1172 614 1172 615 573 614 573 614 573 613 573 613 573 613 1172 615 573 614 573 614 573 614 1172 615 574 613 1172 614 573 614 573 14380 2370 613 1172 615 573 614 573 614 1172 615 1172 615 1173 615 573 614 574 614 573 615 573 615 574 614 1172 616 574 614 574 614 573 615 1172 616 574 614 1172 616 574 615 574 14384 2370 614 1173 616 573 615 573 614 1172 615 1172 616 1172 616 573 615 573 615 573 615 573 615 573 615 1172 616 574 615 574 615 574 616 1172 616 574 615 1173 616 573 615 574 200000

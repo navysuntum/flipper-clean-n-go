@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 2_1_channel
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 43 BC 00 00
+#
+name: 5_1_channel
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 16 E9 00 00
+#
+name: 7_1_Channel
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 0F F0 00 00
+#
+name: Arc
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 04 FB 00 00
+#
+name: Auto
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 00 FF 00 00
+#
+name: Auto_source
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 42 BD 00 00
+#
+name: Input_1
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 17 E8 00 00
+#
+name: Input_2
+type: raw
+frequency: 26666
+duty_cycle: 0.330000
+data: 75 1047 455 1704 552 1703 552 570 552 569 551 569 552 1701 551 568 551 1701 551 568 551 568 551 1700 551 1700 551 1700 551 38155 8357 200000
+#
+name: Input_3
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 59 A6 00 00
+#
+name: Input_4
+type: raw
+frequency: 35714
+duty_cycle: 0.330000
+data: 28 2231 538 570 551 570 551 569 551 569 551 1700 551 1700 551 1700 550 1699 551 567 551 566 551 1699 551 1699 551 1699 551 1698 551 1699 551 566 551 1699 551 1699 551 567 551 567 551 567 551 568 551 568 551 1701 552 569 552 570 539 1706 28 262539 28 366 8301 4518 551 567 551 1699 551 1699 551 566 551 566 551 566 551 566 551 1698 551 1698 551 1698 551 1698 551 565 551 565 551 1698 551 1698 551 1698 551 1698 551 1698 551 565 551 1698 551 1698 551 565 551 565 551 565 551 565 551 565 551 1698 551 565 551 565 551 1698 551 1698 551 1698 550 200000

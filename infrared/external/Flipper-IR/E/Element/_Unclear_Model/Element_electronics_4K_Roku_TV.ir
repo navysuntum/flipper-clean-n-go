@@ -1,0 +1,278 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 21 DE 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 61 9E 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 4C B3 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 4C B3 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 66 99 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 40 BF 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 49 B6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 48 B7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 47 B8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 46 B9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 45 BA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 44 BB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 43 BC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 42 BD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 41 BE 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 18 E7 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 55 AA 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 34 CB 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 33 CC 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 10 EF 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 20 DF 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 19 E6 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 0F F0 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 03 FC 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 03 FC 00 00
+#
+name: Home_1
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 2A D5 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 66 99 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 33 CC 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 2D D2 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 2A D5 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 1E E1 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 19 E6 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 16 E9 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 17 E8 00 00
+#
+name: Amazon
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 4B B4 00 00
+#
+name: Audu
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 08 F7 00 00
+#
+name: Closed_caption
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 70 8F 00 00
+#
+name: Input_av
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 25 DA 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 22 DD 00 00
+#
+name: Input_hdmi3
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 23 DC 00 00
+#
+name: Input_hdmi4
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 24 DB 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 2B D4 00 00
+#
+name: Mgo
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 04 FB 00 00
+#
+name: Netflix
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 52 AD 00 00
+#
+name: Radio
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 7F 80 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: EA C7 00 00
+command: 2E D1 00 00

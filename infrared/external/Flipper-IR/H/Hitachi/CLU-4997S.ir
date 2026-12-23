@@ -1,0 +1,446 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 09 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 10 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 46 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 61 00 00 00
+#
+name: Record
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 51 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 49 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 64 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 35 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 0C 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 05 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 04 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 1F 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 1E 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 1D 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 1C 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 0F 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 0E 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 0D 00 00 00
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 47 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 46 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 45 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 4C 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 47 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 45 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 18 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 15 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 0B 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 19 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 53 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 71 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 72 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 2E 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 73 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 70 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 17 00 00 00
+#
+name: -_--
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 11 00 00 00
+#
+name: Aspect
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 6F 00 00 00
+#
+name: Audio
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 08 00 00 00
+#
+name: Caption
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 78 00 00 00
+#
+name: Day_night
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 5E 00 00 00
+#
+name: Display
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 10 00 00 00
+#
+name: Energy_save
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 7E 00 00 00
+#
+name: Enter
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 2E 00 00 00
+#
+name: Enter2
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 06 00 00 00
+#
+name: Favor
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 38 00 00 00
+#
+name: Favorite
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 38 00 00 00
+#
+name: Freeze
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 61 00 00 00
+#
+name: Hdmi
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 3C 00 00 00
+#
+name: Hdmi1
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 3D 00 00 00
+#
+name: Hdmi2
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 20 00 00 00
+#
+name: Hdmi3
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 26 00 00 00
+#
+name: Inputantennaa
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 76 00 00 00
+#
+name: Inputantennab
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 77 00 00 00
+#
+name: Inputavnet
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 14 00 00 00
+#
+name: Last
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 0A 00 00 00
+#
+name: Mts_sap
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 08 00 00 00
+#
+name: Next
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 52 00 00 00
+#
+name: Period
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 11 00 00 00
+#
+name: Picture_mode
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 5E 00 00 00
+#
+name: Pip
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 58 00 00 00
+#
+name: Pip_swap
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 59 00 00 00
+#
+name: Pipch
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 07 00 00 00
+#
+name: Pipmode
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 5A 00 00 00
+#
+name: Previous
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 50 00 00 00
+#
+name: Rgb
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 13 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 11 00 00 00
+#
+name: Sound_mode
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 5F 00 00 00
+#
+name: Video1
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 21 00 00 00
+#
+name: Video2
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 22 00 00 00
+#
+name: Video3
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 23 00 00 00
+#
+name: Video4
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 24 00 00 00
+#
+name: Video5
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 3D 00 00 00
+#
+name: Virtualhd
+type: parsed
+protocol: NEC
+address: 50 00 00 00
+command: 3C 00 00 00

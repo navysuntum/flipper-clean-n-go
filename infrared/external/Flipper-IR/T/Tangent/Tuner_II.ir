@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0E F1 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 04 FB 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 04 FB 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 04 FB 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0E F1 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 04 FB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 00 FF 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 00 FF 00 00
+#
+name: Preset1
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 12 ED 00 00
+#
+name: Dab
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 08 F7 00 00
+#
+name: Fm
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 09 F6 00 00
+#
+name: Preset2
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 13 EC 00 00
+#
+name: Preset3
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 14 EB 00 00
+#
+name: Preset4
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 15 EA 00 00
+#
+name: Preset5
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 16 E9 00 00
+#
+name: Preset6
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 17 E8 00 00

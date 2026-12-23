@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: D2 25 00 00
+command: 83 7C 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: D2 25 00 00
+command: 85 7A 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 25 00 00
+command: 4D B2 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: D2 25 00 00
+command: 84 7B 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: D2 25 00 00
+command: 82 7D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 25 00 00
+command: 04 FB 00 00
+#
+name: Band
+type: parsed
+protocol: NECext
+address: D2 25 00 00
+command: 90 6F 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: D2 25 00 00
+command: 4F B0 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: D2 25 00 00
+command: 07 F8 00 00
+#
+name: Enter
+type: parsed
+protocol: NECext
+address: D2 25 00 00
+command: 4D B2 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: D2 25 00 00
+command: 49 B6 00 00

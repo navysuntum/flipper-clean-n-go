@@ -1,0 +1,188 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 5E A1 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 48 B7 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 5A A5 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 5A A5 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 48 B7 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 53 AC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 54 AB 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 47 B8 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 52 AD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 41 BE 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 5A A5 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 48 B7 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 4A B5 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 5A A5 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 49 B6 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 47 B8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 40 BF 00 00
+#
+name: Aspect
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 62 9D 00 00
+#
+name: Auto_pc
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 45 BA 00 00
+#
+name: Auto_set
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 5D A2 00 00
+#
+name: Blank
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 58 A7 00 00
+#
+name: D_shift
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 46 B9 00 00
+#
+name: D_zoom
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 56 A9 00 00
+#
+name: D_zoom-
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 57 A8 00 00
+#
+name: Focus
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 5F A0 00 00
+#
+name: Freeze
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 51 AE 00 00
+#
+name: Image
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 50 AF 00 00
+#
+name: Keystone
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 46 B9 00 00
+#
+name: Lamp
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 63 9C 00 00
+#
+name: P-timer
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 55 AA 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 81 06 00 00
+command: 60 9F 00 00

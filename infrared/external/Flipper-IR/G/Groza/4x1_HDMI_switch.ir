@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: 2
+type: raw
+frequency: 38026
+duty_cycle: 0.330000
+data: 160 108149 8954 2278 549 96507 8965 2277 554 96496 8960 2277 554 96518 8965 2272 549 200000
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: 1080p
+type: raw
+frequency: 38061
+duty_cycle: 0.330000
+data: 8997 2272 549 96512 8965 2277 554 96518 8960 2277 554 96502 8960 2277 554 96496 8960 2277 554 200000
+#
+name: 4k
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0E 00 00 00
+#
+name: Audio
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1E 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00

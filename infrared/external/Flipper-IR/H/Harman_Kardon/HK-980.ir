@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9F 60 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C0 3F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C8 37 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C1 3E 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C7 38 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C5 3A 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C4 3B 00 00
+#
+name: Input_cdr
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D5 2A 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C2 3D 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CC 33 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C3 3C 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D3 2C 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: DE 21 00 00

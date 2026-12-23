@@ -1,0 +1,194 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 2E D1 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 3B C4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 2B D4 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 2C D3 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 3A C5 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 2D D2 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 2A D5 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 3C C3 00 00
+#
+name: Bass_MX_DOWN
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 4D B2 00 00
+#
+name: Bass_MX_UP
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 4A B5 00 00
+#
+name: Bluetooth_BT
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 4B B4 00 00
+#
+name: Device_Reset
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 6C 93 00 00
+#
+name: EQ_Reset
+type: raw
+frequency: 38021
+duty_cycle: 0.330000
+data: 8954 2251 554 96363 8964 2252 559 96347 8964 2252 559 96353 8964 2257 559 96347 8964 2252 559 96363 8964 2252 549 200000
+#
+name: Game
+type: raw
+frequency: 38013
+duty_cycle: 0.330000
+data: 8959 2251 559 96326 8964 2252 564 96342 8959 2251 559 96326 8959 2251 559 96326 8964 2252 564 96348 8948 2252 559 96337 8964 2252 559 96342 8964 2252 549 200000
+#
+name: LED_Dimmer
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 3D C2 00 00
+#
+name: Midrange_down
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 6D 92 00 00
+#
+name: Midrange_up
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 7A 85 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 7E 81 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 8A 75 00 00
+#
+name: Night
+type: raw
+frequency: 38041
+duty_cycle: 0.330000
+data: 532 1681 559 1686 564 561 559 561 559 566 564 1681 564 1681 564 561 559 566 559 566 559 1681 559 1681 559 1681 559 566 564 42337 8964 2252 559 96331 8959 2257 564 96321 8970 2251 559 96347 8964 2252 559 96342 8964 2252 559 96358 8964 2252 559 96353 8959 2267 538 200000
+#
+name: Opt
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 5C A3 00 00
+#
+name: Prompt_tone_down
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 9A 65 00 00
+#
+name: Prompt_tone_up
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 9C 63 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 3E C1 00 00
+#
+name: Sport
+type: raw
+frequency: 37990
+duty_cycle: 0.330000
+data: 8964 2252 559 96401 8964 2252 559 96406 8954 2251 559 96401 8964 2252 554 96374 8970 2256 559 96395 8964 2252 559 96401 8959 2257 554 200000
+#
+name: Surround_down
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 4C B3 00 00
+#
+name: Surround_up
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 5A A5 00 00
+#
+name: Treble_Down
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 7B 84 00 00
+#
+name: Treble_Up
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 7D 82 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 4E B1 00 00
+#
+name: Usb_repeat
+type: parsed
+protocol: NECext
+address: 00 BB 00 00
+command: 6B 94 00 00
+#
+name: Voice
+type: raw
+frequency: 38031
+duty_cycle: 0.330000
+data: 212 1686 554 566 559 1681 559 1681 559 1686 559 566 564 42326 8964 2252 559 96321 8964 2257 559 96326 8964 2252 559 96326 8948 2257 559 96321 8964 2252 559 96310 8959 2257 559 96321 8964 2252 549 200000

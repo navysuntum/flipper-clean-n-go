@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 1-_DVD
+type: raw
+frequency: 37913
+duty_cycle: 0.330000
+data: 8986 2288 532 96481 8991 2289 532 96481 8991 2294 538 96475 8991 2289 522 200000
+#
+name: 2-_Firestick
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: 4-_PC_RPI
+type: raw
+frequency: 37902
+duty_cycle: 0.330000
+data: 8980 2289 538 96464 8991 2305 522 96470 8986 2294 538 96464 8986 2288 538 96464 8986 2294 538 96470 8986 2294 538 96470 8986 2288 538 96470 8986 2288 532 96470 8986 2294 538 96470 8986 2288 532 96470 8986 2294 538 96464 8991 2289 532 96470 8986 2294 538 96470 8986 2304 527 96465 8986 2288 528 200000
+#
+name: 5-_Chromcast
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: HDMI_-3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1A 00 00 00
+#
+name: Next_Input
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1E 00 00 00
+#
+name: Prev_input
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5C 00 00 00

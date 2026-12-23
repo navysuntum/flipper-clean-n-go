@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 17 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 7B 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 5F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 7F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 03 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 03 00 00
+#
+name: Bass_Eq
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 3F 00 00
+#
+name: Center_Normal
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 43 00 00
+#
+name: Center_Phantom
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 47 00 00
+#
+name: Center_Wide
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 4B 00 00
+#
+name: Concert
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 2F 00 00
+#
+name: Delay_20Ms
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 53 00 00
+#
+name: Delay_30ms
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 57 00 00
+#
+name: Dolby_pro_logic
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 27 00 00
+#
+name: Input_ld
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 13 00 00
+#
+name: Input_line
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 1F 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 23 00 00
+#
+name: Input_video1
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 17 00 00
+#
+name: Input_video2
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 1B 00 00
+#
+name: Jazz
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 2B 00 00
+#
+name: Level_Check
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 4F 00 00
+#
+name: Stadium
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 33 00 00
+#
+name: Stereo
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 37 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 0B 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 0F 00 00
+#
+name: Volume_rear_down
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 6F 00 00
+#
+name: Volume_rear_up
+type: parsed
+protocol: NECext
+address: 50 E0 00 00
+command: F5 6B 00 00

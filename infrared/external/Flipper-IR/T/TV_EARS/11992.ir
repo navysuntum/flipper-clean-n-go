@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: F4 0B 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: F2 0D 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: F3 0C 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: F0 0F 00 00
+#
+name: Voice
+type: parsed
+protocol: NECext
+address: 40 FF 00 00
+command: F1 0E 00 00

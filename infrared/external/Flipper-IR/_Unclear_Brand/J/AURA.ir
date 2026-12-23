@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 05 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 04 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1A 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1E 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 07 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 04 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 03 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 02 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 01 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 21929
+duty_cycle: 0.330000
+data: 228 474 297 130 152 421 2069 183 4319 4523 458 1690 457 578 460 578 460 578 459 578 457 578 448 577 448 577 447 577 447 1689 463 1688 460 1688 487 1688 485 1688 423 1688 494 1689 480 577 471 1689 484 1688 388 1688 490 1688 472 577 462 577 488 576 422 1688 453 576 472 576 489 576 554 576 554 1687 508 1687 524 1687 509 39938 8990 2267 553 96396 8983 2264 553 96403 8990 2264 553 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 12 00 00 00
+#
+name: A
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 08 00 00 00
+#
+name: B
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 09 00 00 00
+#
+name: Bt
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1B 00 00 00
+#
+name: C
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: Fm
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0A 00 00 00

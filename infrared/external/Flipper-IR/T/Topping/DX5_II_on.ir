@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: EE DD 00 00
+command: 50 AF 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: EE DD 00 00
+command: 54 AB 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: EE DD 00 00
+command: 40 BF 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: EE DD 00 00
+command: 04 FB 00 00
+#
+name: Volume_down
+type: raw
+frequency: 38348
+duty_cycle: 0.330000
+data: 298 1915 559 561 559 1681 554 1680 559 1681 559 1681 559 561 559 1681 559 1681 559 1681 564 561 564 1676 559 1697 543 561 559 1681 564 1681 559 566 559 1681 559 561 559 561 559 566 559 1681 559 561 559 561 559 1691 548 561 559 1681 559 1686 559 1681 559 35569 8954 2251 549 200000
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: EE DD 00 00
+command: 06 F9 00 00
+#
+name: Volume_up
+type: raw
+frequency: 32957
+duty_cycle: 0.330000
+data: 2959 10481 559 566 559 1681 554 1680 559 1681 559 561 372 1868 506 1734 484 1761 452 1788 399 721 191 2049 298 1958 282 1942 271 849 84 2156 164 2076 164 961 36 2209 111 2129 111 5515 5636 46156 250 10950 132 96598 8954 2251 559 96177 8954 2251 570 96176 8959 2251 549 200000
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: EE DD 00 00
+command: 55 AA 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: EE DD 00 00
+command: 10 EF 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: EE DD 00 00
+command: 15 EA 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: EE DD 00 00
+command: 47 B8 00 00
+#
+name: Power
+type: raw
+frequency: 38273
+duty_cycle: 0.330000
+data: 351 13099 543 566 372 1868 559 1681 559 1681 559 561 559 1686 554 1712 527 1691 554 1680 559 577 548 1681 559 1681 559 1681 564 561 559 1681 559 1681 559 561 559 561 559 561 559 1681 559 1681 559 566 559 566 559 566 559 1681 559 1681 559 1681 559 571 548 561 559 1681 559 1681 559 1681 564 35510 8954 2251 559 96177 8948 2252 549 200000

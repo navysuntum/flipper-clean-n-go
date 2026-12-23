@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 03 FC 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 0C F3 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 0C F3 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 0C F3 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 01 FE 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 11 EE 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 03 FC 00 00
+#
+name: Volume_down
+type: raw
+frequency: 38095
+duty_cycle: 0.330000
+data: 8974 2258 521 96126 8947 2258 547 96100 8947 2258 547 96126 8947 2231 547 96126 8947 2257 521 96126 8947 2258 547 96100 8947 2258 547 96126 8947 2258 521 96126 8947 2258 521 96126 8947 2258 547 96100 8947 2258 547 96126 8947 2257 521 96126 8947 2257 547 96100 8947 2258 547 96100 8947 2258
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 16 E9 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 02 FD 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 00 FF 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 15 EA 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 01 FE 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 03 FC 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 05 FA 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 01 FE 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 04 FB 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 02 FD 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 14 EB 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 14 EB 00 00
+#
+name: Ipod_Change
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 10 EF 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 08 F7 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 09 F6 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 0D F2 00 00

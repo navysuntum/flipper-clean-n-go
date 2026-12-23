@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 09 F6 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 0A F5 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 06 F9 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 02 FD 00 00
+#
+name: VOL+
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 05 FA 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 01 FE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 00 FF 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 48 B7 00 00
+#
+name: Bt
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 40 BF 00 00
+#
+name: Eq
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 07 F8 00 00
+#
+name: Led
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 44 BB 00 00
+#
+name: Rep
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 0B F4 00 00
+#
+name: Usb
+type: raw
+frequency: 38053
+duty_cycle: 0.330000
+data: 8961 4500 551 570 552 1678 551 1678 552 1679 552 571 552 1680 552 572 552 1681 552 574 522 1682 467 1683 479 1685 187 179538 1729 9253 490 96055 8950 2258 551 96040 8956 2255 551 96035 8959 2255 551 96058 8960 2254 551 96060 8962 2254 551 96058 8959 2255 551 200000
+#
+name: Vol_-
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 04 FB 00 00

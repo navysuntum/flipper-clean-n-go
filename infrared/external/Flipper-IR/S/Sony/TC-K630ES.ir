@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 32 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 39 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 38 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 33 00 00 00
+#
+name: Ff
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 34 00 00 00

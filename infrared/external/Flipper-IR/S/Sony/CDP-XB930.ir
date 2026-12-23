@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: B_a_c_k
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 0F 00 00 00
+#
+name: C_h_a_n_n_e_l_d_o_w_n
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 33 00 00 00
+#
+name: C_h_a_n_n_e_l_u_p
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 34 00 00 00
+#
+name: F_o_r_w_a_r_d
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 31 00 00 00
+#
+name: G_r_e_e_n
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 1D 00 00 00
+#
+name: O_k
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 38 00 00 00
+#
+name: P_l_a_y_P_a_u_s_e
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 32 00 00 00
+#
+name: R_e_d
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 35 00 00 00
+#
+name: R_e_v_e_r_s_e
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 30 00 00 00

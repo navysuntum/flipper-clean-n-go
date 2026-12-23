@@ -1,0 +1,8 @@
+Filetype: IR signals file
+Version: 1
+#
+name: P_o_w_e_r
+type: parsed
+protocol: NECext
+address: 84 74 00 00
+command: FF 00 00 00

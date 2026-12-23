@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 0C 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 52 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 09 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 0E 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 92 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 86 00 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 38485
+duty_cycle: 0.330000
+data: 484 12988 410 699 138 2118 298 827 84 1041 36 2220 292 1964 346 779 138 987 63 2193 346 779 138 2118 340 1905 378 747 191 934 138 2118 399 1857 452 673 244 881 191 2065 452 673 244 2012 479 646 292 849 223 886 244 2012 559 1697 554 571 426 1830 559 571 506 1750 559 1697 559 1691 559 39195 8970 4507 564 566 559 1697 559 566 559 566 559 1697 559 1707 548 566 559 566 559 1691 559 566 559 1691 559 1697 559 566 559 566 559 1691 559 1697 559 566 559 582 548 1686 559 566 559 1691 559 566 559 566 559 566 559 1691 559 1697 559 571 559 1697 559 566 559 1707 543 1697 559 1691 554 200000
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 12 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 0F 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 10 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38456
+duty_cycle: 0.330000
+data: 8970 4502 559 566 559 1691 559 566 559 566 559 1697 559 1691 559 566 554 566 559 1697 559 566 559 1697 559 1697 506 619 218 907 111 2145 298 1958 239 2017 244 5409 148 6604 164 2092 218 2038 239 886 58 2198 292 1964 362 1878 506 39270 8964 4508 559 566 564 1692 559 566 559 566 564 1692 559 1697 559 566 559 566 559 1691 559 566 564 1692 559 1697 559 566 559 566 559 1691 559 1697 564 1692 559 566 559 566 564 561 559 1697 559 566 559 566 564 561 559 566 559 1691 559 1713 543 1697 564 566 559 1697 564 1692 559 1691 549 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 71 00 00 00
+#
+name: Anzeigemodus
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 91 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 18 00 00 00

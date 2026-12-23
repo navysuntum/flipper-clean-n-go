@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: raw
+frequency: 37857
+duty_cycle: 0.330000
+data: 9055 2289 564 96812 9050 2288 564 96822 9050 2294 564 96849 9055 2294 564 96849 9044 2294 564 96790 9050 2288 554 96795 9050 2288 554 200000
+#
+name: main_1_output_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 17 00 00 00
+#
+name: main_TV_mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: main_TV_output_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 12 00 00 00
+#
+name: main_TV_output_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: main_TV_output_4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: on_off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00
+#
+name: TV2_MUTE
+type: raw
+frequency: 37972
+duty_cycle: 0.330000
+data: 564 540 554 1712 559 39963 9044 2289 549 200000
+#
+name: tv2_out_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: tv2_out_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: tv2_out_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: tv2_out_3_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: tv2_out_4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 03 00 00 00
+#
+name: tv3_out1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+name: tv3_out2
+type: raw
+frequency: 37891
+duty_cycle: 0.330000
+data: 564 545 52 332 164 1713 564 582 559 1707 559 1713 564 572 559 1713 564 1713 564 1708 559 577 564 1708 559 39963 9050 2288 564 96806 9050 2294 564 96817 9039 2289 559 96774 4058 200000
+#
+name: tv3_out3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0F 00 00 00
+#
+name: tv3_out4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 51 00 00 00
+#
+name: tv4_out_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 53 00 00 00
+#
+name: tv4_out2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 52 00 00 00
+#
+name: tv4_out3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 01 00 00 00
+#
+name: tv4_out4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00

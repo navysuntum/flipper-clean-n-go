@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 0E F1 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 1F E0 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 20 DF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 1E E1 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 00 FF 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 00 FF 00 00
+#
+name: Bass_Down
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 5D A2 00 00
+#
+name: Bass_Up
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 5C A3 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 0E F1 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 0F F0 00 00
+#
+name: Input_wifi
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 0A F5 00 00
+#
+name: Mode_movie
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 77 88 00 00
+#
+name: Mode_music
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 78 87 00 00
+#
+name: Voice_down
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 6B 94 00 00
+#
+name: Voice_up
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 6A 95 00 00

@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: A_MON
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 1E 00 00 00
+#
+name: Cx
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 0E 00 00 00
+#
+name: Esc
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 5F 00 00 00
+#
+name: P_RUN
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 56 00 00 00
+#
+name: RPT_A
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 48 00 00 00
+#
+name: Rpt_b
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 44 00 00 00
+#
+name: Speed_+
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 47 00 00 00
+#
+name: Speed_-
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 46 00 00 00
+#
+name: Stereo
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 4A 00 00 00
+#
+name: Test
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 5E 00 00 00
+#
+name: TV_LDP
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 0F 00 00 00

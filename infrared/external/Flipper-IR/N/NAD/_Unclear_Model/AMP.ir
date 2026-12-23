@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 67 98 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C8 37 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 25 DA 00 00
+#
+name: Forward
+type: raw
+frequency: 22727
+duty_cycle: 0.330000
+data: 44 11205 45 97131 333 10859 479 96621 8970 2243 551 96617 8970 2243 551 96614 8968 2242 550 200000
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 86 0F 00 00
+command: 71 8E 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 1D E2 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 8C 73 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 94 6B 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 1A E5 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 88 77 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C9 36 00 00
+#
+name: Dim
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 38 C7 00 00

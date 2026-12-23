@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: 99 00 00 00
+command: 6C 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC15
+address: 99 00 00 00
+command: 28 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC15
+address: 99 00 00 00
+command: 28 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: SIRC15
+address: 99 00 00 00
+command: 29 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC15
+address: 99 00 00 00
+command: 2A 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 99 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 99 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 99 00 00 00
+command: 12 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 99 00 00 00
+command: 15 00 00 00
+#
+name: Input_audio_in
+type: parsed
+protocol: SIRC15
+address: 99 00 00 00
+command: 6C 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: SIRC15
+address: 99 00 00 00
+command: 02 00 00 00
+#
+name: Input_network
+type: parsed
+protocol: SIRC15
+address: 99 00 00 00
+command: 03 00 00 00
+#
+name: Input_Usb_A
+type: parsed
+protocol: SIRC15
+address: 99 00 00 00
+command: 00 00 00 00
+#
+name: Input_Usb_B
+type: parsed
+protocol: SIRC15
+address: 99 00 00 00
+command: 04 00 00 00

@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: raw
+frequency: 38120
+duty_cycle: 0.330000
+data: 538 571 564 572 564 572 559 577 564 572 564 572 564 572 564 572 559 1713 564 1713 554 1712 564 1713 559 1718 564 1713 564 1713 559 1713 564 572 559 1713 564 1713 554 571 564 572 559 577 564 1713 564 572 564 1713 564 572 564 572 564 1713 564 1713 564 1713 564 582 554 1712 564 40060 9055 2294 554 200000
+#
+name: Tv2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: TV3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: TV4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: TV5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00

@@ -1,0 +1,170 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 91 6E 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 90 6F 00 00
+#
+name: E
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 9D 62 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 89 76 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 88 77 00 00
+#
+name: 8
+type: raw
+frequency: 24935
+duty_cycle: 0.330000
+data: 7419 4528 478 1733 510 573 552 574 526 600 349 574 494 574 467 574 451 1707 504 1707 495 600 479 1707 479 600 479 1707 522 1707 496 1707 522 573 511 1707 538 1706 526 1706 552 573 511 599 511 599 511 573 538 1706 512 573 552 573 551 573 511 1706 552 1706 512 1706 552 1706 526 599 526 41144 8799 4500 552 1706 526 599 512 573 552 573 538 573 525 599 525 573 537 1706 525 1706 552 573 525 1732 525 573 538 1706 526 1706 552 1706 526 572 552 1706 526 1706 552 1706 525 599 526 572 552 572 525 599 525 1706 552 572 525 598 525 572 552 1706 525 1705 552 1705 526 1705 552 572 525 200000
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 86 79 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 85 7A 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 84 7B 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 83 7C 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 82 7D 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 81 7E 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 80 7F 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 8C 73 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 92 6D 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 8D 72 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: DC 23 00 00
+#
+name: Digital_in
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: C1 3E 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 9C 63 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: C5 3A 00 00
+#
+name: Filter_DSD
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: C9 36 00 00
+#
+name: Next
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 8E 71 00 00
+#
+name: Previous
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 8F 70 00 00
+#
+name: Random
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 97 68 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: 9A 65 00 00
+#
+name: Sacd_cd
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: C7 38 00 00
+#
+name: Time
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: C3 3C 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 81 75 00 00
+command: C4 3B 00 00

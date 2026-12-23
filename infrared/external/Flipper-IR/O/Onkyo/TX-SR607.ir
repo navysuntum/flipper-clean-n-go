@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: raw
+frequency: 38018
+duty_cycle: 0.330000
+data: 8938 2294 554 95899 8938 2294 549 95909
+#
+name: Play_pause
+type: raw
+frequency: 38023
+duty_cycle: 0.330000
+data: 8938 2294 549 95899 8928 2298 549 95904
+#
+name: Reverse
+type: raw
+frequency: 38030
+duty_cycle: 0.330000
+data: 9018 2299 549 95904 8938 2294 549 95904
+#
+name: Channel_down
+type: raw
+frequency: 38038
+duty_cycle: 0.330000
+data: 8938 2299 544 95904 8938 2299 549 95904
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Channel_up
+type: raw
+frequency: 38025
+duty_cycle: 0.330000
+data: 8938 2294 549 95904 8938 2294 549 95899
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 87 78 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 88 77 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 09 F6 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 38035
+duty_cycle: 0.330000
+data: 8938 2299 554 95910 8938 2299 549 95909
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 53 AC 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 97 68 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 38029
+duty_cycle: 0.330000
+data: 538 571 533 1691 549 1691 549 565 549 1691 554 566 549 1691 549 39877 8938 2299 549 95909
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: D2 2B 00 00
+command: 50 AF 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: CB 34 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: Cbl_sat
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: Dvd_bd
+type: raw
+frequency: 38020
+duty_cycle: 0.330000
+data: 8938 2294 549 95899 8938 2294 549 95899
+#
+name: Game
+type: raw
+frequency: 38050
+duty_cycle: 0.330000
+data: 9013 2299 549 95904 8928 2293 549 95899 8938 2294 554 95899 8938 2294 549 95904 8938 2294 554 95899 8938 2294 549 571 549 571 549 571 554 566 549 565 549 565 549 1691 554 1691 549 1691 549 1691 549 1691 549 1691 549 38747 8938 4518 554 566 549 1691 549 571 549 571 554 1691 549 571 549 1691 549 1691 549 1691 560 560 549 1691 549 1691 549 571 549 1691 549 1691 554 566 554 1691 549 1691 549 565 549 571 549 571 549 571 549 571 549 571 549 571 554 566 549 1691 549 1691 549 1691 549 1696 549 1691 554 1691 549 38747 8938 4523 549 571 549 1696 549 571 549 571 549 1691 549 565 549 1691 554 1691 549 1691 549 565 549 1691 549 1691 549 571 549 1691 549 1691 549 571 549 1691 549 1691 554 566
+#
+name: TV_Tape
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 08 F7 00 00
+#
+name: Vcr_dvr
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00

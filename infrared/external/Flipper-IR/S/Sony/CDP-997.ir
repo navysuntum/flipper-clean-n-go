@@ -1,0 +1,386 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2434 563 665 534 1213 588 1238 559 611 588 586 642 1156 642 1184 618 553 646 1180 617 558 642 1213 559 1238 563 665 534 1263 534 636 563 1213 588 636 588 661 538 1209 588 1238 11963 2384 642 558 617 1238 563 1180 642 562 617 607 588 1184 617 1184 638 558 621 1205 617 582 592 1206 616 1243 530 586 642 1155 617 611 592 1180 617 607 618 582 592 1205 592 1213 11987 2413 613 611 589 1237 559 1238 563 636 563 611 588 1238 560 1213 588 636 563 1238 559 611 588 1242 559 1238 559 694 505 1213 613 587 613 1160 642 557 642 558 641 1155 641 1189 93000
+#
+name: Info
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 56 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 32 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 39 00 00 00
+#
+name: Record
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2413 613 1184 592 607 588 1213 588 1209 592 632 567 1234 567 632 563 611 592 1205 592 607 592 1209 617 1184 588 611 588 1209 592 636 563 1234 592 607 592 607 592 1209 588 1209 11989 2438 563 1233 567 660 538 1234 567 1233 563 636 563 1234 567 636 563 636 563 1234 567 632 567 1234 563 1234 567 636 563 1234 567 632 568 1234 563 636 563 636 563 1234 569 1257 11965 2413 613 1184 592 607 617 1184 617 1184 613 586 588 1209 592 607 592 607 592 1209 588 611 613 1189 587 1209 592 607 592 1209 613 586 588 1209 592 632 568 606 593 1208 588 1213 12010 2388 588 1238 563 611 613 1209 592 1234 563 636 563 1234 567 632 567 661 539 1233 568 631 568 1233 563 1234 567 632 563 1238 563 636 563 1234 567 632 567 632 567 1234 563 1234 93000
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 38 00 00 00
+#
+name: 0
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 09 00 00 00
+#
+name: --
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 0F 00 00 00
+#
+name: 9
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 08 00 00 00
+#
+name: 8
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 07 00 00 00
+#
+name: 7
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 06 00 00 00
+#
+name: 6
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 00 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 34 00 00 00
+#
+name: Fast_forward2
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 3B 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 33 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 30 00 00 00
+#
+name: Rewind2
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 3A 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 38 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 15 00 00 00
+#
+name: 11
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 21 00 00 00
+#
+name: 12
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 22 00 00 00
+#
+name: 13
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 23 00 00 00
+#
+name: 14
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 24 00 00 00
+#
+name: 15
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 25 00 00 00
+#
+name: 16
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 26 00 00 00
+#
+name: 17
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 10 00 00 00
+#
+name: 18
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 11 00 00 00
+#
+name: 19
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 17 00 00 00
+#
+name: 20
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 29 00 00 00
+#
+name: Cdr_pause
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2384 642 1160 642 558 642 582 617 1185 612 587 617 1209 588 582 617 582 642 1160 637 586 617 1184 613 1184 592 582 617 1181 616 607 617 1160 617 607 588 586 638 1160 617 1209 12591 2409 592 1209 592 607 592 607 588 1184 642 558 642 1184 617 558 642 558 642 1156 667 557 642 1159 642 1155 641 558 621 1180 617 582 642 1156 641 586 613 586 617 1155 617 1181 12620 2384 642 1155 642 582 617 558 618 1208 617 557 638 1164 637 558 642 582 617 1185 617 557 617 1180 617 1209 617 558 666 1156 642 558 642 1160 642 582 593 607 593 1209 588 1209 93000
+#
+name: Cdr_play
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2433 567 611 588 1233 567 607 588 1238 564 636 564 1262 539 632 563 636 567 1258 539 636 563 1234 568 1234 563 636 563 1234 568 632 592 1234 563 661 538 661 539 1263 538 1234 12562 2414 587 636 563 1234 567 632 592 1209 563 636 563 1234 567 632 563 661 543 1234 567 628 567 1234 568 1234 563 661 538 1239 563 632 563 1263 539 632 567 636 563 1234 588 1238 12562 2438 563 636 563 1209 592 636 563 1234 563 632 568 1233 567 632 568 632 568 1234 563 636 563 1234 568 1233 563 636 564 1233 567 632 565 1237 563 632 567 636 563 1234 568 1234 93000
+#
+name: Cdr_stop
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2412 642 582 592 582 617 582 642 1184 617 582 617 1184 613 586 588 611 613 1160 617 583 616 1205 592 1209 592 583 617 1209 588 607 592 1209 592 607 592 607 588 1213 588 1209 13190 2410 592 607 593 606 593 607 617 1209 588 611 613 1184 617 582 592 607 592 1209 592 578 617 1209 617 1184 613 582 617 1185 592 607 613 1189 588 607 592 582 617 1209 592 1205 13190 2414 587 636 563 612 588 611 588 1209 588 636 568 1210 588 611 589 611 613 1209 592 607 592 1209 588 1209 617 582 592 1209 613 611 563 1234 567 657 539 636 563 1235 567 1234 93000
+#
+name: Check
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 0D 00 00 00
+#
+name: CIndex
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 18 00 00 00
+#
+name: Eject
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 16 00 00 00
+#
+name: Erase
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2413 592 607 588 1184 642 582 592 1234 588 1213 559 611 617 1185 588 611 588 1209 617 582 592 1209 588 1209 642 558 617 1209 588 611 592 1205 592 665 530 615 588 1209 613 1184 11988 2413 613 640 563 1184 588 611 588 1209 592 1180 646 554 642 1160 642 558 642 1156 642 582 617 1160 642 1156 642 586 613 1160 642 558 642 1156 667 557 646 554 642 1160 617 1180 12018 2384 642 582 617 1160 638 562 613 1209 593 1238 559 611 613 1184 592 607 592 1209 613 587 592 1205 592 1209 588 665 534 1238 563 607 617 1180 621 553 642 562 638 1160 642 1156 93000
+#
+name: Erase2
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 1B 00 00 00
+#
+name: Fader
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 5F 00 00 00
+#
+name: File_recall
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 1A 00 00 00
+#
+name: Finalize
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2384 642 558 642 1155 642 558 642 1185 617 1156 642 558 642 1185 613 586 613 1160 642 582 617 1184 617 1156 617 582 642 1185 613 558 621 1181 617 607 642 558 642 1185 613 1185 11989 2385 617 611 613 1185 617 558 617 1205 617 1160 617 607 588 1209 617 557 642 1184 592 583 617 1180 642 1184 588 611 592 1181 641 582 617 1156 617 611 613 558 617 1209 592 1180 12018 2463 563 636 563 1209 588 582 642 1160 643 1155 642 558 643 1158 617 583 641 1156 642 558 642 1160 642 1156 642 558 642 1156 621 578 642 1160 642 558 642 558 642 1180 617 1160 93000
+#
+name: Finalize2
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 19 00 00 00
+#
+name: Greater10
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 27 00 00 00
+#
+name: Index_backward
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 36 00 00 00
+#
+name: Index_forward
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 37 00 00 00
+#
+name: LineVolDown
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 13 00 00 00
+#
+name: LineVolUp
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 12 00 00 00
+#
+name: Music_scan
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 3C 00 00 00
+#
+name: Peak_search
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 4F 00 00 00
+#
+name: Pgm
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 35 00 00 00
+#
+name: Play_mode
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 6C 00 00 00
+#
+name: Program
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 1F 00 00 00
+#
+name: Relay
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2413 613 1184 617 1160 617 607 588 1209 642 1184 592 1205 617 1160 638 562 617 1180 617 582 617 1209 588 1184 617 607 592 1209 613 583 617 1161 641 583 617 582 613 1184 592 1209 10788 2414 613 1160 642 1156 641 558 621 1180 642 1180 618 1159 642 1180 617 582 617 1209 617 582 592 1205 592 1185 637 562 613 1185 642 582 592 1209 588 636 563 611 613 1184 617 1181 10793 2410 617 1180 596 1205 588 611 617 1209 563 1185 638 1185 593 1209 592 632 588 1160 617 607 592 1209 588 1209 613 611 592 1209 588 611 588 1209 588 611 592 607 592 1180 617 1209 93000
+#
+name: Repeat_1_All
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 2C 00 00 00
+#
+name: Repeat_A_B
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 2A 00 00 00
+#
+name: Shuffle
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 1D 00 00 00
+#
+name: Single
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 1E 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 31 00 00 00
+#
+name: Time
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 28 00 00 00

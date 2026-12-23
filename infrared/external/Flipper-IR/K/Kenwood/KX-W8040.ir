@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D1 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D5 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D3 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D1 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D2 00 00 00
+#
+name: Tape1_Play_Reverse
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D0 00 00 00
+#
+name: TAPE2_Fast_Forward
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: DB 00 00 00
+#
+name: Tape2_Play
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D9 00 00 00
+#
+name: TAPE2_Play_Reverse
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D8 00 00 00
+#
+name: Tape2_Record
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: DE 00 00 00
+#
+name: Tape2_Rewind
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: DA 00 00 00
+#
+name: Tape2_Stop
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: DD 00 00 00

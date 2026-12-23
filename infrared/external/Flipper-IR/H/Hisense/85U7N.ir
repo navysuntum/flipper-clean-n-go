@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 6B 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 01 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 00 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 02 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 43 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4A 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 04 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 57 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 59 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 56 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00
+#
+name: All_Settings
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: E4 00 00 00
+#
+name: Channel_Numbers
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: E2 00 00 00
+#
+name: Disney
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: CE 00 00 00
+#
+name: Favorite+
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 51 00 00 00
+#
+name: Google_TV
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: E5 00 00 00
+#
+name: local_tv
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 40 00 00 00
+#
+name: Netflix
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4C 00 00 00
+#
+name: Prime_video
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 47 00 00 00
+#
+name: source_input
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0B 00 00 00
+#
+name: tubi
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: CD 00 00 00
+#
+name: you_tube
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 49 00 00 00

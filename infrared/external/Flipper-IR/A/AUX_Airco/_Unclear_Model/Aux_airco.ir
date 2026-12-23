@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: C3 68 00 00
+command: 00 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: C3 70 00 00
+command: 00 00 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: C3 77 00 00
+command: 00 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: C3 97 00 00
+command: E0 00 00 00
+#
+name: Speed
+type: parsed
+protocol: NECext
+address: C3 6F 00 00
+command: 00 00 00 00
+#
+name: Swing
+type: parsed
+protocol: NECext
+address: C3 6F 00 00
+command: 00 00 00 00
+#
+name: Swing2
+type: parsed
+protocol: NECext
+address: C3 97 00 00
+command: 00 00 00 00

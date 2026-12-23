@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 50 AF 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 1B E4 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 48 B7 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 1C E3 00 00
+#
+name: Channel_down
+type: raw
+frequency: 38322
+duty_cycle: 0.330000
+data: 884 12609 383 1846 324 1921 271 1979 324 1926 383 726 244 865 164 2086 404 1846 484 1761 538 1712 538 1712 538 1707 538 571 378 731 303 1947 431 1819 404 705 244 865 170 2080 271 1979 324 785 191 918 143 2107 351 758 250 2000 431 1819 484 625 324 785 244 2001 511 1739 538 571 298 1952 431 35622 154 200000
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 53 AC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 46 B9 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 4B B4 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 52 AD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 07 F8 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 51 AE 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 04 FB 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 16 E9 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 18 E7 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 14 EB 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 17 E8 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 15 EA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: CF CF 00 00
+command: 43 BC 00 00

@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 07 F8 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 1C E3 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 4C B3 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 48 B7 00 00
+#
+name: Green
+type: raw
+frequency: 40211
+duty_cycle: 0.330000
+data: 8505 4512 550 571 536 572 521 1701 522 572 521 572 505 572 504 1702 489 572 471 1702 519 1702 482 573 474 1702 474 1703 431 573 440 574 448 1704 445 1703 449 574 460 1704 459 1704 464 575 475 576 483 1705 477 576 389 576 246 1890 489 2731 197 152744 483 200000
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 49 B6 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 56 A9 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 14 EB 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 5D A2 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 15 EA 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 59 A6 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 13 EC 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 00 FF 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 05 FA 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 0A F5 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 12 ED 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 06 F9 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 1A E5 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 21052
+duty_cycle: 0.330000
+data: 475 575 470 575 463 575 456 1704 435 1703 457 1703 466 1703 450 40888 8972 2253 550 200000
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 0B F4 00 00
+#
+name: Settings
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 40 BF 00 00

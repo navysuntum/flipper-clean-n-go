@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: raw
+frequency: 38829
+duty_cycle: 0.330000
+data: 112 13392 549 576 549 1701 554 571 549 1701 549 576 549 1701 554 571 549 1701 549 576 549 1701 549 576 554 1691 549 576 549 1701 549 576 549 1701 549 576 554 576 549 1701 549 576 549 1701 549 576 554 576 549 576 549 1701 549 1701 554 571 549 1701 554 571 549 1701 549 1701 549 1701 554 39920 8954 2272 549 96123 8949 2272 554 96128 8944 2272 549 200000
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: AA AA 00 00
+command: 5E A1 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: AA AA 00 00
+command: 09 F6 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: AA AA 00 00
+command: 08 F7 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: AA AA 00 00
+command: 4A B5 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: AA AA 00 00
+command: 11 EE 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: AA AA 00 00
+command: 10 EF 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: AA AA 00 00
+command: 43 BC 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: AA AA 00 00
+command: 4D B2 00 00
+#
+name: Led
+type: parsed
+protocol: NECext
+address: AA AA 00 00
+command: 4B B4 00 00
+#
+name: Pc
+type: parsed
+protocol: NECext
+address: AA AA 00 00
+command: 4C B3 00 00
+#
+name: Rca
+type: parsed
+protocol: NECext
+address: AA AA 00 00
+command: 40 BF 00 00
+#
+name: Reset
+type: parsed
+protocol: NECext
+address: AA AA 00 00
+command: 17 E8 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: AA AA 00 00
+command: 13 EC 00 00

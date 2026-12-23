@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 25 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 1C 00 00 00
+#
+name: Play_pause
+type: raw
+frequency: 40040
+duty_cycle: 0.330000
+data: 79 193 31 2774 31 1094 84 188 106 240 52 220 84 769 180 118 132 742 180 118 159 166 159 139 154 619 708 113 356 614 580 620 580 620 1183 630 1172 614 1183 619 586 614 1183 619 586 614 580 620 1183 19718 2388 620 586 614 1183 614 586 614 1183 614 1183 619 586 614 580 620 1183 614 1183 619 1188 614 580 620 1188 614 580 620 586 614 1183 19899 2378 619 586 614 1183 619 586 614 1183 619 1188 614 580 620 586 614 1183 619 1188 614 1183 614 586 614 1183 614 586 614 580 620 1183 19643 2383 614 580 620 1188 614 580 620 1183 619 1183 614 580 620 580 620 1183 619 1183 614 1183 619 586 614 1178 619 586 614 580 620 1188 19948 2378 614 586 614 1183 614 586 614 1183 614 1183 619 586 614 580 620 1188 625 1178 619 1183 619 580 620 1183 619 580 620 586 614 1183 19777 85 200000
+#
+name: Reverse
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 1B 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: C4 00 00 00
+command: 4B 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 60 00 00 00
+#
+name: Back
+type: parsed
+protocol: SIRC15
+address: 97 00 00 00
+command: 23 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 75 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 33 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 65 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 34 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 74 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 15 00 00 00

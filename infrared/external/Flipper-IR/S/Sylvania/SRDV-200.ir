@@ -1,0 +1,344 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 3515 3585 921 833 900 833 943 2618 896 2640 947 807 947 2618 921 2610 952 803 951 2614 922 2614 947 807 896 2669 922 2614 917 2648 917 807 947 807 947 2614 922 833 895 863 917 2614 921 837 922 854 896 2614 952 803 922 34961 3542 3587 922 833 896 859 918 2615 922 2640 922 807 978 2585 896 2640 948 807 948 2615 922 2615 948 807 948 2615 923 2614 948 2615 922 833 922 807 948 2615 917 833 896 863 892 2640 948 807 922 833 922 2615 973 782 947 93000
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 55 AA 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 5E A1 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 5B A4 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 3F C0 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 60 9F 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 58 A7 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 72 8D 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 4E B1 00 00
+#
+name: --
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 58 A7 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 4D B2 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 4C B3 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 4B B4 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 4A B5 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 49 B6 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 48 B7 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 47 B8 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 46 B9 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 45 BA 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 53 AC 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 5E A1 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 52 AD 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 35 CA 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 34 CB 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 71 8E 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 73 8C 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 73 8C 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 78 87 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 76 89 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 72 8D 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 75 8A 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 77 88 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 41 BE 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 41 BE 00 00
+#
+name: Skip_Backward
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 5D A2 00 00
+#
+name: Angle
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 79 86 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 7B 84 00 00
+#
+name: Cm_skip
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 37 C8 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 44 BB 00 00
+#
+name: Greater_10
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 51 AE 00 00
+#
+name: Input_dvd
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 3489 3617 892 863 917 833 922 2614 926 2640 922 807 922 2640 921 2618 947 807 947 2614 921 2614 921 833 947 2644 867 2668 921 2640 870 858 922 833 896 2640 922 833 921 837 917 2618 947 807 922 833 917 2618 943 811 947 93000
+#
+name: Input_next
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1817 1754 1820 854 900 1779 1791 1775 1795 1749 1791 1779 1791 858 926 92890 1769 1775 1790 863 896 1779 1817 1754 1791 1780 1787 1753 1816 863 896 93000
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 5C A3 00 00
+#
+name: Power_toggle2
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 905 906 1713 940 845 966 819 1856 1714 1830 1714 940 870 1856 819 940 1709 940 819 93000
+#
+name: Rec_monitor
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 38 C7 00 00
+#
+name: Rec_speed
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 39 C6 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 50 AF 00 00
+#
+name: Repeat_A-B
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 43 BC 00 00
+#
+name: Search_mode
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 57 A8 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 74 8B 00 00
+#
+name: Skip
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 5F A0 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 5F A0 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 7A 85 00 00
+#
+name: Timer_program
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 32 CD 00 00
+#
+name: Top_menu
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 70 8F 00 00
+#
+name: Tv_vcr
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 870 940 1769 880 875 914 870 1804 1765 1805 845 966 819 910 879 906 875 910 901 884 1765 92893 874 910 1714 965 819 961 824 1856 1714 1856 845 910 875 910 849 961 820 940 849 910 1714 93000
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 87 22 00 00
+command: 81 7E 00 00

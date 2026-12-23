@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 0F 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 0D 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 0D 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 6D 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 0F 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 10 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 04 00 00 00
+#
+name: Channel
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 0B 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 0C 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 54 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 0D 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 6D 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 0F 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 4A 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 0D 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 49 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 0B 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 01 00 00 00
+#
+name: Brightness_down
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 1C 00 00 00
+#
+name: Brightness_Up
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 18 00 00 00
+#
+name: Preset
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 51 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 42 00 00 00
+command: 55 00 00 00

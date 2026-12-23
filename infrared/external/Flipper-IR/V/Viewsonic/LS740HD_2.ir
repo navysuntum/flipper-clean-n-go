@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 83 7C 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 14 EB 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 82 7D 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 30 CF 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 40 BF 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0C F3 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0F F0 00 00
+#
+name: Ok
+type: raw
+frequency: 38186
+duty_cycle: 0.330000
+data: 26 106992 8943 2251 559 95270 8948 2246 559 95275 8943 2246 559 95275 8948 2246 559 95281 8948 2257 543 95270 8948 2246 559 95270 8943 2251 559 95275 8948 2246 548 95270 8943 2246 559 95270 8948 2246 559 95275 8954 2240 559 95286 8948 2252 559 95286 8948 2246 554 95291 8943 2251 559 95281 8948 2246 554 95291 8948 2246 554 95275 8948 2246 559 95281 8948 2252 559 95286 8948 2246 559 95291 8948 2246 554 95291 8948 2252 549 200000
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0E F1 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0B F4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 17 E8 00 00
+#
+name: Hdmi
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 58 A7 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 40 BF 00 00

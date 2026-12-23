@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: BA 45 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 01 FE 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 01 FE 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: B1 4E 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: B0 4F 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 01 FE 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: A4 5B 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 23 DC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: A0 5F 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: A3 5C 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 22 DD 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: BA 45 00 00
+#
+name: Input_previous
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: BB 44 00 00
+#
+name: Skip
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 06 F9 00 00
+#
+name: Skip_back
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 05 FA 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 06 F9 00 00

@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Green
+type: raw
+frequency: 38267
+duty_cycle: 0.330000
+data: 564 545 1119 1115 58 2187 532 1713 559 1686 559 1686 559 1686 559 1686 559 571 559 571 559 1686 559 1686 559 1686 559 1686 559 571 564 572 559 571 559 1686 559 571 559 571 559 571 559 571 559 1702 543 1691 559 1691 559 39579 8948 2252 559 95894 8943 2251 554 200000
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 1B E4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 5E A1 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 5B A4 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 5D A2 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 58 A7 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 5A A5 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 10617
+duty_cycle: 0.330000
+data: 1428 11974 543 571 559 571 559 571 559 571 559 571 559 571 559 1691 559 571 559 1686 559 1686 559 1686 559 1686 554 1686 554 1691 559 1691 559 571 559 571 559 571 559 1691 559 1691 559 1691 559 571 559 1702 548 572 431 1819 559 1691 506 624 239 891 111 1019 58 2187 218 912 63 2187 186 39942 40128 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 59 A6 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 5F A0 00 00

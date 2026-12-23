@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 16 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 55 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 55 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 40 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 40 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 55 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 16 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 14 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 17 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 46 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 10 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 04 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 06 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 40 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 40 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 16 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 15 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 55 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 47 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 46 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 18 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 18 00 00 00
+#
+name: Mouse
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 42 00 00 00

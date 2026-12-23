@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: B8 00 00 00
+#
+name: Play
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 4F 00 00 00
+#
+name: Pause
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 4F 00 00 00
+#
+name: Stop
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 4F 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 16 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 17 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1E 00 00 00
+#
+name: Auto_power
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 93 00 00 00
+#
+name: Auto_volume
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1C 00 00 00
+#
+name: Av_sync
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: D9 00 00 00
+#
+name: Drc
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 62 00 00 00
+#
+name: Function
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 8A 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 32 00 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: B8 00 00 00
+#
+name: Input_lgtv
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: D1 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 31 00 00 00
+#
+name: Input_portable
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 7D 00 00 00
+#
+name: Input_wifi
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 88 00 00 00
+#
+name: Night
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 99 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 4E 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C2 00 00 00
+#
+name: Sound_level
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 98 00 00 00
+#
+name: Sound_effect
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 2F 00 00 00

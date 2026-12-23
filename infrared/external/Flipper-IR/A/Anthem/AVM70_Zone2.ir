@@ -1,0 +1,224 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: 97 68 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: D1 2E 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: D0 2F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: E8 17 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: E9 16 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: E7 18 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: D0 2F 00 00
+#
+name: Input1
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: D2 2D 00 00
+#
+name: Input10
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: B0 4F 00 00
+#
+name: Input11
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: B1 4E 00 00
+#
+name: Input12
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: B2 4D 00 00
+#
+name: Input13
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: B3 4C 00 00
+#
+name: Input14
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: B4 4B 00 00
+#
+name: Input15
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: B5 4A 00 00
+#
+name: Input16
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: B6 49 00 00
+#
+name: Input17
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: B7 48 00 00
+#
+name: Input18
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: B8 47 00 00
+#
+name: Input19
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: B9 46 00 00
+#
+name: Input2
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: D3 2C 00 00
+#
+name: Input20
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: BB 44 00 00
+#
+name: Input21
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: BC 43 00 00
+#
+name: Input22
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: BD 42 00 00
+#
+name: Input23
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: BE 41 00 00
+#
+name: Input24
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: BF 40 00 00
+#
+name: Input25
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: C0 3F 00 00
+#
+name: Input26
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: C1 3E 00 00
+#
+name: Input27
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: C2 3D 00 00
+#
+name: Input28
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: C3 3C 00 00
+#
+name: Input29
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: C4 3B 00 00
+#
+name: Input3
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: D4 2B 00 00
+#
+name: Input30
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: C5 3A 00 00
+#
+name: Input4
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: D5 2A 00 00
+#
+name: Input5
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: D6 29 00 00
+#
+name: Input6
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: D7 28 00 00
+#
+name: Input7
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: D8 27 00 00
+#
+name: Input8
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: D9 26 00 00
+#
+name: Input9
+type: parsed
+protocol: NECext
+address: 85 9A 00 00
+command: DA 25 00 00

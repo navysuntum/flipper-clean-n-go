@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Green
+type: raw
+frequency: 38086
+duty_cycle: 0.330000
+data: 234 96390 8976 2256 549 96016 8976 2256 549 96011 8970 2262 549 200000
+#
+name: Red
+type: raw
+frequency: 38106
+duty_cycle: 0.330000
+data: 9008 2256 549 96011 8976 2256 549 96016 8976 2256 554 96011 8976 2256 549 96011 8970 2262 549 200000
+#
+name: Forward
+type: raw
+frequency: 38186
+duty_cycle: 0.330000
+data: 9034 2256 549 96021 8970 2262 549 96027 8976 2256 554 96022 8976 2256 549 96021 8976 2261 549 96021 8970 2262 549 96021 8976 2256 554 96022 8976 2256 554 96022 8976 2256 549 96021 8976 2261 549 96021 8970 2262 549 96027 8976 2256 554 96022 8976 2256 549 96021 8976 2261 549 96021 8970 2262 549 200000
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: D2 01 00 00
+command: CB 34 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: D2 01 00 00
+command: CF 30 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: D2 01 00 00
+command: CD 32 00 00
+#
+name: Volume_down
+type: raw
+frequency: 37902
+duty_cycle: 0.330000
+data: 154 8326 517 4507 549 576 549 1691 549 571 549 576 549 1691 554 571 549 1691 549 1696 549 1691 554 571 549 1691 549 1691 549 571 549 1691 554 1691 549 576 549 1691 549 1691 554 571 554 571 554 571 549 571 549 571 549 571 549 571 549 576 549 1691 554 1691 549 1691 549 1691 549 1696 549 1691 549 38752 8976 4501 549 576 549 1691 549 571 549 571 549 1691 554 571 554 1691 549 1691 549 1691 554 571 554 1691 549 1691 549 571 549 1691 554 1691 549 576 549 1691 549 1691 549 576 554 571 554 571 554 571 554 571 554 571 549 571 549 571 549 1691 554 1691 549 1691 549 1691 549 1691 549 1691 554 38747 7472 6000 549 576 421 1824 389 736 261 864 234 2011 256 864 128 2112 154 2091 128 2112 74 3291 26 2214 2240 200000
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: D2 01 00 00
+command: CC 33 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: D2 01 00 00
+command: D6 29 00 00
+#
+name: Back
+type: raw
+frequency: 38111
+duty_cycle: 0.330000
+data: 8997 2256 554 96011 8970 2262 549 96016 8976 2256 554 96011 8976 2256 549 200000
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: D2 01 00 00
+command: C3 3C 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: D2 01 00 00
+command: C8 37 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 01 00 00
+command: D7 28 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: D2 01 00 00
+command: C9 36 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: D2 01 00 00
+command: C2 3D 00 00

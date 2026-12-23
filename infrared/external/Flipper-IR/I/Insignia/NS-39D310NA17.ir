@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 1D E2 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 17 E8 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 1B E4 00 00
+#
+name: Channel_down
+type: raw
+frequency: 38459
+duty_cycle: 0.330000
+data: 2447 11019 554 550 564 1670 564 1670 564 550 564 550 559 555 559 555 559 1675 559 1675 559 555 559 1675 559 555 580 550 548 556 399 715 298 816 298 1936 559 1675 559 555 559 1675 559 555 559 555 351 763 191 923 138 976 138 976 84 2166 548 550 404 1830 564 1670 564 1670 564 1676 564 43633 1290 9942 544 200000
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 0D F2 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 0E F1 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 0A F5 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 0C F3 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 14 EB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 0F F0 00 00
+#
+name: Enter
+type: parsed
+protocol: NECext
+address: 86 05 00 00
+command: 18 E7 00 00

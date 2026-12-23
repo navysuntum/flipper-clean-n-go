@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1C 00 00 00
+#
+name: Power_Toggle
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1C 00 00 00
+#
+name: Bass
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 44 00 00 00
+#
+name: Center
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 53 00 00 00
+#
+name: Front_Left
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 10 00 00 00
+#
+name: Front_Right
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 51 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0A 00 00 00
+#
+name: Rear_Left
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 52 00 00 00
+#
+name: Rear_Right
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 4D 00 00 00
+#
+name: Setup
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: Subwoofer
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 55 00 00 00

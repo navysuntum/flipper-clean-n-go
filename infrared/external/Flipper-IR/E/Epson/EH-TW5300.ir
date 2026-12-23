@@ -1,0 +1,260 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 73 8C 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B2 4D 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 5E A1 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 5B A4 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 59 A6 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 84 7B 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 85 7A 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 5C A3 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 5E A1 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 5A A5 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B2 4D 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 99 66 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: AD 52 00 00
+#
+name: A_v_mute
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 93 6C 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B0 4F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 98 67 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9A 65 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 95 6A 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B2 4D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B1 4E 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 85 7A 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B3 4C 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B0 4F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 90 6F 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 90 6F 00 00
+#
+name: 2d_3d
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 23 DC 00 00
+#
+name: 3dformat
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 3B C4 00 00
+#
+name: Color_mode
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 8F 70 00 00
+#
+name: Default
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 39 C6 00 00
+#
+name: Frame_int
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 83 7C 00 00
+#
+name: Hdmi_Link
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 56 A9 00 00
+#
+name: Image_Enh
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: AA 55 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 73 8C 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 77 88 00 00
+#
+name: Input_lan
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 74 8B 00 00
+#
+name: Input_pc
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9D 62 00 00
+#
+name: Input_video
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 70 8F 00 00
+#
+name: Link_menu
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 60 9F 00 00
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 8B 74 00 00
+#
+name: Pattern
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 96 69 00 00
+#
+name: Skip
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 5F A0 00 00
+#
+name: Slide_show
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 76 89 00 00
+#
+name: User
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9F 60 00 00

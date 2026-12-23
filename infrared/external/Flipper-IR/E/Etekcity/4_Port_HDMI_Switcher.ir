@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 00 00 00 00
+#
+name: 2ch_stereo
+type: raw
+frequency: 37647
+duty_cycle: 0.330000
+data: 9066 2299 559 97915 9076 2300 564 97910 9076 2300 559 97915 9076 2300 549 200000
+#
+name: 5ch_stereo
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1A 00 00 00
+#
+name: Chromecast
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Input_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Input_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0A 00 00 00
+#
+name: Input_4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0E 00 00 00
+#
+name: Next_Input
+type: raw
+frequency: 36012
+duty_cycle: 0.330000
+data: 9039 4609 538 582 538 608 543 603 538 582 538 619 527 609 538 582 538 608 543 1734 538 1760 538 1739 543 1734 543 1761 538 1734 191 2081 31 2283 20 1084 1114 1190 516 604 538 608 538 1734 538 608 538 608 538 582 543 1761 538 582 543 1761 538 1750 522 608 538 1739 543 1734 543 1761 538 40678 9114 2278 549 200000
+#
+name: Previous_input
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 10 00 00 00

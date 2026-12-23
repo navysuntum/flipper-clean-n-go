@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Power
+type: raw
+frequency: 39064
+duty_cycle: 0.330000
+data: 8970 4507 548 566 559 571 559 1681 559 571 559 571 559 598 346 779 138 3232 58 81808 362 10880 192 200000

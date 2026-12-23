@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 47 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 32 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 39 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 38 00 00 00
+#
+name: 0
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 23 00 00 00
+#
+name: 6
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 29 00 00 00
+#
+name: 5
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 28 00 00 00
+#
+name: 4
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 27 00 00 00
+#
+name: 3
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 26 00 00 00
+#
+name: 2
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 25 00 00 00
+#
+name: 1
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 24 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 3B 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 3A 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 12 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 38 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC15
+address: 44 00 00 00
+command: 15 00 00 00
+#
+name: Next_track
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 31 00 00 00
+#
+name: Previous_track
+type: parsed
+protocol: SIRC15
+address: 64 00 00 00
+command: 30 00 00 00

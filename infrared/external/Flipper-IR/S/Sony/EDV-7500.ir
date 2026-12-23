@@ -1,0 +1,356 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 4F 00 00 00
+#
+name: Info
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 5A 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 1A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 19 00 00 00
+#
+name: Record
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 1D 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 18 00 00 00
+#
+name: Guide
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 3C 00 00 00
+#
+name: 0
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 09 00 00 00
+#
+name: 9
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 08 00 00 00
+#
+name: 8
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 07 00 00 00
+#
+name: 7
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 06 00 00 00
+#
+name: 6
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 00 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 2F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 2E 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 29 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 30 00 00 00
+#
+name: Rewind_3
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 32 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 11 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 10 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 4D 00 00 00
+#
+name: Back
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 3B 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 43 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 61 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 51 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 62 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2459 565 634 565 1238 561 634 565 638 561 634 565 639 561 1239 560 639 560 1239 560 639 560 640 584 638 10993 222 15124 2459 565 638 561 1234 565 634 565 639 561 639 560 639 560 1239 560 639 561 1239 560 639 561 639 561 639 26340 2459 565 634 565 1234 565 634 565 634 565 634 565 634 565 1239 561 639 561 1239 561 639 586 634 565 639 93000
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 15 00 00 00
+#
+name: Audio_monitor
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 17 00 00 00
+#
+name: Continuous_back
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 28 00 00 00
+#
+name: Counter_reset
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 46 00 00 00
+#
+name: Double_play
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 14 00 00 00
+#
+name: Eject
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 16 00 00 00
+#
+name: Enter
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 0B 00 00 00
+#
+name: FastForward_Option_2
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 1C 00 00 00
+#
+name: FastForward_3
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 33 00 00 00
+#
+name: Fwd_step
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 31 00 00 00
+#
+name: High_speed_rewind
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 7D 00 00 00
+#
+name: Index
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 53 00 00 00
+#
+name: Index_backward
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 57 00 00 00
+#
+name: Index_erase
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 49 00 00 00
+#
+name: Index_forward
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 56 00 00 00
+#
+name: Index_mark
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 48 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 4F 00 00 00
+#
+name: Input_select
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 4F 00 00 00
+#
+name: Rewind_Option_2
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 1B 00 00 00
+#
+name: Skip
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 5D 00 00 00
+#
+name: Slow
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 3D 00 00 00
+#
+name: Slow_1
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 23 00 00 00
+#
+name: Slow-
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 3E 00 00 00
+#
+name: Tape_speed
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 58 00 00 00
+#
+name: Timer_clear
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 63 00 00 00
+#
+name: Tv_vcr
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 2A 00 00 00
+#
+name: Tv_video
+type: parsed
+protocol: SIRC
+address: 01 00 00 00
+command: 25 00 00 00

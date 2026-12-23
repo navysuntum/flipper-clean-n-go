@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 86 3B 00 00
+command: 02 FD 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 86 3B 00 00
+command: 04 FB 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 86 3B 00 00
+command: 05 FA 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 86 3B 00 00
+command: 02 FD 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 86 3B 00 00
+command: 03 FC 00 00

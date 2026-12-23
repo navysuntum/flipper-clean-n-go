@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 55 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 04 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 59 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 07 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 17 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 17 00 00 00
+#
+name: DTS_Surround
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 58 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 55 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 01 00 00 00
+#
+name: Input_coax
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 56 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 54 00 00 00
+#
+name: Volume_subwoofer_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0F 00 00 00
+#
+name: Volume_subwoofer_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 18 00 00 00

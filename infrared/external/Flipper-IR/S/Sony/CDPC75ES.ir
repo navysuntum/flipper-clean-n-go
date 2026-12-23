@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: raw
+frequency: 21364
+duty_cycle: 0.330000
+data: 240 117 1082 247622 1178 230 128 28581 309 107 976 213 1189 200000
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 39 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 38 00 00 00

@@ -1,0 +1,176 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 1F 00 00 00
+#
+name: Exit
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 2D 00 00 00
+#
+name: Guide
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 4F 00 00 00
+#
+name: Blue
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 16 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 15 00 00 00
+#
+name: Green
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 14 00 00 00
+#
+name: Red
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 6C 00 00 00
+#
+name: Forward
+type: raw
+frequency: 39362
+duty_cycle: 0.330000
+data: 496 1776 528 1722 528 597 528 597 528 597 528 597 528 597 528 592 528 597 522 598 528 1717 528 592 528 592 528 1717 528 597 528 1722 528 1722 528 1717 528 592 528 1717 533 1712 517 597 528 1722 528 47045 4474 4550 506 1723 528 1717 528 1717 528 592 528 592 528 592 528 592 528 597 528 1717 528 1717 528 1728 490 598 528 597 528 597 528 592 528 592 528 592 528 592 528 592 528 1717 528 597 522 598 528 1717 528 597 528 1722 517 1723 528 1722 528 597 528 1722 528 1717 528 592 528 1717 528 47050
+#
+name: Play_pause
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 47 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 45 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 10 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: raw
+frequency: 29506
+duty_cycle: 0.330000
+data: 560 592 522 598 528 597 528 597 528 597 528 1722 528 1717 528 1717 528 1722 528 592 528 592 528 592 533 603 485 597 528 597 528 597 528 597 528 1722 528 1717 522 1723 528 1717 528 47056 4432 4549 528 1722 528 1717 528 1717 528 597 528 597 533 592 517 597 528 597 528 1717 528 1717 528 1722 528 597 528 597 528 592 528 592 528 592 528 1717 528 1722 528 1717 522 1718 528 597 528 597 528 597 528 597 528 597 528 597 528 597 528 597 528 1722 528 1717 528 1717 517 1723 528 47034
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 07 00 00 00
+#
+name: Menu
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 1A 00 00 00
+#
+name: Home
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 79 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 61 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 62 00 00 00
+#
+name: Ok
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 68 00 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 39054
+duty_cycle: 0.330000
+data: 362 8715 517 1723 528 1722 528 1722 528 597 528 597 528 597 528 597 528 597 528 1722 528 1722 528 1722 528 597 528 597 528 597 528 597 528 597 528 1722 528 597 528 1722 528 597 517 597 528 1722 528 1722 528 597 528 597 528 1722 528 597 528 1722 528 1722 528 597 528 597 528 1717 506 47051 4485 4549 528 1717 506 1739 522 1718 522 598 528 592 528 592 528 592 528 592 528 1717 528 1717 528 1717 528 597 522 598 528 592 528 592 528 592 528 1717 528 592 528 1717 528 592 528 592 528 1717 528 1717 522 598 528 592 528 1717 528 618 496 1717 528 1722 528 597 528 597 528 1722 528 47050
+#
+name: Navigate_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 79 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 02 00 00 00
+#
+name: Hdmi1
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: E9 00 00 00
+#
+name: Hdmi2
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: BE 00 00 00
+#
+name: Hdmi3
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: C2 00 00 00
+#
+name: Source
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 01 00 00 00
+#
+name: Tools
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 4B 00 00 00

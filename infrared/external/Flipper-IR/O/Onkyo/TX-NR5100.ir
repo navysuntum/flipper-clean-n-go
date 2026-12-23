@@ -1,0 +1,176 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 41 BE 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 40 BF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: DB 24 00 00
+#
+name: Back
+type: raw
+frequency: 39223
+duty_cycle: 0.330000
+data: 576 565 549 1685 549 571 549 565 554 1680 554 566 549 1685 549 1685 549 565 549 565 549 1685 549 1685 549 571 549 1685 549 1685 549 565 549 565 549 565 549 1680 549 565 549 1685 549 565 549 1685 549 565 554 1680 554 1680 554 566 549 1685 549 565 549 1680 549 565 549 1685 549 40016 8944 2261 549 200000
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 82 7D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: Ok
+type: raw
+frequency: 38986
+duty_cycle: 0.330000
+data: 602 566 549 1685 549 571 549 565 554 1680 554 566 549 1685 549 1685 549 1685 549 565 554 1680 554 1680 554 566 549 1685 549 1685 549 565 554 1680 554 1680 554 1680 554 566 549 1685 549 565 554 566 549 1685 549 565 549 565 549 565 549 1680 549 565 554 1680 554 1680 554 566 549 38901 8938 2262 544 95882 8928 2288 522 200000
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 84 7B 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 82 7D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: CB 34 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: Bd_dvd
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00
+#
+name: Cbl_sat
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: Cd
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: Clear
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: D1 2E 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 95 6A 00 00
+#
+name: Game
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D2 2D 00 00
+#
+name: Game_1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: D2 2D 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: D3 2C 00 00
+#
+name: Movie_tv
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D0 2F 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D1 2E 00 00
+#
+name: Net
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 87 78 00 00
+#
+name: Pc
+type: raw
+frequency: 38356
+duty_cycle: 0.330000
+data: 629 480 325 133 48 1685 554 566 549 565 549 1685 549 565 549 1680 549 1685 549 1685 549 565 549 1680 549 1685 549 565 554 1680 549 1680 549 565 549 565 549 565 554 1680 554 1680 554 1680 549 565 549 565 549 1685 549 1685 549 1685 549 565 549 565 554 566 549 1685 549 1685 549 565 549 38907 8949 2267 549 95899 8949 2267 549 200000
+#
+name: Strmbox
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0C F3 00 00
+#
+name: Tv
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 48 B7 00 00

@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 92 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 92 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 92 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 93 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 94 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 90 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 90 00 00 00
+#
+name: Clean
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 9F 00 00 00
+#
+name: Dim
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 95 00 00 00
+#
+name: LightOn
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 91 00 00 00
+#
+name: Multi_Wave
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 96 00 00 00
+#
+name: Mw_Strength_Down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 99 00 00 00
+#
+name: Mw_Strength_Up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 9A 00 00 00

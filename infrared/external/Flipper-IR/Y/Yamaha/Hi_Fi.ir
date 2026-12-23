@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9C 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 0F 00 00 00
+#
+name: Sound_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1F 00 00 00
+#
+name: Sound_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1E 00 00 00

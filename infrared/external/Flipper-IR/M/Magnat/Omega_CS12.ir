@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 19 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 01 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 04 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 19 00 00 00

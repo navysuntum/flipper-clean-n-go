@@ -1,0 +1,290 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A3 00 00 00
+#
+name: Play
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: AA 00 00 00
+#
+name: Pause
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: AA 00 00 00
+#
+name: Stop
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A2 00 00 00
+#
+name: Exit
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: B0 00 00 00
+#
+name: Guide
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: AA 00 00 00
+#
+name: --
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: B0 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A8 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 16 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1F 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A9 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 17 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A2 00 00 00
+#
+name: Return
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A2 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: AA 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1E 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1E 00 00 00
+#
+name: Arc
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 91 00 00 00
+#
+name: Auto_cal
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 74 00 00 00
+#
+name: Av_sync
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: D9 00 00 00
+#
+name: Display
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A3 00 00 00
+#
+name: Dolby_drc
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 62 00 00 00
+#
+name: Input_bd
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: B8 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 80 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 85 00 00 00
+#
+name: Input_game
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 31 00 00 00
+#
+name: Input_ipod_usb
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 3B 00 00 00
+#
+name: Input_portable
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 7D 00 00 00
+#
+name: Input_stb
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 86 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 59 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: B6 00 00 00
+#
+name: Input_vcr
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 7E 00 00 00
+#
+name: IPod_FastForward
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 52 00 00 00
+#
+name: Ipod_menu
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A4 00 00 00
+#
+name: iPod_NextTrack
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 07 00 00 00
+#
+name: Ipod_pause
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 4F 00 00 00
+#
+name: Ipod_play
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 04 00 00 00
+#
+name: iPod_Previous_Track
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 06 00 00 00
+#
+name: Ipod_repeat
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 4E 00 00 00
+#
+name: Ipod_rewind
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 53 00 00 00
+#
+name: Ipod_stop
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 05 00 00 00
+#
+name: Mono_stereo
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 6F 00 00 00
+#
+name: Preset_next
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A7 00 00 00
+#
+name: Preset_Prev
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A6 00 00 00
+#
+name: Setup
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: A5 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C2 00 00 00
+#
+name: Sound_mode
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 2F 00 00 00
+#
+name: Speaker_level
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 66 00 00 00

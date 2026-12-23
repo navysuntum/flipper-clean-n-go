@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 83 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C2 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C5 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C5 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C5 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C2 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 8F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 89 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C1 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 8C 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 87 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C2 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C4 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C5 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C3 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C1 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 81 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 81 00 00 00
+#
+name: Freeze
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 8E 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 83 00 00 00
+#
+name: Keystone_down
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 84 00 00 00
+#
+name: Keystone_up
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 85 00 00 00
+#
+name: Zoom_in
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 8A 00 00 00
+#
+name: Zoom_out
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 8D 00 00 00

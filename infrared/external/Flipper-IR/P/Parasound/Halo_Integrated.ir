@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 01 FE 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 05 FA 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 41 BE 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 4C B3 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 40 BF 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 48 B7 00 00
+#
+name: Input_bypass
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 49 B6 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 4E B1 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 4F B0 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 47 B8 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 4D B2 00 00
+#
+name: Input1
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 42 BD 00 00
+#
+name: Input2
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 43 BC 00 00
+#
+name: Input3
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 44 BB 00 00
+#
+name: Input4
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 45 BA 00 00
+#
+name: Input5
+type: parsed
+protocol: NECext
+address: 07 F6 00 00
+command: 46 B9 00 00

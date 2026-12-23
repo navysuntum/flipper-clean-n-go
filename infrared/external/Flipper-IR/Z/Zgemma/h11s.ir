@@ -1,0 +1,200 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 10 EF 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 19 E6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 18 E7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 17 E8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 16 E9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 15 EA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 14 EB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 13 EC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 12 ED 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 11 EE 00 00
+#
+name: B_a_c_k
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 1D E2 00 00
+#
+name: B_l_u_e
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 37 C8 00 00
+#
+name: C_h_a_n_n_e_l_d_o_w_n
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 09 F6 00 00
+#
+name: C_h_a_n_n_e_l_u_p
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 08 F7 00 00
+#
+name: e_x_i_t
+type: raw
+frequency: 23622
+duty_cycle: 0.330000
+data: 889 12276 472 1701 421 1701 468 1701 419 580 333 739 236 1913 423 607 285 765 237 1939 374 633 236 1887 374 1755 374 633 287 792 239 1966 329 1834 328 1836 329 1860 280 1887 282 1913 234 819 144 2072 237 845 95 978 96 1004 97 1031 48 1031 48 1031 48 2178 141 925 48 2152 142 2073 142 147790 7570 2264 509 200000
+#
+name: F_o_r_w_a_r_d
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 43 BC 00 00
+#
+name: G_r_e_e_n
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 35 CA 00 00
+#
+name: G_u_i_d_e
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 1E E1 00 00
+#
+name: M_e_n_u
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 1B E4 00 00
+#
+name: M_u_t_e
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 22 DD 00 00
+#
+name: N_a_v_i_g_a_t_e_d_o_w_n
+type: raw
+frequency: 24231
+duty_cycle: 0.330000
+data: 1073 11956 497 1700 472 1700 471 1700 471 579 415 579 466 1700 456 579 462 579 464 1700 468 579 459 1700 494 1700 475 579 481 579 483 1700 471 1699 454 1701 461 1699 441 578 487 578 488 578 488 578 412 578 487 578 469 578 469 578 468 1699 517 1699 510 1699 477 1699 519 1699 518 1700 470 38918 8032 2265 496 200000
+#
+name: N_a_v_i_g_a_t_e_l_e_f_t
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 04 FB 00 00
+#
+name: N_a_v_i_g_a_t_e_r_i_g_h_t
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 05 FA 00 00
+#
+name: N_a_v_i_g_a_t_e_u_p
+type: raw
+frequency: 24357
+duty_cycle: 0.330000
+data: 7431 4473 554 1698 554 1697 553 1697 554 576 553 576 540 1697 554 576 553 576 554 1698 553 576 553 1698 541 1697 554 576 553 576 554 1697 554 1697 553 577 553 1697 554 576 553 576 553 576 553 576 553 576 553 576 553 1697 554 576 553 1697 553 1697 554 1697 554 1697 554 1697 554 1698 554 38925 8024 2265 452 200000
+#
+name: O_k
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 01 FE 00 00
+#
+name: P_l_a_y_P_a_u_s_e
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 42 BD 00 00
+#
+name: p_l_a_y
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 42 BD 00 00
+#
+name: P_o_w_e_r
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 00 FF 00 00
+#
+name: R_e_d
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 34 CB 00 00
+#
+name: R_e_v_e_r_s_e
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 41 BE 00 00
+#
+name: V_o_l_u_m_e_d_o_w_m
+type: raw
+frequency: 38014
+duty_cycle: 0.330000
+data: 8944 4472 553 1697 554 1697 554 1698 554 577 554 577 522 1698 497 577 476 578 449 1699 496 578 461 1700 492 1700 492 580 283 739 189 1992 235 1966 189 2021 142 2073 95 2126 48 200000
+#
+name: V_o_l_u_m_e_u_p
+type: raw
+frequency: 23154
+duty_cycle: 0.330000
+data: 1382 11615 473 1701 471 1701 493 1701 466 580 332 712 286 1913 325 633 237 792 239 1966 376 686 238 1939 326 1781 613 792 239 1966 374 1754 421 582 284 1860 470 1701 466 580 381 659 333 712 284 712 334 712 334 1833 464 580 427 580 379 1701 443 1701 495 1701 493 1701 491 1701 471 38934 7978 2265 417 200000
+#
+name: Y_e_l_l_o_w
+type: parsed
+protocol: NECext
+address: 27 CD 00 00
+command: 36 C9 00 00

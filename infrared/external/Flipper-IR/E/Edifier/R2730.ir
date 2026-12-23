@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 0C F3 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 01 FE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 09 F6 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 00 FF 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 0E F1 00 00
+#
+name: Coaxial
+type: raw
+frequency: 37920
+duty_cycle: 0.330000
+data: 191 918 559 1718 564 572 564 572 564 572 564 1713 554 576 564 577 559 1718 564 577 564 1718 564 1713 564 1713 564 41004 9018 2272 559 96913 9012 2273 554 200000
+#
+name: Line_1
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 0A F5 00 00
+#
+name: Line_2
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 15 EA 00 00
+#
+name: optica
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 0D F2 00 00

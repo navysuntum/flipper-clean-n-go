@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4A 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 7F 00 00 00
+#
+name: Poweroff
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 7F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 7E 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1E 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CC 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CC 00 00 00
+#
+name: Boot
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 7E 00 00 00
+#
+name: Bassextension
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8B 00 00 00
+#
+name: Bluetoothstandby
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 34 00 00 00
+#
+name: Clearvoice
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 5C 00 00 00
+#
+name: Inputanalog
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D1 00 00 00
+#
+name: Inputbluetooth
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 29 00 00 00
+#
+name: Inputhdmi
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4A 00 00 00
+#
+name: Inputtv
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DF 00 00 00
+#
+name: Less_light
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: BA 00 00 00
+#
+name: Stereo
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 50 00 00 00
+#
+name: Subwooferdown
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4D 00 00 00
+#
+name: Subwooferup
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4C 00 00 00
+#
+name: Surround
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: B4 00 00 00

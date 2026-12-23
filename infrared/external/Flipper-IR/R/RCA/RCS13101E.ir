@@ -1,0 +1,206 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 53 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 45 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 45 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 42 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 4D 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 50 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 4F 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 53 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 59 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 4E 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 51 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 55 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 4C 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 4C 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 4D 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 4D 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 53 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 47 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 50 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 46 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 51 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 5C 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 5C 00 00 00
+#
+name: Eq
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 43 00 00 00
+#
+name: Gallery
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 44 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 52 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 5E 00 00 00
+#
+name: Input_fm
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 5D 00 00 00
+#
+name: Input_internet
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 5A 00 00 00
+#
+name: Input_linein
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 54 00 00 00
+#
+name: Play_Music
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 4B 00 00 00
+#
+name: Random
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 60 00 00 00
+#
+name: Screen
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 41 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: 8A 00 00 00
+command: 48 00 00 00

@@ -1,0 +1,284 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 54 AB 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: BC 43 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 17 E8 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 17 E8 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 25 DA 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 17 E8 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 41 BE 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 40 BF 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 56 A9 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 27 D8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 54 AB 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: C6 39 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 03 FC 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 55 AA 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 05 FA 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 04 FB 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 14 EB 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 08 F7 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: BC 43 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 49 B6 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 47 B8 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: B8 47 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 48 B7 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 46 B9 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 17 E8 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 25 DA 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: BC 43 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: BA 45 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 17 E8 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: BE 41 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: B8 47 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 08 F7 00 00
+#
+name: Aspect
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 10 EF 00 00
+#
+name: Auto_Adjust
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 06 F9 00 00
+#
+name: Av-Mute
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 47 B8 00 00
+#
+name: D-Zoom_In
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 89 76 00 00
+#
+name: D-Zoom_Out
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 8A 75 00 00
+#
+name: Eco
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 16 E9 00 00
+#
+name: Freeze
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 4C B3 00 00
+#
+name: Help
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 4E B1 00 00
+#
+name: Input_computer1
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 04 FB 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 54 AB 00 00
+#
+name: Input_video
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 03 FC 00 00
+#
+name: Keystone
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 80 7F 00 00
+#
+name: L_Click
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 2C D3 00 00
+#
+name: Picture_mode
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 0D F2 00 00
+#
+name: R_Click
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 2D D2 00 00

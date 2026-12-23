@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 4D B2 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 55 AA 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 15 EA 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 03 FC 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 00 FF 00 00
+#
+name: Green
+type: raw
+frequency: 38149
+duty_cycle: 0.330000
+data: 84 2161 164 2108 271 2001 394 1867 564 1708 564 572 564 1708 559 1707 559 571 559 571 559 571 559 571 559 571 559 571 559 571 559 571 559 587 548 572 559 571 559 571 559 571 559 571 559 1707 559 571 559 1707 559 1707 559 1707 559 1707 559 1707 554 1707 564 572 484 1788 511 149217 8975 2262 559 96523 8975 2262 554 200000
+#
+name: Red
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 42 BD 00 00
+#
+name: Forward
+type: raw
+frequency: 37965
+duty_cycle: 0.330000
+data: 927 10305 554 96512 8970 2267 564 96497 8975 2262 559 96518 2096 200000
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 12 ED 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 0D F2 00 00
+#
+name: Channel_down
+type: raw
+frequency: 38268
+duty_cycle: 0.330000
+data: 58 13451 543 1707 559 1707 559 1707 559 1713 559 1723 548 577 559 1713 564 1708 564 572 564 572 564 572 564 572 564 572 564 572 564 572 564 572 564 572 564 1708 559 1707 554 571 559 1707 559 571 559 571 559 571 559 1707 559 571 559 571 559 1713 564 572 564 1708 564 1729 538 1707 559 40854 5359 5883 421 200000
+#
+name: Volume_dowm
+type: raw
+frequency: 38001
+duty_cycle: 0.330000
+data: 8970 2262 559 96529 8975 2273 548 96524 8975 2267 554 200000
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 19 E6 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 06 F9 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 1B E4 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 45 BA 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 17 E8 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 16 E9 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 1B E4 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 1A E5 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 38265
+duty_cycle: 0.330000
+data: 84 3292 218 918 90 2182 372 758 191 2086 522 598 372 758 319 1947 559 571 559 1707 559 40854 6516 4726 538 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 06 F9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 59 A6 00 00
+#
+name: EPG
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 13 EC 00 00
+#
+name: Media
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 4A B5 00 00

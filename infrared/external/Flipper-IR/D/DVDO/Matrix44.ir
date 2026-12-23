@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 88 77 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 8D 72 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 8D 72 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 91 6E 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 8D 72 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 8D 72 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 9C 63 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 91 6E 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 8D 72 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 86 79 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 86 79 00 00
+#
+name: Output_A
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 8A 75 00 00
+#
+name: All
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 89 76 00 00
+#
+name: Input1
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 88 77 00 00
+#
+name: Input2
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 8C 73 00 00
+#
+name: Input3
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 90 6F 00 00
+#
+name: Input4
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 85 7A 00 00
+#
+name: Lock
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 9A 65 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 84 7B 00 00
+#
+name: Output_B
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 8E 71 00 00
+#
+name: Output_C
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 92 6D 00 00
+#
+name: Output_D
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: C6 39 00 00
+#
+name: Preset
+type: parsed
+protocol: NECext
+address: 80 13 00 00
+command: 95 6A 00 00

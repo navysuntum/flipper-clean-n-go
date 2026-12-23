@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 06 F9 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 09 F6 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 05 FA 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 04 FB 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 02 FD 00 00
+#
+name: Power
+type: raw
+frequency: 25448
+duty_cycle: 0.330000
+data: 2586 11088 554 582 554 582 560 581 554 582 560 581 554 582 560 581 554 582 560 1685 560 1685 554 1686 554 1686 560 576 554 1686 554 1686 560 1685 560 1680 554 1686 560 581 554 582 560 581 554 582 560 576 554 582 560 576 554 582 560 1685 560 1680 554 1686 554 1686 560 1685 560 1680 554 40939 74 11307 11381 200000
+#
+name: Auto
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0C F3 00 00
+#
+name: Bright_+
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 00 FF 00 00
+#
+name: Bright_-
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 01 FE 00 00
+#
+name: Cyan
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0A F5 00 00
+#
+name: Fade3
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0E F1 00 00
+#
+name: Fade7
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 12 ED 00 00
+#
+name: Flash
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 10 EF 00 00
+#
+name: Jump3
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0D F2 00 00
+#
+name: Jump7
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 11 EE 00 00
+#
+name: Orange
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 08 F7 00 00
+#
+name: Purple
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0B F4 00 00
+#
+name: Speed_+
+type: raw
+frequency: 38255
+duty_cycle: 0.330000
+data: 9162 4523 554 582 560 576 554 582 560 581 560 576 560 581 560 576 560 576 554 1686 560 1685 560 1685 560 1685 560 581 560 1685 560 1685 560 1685 560 1680 560 1680 560 1680 560 1680 554 582 560 581 560 581 560 576 554 582 560 581 560 581 560 576 554 1686 554 1686 240 2005 80 2165 53 41445 9130 2262 554 96027 9130 2262 560 200000
+#
+name: Speed_-
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 13 EC 00 00
+#
+name: White
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 07 F8 00 00

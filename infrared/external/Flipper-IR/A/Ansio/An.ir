@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Minuterie
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0B 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0F 00 00 00
+#
+name: Power_ventilateur_ANSIO
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 03 00 00 00
+#
+name: Rotation
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 13 00 00 00
+#
+name: Vitesse_+
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 07 00 00 00
+#
+name: Vitesse_-
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4B 00 00 00

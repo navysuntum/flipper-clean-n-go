@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 26 00 00 00
+command: 12 00 00 00
+#
+name: Mute
+type: raw
+frequency: 39734
+duty_cycle: 0.330000
+data: 8582 4531 496 591 522 1716 493 1727 482 610 466 591 492 1716 476 591 461 591 461 1727 424 611 433 592 480 1717 425 1717 432 592 430 1728 390 1737 439 593 442 1718 447 594 452 594 456 594 461 598 418 594 422 619 427 1745 925 200000
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 26 00 00 00
+command: 13 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 26 00 00 00
+command: 09 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 26 00 00 00
+command: 0A 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 26 00 00 00
+command: 0F 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 26 00 00 00
+command: 0E 00 00 00
+#
+name: Ok
+type: raw
+frequency: 23116
+duty_cycle: 0.330000
+data: 7354 4560 426 592 427 1717 427 1717 427 592 384 592 428 1717 428 592 428 592 429 1717 430 592 431 603 432 1717 433 1718 435 593 436 1718 437 1745 439 1718 441 593 443 1718 444 1718 446 594 449 598 454 594 453 594 454 594 455 1719 411 594 413 594 416 1745 417 1743 420 1744 422 1744 429 40022 7657 2283 432 96260 8942 2275 522 200000
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 26 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 26 00 00 00
+command: 0B 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 26 00 00 00
+command: 01 00 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NEC
+address: 26 00 00 00
+command: 03 00 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NEC
+address: 26 00 00 00
+command: 04 00 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NEC
+address: 26 00 00 00
+command: 05 00 00 00
+#
+name: Button
+type: parsed
+protocol: NEC
+address: 26 00 00 00
+command: 10 00 00 00
+#
+name: Button_1
+type: raw
+frequency: 38305
+duty_cycle: 0.330000
+data: 8902 2737 522 590 522 1715 522 1715 522 590 523 590 522 1715 522 590 522 590 522 1726 483 609 508 590 523 1715 508 1715 522 590 522 1726 496 1734 522 590 522 1715 522 1715 522 590 522 594 521 590 522 590 508 590 508 1715 522 590 522 590 522 1726 496 1734 522 1715 522 1715 522 1730 522 40006 8915 2308 548 200000
+#
+name: Button_2
+type: parsed
+protocol: NEC
+address: 26 00 00 00
+command: 11 00 00 00

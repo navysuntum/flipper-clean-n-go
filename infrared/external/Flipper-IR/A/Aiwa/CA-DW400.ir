@@ -1,0 +1,392 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 17 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 03 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 13 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 17 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 07 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 2B 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 27 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 23 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 1F 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 1B 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 17 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 13 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 0F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 0B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 07 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 0B 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 0F 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 0F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 3B 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 33 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 0B 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 37 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 17 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 0B 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 07 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 0F 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 1B 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 03 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 03 00 00
+#
+name: Clock
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 47 00 00
+#
+name: Disc1
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 47 00 00
+#
+name: Disc2
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 4B 00 00
+#
+name: Disc3
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 4F 00 00
+#
+name: Disk4
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 53 00 00
+#
+name: Disk5
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 57 00 00
+#
+name: Dolby_prologic
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 AB 00 00
+#
+name: Edit_check
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 5F 00 00
+#
+name: Equalizer_bass_up
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 27 00 00
+#
+name: Greater10
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 2F 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 7F 00 00
+#
+name: Input_md
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 C3 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 78 E0 00 00
+command: F0 77 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 6F 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 73 00 00
+#
+name: Input_video_aux
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 77 00 00
+#
+name: Input0
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 7F 00 00
+#
+name: Input1
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 73 00 00
+#
+name: Input2
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 6F 00 00
+#
+name: Input3
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 7B 00 00
+#
+name: Input4
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 77 00 00
+#
+name: Karaoke
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 43 00 00
+#
+name: Mono_tuner
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 4B 00 00
+#
+name: Next_track
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 0B 00 00
+#
+name: Open_Close
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 4F 00 00
+#
+name: Preset_next
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 1B 00 00
+#
+name: Preset_Prev
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 17 00 00
+#
+name: Previous_track
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 0F 00 00
+#
+name: Program
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 67 00 00
+#
+name: Random_Repeat
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 57 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 5B 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 3B 00 00
+#
+name: Surround_Toggle
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 2B 00 00
+#
+name: T-bass
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 1F 00 00
+#
+name: Timer
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 33 00 00
+#
+name: Tv_video
+type: parsed
+protocol: NECext
+address: 6E 20 00 00
+command: F2 7B 00 00

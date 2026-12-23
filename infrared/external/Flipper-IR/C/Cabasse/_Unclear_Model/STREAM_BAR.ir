@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: 60 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: 60 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: 60 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: 29 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: 1B 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: 21 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: 11 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: 11 00 00 00
+#
+name: Bass_Down
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: 89 00 00 00
+#
+name: Bass_Up
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: AD 00 00 00
+#
+name: Home_Cinema
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: 55 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: 2F 00 00 00
+#
+name: Treble_Down
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: 3B 00 00 00
+#
+name: Treble_Up
+type: parsed
+protocol: NEC
+address: 87 00 00 00
+command: 3A 00 00 00

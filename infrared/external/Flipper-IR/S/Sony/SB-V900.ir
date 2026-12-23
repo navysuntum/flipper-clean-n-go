@@ -1,0 +1,254 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Exit
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 10 00 00 00
+#
+name: Back
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 10 00 00 00
+#
+name: Audio_Attenuator_Down
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 12 00 00 00
+#
+name: Audio_Attenuator_Up
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 13 00 00 00
+#
+name: Audio_Mode
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 17 00 00 00
+#
+name: Audio_muting
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 14 00 00 00
+#
+name: Aux_Audio
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 63 00 00 00
+#
+name: front_rear
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 1A 00 00 00
+#
+name: Input1
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 00 00 00 00
+#
+name: Input2
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 01 00 00 00
+#
+name: Input3
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 02 00 00 00
+#
+name: Input4
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 03 00 00 00
+#
+name: Input5
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 04 00 00 00
+#
+name: Input6
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 05 00 00 00
+#
+name: M1_Memory
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 1C 00 00 00
+#
+name: M2_Memory
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 1D 00 00 00
+#
+name: M3_Memory
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 1E 00 00 00
+#
+name: M4_Memory
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 1F 00 00 00
+#
+name: Matrix
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 6B 00 00 00
+#
+name: Mode_C
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 5D 00 00 00
+#
+name: Mode_Lock_On_Off
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 18 00 00 00
+#
+name: Mode-C_V_A
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 5D 00 00 00
+#
+name: Monitor_1_In_Out
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 50 00 00 00
+#
+name: Monitor_1_IP_1Out
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 40 00 00 00
+#
+name: Monitor_1_IP_2_Out
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 41 00 00 00
+#
+name: Monitor_1_IP_3_Out
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 42 00 00 00
+#
+name: Monitor_1_IP_4_Out
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 43 00 00 00
+#
+name: Monitor_1_IP_5_Out
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 44 00 00 00
+#
+name: Monitor_1_IP_6_Out
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 45 00 00 00
+#
+name: Monitor_2_In_Out
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 54 00 00 00
+#
+name: Monitor_2_IP_1_Out
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 48 00 00 00
+#
+name: Monitor_2_IP_2_Out
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 49 00 00 00
+#
+name: Monitor_2_IP_3_Out
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 4A 00 00 00
+#
+name: Monitor_2_IP_4_Out
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 4B 00 00 00
+#
+name: Monitor_2_IP_5_Out
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 4C 00 00 00
+#
+name: Monitor_2_IP_6_Out
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 4D 00 00 00
+#
+name: Pass_Audio
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 69 00 00 00
+#
+name: Pass_Video
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 68 00 00 00
+#
+name: Processor
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 67 00 00 00
+#
+name: Set_memory
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 1B 00 00 00
+#
+name: Video_-_S-Video
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 19 00 00 00
+#
+name: Video_Muting
+type: parsed
+protocol: SIRC15
+address: E4 00 00 00
+command: 16 00 00 00

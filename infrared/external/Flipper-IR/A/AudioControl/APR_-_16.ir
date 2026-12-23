@@ -1,0 +1,182 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 21 DE 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 02 FD 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 15 EA 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 12 ED 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 09 F6 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 09 F6 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 22 DD 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 20 DF 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 19 E6 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 18 E7 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 16 E9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 01 FE 00 00
+#
+name: Ana_1
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 33 CC 00 00
+#
+name: Ana_2
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 34 CB 00 00
+#
+name: Ana_3
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 35 CA 00 00
+#
+name: Dante
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 32 CD 00 00
+#
+name: Dig_1
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 36 C9 00 00
+#
+name: Dig_2
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 37 C8 00 00
+#
+name: Dig_3
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 38 C7 00 00
+#
+name: Dig_4
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 39 C6 00 00
+#
+name: EARC
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 31 CE 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 24 DB 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 25 DA 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 26 D9 00 00
+#
+name: HDMI_4
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 27 D8 00 00
+#
+name: HDMI_5
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 28 D7 00 00
+#
+name: HDMI_6
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 29 D6 00 00
+#
+name: hdmi_7
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 30 CF 00 00
+#
+name: Input_down
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 23 DC 00 00
+#
+name: Input_up
+type: parsed
+protocol: NECext
+address: 20 25 00 00
+command: 17 E8 00 00

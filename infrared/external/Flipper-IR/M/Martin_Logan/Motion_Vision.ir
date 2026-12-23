@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: F9 06 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 0C F3 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: FD 02 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: FE 01 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 0C F3 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 0C F3 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 14 EB 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 0D F2 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 0D F2 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 02 FD 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 0C F3 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 1F E0 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 1E E1 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 0D F2 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 12 ED 00 00
+#
+name: Input_analog
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: F9 06 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: FA 05 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 1F E0 00 00
+#
+name: Input_optical1
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: FC 03 00 00
+#
+name: Input_optical2
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: FB 04 00 00
+#
+name: Input_previous
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 1E E1 00 00
+#
+name: Modes_bass
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 1D E2 00 00
+#
+name: Modes_night
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 1A E5 00 00
+#
+name: Modes_normal
+type: parsed
+protocol: NECext
+address: 01 EA 00 00
+command: 16 E9 00 00

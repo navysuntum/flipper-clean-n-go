@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 57 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 7B 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 77 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 03 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 27 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 23 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 1F 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 1B 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 17 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 13 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 0F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 0B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 07 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 5F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 53 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 5B 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 4F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 43 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 3B 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 6B 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 4B 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 4B 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 1C 61 00 00
+command: DC 57 00 00

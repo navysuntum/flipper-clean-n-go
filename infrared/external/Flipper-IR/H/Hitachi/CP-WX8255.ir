@@ -1,0 +1,242 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 15 01 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 2C 01 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 21 01 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 21 01 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 21 01 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 1E 01 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 1D 01 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 2C 01 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 50 01 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 4E 01 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 28 01 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 51 01 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 20 01 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 21 01 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 2C 01 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 2A 01 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 21 01 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 2E 01 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 28 01 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 1D 01 00 00
+#
+name: Aspect
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 7A 01 00 00
+#
+name: Focus_in
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 62 04 00 00
+#
+name: Focus_out
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 63 04 00 00
+#
+name: Freeze
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: B4 01 00 00
+#
+name: Input_component
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 15 01 00 00
+#
+name: Input_computer1
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 10 01 00 00
+#
+name: Input_computer2
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 11 01 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 12 01 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 0F 01 00 00
+#
+name: Input_lan
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 0B 01 00 00
+#
+name: Input_s-video
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 14 01 00 00
+#
+name: Input_Usb_Type_A
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 16 01 00 00
+#
+name: Input_Usb_Type_B
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 0C 01 00 00
+#
+name: Input_video
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 13 01 00 00
+#
+name: Keystone
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: B6 01 00 00
+#
+name: Lens_shift
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 6C 01 00 00
+#
+name: Position
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 30 01 00 00
+#
+name: Reset
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 22 01 00 00
+#
+name: Zoom_in
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 60 04 00 00
+#
+name: Zoom_out
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 61 04 00 00

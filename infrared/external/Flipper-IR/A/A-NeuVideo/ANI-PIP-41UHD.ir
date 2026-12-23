@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 40 00 00 00
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 42 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 47 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 54 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 09 00 00 00
+#
+name: Channel_down
+type: raw
+frequency: 40074
+duty_cycle: 0.330000
+data: 8534 2278 550 95850 8955 2276 550 95846 8964 2276 550 95843 8963 2275 550 95847 8965 2275 550 95853 8964 2275 550 200000
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 15 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 12 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 48 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 53 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 55 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 11 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 16 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 56 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0D 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 21560
+duty_cycle: 0.330000
+data: 5102 4509 550 570 550 570 550 570 537 1699 538 570 550 570 550 570 550 570 550 1698 550 1698 550 1698 550 569 550 1698 540 1698 550 1698 550 1698 550 569 550 1698 550 1698 550 1698 550 569 550 569 540 1698 550 569 550 1698 550 569 550 569 550 569 550 1698 550 1698 550 569 550 1698 550 39395 8962 2275 550 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 4D 00 00 00
+#
+name: A
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 13 00 00 00

@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: raw
+frequency: 38095
+duty_cycle: 0.330000
+data: 8947 2258 547 96127 8947 2258 521 96127 8947 2258 547 96101 8947 2258 547 96101 8947 2258 547 96127 8947 2258 520 96128 8946 2259 546 96102 8946 2259 545 96103 8945 2260 545 96129 8945 2260 518 96130 8944 2261 544 96104 8944 2261
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 03 00 00 00
+command: 90 00 00 00
+#
+name: Temp_down
+type: parsed
+protocol: NEC
+address: 03 00 00 00
+command: 47 00 00 00
+#
+name: Temp_up
+type: parsed
+protocol: NEC
+address: 03 00 00 00
+command: 4F 00 00 00
+#
+name: Timing
+type: parsed
+protocol: NEC
+address: 03 00 00 00
+command: 9B 00 00 00

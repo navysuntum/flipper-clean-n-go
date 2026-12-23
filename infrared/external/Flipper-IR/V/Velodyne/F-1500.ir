@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 45 00 00
+command: 87 78 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 45 00 00
+command: C4 3B 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 45 00 00
+command: 85 7A 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 45 00 00
+command: 80 7F 00 00
+#
+name: Reset
+type: parsed
+protocol: NECext
+address: 00 45 00 00
+command: 86 79 00 00
+#
+name: PowerToggle
+type: parsed
+protocol: NECext
+address: 00 45 00 00
+command: 80 7F 00 00

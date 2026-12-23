@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 81 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 82 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 80 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: DC 00 00 00
+#
+name: Bass_Down
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: D2 00 00 00
+#
+name: Bass_Up
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: CA 00 00 00
+#
+name: Display
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 83 00 00 00
+#
+name: Eq
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: C5 00 00 00
+#
+name: Loudness
+type: raw
+frequency: 38810
+duty_cycle: 0.330000
+data: 965 2048 5957 4485 549 1696 549 587 576 1669 544 1690 549 587 549 592 549 1696 549 597 549 587 549 1691 549 587 549 592 549 1696 549 1696 549 587 544 1696 549 592 549 1696 549 1696 549 1696 549 587 549 592 549 1696 549 1701 549 1696 538 592 549 587 549 587 549 1696 549 1691 549 587 549 592 549 38555
+#
+name: Recover
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 88 00 00 00
+#
+name: Select
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 84 00 00 00
+#
+name: Treble_Down
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 99 00 00 00
+#
+name: Treble_Up
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: C1 00 00 00

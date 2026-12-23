@@ -1,0 +1,320 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D0 2F 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D8 27 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C7 38 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 80 7F 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D4 2B 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C5 3A 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D6 29 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 87 78 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C4 3B 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8B 74 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8A 75 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C8 37 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8F 70 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8E 71 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CC 33 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 93 6C 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 92 6D 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 84 7B 00 00
+#
+name: Yellow
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 7884 360 687 4559 480 1754 424 1042 101 688 424 805 165 835 476 598 506 675 450 649 476 1810 424 598 558 6242 398 3985 476 1806 449 1724 536 1698 558 542 665 572 398 645 454 675 480 1724 450 1780 506 701 428 645 429 1724 506 1750 536 1668 532 1698 454 783 342 680 506 40313 3337 520 3837 3484 480 96227 3025 304 2948 360 1239 412 588 2328 454 93000
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C2 3D 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 96 69 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D5 2A 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D8 27 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C6 39 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D2 2D 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 99 66 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 9C 63 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CA 35 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C1 3E 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 95 6A 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 82 7D 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D2 2D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C1 3E 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CE 31 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 99 66 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CA 35 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DC 23 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DC 23 00 00
+#
+name: TV_AV
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DA 25 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 84 7B 00 00
+#
+name: Favorite
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 88 77 00 00
+#
+name: Find
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 96 69 00 00
+#
+name: List
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CE 31 00 00
+#
+name: Page_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8C 73 00 00
+#
+name: Page_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DD 22 00 00
+#
+name: Pip
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C0 3F 00 00
+#
+name: Shift
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D1 2E 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CD 32 00 00
+#
+name: Slow_backward
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 86 79 00 00
+#
+name: Slow_forward
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 90 6F 00 00
+#
+name: Teletext
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C3 3C 00 00
+#
+name: Tv_radio
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D9 26 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C2 3D 00 00

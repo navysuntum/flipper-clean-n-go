@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 02 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 09 00 00 00
+#
+name: Speed
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 1A 00 00 00
+#
+name: Temp_Time_Down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 11 00 00 00
+#
+name: Temp_Time_Up
+type: raw
+frequency: 38892
+duty_cycle: 0.330000
+data: 1178 12320 549 581 549 581 549 587 538 582 549 581 554 1696 549 581 549 581 549 1701 549 1701 554 1696 549 1701 554 1696 549 581 549 1701 554 1702 549 581 554 1696 549 581 549 1701 554 576 549 576 549 576 549 576 549 1701 554 576 554 1702 549 581 554 1696 549 1701 554 1702 549 1701 554 39558 8960 2272 549 95872 8960 2272 554 200000
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 19 00 00 00

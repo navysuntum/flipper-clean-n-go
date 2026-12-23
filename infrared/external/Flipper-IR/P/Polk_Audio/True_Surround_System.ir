@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 1F E0 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 20 DF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 1E E1 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 00 FF 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 00 FF 00 00
+#
+name: Rear_Speaker_Down
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 69 96 00 00
+#
+name: Rear_Speaker_Up
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 68 97 00 00
+#
+name: Source1
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 0F F0 00 00
+#
+name: Source2
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 0E F1 00 00
+#
+name: Source3
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 0A F5 00 00
+#
+name: Sub_volume_down
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 5D A2 00 00
+#
+name: Sub_volume_up
+type: parsed
+protocol: NECext
+address: C8 91 00 00
+command: 5C A3 00 00

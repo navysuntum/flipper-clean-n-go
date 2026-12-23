@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 16 00 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 1F E0 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 0D F2 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 0D F2 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 0D F2 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 0E F1 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 19 E6 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 0B F4 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 13 EC 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 0D F2 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 0A F5 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 0A F5 00 00
+#
+name: Band
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 1E E1 00 00
+#
+name: Cat
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 10 EF 00 00
+#
+name: Cat-
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 11 EE 00 00
+#
+name: Direct
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 12 ED 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 16 00 00 00
+#
+name: Memo
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 16 E9 00 00
+#
+name: Prev
+type: parsed
+protocol: NECext
+address: 02 1D 00 00
+command: 1D E2 00 00

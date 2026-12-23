@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: F9 F0 00 00
+command: 82 7D 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: F9 F0 00 00
+command: 82 7D 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: F9 F0 00 00
+command: D9 26 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: F9 F0 00 00
+command: C5 3A 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: F9 F0 00 00
+command: D2 2D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: F9 F0 00 00
+command: C1 3E 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: F9 F0 00 00
+command: CE 31 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: F9 F0 00 00
+command: 99 66 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: F9 F0 00 00
+command: CA 35 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: F9 F0 00 00
+command: DC 23 00 00
+#
+name: AppleTV
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: FireTV
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: Sky
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: Zidoo
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00

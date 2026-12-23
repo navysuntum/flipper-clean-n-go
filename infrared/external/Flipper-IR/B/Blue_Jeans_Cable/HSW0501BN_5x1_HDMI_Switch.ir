@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: hdmi_1
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 06 00 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0A 00 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0E 00 00 00
+#
+name: HDMI_4
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 09 00 00 00
+#
+name: HDMI_5
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0D 00 00 00
+#
+name: Next_Input
+type: raw
+frequency: 30981
+duty_cycle: 0.330000
+data: 7327 4523 479 599 478 1705 479 599 447 573 478 600 478 600 461 573 445 600 444 1706 428 600 394 1706 430 1732 410 1706 424 1706 415 1732 406 1706 423 600 432 574 434 600 436 600 437 574 394 601 439 601 440 574 440 1733 437 1706 436 1706 435 1733 434 1706 433 1706 388 1732 414 1706 422 39916 7567 2288 479 200000
+#
+name: Previous_input
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 04 00 00 00
+#
+name: Reset
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 16 00 00 00

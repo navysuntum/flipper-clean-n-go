@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 81 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 81 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 81 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 81 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 81 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 81 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 85 00 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 41690
+duty_cycle: 0.330000
+data: 522 1627 496 565 501 1627 496 565 496 565 496 1626 496 1626 501 565 496 565 501 565 496 565 501 1621 496 1626 501 565 496 565 501 1627 496 1626 501 1627 496 1632 496 565 501 200000
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 81 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 87 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 84 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 81 00 00 00
+#
+name: Button
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 81 00 00 00
+#
+name: Button_1
+type: parsed
+protocol: NEC
+address: A1 00 00 00
+command: 81 00 00 00

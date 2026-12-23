@@ -1,0 +1,284 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 73 8C 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B2 4D 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: AA 55 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: AA 55 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 84 7B 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: A0 5F 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: A9 56 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: A8 57 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: A7 58 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: A6 59 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: A5 5A 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: A4 5B 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: A3 5C 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: A2 5D 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: A1 5E 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 91 6E 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: AF 50 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 99 66 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 93 6C 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: AE 51 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 98 67 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9A 65 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: AA 55 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: AB 54 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B2 4D 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B1 4E 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: AA 55 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B3 4C 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B0 4F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 90 6F 00 00
+#
+name: Aspect
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 8A 75 00 00
+#
+name: Auto
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9E 61 00 00
+#
+name: Color_mode
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 8F 70 00 00
+#
+name: Freeze
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 92 6D 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 73 8C 00 00
+#
+name: Input_video1
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9D 62 00 00
+#
+name: Input_video2
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9C 63 00 00
+#
+name: Input_video3
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 70 8F 00 00
+#
+name: Input_video4
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 71 8E 00 00
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 8B 74 00 00
+#
+name: Pip
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9B 64 00 00
+#
+name: Pip_swap
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 82 7D 00 00
+#
+name: Print
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 8D 72 00 00
+#
+name: Rotate
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 83 7C 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 97 68 00 00
+#
+name: Zoom_in
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 88 77 00 00
+#
+name: Zoom_out
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 89 76 00 00

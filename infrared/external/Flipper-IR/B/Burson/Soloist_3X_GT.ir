@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 89 00 00 00
+#
+name: Volume_dowm
+type: raw
+frequency: 36393
+duty_cycle: 0.330000
+data: 2170 107 2197 9083 549 587 549 581 549 581 549 581 549 587 549 587 549 587 549 587 549 1696 549 1691 549 1691 549 1691 549 1691 554 1691 554 1691 554 1691 549 1696 549 587 549 587 549 587 549 1691 549 581 549 581 549 1691 554 582 554 1691 549 1696 549 1696 549 587 549 1696 549 1691 549 581 549 39867 8981 2272 549 200000
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00

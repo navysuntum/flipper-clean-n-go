@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 50 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 03 00 00 00
+#
+name: Geschwindigkeit
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 07 00 00 00
+#
+name: Mode
+type: raw
+frequency: 38214
+duty_cycle: 0.330000
+data: 8871 4446 545 1657 549 547 549 547 1120 547 549 547 549 547 549 547 549 547 549 1657 549 1657 549 1657 549 1657 549 1657 549 1657 549 1657 548 1657 549 1657 549 1656 549 1656 549 547 549 547 549 547 549 547 549 547 549 547 549 547 549 547 548 1656 549 1656 549 1656 549 1656 549 1656 548 1656 549 1656 548 1656 549 547 549 547 549 547 549 547 549 547 548 547 549 547 549 547 549 1656 548 1656 548 1656 549 1656 548 200000
+#
+name: Ozillation
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 13 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0B 00 00 00

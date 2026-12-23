@@ -1,0 +1,182 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 23 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 23 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 27 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 57 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 7B 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 77 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 73 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 6F 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 6B 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 67 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 63 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 5F 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 5B 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 1B 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 47 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 1F 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 27 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 03 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 03 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 2C 61 00 00
+command: DA 4F 00 00
+#
+name: Equalizer
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 3B 00 00
+#
+name: Greater10
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 7F 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 07 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 13 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 0B 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 0F 00 00
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: 28 E1 00 00
+command: DA 43 00 00
+#
+name: Next_track
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 2B 00 00
+#
+name: Previous_track
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 2F 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 20 E1 00 00
+command: DB 33 00 00

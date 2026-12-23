@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 6D 92 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 6C 93 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 6B 94 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 83 7C 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 14 EB 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 82 7D 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 0F F0 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 92 6D 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 48 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 16 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 18 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 19 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 17 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 15 00 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 02 FD 00 00
+#
+name: Filmmaker_Mode
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: D2 2D 00 00
+#
+name: Keystone
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: D4 2B 00 00
+#
+name: Settings
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: BB 44 00 00
+#
+name: Sound_menu
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 3D C2 00 00
+#
+name: Source_Menu
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 04 FB 00 00
+#
+name: Target
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 3E C1 00 00
+#
+name: Video_mode
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: 10 EF 00 00
+#
+name: Voice
+type: parsed
+protocol: NECext
+address: 00 30 00 00
+command: CF 30 00 00

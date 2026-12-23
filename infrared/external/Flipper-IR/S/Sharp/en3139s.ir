@@ -1,0 +1,212 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0B 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 41 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4E 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4D 00 00 00
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 55 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 54 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 53 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 52 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5B 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 42 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4F 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 01 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Mute
+type: raw
+frequency: 38270
+duty_cycle: 0.330000
+data: 559 1643 52 2177 74 1030 84 1030 84 2150 164 950 164 950 191 923 191 923 244 870 298 1936 559 1675 564 550 559 1670 559 1670 559 1670 559 1670 559 40182 8954 2240 554 200000
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 00 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 02 00 00 00
+#
+name: Menu
+type: raw
+frequency: 38185
+duty_cycle: 0.330000
+data: 564 518 79 1030 164 2081 548 1670 559 555 564 1670 564 1670 559 1670 559 1670 559 1670 559 1670 559 1670 559 561 559 550 559 555 564 550 559 1670 559 555 564 550 559 555 564 1670 564 1670 564 1670 564 1670 559 561 548 1670 564 40262 8959 2241 549 200000
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4A 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 04 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 57 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 59 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 56 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00
+#
+name: Amazon
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 47 00 00 00
+#
+name: Apps
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0F 00 00 00
+#
+name: Aspect
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 07 00 00 00
+#
+name: CC
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 50 00 00 00
+#
+name: Netflix
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4C 00 00 00
+#
+name: Picture
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 05 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 1B 00 00 00
+#
+name: Sound
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 06 00 00 00
+#
+name: Tv
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 1D 00 00 00
+#
+name: Youtube
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 49 00 00 00

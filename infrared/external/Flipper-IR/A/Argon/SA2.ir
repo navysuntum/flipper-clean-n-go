@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 70 00 00 00
+command: 0D 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 70 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 70 00 00 00
+command: 0E 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 70 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 70 00 00 00
+command: 0F 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 70 00 00 00
+command: 1A 00 00 00
+#
+name: Aux
+type: raw
+frequency: 38057
+duty_cycle: 0.330000
+data: 532 1676 559 40107 8964 2262 554 96315 8959 2257 559 96321 8964 2257 559 96326 8975 2251 559 96331 8970 2256 559 96331 8970 2256 559 96315 8970 2256 559 96337 8970 2256 559 96326 8970 2251 559 96315 8970 2256 559 96315 8970 2251 559 96310 8970 2251 559 96294 8964 2257 549 200000
+#
+name: Bluetooth
+type: parsed
+protocol: NEC
+address: 70 00 00 00
+command: 01 00 00 00
+#
+name: Hdmi
+type: parsed
+protocol: NEC
+address: 70 00 00 00
+command: 06 00 00 00
+#
+name: Optical
+type: parsed
+protocol: NEC
+address: 70 00 00 00
+command: 3C 00 00 00
+#
+name: Pairing
+type: parsed
+protocol: NEC
+address: 70 00 00 00
+command: 12 00 00 00
+#
+name: Phono
+type: parsed
+protocol: NEC
+address: 70 00 00 00
+command: 03 00 00 00

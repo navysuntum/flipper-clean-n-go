@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Green
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 01 FE 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 44 BB 00 00
+#
+name: Forward
+type: raw
+frequency: 37873
+duty_cycle: 0.330000
+data: 9077 2267 549 96171 9002 2267 549 96160 9002 2267 549 96160 9002 2267 549 96165 8997 2272 554 96150 8997 2272 554 96166 8997 2272 554 96155 8992 2272 554 96166 9002 2272 554 96166 9002 2272 554 96166 9002 2272 549 96165 9002 2267 549 96171 9002 2272 554 96160 8997 2272 554 96150 8992 2272 554 96155 9002 2272 554 96160 8997 2272 554 96160
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 06 F9 00 00
+#
+name: Reverse
+type: raw
+frequency: 37886
+duty_cycle: 0.330000
+data: 3936 581 538 1691 554 582 554 1691 554 582 549 587 549 581 549 581 549 581 549 581 549 1691 549 581 549 1691 554 1691 554 1691 554 1691 554 1691 554 1691 554 37627 8997 2272 549 96171
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 04 FB 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 09 F6 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 05 FA 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 04 FB 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 0A F5 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 02 FD 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 05 FA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 00 FF 00 00
+#
+name: BASS_+
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 0B F4 00 00
+#
+name: BASS_-
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 48 B7 00 00
+#
+name: TREB_+
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 03 FC 00 00
+#
+name: TREB_-
+type: parsed
+protocol: NECext
+address: AE AE 00 00
+command: 40 BF 00 00

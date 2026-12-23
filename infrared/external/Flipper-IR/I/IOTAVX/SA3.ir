@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 1E E1 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 10 EF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 1A E5 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 12 ED 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 5A A5 00 00
+#
+name: Dim
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 11 EE 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 4C B3 00 00
+#
+name: Input_line1
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 13 EC 00 00
+#
+name: Input_line2
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 58 A7 00 00
+#
+name: Input_line3
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 0C F3 00 00
+#
+name: Input_line4
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 5D A2 00 00
+#
+name: Input_line5
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 4A B5 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 4D B2 00 00
+#
+name: Input_phone
+type: parsed
+protocol: NECext
+address: 00 FE 00 00
+command: 4B B4 00 00

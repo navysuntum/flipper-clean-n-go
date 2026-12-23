@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 02 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 01 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 03 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 00 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 00 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 79 00 00 00
+#
+name: Input_line
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 3A 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 04 00 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: F6 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: BA 00 00 00
+command: 78 00 00 00

@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 9F 60 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 9B 64 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 9E 61 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 7F 80 00 00
+#
+name: BASS_+
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: AF 50 00 00
+#
+name: BASS_-
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: BC 43 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: CD 32 00 00
+#
+name: Dialogue
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: BB 44 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 2B D4 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: 2A D5 00 00
+#
+name: Treble_+
+type: parsed
+protocol: NECext
+address: 29 A1 00 00
+command: AD 52 00 00
+#
+name: Treble_-
+type: raw
+frequency: 38370
+duty_cycle: 0.330000
+data: 597 1680 474 640 528 1738 517 1744 501 640 496 640 517 624 522 1739 522 614 522 1744 517 624 512 40378 9008 2309 517 96304 9008 2314 517 95477 9008 2314 517 95472 9008 2314 512 95472 9002 2320 517 95472 9008 2314 512 95477 9008 2314 517 95472 9008 2314 517 95477 9008 2314 517 95477 9008 2314 517 95472 9008 2314 517 95477 9008 2314 517 95477 9008 2314 512 95477 9008 2314 512 95477 9002 2320 517 95472 9008 2314 517 95483 9008 2314 512 95477 9008 2314 512 95472 9008 2314 512 95472 9008 2314 512 95477 9008 2314 517 200000

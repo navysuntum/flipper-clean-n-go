@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 13 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 55 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 19 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 16 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 16 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 1C 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 81 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 4D 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 21 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 51 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 80 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 12 00 00 00
+#
+name: CC
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 2F 00 00 00
+#
+name: Search
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 26 00 00 00
+#
+name: Skip_back
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 23 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: 45 00 00 00
+command: 24 00 00 00

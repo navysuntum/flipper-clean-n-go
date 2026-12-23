@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 5
+type: raw
+frequency: 24996
+duty_cycle: 0.330000
+data: 7761 2278 506 95797 8502 2277 550 95799 8966 2276 550 95812 8646 2277 550 95802 3768 6333 449 200000
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: BLU_RAY_4K
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: GAMES_CONSOLE
+type: raw
+frequency: 22763
+duty_cycle: 0.330000
+data: 6853 4509 488 572 460 572 426 572 417 572 417 572 476 572 417 572 416 572 426 1700 535 1700 504 1700 505 1700 505 1700 506 1700 506 1700 506 1700 506 1700 491 571 519 1700 506 1699 506 571 505 571 520 571 504 571 503 572 519 1700 521 571 505 571 505 1700 536 1700 550 1699 550 1700 536 39388 7699 2278 536 95793 8505 2277 550 95791 8333 2277 550 200000
+#
+name: Google_TV
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Sky_Q
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00

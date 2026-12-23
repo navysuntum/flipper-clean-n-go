@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 85 23 00 00
+command: 99 66 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 85 23 00 00
+command: 99 66 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 85 23 00 00
+command: 47 B8 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 85 23 00 00
+command: 97 68 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 85 23 00 00
+command: 57 A8 00 00
+#
+name: Bass+
+type: parsed
+protocol: NECext
+address: 85 23 00 00
+command: 59 A6 00 00
+#
+name: Bass-
+type: parsed
+protocol: NECext
+address: 85 23 00 00
+command: 49 B6 00 00
+#
+name: Treble+
+type: parsed
+protocol: NECext
+address: 85 23 00 00
+command: 58 A7 00 00
+#
+name: Treble-
+type: parsed
+protocol: NECext
+address: 85 23 00 00
+command: 48 B7 00 00

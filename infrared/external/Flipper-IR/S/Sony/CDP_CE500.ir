@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 34 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 32 00 00 00
+#
+name: Reverse
+type: raw
+frequency: 41107
+duty_cycle: 0.330000
+data: 229 2789 1152 624 1168 618 570 624 570 619 1162 624 1168 618 570 624 1168 618 570 624 570 619 565 624 1168 24528 2341 624 1168 618 1162 624 570 619 570 624 1168 618 1168 618 570 619 1168 618 565 624 554 635 565 619 1168 24528
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 15 00 00 00

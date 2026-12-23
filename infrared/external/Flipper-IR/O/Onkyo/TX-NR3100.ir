@@ -1,0 +1,218 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 80 7F 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: 5C A3 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 90 6F 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 53 AC 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: DB 24 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 54 AB 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 97 68 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 84 7B 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: CB 34 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9B 64 00 00
+#
+name: Bd_dvd
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00
+#
+name: Bt_pairing
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 55 AA 00 00
+#
+name: Cbl_sat
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: Cd
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 95 6A 00 00
+#
+name: Game
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: Game_Profiles
+type: raw
+frequency: 38671
+duty_cycle: 0.330000
+data: 112 2160 512 565 549 1691 549 571 549 1691 554 566 549 1691 554 566 549 571 554 1686 549 571 549 1691 554 1691 549 1691 554 566 549 1691 554 1686 549 571 554 1686 549 565 549 571 554 40155 8986 2272 549 96213
+#
+name: Music_Profile
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D1 2E 00 00
+#
+name: Pc
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9C 63 00 00
+#
+name: Preset
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: preset_-
+type: raw
+frequency: 38944
+duty_cycle: 0.330000
+data: 3040 4538 554 566 549 1691 549 565 549 571 554 1691 549 571 554 1691 549 1691 554 1696 549 565 554 1691 554 1686 549 571 554 1686 549 1691 554 566 554 566 549 571 554 1686 549 571 554 566 554 571 549 571 554 1686 549 1691 554 1686 549 571 554 1686 549 1691 554 1691 549 1691 554 566 549 39040 8986 4518 554 566 554 1691 549 571 554 566 554 1691 549 571 554 1686 234 83099 8981 4512 549 571 554 1686 549 571 549 571 554 1686 549 571 549 1691 160 200000
+#
+name: STREAMBOX
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0C F3 00 00
+#
+name: Tone
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 40 BF 00 00
+#
+name: Tone_-
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 41 BE 00 00
+#
+name: Treble
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 49 B6 00 00
+#
+name: Tune
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 82 7D 00 00
+#
+name: Tune-
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: Tuner
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: Tv
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 48 B7 00 00
+#
+name: Vocal
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 99 66 00 00

@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 24 DB 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 12 ED 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 17 E8 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 31 CE 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 26 D9 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 25 DA 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 39 C6 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 34 CB 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 33 CC 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 47 B8 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 42 BD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 41 BE 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 16 E9 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 13 EC 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 11 EE 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 01 FE 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 21 DE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 06 F9 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 32 CD 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 07 F8 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 02 FD 00 00
+#
+name: Power
+type: raw
+frequency: 38133
+duty_cycle: 0.330000
+data: 1306 448 7226 4528 548 566 564 561 564 561 559 566 559 1691 564 566 564 561 564 561 559 566 559 566 559 566 559 566 564 1686 559 566 559 566 559 566 564 1686 559 566 559 566 564 1686 559 566 559 566 559 1686 564 561 559 566 559 1686 564 1686 564 566 570 1680 559 1686 564 561 564 1686 564 46908 8980 2262 549 200000
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 55 AA 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 10 10 00 00
+command: 04 FB 00 00

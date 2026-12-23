@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 19 01 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 17 01 00 00
+#
+name: Aspect
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 7A 01 00 00
+#
+name: Focus_in
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 62 01 00 00
+#
+name: Focus_out
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 63 01 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 19 01 00 00
+#
+name: Input_rgb
+type: parsed
+protocol: NECext
+address: 87 45 00 00
+command: 18 01 00 00

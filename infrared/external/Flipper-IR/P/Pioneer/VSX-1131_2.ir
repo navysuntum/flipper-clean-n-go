@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: raw
+frequency: 21447
+duty_cycle: 0.330000
+data: 373 1599 446 543 443 1598 424 542 422 542 418 541 414 541 410 1596 400 541 399 1596 448 540 477 540 492 540 478 1595 520 540 520 1595 520 1595 520 539 520 1595 520 1595 520 1595 520 539 520 1595 520 539 520 539 520 1595 520 540 495 24577 93 200000
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9C 00 00 00
+#
+name: Yellow
+type: raw
+frequency: 40335
+duty_cycle: 0.330000
+data: 8454 4244 520 1590 520 536 520 1590 520 536 520 536 520 1590 520 537 520 1591 513 537 520 1591 520 537 520 1592 520 1592 520 539 520 1593 520 540 464 541 403 1596 446 197711 371 544 462 1598 440 25196 8452 4245 520 1592 520 1592 520 1592 520 1592 520 536 520 1592 520 536 520 1591 520 536 520 536 520 536 520 536 520 1591 520 536 520 1591 520 535 520 535 520 535 520 535 520 1591 520 535 520 1591 520 535 520 535 520 1591 520 1590 520 1590 520 535 520 1590 520 535 520 1590 520 1589 495 25219 8452 4242 520 1589 520 535 520 1589 520 535 520 535 520 1589 517 535 520 1589 520 535 520 1589 520 535 520 1589 520 1589 520 535 520 1589 520 535 520 535 520 1589 520 1589 520 1589 520 1589 520 535 520 1589 520 535 520 1589 520 535 520 535 520 535 520 535 520 1589 520 535 520 1590 520 25195 8452 4244 520 1591 520 1591 520 1591 520 1591 520 536 520 1591 520 536 520 1592 520 537 520 537 520 537 520 537 520 1593 520 538 520 1593 520 538 520 538 520 539 520 539 520 1594 520 539 520 1595 508 539 520 539 520 1594 520 1594 520 1595 520 539 520 1594 520 539 520 1594 520 1593 495 25218 8452 4244 520 1591 520 537 520 1590 520 537 520 537 520 1591 520 537 513 1591 520 537 520 1591 520 537 520 1591 520 1591 520 537 520 1591 520 537 520 537 520 1591 520 1591 520 1591 520 1591 520 537 520 1591 520 538 520 1591 520 538 520 538 520 538 520 538 520 1592 520 538 520 1593 520 25196 4581 5462 139 21846 233 544 460 1598 434 542 430 1597 413 541 410 541 407 1596 408 1596 437 1596 448 540 427 1596 423 540 417 1596 410 1595 371 200000
+#
+name: Green
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5E 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9C 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 8F 00 00 00
+#
+name: Mute
+type: raw
+frequency: 40321
+duty_cycle: 0.330000
+data: 8457 4245 520 1590 520 536 521 1591 520 537 521 537 521 1593 521 539 521 1595 428 542 447 200000
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 8E 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9D 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9D 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9D 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9D 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9D 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9D 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9C 00 00 00
+#
+name: Source_Back
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9C 00 00 00
+#
+name: source_forward
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9C 00 00 00
+#
+name: Status_i
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9C 00 00 00

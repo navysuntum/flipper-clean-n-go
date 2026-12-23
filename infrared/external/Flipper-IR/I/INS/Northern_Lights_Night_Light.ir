@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 23 AF 00 00
+command: 0D F2 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 23 AF 00 00
+command: 0A F5 00 00
+#
+name: Green
+type: raw
+frequency: 37960
+duty_cycle: 0.330000
+data: 9007 2283 564 96273 9012 2284 559 96278 9023 2283 564 96337 9002 2288 564 96332 9028 2284 559 96321 9018 2283 564 96284 9034 2283 554 200000
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 23 AF 00 00
+command: 05 FA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 23 AF 00 00
+command: 00 FF 00 00

@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 43 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 40 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 4C 00 00 00
+#
+name: Reverse
+type: raw
+frequency: 38053
+duty_cycle: 0.330000
+data: 532 1681 559 1681 564 1681 564 1681 564 1681 564 1681 564 1681 564 572 564 572 564 572 564 572 564 1681 564 1681 564 1681 564 572 559 1681 559 571 559 1681 559 1681 559 587 548 572 559 571 559 1681 559 571 559 1681 559 39851 9002 2262 559 96209 8996 2262 559 96187 8996 2262 564 96188 8996 2262 549 200000
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 50 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 41 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 48 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 54 00 00 00

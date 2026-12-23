@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 69 00 00 00
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Stop
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2370 629 1167 629 567 629 1167 629 1167 629 1167 629 1167 629 1167 654 567 629 567 629 567 629 567 629 1167 629 567 629 567 629 567 629 1167 629 567 629 567 629 567 629 567 13829 2367 629 1167 629 567 629 1167 629 1167 629 1167 629 1167 629 1167 629 567 629 567 629 567 629 567 654 1167 629 567 629 567 629 567 629 1167 629 567 629 567 629 567 629 567 13829
+#
+name: Channel-
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Channel
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 77 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Back
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2395 629 1167 629 567 629 1167 629 1167 629 1167 629 1167 629 1167 629 567 629 567 629 567 629 567 629 1167 629 567 629 567 629 567 629 1167 629 567 629 567 629 567 629 567 13828 2368 629 1167 629 567 629 1167 629 1192 629 1167 629 1167 629 1167 629 567 629 567 629 567 629 567 629 1167 629 567 629 567 629 567 629 1167 629 567 629 567 629 567 629 567 13828
+#
+name: Arrowdown
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00

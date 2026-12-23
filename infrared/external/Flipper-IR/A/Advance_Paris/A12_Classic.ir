@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 93 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 97 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 8F 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: A4 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 8E 00 00 00
+#
+name: +_Balance
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 69 00 00 00
+#
+name: +_Bass
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 66 00 00 00
+#
+name: +_Treble
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 6B 00 00 00
+#
+name: -_Balance
+type: raw
+frequency: 38101
+duty_cycle: 0.330000
+data: 1071 12417 559 1702 559 582 543 571 559 566 559 1702 559 571 559 566 559 571 559 571 564 1697 559 1702 559 1702 559 566 559 1702 570 1691 559 1697 559 571 559 1702 559 566 559 1702 559 571 559 1697 559 1702 559 571 559 1713 548 572 559 1702 559 566 559 1702 564 566 559 566 559 1702 564 39473 9012 2278 559 96017 9007 2278 564 96017 9002 2283 559 96017 9002 2283 559 96006 9007 2278 559 96017 8996 2284 559 96011 9002 2278 559 96011 9002 2278 559 96001 9012 2278 564 96012 9002 2278 559 96022 9002 2294 533 200000
+#
+name: -_Bass
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 65 00 00 00
+#
+name: -_Treble
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 68 00 00 00
+#
+name: A8_XLR
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 22 00 00 00
+#
+name: Amp_In_XLR_1
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 26 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 21 00 00 00
+#
+name: By_Pass_On
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 28 00 00 00
+#
+name: Dim
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 60 00 00 00
+#
+name: Loudness
+type: raw
+frequency: 38474
+duty_cycle: 0.330000
+data: 394 13110 559 1702 559 571 559 571 559 571 559 1702 559 571 559 566 559 571 564 566 559 1702 564 1697 554 1702 559 566 559 1702 559 1702 559 1702 559 1702 559 571 559 1702 559 571 564 566 559 1713 548 566 559 1702 564 566 559 1702 559 571 559 1702 559 1702 559 571 559 1702 559 566 549 200000
+#
+name: Reset_Balance
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: 27 00 00 00
+#
+name: Speakers
+type: parsed
+protocol: NEC
+address: 11 00 00 00
+command: A3 00 00 00

@@ -1,0 +1,206 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 07 F8 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 07 F8 00 00
+#
+name: 1Tun_Direct
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 10 EF 00 00
+#
+name: 1Tun_Input_AM
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 0A F5 00 00
+#
+name: 1Tun_Input_FM
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 0B F4 00 00
+#
+name: 1Tun_Preset
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 0F F0 00 00
+#
+name: 1Tun_Preset_Next
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 0C F3 00 00
+#
+name: 1Tun_Preset_Prev
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 0D F2 00 00
+#
+name: 1Tun_Preset0
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 16 E9 00 00
+#
+name: 1Tun_Preset1
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 17 E8 00 00
+#
+name: 1Tun_Preset2
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 18 E7 00 00
+#
+name: 1Tun_Preset3
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 19 E6 00 00
+#
+name: 1Tun_Preset4
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 1A E5 00 00
+#
+name: 1Tun_Preset5
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 1B E4 00 00
+#
+name: 1Tun_Preset6
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 1C E3 00 00
+#
+name: 1Tun_Preset7
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 1D E2 00 00
+#
+name: 1Tun_Preset8
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 1E E1 00 00
+#
+name: 1Tun_Preset9
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 1F E0 00 00
+#
+name: 2Tun_Direct
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 50 AF 00 00
+#
+name: 2Tun_Input_AM
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 4A B5 00 00
+#
+name: 2Tun_Input_FM
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 4B B4 00 00
+#
+name: 2Tun_Preset
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 4F B0 00 00
+#
+name: 2Tun_Preset_Next
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 4C B3 00 00
+#
+name: 2Tun_Preset_Prev
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 4D B2 00 00
+#
+name: 2Tun_Preset0
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 56 A9 00 00
+#
+name: 2Tun_Preset1
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 57 A8 00 00
+#
+name: 2Tun_Preset2
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 58 A7 00 00
+#
+name: 2Tun_Preset3
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 59 A6 00 00
+#
+name: 2Tun_Preset4
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 5A A5 00 00
+#
+name: 2Tun_Preset5
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 5B A4 00 00
+#
+name: 2Tun_Preset6
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 5C A3 00 00
+#
+name: 2Tun_Preset7
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 5D A2 00 00
+#
+name: 2Tun_Preset8
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 5E A1 00 00
+#
+name: 2Tun_Preset9
+type: parsed
+protocol: NECext
+address: 81 73 00 00
+command: 5F A0 00 00

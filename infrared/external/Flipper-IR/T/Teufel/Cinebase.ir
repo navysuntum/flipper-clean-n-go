@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 5E A1 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 28 D7 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 28 D7 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 14 EB 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 28 D7 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 13 EC 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 28 D7 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 13 EC 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 28 D7 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 14 EB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 25 DA 00 00
+#
+name: Bass_Down
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 24 DB 00 00
+#
+name: Bass_Up
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 23 DC 00 00
+#
+name: Bt_pairing
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 43 BC 00 00
+#
+name: Input_analog
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 5F A0 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 42 BD 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 5E A1 00 00
+#
+name: Input_hdmi_tv
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 44 BB 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 41 BE 00 00
+#
+name: Sonic_Off
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 48 B7 00 00
+#
+name: Sonic1
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 45 BA 00 00
+#
+name: Sonic2
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 46 B9 00 00
+#
+name: Sonic3
+type: parsed
+protocol: NECext
+address: EF 01 00 00
+command: 47 B8 00 00

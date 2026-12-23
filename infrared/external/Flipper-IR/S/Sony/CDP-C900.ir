@@ -1,0 +1,278 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 32 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 39 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 38 00 00 00
+#
+name: 20
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 27 00 00 00
+#
+name: AMS
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 30 00 00 00
+#
+name: AMS_1
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 31 00 00 00
+#
+name: Check
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 0D 00 00 00
+#
+name: Clear
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 0F 00 00 00
+#
+name: Continue
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 1D 00 00 00
+#
+name: Disc_1
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 40 00 00 00
+#
+name: Disc_10
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 49 00 00 00
+#
+name: Disc_2
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 41 00 00 00
+#
+name: Disc_3
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 42 00 00 00
+#
+name: Disc_4
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 43 00 00 00
+#
+name: Disc_5
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 44 00 00 00
+#
+name: Disc_6
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 45 00 00 00
+#
+name: Disc_7
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 46 00 00 00
+#
+name: Disc_8
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 47 00 00 00
+#
+name: Disc_9
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 48 00 00 00
+#
+name: Fader
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 5F 00 00 00
+#
+name: Next_track
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 34 00 00 00
+#
+name: Pgm
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 1F 00 00 00
+#
+name: Previous_track
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 33 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 31 00 00 00
+#
+name: Shuffle
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 35 00 00 00
+#
+name: Time
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 30 00 00 00
+#
+name: Track_1
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 00 00 00 00
+#
+name: Track_10
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 20 00 00 00
+#
+name: Track_11
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 21 00 00 00
+#
+name: Track_12
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 22 00 00 00
+#
+name: Track_13
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 23 00 00 00
+#
+name: Track_14
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 24 00 00 00
+#
+name: Track_15
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 25 00 00 00
+#
+name: Track_16
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 26 00 00 00
+#
+name: Track_17
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 10 00 00 00
+#
+name: Track_18
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 11 00 00 00
+#
+name: Track_19
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 17 00 00 00
+#
+name: Track_2
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 01 00 00 00
+#
+name: Track_20
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 29 00 00 00
+#
+name: Track_3
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 02 00 00 00
+#
+name: Track_4
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 03 00 00 00
+#
+name: Track_5
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 04 00 00 00
+#
+name: Track_6
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 05 00 00 00
+#
+name: Track_7
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 06 00 00 00
+#
+name: Track_8
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 07 00 00 00
+#
+name: Track_9
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 08 00 00 00

@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 F3 00 00
+command: 91 6E 00 00
+#
+name: Osc
+type: parsed
+protocol: NECext
+address: 00 F3 00 00
+command: 97 68 00 00

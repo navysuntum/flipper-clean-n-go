@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 04 FB 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 17 E8 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 1A E5 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 59 A6 00 00
+#
+name: HDMI_4
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 1B E4 00 00

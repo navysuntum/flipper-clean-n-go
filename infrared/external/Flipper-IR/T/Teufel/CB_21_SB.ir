@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4E 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0C 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 57 00 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 09 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 53 00 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 10 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 11 00 00 00
+#
+name: Lip_sync
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4B 00 00 00
+#
+name: Subwoofer_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4F 00 00 00
+#
+name: Subwoofer_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0D 00 00 00
+#
+name: Surround
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 08 00 00 00
+#
+name: Tone
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 19 00 00 00

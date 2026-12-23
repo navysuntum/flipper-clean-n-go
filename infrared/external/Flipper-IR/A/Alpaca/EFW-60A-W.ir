@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: DC 00 00 00
+#
+name: Child_lock
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 88 00 00 00
+#
+name: Party
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 80 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 82 00 00 00

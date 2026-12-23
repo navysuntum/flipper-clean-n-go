@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: CB A9 00 00
+command: 57 A8 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: CB A9 00 00
+command: 56 A9 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: CB A9 00 00
+command: 5A A5 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: CB A9 00 00
+command: 57 A8 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: CB A9 00 00
+command: 59 A6 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: CB A9 00 00
+command: 58 A7 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: CB A9 00 00
+command: 56 A9 00 00
+#
+name: Memory1
+type: parsed
+protocol: NECext
+address: CB A9 00 00
+command: 4C B3 00 00
+#
+name: Memory2
+type: parsed
+protocol: NECext
+address: CB A9 00 00
+command: 5C A3 00 00
+#
+name: Set
+type: parsed
+protocol: NECext
+address: CB A9 00 00
+command: 0C F3 00 00

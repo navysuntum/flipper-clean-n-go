@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: D2 2E 00 00
+command: 1B E4 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: D2 2E 00 00
+command: 1F E0 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: D2 2E 00 00
+command: 1C E3 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: D2 2E 00 00
+command: 8F 70 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: D2 2E 00 00
+command: 8E 71 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: D2 2E 00 00
+command: 1D E2 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: D2 2E 00 00
+command: 00 FF 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: D2 2E 00 00
+command: 1E E1 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: D2 2E 00 00
+command: 01 FE 00 00
+#
+name: Group
+type: parsed
+protocol: NECext
+address: D2 2E 00 00
+command: 18 E7 00 00

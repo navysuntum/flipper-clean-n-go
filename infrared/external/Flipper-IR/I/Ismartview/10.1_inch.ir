@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 41 BE 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 10 EF 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 17 E8 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 1F E0 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 1A E5 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 59 A6 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 1E E1 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 7F 00 00
+command: 1B E4 00 00
+#
+name: Power
+type: raw
+frequency: 38310
+duty_cycle: 0.330000
+data: 1684 524 106 2096 266 1979 335 1889 399 1835 426 1808 452 668 271 843 164 2070 346 795 212 902 111 2102 324 790 218 923 138 982 84 2129 340 764 218 2016 452 1782 527 587 351 1889 532 1702 532 1702 532 41457 8938 2278 532 96316 8964 2252 517 200000

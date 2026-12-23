@@ -1,0 +1,212 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Stop
+type: raw
+frequency: 38464
+duty_cycle: 0.330000
+data: 629 448 512 576 549 581 549 576 549 576 549 576 554 576 549 576 549 576 554 576 549 581 549 1707 549 1707 554 1702 549 576 549 1707 549 1707 549 1707 549 576 549 576 554 1702 549 576 549 581 549 576 549 576 554 576 549 1707 549 1707 554 576 549 1707 549 1707 554 1702 549 43888 8970 2278 549 200000
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 05 FA 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 1C E3 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 02 FD 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 14 EB 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 0C F3 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 0F F0 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 1E E1 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 04 FB 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 40 BF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 12 ED 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 10 EF 00 00
+#
+name: Alarm
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 01 FE 00 00
+#
+name: Bass_Down
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 56 A9 00 00
+#
+name: Bass_Up
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 55 AA 00 00
+#
+name: eject_disc
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 4A B5 00 00
+#
+name: Equalizer
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 1A E5 00 00
+#
+name: Favorites
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 0D F2 00 00
+#
+name: floder_down
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 08 F7 00 00
+#
+name: Folder_up
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 07 F8 00 00
+#
+name: Home_mode
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 06 F9 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 4E B1 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 52 AD 00 00
+#
+name: input_coaxial_1_2
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 46 B9 00 00
+#
+name: input_optical_1_2
+type: raw
+frequency: 39093
+duty_cycle: 0.330000
+data: 336 842 208 944 154 944 208 949 154 944 234 891 288 842 314 811 362 763 368 762 389 736 389 1861 549 1707 549 1707 549 576 549 1707 549 1707 549 576 362 763 234 2022 282 870 128 1002 48 2208 101 200000
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 45 BA 00 00
+#
+name: input_radio_DAB
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 47 B8 00 00
+#
+name: input_radio_podcast
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 51 AE 00 00
+#
+name: Input_spotify
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 0E F1 00 00
+#
+name: Menu_infos
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 11 EE 00 00
+#
+name: Ok_scan
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 4C B3 00 00
+#
+name: shuttle_repeat
+type: raw
+frequency: 34485
+duty_cycle: 0.330000
+data: 629 485 1034 1158 234 896 154 2102 416 1840 549 1707 554 1702 549 576 549 1707 554 43894 8960 2282 549 200000
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 03 FC 00 00
+#
+name: Treble_Down
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 58 A7 00 00
+#
+name: Treble_Up
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 57 A8 00 00

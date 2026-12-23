@@ -1,0 +1,842 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Autonoupscaleoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 40 00 00 00
+#
+name: Autoswpriooff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 15 00 00 00
+#
+name: Avidisableoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 48 00 00 00
+#
+name: Cecoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 3A 00 00 00
+#
+name: EDID_Audio_TX0
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 23 00 00 00
+#
+name: Edidbt2020on
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 25 00 00 00
+#
+name: EDIDcustom_Table3
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 93 00 00 00
+#
+name: EDIDcustom_Table5
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 95 00 00 00
+#
+name: Ediddvlimiton
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 31 00 00 00
+#
+name: Edidhlgon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 2B 00 00 00
+#
+name: Edidyuvremoveoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 27 00 00 00
+#
+name: Oledfade0
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 5B 00 00 00
+#
+name: Osdrxvideoonlyoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 82 00 00 00
+#
+name: Amutetx0off
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 4E 00 00 00
+#
+name: Amutetx0on
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 4D 00 00 00
+#
+name: Amutetx1off
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 66 00 00 00
+#
+name: Amutetx1on
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 65 00 00 00
+#
+name: Arc_force_arc
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 0D 00 00 00
+#
+name: Arc_force_auto
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 0C 00 00 00
+#
+name: Arc_force_hdmi
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 0E 00 00 00
+#
+name: Archbroff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 3E 00 00 00
+#
+name: Archbron
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 3D 00 00 00
+#
+name: Autonoupscaleon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 3F 00 00 00
+#
+name: Autoswoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 13 00 00 00
+#
+name: Autoswon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 12 00 00 00
+#
+name: Autoswprioon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 14 00 00 00
+#
+name: Avicustomoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 46 00 00 00
+#
+name: Avicustomon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 45 00 00 00
+#
+name: Avidisableon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 47 00 00 00
+#
+name: Cec_on
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 39 00 00 00
+#
+name: Ceclaaudioproc
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 3C 00 00 00
+#
+name: Ceclavideoproc
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 3B 00 00 00
+#
+name: Earc_Forcearc
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 10 00 00 00
+#
+name: Earc_Forceauto
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 0F 00 00 00
+#
+name: Earc_ForceHdmi
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 11 00 00 00
+#
+name: EDID_Audio_Out
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 8A 00 00 00
+#
+name: EDID_Audio_TX1
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 24 00 00 00
+#
+name: EDID_Audio2ch
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 20 00 00 00
+#
+name: EDID_Audio51Ch
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 21 00 00 00
+#
+name: EDID_Audio71Ch
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 22 00 00 00
+#
+name: EDID_AutoMix
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 1A 00 00 00
+#
+name: EDID_Custom
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 1C 00 00 00
+#
+name: Edid3dremoveoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 34 00 00 00
+#
+name: Edid3dremoveon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 33 00 00 00
+#
+name: Edidalgo0
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 60 00 00 00
+#
+name: Edidalgo1
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 61 00 00 00
+#
+name: Edidalgo2
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 62 00 00 00
+#
+name: Edidalgo3
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 63 00 00 00
+#
+name: Edidalgo4
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 64 00 00 00
+#
+name: Edidbt2020off
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 26 00 00 00
+#
+name: EDIDCoPyTx0
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 1E 00 00 00
+#
+name: EDIDcoPyTx1
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 1D 00 00 00
+#
+name: EDIDcustom_Table1
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 91 00 00 00
+#
+name: EDIDcustom_Table2
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 92 00 00 00
+#
+name: EDIDcustom_Table4
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 94 00 00 00
+#
+name: Ediddvlimitoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 32 00 00 00
+#
+name: Ediddvoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 2E 00 00 00
+#
+name: Ediddvon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 2D 00 00 00
+#
+name: Ediddvremoveoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 30 00 00 00
+#
+name: Ediddvremoveon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 2F 00 00 00
+#
+name: Edidfixed
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 1B 00 00 00
+#
+name: Edidhdr10off
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 2A 00 00 00
+#
+name: Edidhdr10on
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 29 00 00 00
+#
+name: Edidhlgoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 2C 00 00 00
+#
+name: EDIDrx1Follow
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 8E 00 00 00
+#
+name: EDIDrx2Follow
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 8F 00 00 00
+#
+name: EDIDrx3Follow
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 90 00 00 00
+#
+name: Edidyuvremoveon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 28 00 00 00
+#
+name: Hdcp14
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 36 00 00 00
+#
+name: Hdcpauto
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 35 00 00 00
+#
+name: Hdrcustomoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 42 00 00 00
+#
+name: Hdrcustomon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 41 00 00 00
+#
+name: Hdrdisableoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 44 00 00 00
+#
+name: Hdrdisableon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 43 00 00 00
+#
+name: HotPlug
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 16 00 00 00
+#
+name: Inputsel0
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 00 00 00 00
+#
+name: Inputsel0x
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 04 00 00 00
+#
+name: InputSel1
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 01 00 00 00
+#
+name: Inputsel1x
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 05 00 00 00
+#
+name: Inputsel2
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 02 00 00 00
+#
+name: Inputsel2x
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 06 00 00 00
+#
+name: Inputsel3
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 03 00 00 00
+#
+name: Inputsel3x
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 07 00 00 00
+#
+name: Inputselx0
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 08 00 00 00
+#
+name: Inputselx1
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 09 00 00 00
+#
+name: Inputselx2
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 0A 00 00 00
+#
+name: Inputselx3
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 0B 00 00 00
+#
+name: Jvcmacromode0
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 69 00 00 00
+#
+name: Jvcmacromode1
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 6A 00 00 00
+#
+name: Jvcmacromode2
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 6B 00 00 00
+#
+name: Jvcmacromode3
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 6C 00 00 00
+#
+name: Jvcmacrooff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 67 00 00 00
+#
+name: Jvcmacroon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 68 00 00 00
+#
+name: Oledfade30
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 5A 00 00 00
+#
+name: Oledoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 50 00 00 00
+#
+name: Oledon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 4F 00 00 00
+#
+name: Oledpage0
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 55 00 00 00
+#
+name: Oledpage1
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 56 00 00 00
+#
+name: Oledpage2
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 57 00 00 00
+#
+name: Oledpage3
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 58 00 00 00
+#
+name: Oledpage4
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 59 00 00 00
+#
+name: Oledpage5
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 5C 00 00 00
+#
+name: Oledrevoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 52 00 00 00
+#
+name: Oledrevon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 51 00 00 00
+#
+name: Oledrotateoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 54 00 00 00
+#
+name: Oledrotateon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 53 00 00 00
+#
+name: Osdaudiooff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 7E 00 00 00
+#
+name: Osdaudioon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 7F 00 00 00
+#
+name: Osdcustomtextoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 88 00 00 00
+#
+name: Osdcustomtexton
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 89 00 00 00
+#
+name: Osdfade0
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 72 00 00 00
+#
+name: Osdfade15
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 73 00 00 00
+#
+name: Osdhdrdetailoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 7A 00 00 00
+#
+name: Osdhdrdetailon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 7B 00 00 00
+#
+name: Osdhdrifoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 7C 00 00 00
+#
+name: Osdhdrifon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 7D 00 00 00
+#
+name: Osdhdrrxonlyoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 80 00 00 00
+#
+name: Osdhdrrxonlyon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 81 00 00 00
+#
+name: Osdignoremetadataoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 84 00 00 00
+#
+name: Osdignoremetadataon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 85 00 00 00
+#
+name: Osdmaskoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 87 00 00 00
+#
+name: Osdmaskon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 86 00 00 00
+#
+name: Osdoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 70 00 00 00
+#
+name: Osdon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 71 00 00 00
+#
+name: Osdrxvideoonlyon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 83 00 00 00
+#
+name: Osdsourcenameoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 74 00 00 00
+#
+name: Osdsourcenameon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 75 00 00 00
+#
+name: Osdtoggle
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 6E 00 00 00
+#
+name: Osdvideofieldoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 76 00 00 00
+#
+name: Osdvideofieldon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 77 00 00 00
+#
+name: Osdvideoifoff
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 78 00 00 00
+#
+name: Osdvideoifon
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 79 00 00 00
+#
+name: Reboot
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 5D 00 00 00
+#
+name: Scaleauto
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 17 00 00 00
+#
+name: Scalecustom
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 18 00 00 00
+#
+name: Scalenone
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 19 00 00 00
+#
+name: TX0Plus5_Off
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 8C 00 00 00
+#
+name: TX0Plus5_On
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 8B 00 00 00
+#
+name: TX1Plus5_Off
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 6D 00 00 00
+#
+name: TX1Plus5_On
+type: parsed
+protocol: NEC
+address: 96 00 00 00
+command: 8D 00 00 00

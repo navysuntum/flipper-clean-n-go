@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 0F 00 00 00
+#
+name: Play
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 13 00 00 00
+#
+name: Pause
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 13 00 00 00
+#
+name: Stop
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 1B 00 00 00
+#
+name: 0
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 0B 00 00 00
+#
+name: 9
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 03 00 00 00
+#
+name: 8
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 1A 00 00 00
+#
+name: 7
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 12 00 00 00
+#
+name: 6
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 0A 00 00 00
+#
+name: 5
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 02 00 00 00
+#
+name: 4
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 19 00 00 00
+#
+name: 3
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 11 00 00 00
+#
+name: 2
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 09 00 00 00
+#
+name: 1
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 01 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 0C 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 04 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 60 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: A0 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 20 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 1B 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 06 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 06 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 0F 00 00 00
+#
+name: Input_line
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 907 908 1766 1748 1796 1777 1795 879 902 1777 903 879 1796 883 874 1777 1796 93000
+#
+name: Input_Tuner
+type: parsed
+protocol: Samsung32
+address: A2 00 00 00
+command: 07 00 00 00

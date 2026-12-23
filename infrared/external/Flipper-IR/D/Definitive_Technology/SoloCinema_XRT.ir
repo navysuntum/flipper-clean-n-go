@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: D1 2E 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 82 7D 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: D5 2A 00 00
+#
+name: Menu
+type: raw
+frequency: 38022
+duty_cycle: 0.330000
+data: 8981 2235 549 24
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 0B F4 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 0D F2 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 0E F1 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 38117
+duty_cycle: 0.330000
+data: 8928 2229 549 95499 8922 2235 549 95499
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 0A F5 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 80 7F 00 00
+#
+name: BASS_+
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: D6 29 00 00
+#
+name: BASS_-
+type: raw
+frequency: 38102
+duty_cycle: 0.330000
+data: 8912 2234 549 95445 8922 2235 549 95445
+#
+name: Center_+
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: C0 3F 00 00
+#
+name: Center_-
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: C1 3E 00 00
+#
+name: hdmi_1
+type: raw
+frequency: 38106
+duty_cycle: 0.330000
+data: 8917 2229 549 95445 8922 2230 549 95445
+#
+name: HDMI_2
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 97 68 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 98 67 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 8C 73 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 8D 72 00 00
+#
+name: Optical
+type: parsed
+protocol: NECext
+address: 0A 56 00 00
+command: 99 66 00 00

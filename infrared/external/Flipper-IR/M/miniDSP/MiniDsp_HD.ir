@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 09 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 0C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 0A 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 0E 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 06 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 09 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 42 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 43 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 41 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 0A 00 00 00
+#
+name: Power
+type: raw
+frequency: 38339
+duty_cycle: 0.330000
+data: 629 1659 101 1003 256 2005 549 581 549 1712 549 1717 517 581 554 576 549 576 549 1707 549 581 549 1712 549 581 549 581 549 1712 554 1707 549 576 549 576 549 576 544 581 549 581 549 581 549 1712 549 581 549 1712 554 1707 554 1707 549 1707 549 1707 549 1712 528 576 549 1712 549 39547 8933 2261 549 96053
+#
+name: MiniDsp
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 40 00 00 00

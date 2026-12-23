@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 7C 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 7B 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 2C 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 2D 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 2B 00 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 6F 10 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 6F 10 00 00
+#
+name: Input_Av6
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 89 F6 00 00
+#
+name: HDMI_Out_1_OFF
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: 20 5F 00 00
+#
+name: HDMI_out_1_On
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: B0 CF 00 00
+#
+name: HDMI_Out_2_OFF
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: 21 5E 00 00
+#
+name: HDMI_out_2_On
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: B1 CE 00 00
+#
+name: Input_av1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 84 FB 00 00
+#
+name: Input_av2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 85 FA 00 00
+#
+name: Input_av3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 86 F9 00 00
+#
+name: Input_av4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 87 F8 00 00
+#
+name: Input_av5
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 88 F7 00 00
+#
+name: Input_av7
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 8A F5 00 00
+#
+name: Input_v-aux
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 7D 00 00 00

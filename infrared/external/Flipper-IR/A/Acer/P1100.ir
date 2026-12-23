@@ -1,0 +1,200 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 66 99 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 85 7A 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 84 7B 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 84 7B 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 84 7B 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 61 9E 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 71 8E 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 6C 93 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 6A 95 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 67 98 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 66 99 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 65 9A 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 6F 90 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 6E 91 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 6D 92 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 85 7A 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 82 7D 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 84 7B 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 85 7A 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 81 7E 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 84 7B 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 83 7C 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 82 7D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 87 78 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 87 78 00 00
+#
+name: Input_component
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 66 99 00 00
+#
+name: Input_dvi
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 6A 95 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 6C 93 00 00
+#
+name: Input_rgb
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 6D 92 00 00
+#
+name: Input_s-video
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 9E 61 00 00
+#
+name: Input_vga
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 65 9A 00 00
+#
+name: Input_video
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 67 98 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 8C 73 00 00

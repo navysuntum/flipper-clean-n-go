@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 00 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 09 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 08 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 07 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 06 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 05 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 04 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 03 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 02 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 01 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 8459 4167 535 1561 535 1544 557 463 531 463 535 463 535 463 561 437 587 433 535 1566 535 1566 531 1566 535 1565 535 1539 557 463 536 462 561 415 557 20753 557 1566 536 1565 531 463 535 441 557 463 561 411 557 463 535 467 557 1566 535 1561 535 1544 557 1561 535 1565 535 463 561 433 535 463 535 20754 561 1565 505 1591 535 463 535 463 535 459 535 441 557 463 531 463 561 1565 535 1566 531 1566 561 1540 561 1540 531 463 535 463 535 463 535 93000
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 8462 4163 534 1565 535 1561 539 458 535 463 535 463 561 458 566 411 556 463 535 463 561 1535 535 1566 535 1566 535 1561 535 463 561 437 561 463 531 21833 561 1539 561 1561 539 437 558 436 561 458 561 441 587 407 587 411 561 459 535 1565 535 1566 535 1561 535 1544 557 437 561 437 556 489 535 93000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 1C 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 1C 00 00 00

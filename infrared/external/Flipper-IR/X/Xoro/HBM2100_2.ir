@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 52 AD 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 50 AF 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 13 EC 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 07 F8 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 50 AF 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 03 FC 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 54 AB 00 00
+#
+name: Mute
+type: raw
+frequency: 21311
+duty_cycle: 0.330000
+data: 610 12699 417 600 453 574 453 600 451 600 450 574 430 600 427 600 455 574 452 1730 445 1704 404 1703 428 1729 428 1703 496 599 478 573 478 1729 474 1703 484 1703 450 599 462 1703 478 1729 494 572 435 1729 478 572 436 599 498 598 515 1703 525 598 494 572 493 1729 480 572 463 1729 494 42100 7583 2282 458 95963 7696 2282 488 200000
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 17 E8 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 16 E9 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 47 B8 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 4F B0 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 0A F5 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 0E F1 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 02 FD 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 06 F9 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 43 BC 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 57 A8 00 00
+#
+name: Next
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 0B F4 00 00
+#
+name: Prev
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 03 FC 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 55 AA 00 00

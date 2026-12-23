@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 40 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 18 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 18 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 18 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 5C 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1C 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 4B 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 05 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: Default_Preset_Volume
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 78 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 54 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 50 00 00 00
+#
+name: Input_wifi
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0C 00 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 40 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 4A 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00

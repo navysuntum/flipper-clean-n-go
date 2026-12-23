@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: A_U_X
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 10 EF 00 00
+#
+name: B_l_u_e_t_o_o_t_h
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 14 EB 00 00
+#
+name: C_h_a_n_n_e_l_d_o_w_n
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 24 DB 00 00
+#
+name: C_h_a_n_n_e_l_u_p
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 23 DC 00 00
+#
+name: c_o_a_x
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 08 F7 00 00
+#
+name: H_d_m_i
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 13 EC 00 00
+#
+name: M_e_n_u
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 13 EC 00 00
+#
+name: M_o_d_e
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 22 DD 00 00
+#
+name: M_u_t_e
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 02 FD 00 00
+#
+name: N_a_v_i_g_a_t_e_d_o_w_n
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 1D E2 00 00
+#
+name: N_a_v_i_g_a_t_e_l_e_f_t
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 10 EF 00 00
+#
+name: N_a_v_i_g_a_t_e_r_i_g_h_t
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 19 E6 00 00
+#
+name: N_a_v_i_g_a_t_e_u_p
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 08 F7 00 00
+#
+name: O_k
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 18 E7 00 00
+#
+name: o_p_t_o
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 18 E7 00 00
+#
+name: P_1
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 1E E1 00 00
+#
+name: P_2
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 1D E2 00 00
+#
+name: P_3
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 1B E4 00 00
+#
+name: p_o_r_t
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 19 E6 00 00
+#
+name: P_o_w_e_r
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 04 FB 00 00
+#
+name: t_o_n_e
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 21 DE 00 00
+#
+name: V_o_l_u_m_e_d_o_w_m
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 0D F2 00 00
+#
+name: V_o_l_u_m_e_u_p
+type: parsed
+protocol: NECext
+address: CC 03 00 00
+command: 09 F6 00 00

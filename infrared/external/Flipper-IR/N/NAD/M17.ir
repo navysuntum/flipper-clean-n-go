@@ -1,0 +1,248 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C2 3D 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 26 D9 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 32 CD 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 32 CD 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 32 CD 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C8 37 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 25 DA 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 28 D7 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 8C 73 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 94 6B 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 27 D8 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 88 77 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 7F 80 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 32 CD 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 28 D7 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 2A D5 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 32 CD 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 29 D6 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 27 D8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 25 DA 00 00
+#
+name: Eq
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C9 36 00 00
+#
+name: Input1
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C2 3D 00 00
+#
+name: Input2
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C0 3F 00 00
+#
+name: Input3
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: C1 3E 00 00
+#
+name: Input4
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 30 CF 00 00
+#
+name: Input5
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 31 CE 00 00
+#
+name: Input6
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 1E E1 00 00
+#
+name: Input7
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 60 9F 00 00
+#
+name: Input8
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 85 7A 00 00
+#
+name: Input9
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 89 76 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 20 DF 00 00
+#
+name: Speaker_a_toggle
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: CE 31 00 00
+#
+name: Speaker_b_toggle
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: CF 30 00 00
+#
+name: Surround_mode
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: CC 33 00 00
+#
+name: Test_zoom
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: CD 32 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D5 2A 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D0 2F 00 00
+#
+name: Volume_rear_down
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D7 28 00 00
+#
+name: Volume_rear_up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D6 29 00 00
+#
+name: Volume_sub_down
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D9 26 00 00
+#
+name: Volume_sub_up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: D8 27 00 00

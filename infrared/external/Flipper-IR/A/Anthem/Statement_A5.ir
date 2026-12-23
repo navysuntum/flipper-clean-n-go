@@ -1,0 +1,296 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 19 0B 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 1C 08 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 1C 08 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 17 0D 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 1C 08 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 0D 17 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 0B 19 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 0A 1A 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 09 1B 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 08 1C 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 07 1D 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 06 1E 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 05 1F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 04 20 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 03 21 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 11 13 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 01 23 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 15 0F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 10 14 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 0C 18 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 14 10 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 0F 15 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 1E 06 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 19 0B 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 1B 09 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 1C 08 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 1A 0A 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 18 0C 00 00
+#
+name: Balance
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 24 00 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 22 02 00 00
+#
+name: Equalizer_bass_up
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 22 01 00 00
+#
+name: Equalizer_treble_up
+type: parsed
+protocol: NECext
+address: BA 23 00 00
+command: 21 02 00 00
+#
+name: Input_2-CH
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 26 FE 00 00
+#
+name: Input_6ch
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 27 FD 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 2A FA 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 29 FB 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 2D F7 00 00
+#
+name: Input_md
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 2B F9 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 21 03 00 00
+#
+name: Input_previous
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 1F 05 00 00
+#
+name: Input_sat
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 2F F5 00 00
+#
+name: Input_television
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 2E F6 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 2C F8 00 00
+#
+name: Input_vcr
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 30 F4 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 12 12 00 00
+#
+name: Thx
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 13 11 00 00
+#
+name: Treble
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 23 01 00 00
+#
+name: Volume_Front_Toggle
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 16 0E 00 00
+#
+name: Volume_Rear_Toggle
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 1D 07 00 00

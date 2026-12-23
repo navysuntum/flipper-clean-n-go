@@ -1,0 +1,362 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 89 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: C2 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 87 00 00 00
+#
+name: -
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: C7 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: FF 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 88 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 8A 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 83 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 8C 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 8B 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 82 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 81 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 89 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 91 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 90 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 8E 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 94 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 8D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 8F 00 00 00
+#
+name: Dolby_digital
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: DB 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 87 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 85 00 00 00
+#
+name: Input_ld
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 83 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 88 00 00 00
+#
+name: Input_tape1
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 8B 00 00 00
+#
+name: Input_test
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: CA 00 00 00
+#
+name: Input_tv_dbs
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 84 00 00 00
+#
+name: Input_vcr1
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 81 00 00 00
+#
+name: Input_vcr2
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 82 00 00 00
+#
+name: Input_vcr3
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 85 00 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 8A 00 00 00
+#
+name: Inputtuner
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 89 00 00 00
+#
+name: Level
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 95 00 00 00
+#
+name: M0_t16_s0
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: C6 00 00 00
+#
+name: Menu_down
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 9C 00 00 00
+#
+name: Menu_left
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 9F 00 00 00
+#
+name: Menu_right
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 9E 00 00 00
+#
+name: Menu_up
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 9D 00 00 00
+#
+name: Parameter_down
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: C4 00 00 00
+#
+name: Parameter_up
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: C5 00 00 00
+#
+name: Sf_church
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: D3 00 00 00
+#
+name: Sf_concert_hall1
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: D0 00 00 00
+#
+name: Sf_concert_hall2
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: D1 00 00 00
+#
+name: Sf_concert_hall3
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: D2 00 00 00
+#
+name: Sf_concert_video1
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: D6 00 00 00
+#
+name: Sf_concert_video2
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: D7 00 00 00
+#
+name: Sf_jazz_club
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: D5 00 00 00
+#
+name: Sf_movie_theater1
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: D9 00 00 00
+#
+name: Sf_movie_theater2
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: DA 00 00 00
+#
+name: Sf_rock_concert
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: D4 00 00 00
+#
+name: Sf_tv_theater
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: D8 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 93 00 00 00
+#
+name: Theater
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: DC 00 00 00
+#
+name: Tv_video
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: 84 00 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: CC 00 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: CB 00 00 00
+#
+name: Volume_front_down
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: CE 00 00 00
+#
+name: Volume_front_up
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: CD 00 00 00
+#
+name: Volume_rear_down
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: C9 00 00 00
+#
+name: Volume_rear_up
+type: parsed
+protocol: NEC
+address: 7D 00 00 00
+command: C8 00 00 00

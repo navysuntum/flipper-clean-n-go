@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_right
+type: raw
+frequency: 36720
+duty_cycle: 0.330000
+data: 36096 5344 5088 5312 5120 31584 36048 5312 5093 5317 5114 52662
+#
+name: Ok
+type: raw
+frequency: 36845
+duty_cycle: 0.330000
+data: 25792 5290 5125 5291 5104 42069 25738 5296 5120 5290 5125 63168
+#
+name: Navigate_left
+type: raw
+frequency: 36790
+duty_cycle: 0.330000
+data: 41264 5296 5114 36811 41226 5291 5125 57904 41226 5291 5130 36811 41237 5291 5125 57904

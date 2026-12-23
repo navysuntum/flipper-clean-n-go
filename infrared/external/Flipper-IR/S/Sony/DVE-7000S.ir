@@ -1,0 +1,272 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 49 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 6B 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 6B 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 38 00 00 00
+#
+name: Exit
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 0E 00 00 00
+#
+name: Guide
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 44 00 00 00
+#
+name: 0
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 09 00 00 00
+#
+name: --
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 0E 00 00 00
+#
+name: 9
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 08 00 00 00
+#
+name: 8
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 07 00 00 00
+#
+name: 7
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 06 00 00 00
+#
+name: 6
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 00 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 34 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 30 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 41 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 12 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 40 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 13 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 0A 00 00 00
+#
+name: Back
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 22 00 00 00
+#
+name: Return
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 22 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 41 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 42 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 44 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 43 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 40 00 00 00
+#
+name: Angle
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 65 00 00 00
+#
+name: Audio
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 64 00 00 00
+#
+name: Bookmark
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 23 00 00 00
+#
+name: Lcd_Mode
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 4A 00 00 00
+#
+name: Play_mode
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 1C 00 00 00
+#
+name: Program
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 0C 00 00 00
+#
+name: Repeat_A-B
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 2A 00 00 00
+#
+name: Search
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 3D 00 00 00
+#
+name: Setup
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 48 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 31 00 00 00
+#
+name: Slow_forward
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 3A 00 00 00
+#
+name: Slow_reverse
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 3B 00 00 00
+#
+name: Subtitle
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 46 00 00 00
+#
+name: Top_menu
+type: parsed
+protocol: SIRC15
+address: DF 00 00 00
+command: 0B 00 00 00

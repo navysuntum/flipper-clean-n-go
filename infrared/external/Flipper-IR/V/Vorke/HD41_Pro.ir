@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 04 FB 00 00
+#
+name: 2_0ch
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 00 FF 00 00
+#
+name: 5_1ch
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 16 E9 00 00
+#
+name: 7_1ch
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 0F F0 00 00
+#
+name: Arc
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 43 BC 00 00
+#
+name: Auto
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 55 AA 00 00
+#
+name: Auto_source
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 42 BD 00 00
+#
+name: Hdmi1
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 17 E8 00 00
+#
+name: Hdmi2
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 1A E5 00 00
+#
+name: Hdmi3
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 1B E4 00 00
+#
+name: Hdmi4
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 59 A6 00 00

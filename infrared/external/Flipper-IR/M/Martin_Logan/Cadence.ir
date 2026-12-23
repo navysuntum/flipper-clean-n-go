@@ -1,0 +1,230 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 41 BE 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 30 CF 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 7F 80 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 7F 80 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 50 AF 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 51 AE 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 30 CF 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 59 A6 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 28 D7 00 00
+#
+name: Mute_off
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: B5 4A 00 00
+#
+name: Mute_on
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: A5 5A 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: B0 4F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 57 A8 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 40 BF 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 7F 80 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 30 CF 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: F8 07 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 7F 80 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 78 87 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: B0 4F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 48 B7 00 00
+#
+name: Arcoff
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 52 AD 00 00
+#
+name: Arcon
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 53 AC 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: B8 47 00 00
+#
+name: Input_anlaog1
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: BF 40 00 00
+#
+name: Input_anlaog2
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 5F A0 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 45 BA 00 00
+#
+name: Input_hdmi_input_hdmi1
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 41 BE 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 42 BD 00 00
+#
+name: Input_hdmi3
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 43 BC 00 00
+#
+name: Input_hdmiarc
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 44 BB 00 00
+#
+name: Input_optical1
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 3F C0 00 00
+#
+name: Input_optical2
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: DF 20 00 00
+#
+name: Mode_night
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 58 A7 00 00
+#
+name: More_normal
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 68 97 00 00
+#
+name: Stereo_normal
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 54 AB 00 00
+#
+name: Stereo_voice
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 55 AA 00 00
+#
+name: Stereo_wide
+type: parsed
+protocol: NECext
+address: 80 57 00 00
+command: 56 A9 00 00

@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 0A 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 56 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 0D 00 00 00
+#
+name: Capacitive_Loading_Down
+type: raw
+frequency: 38262
+duty_cycle: 0.330000
+data: 261 576 549 1712 549 576 128 186 234 582 549 581 554 576 549 581 549 1712 544 1712 549 581 549 1712 549 1712 554 1712 549 1717 549 1712 549 581 549 581 554 1712 544 1712 549 1712 554 576 554 576 549 581 549 581 554 1712 549 581 554 576 549 581 549 1712 549 1712 544 1712 549 1712 549 39589 8954 2262 549 96203
+#
+name: Capacitive_Loading_Up
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 59 00 00 00
+#
+name: LF_Filter
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 15 00 00 00
+#
+name: Resistive_Loading_Down
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 13 00 00 00
+#
+name: Resistive_Loading_Up
+type: parsed
+protocol: NEC
+address: 82 00 00 00
+command: 51 00 00 00

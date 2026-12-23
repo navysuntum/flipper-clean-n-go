@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 40 13 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 12 1E 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 0F 20 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 53 14 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 43 1D 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 0C 1E 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 45 1A 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 42 17 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 15 0C 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 0B 2A 00 00
+#
+name: Channel_up
+type: raw
+frequency: 38071
+duty_cycle: 0.330000
+data: 9050 4512 549 581 554 582 549 1707 549 581 554 576 549 581 554 1707 554 576 549 1707 554 1707 549 576 549 1707 554 1707 554 576 549 581 554 1707 554 576 554 1707 554 1707 554 576 554 1707 544 581 234 68939 533 95819
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 1F 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 54 17 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 47 1F 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 54 0E 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 11 0A 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 0D 46 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 10 1B 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 0B 0E 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 44 9B 00 00
+command: 17 15 00 00

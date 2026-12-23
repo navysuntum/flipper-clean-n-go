@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 52 72 00 00
+command: 60 9F 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 52 72 00 00
+command: E0 1F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 52 72 00 00
+command: 80 7F 00 00
+#
+name: Function
+type: parsed
+protocol: NECext
+address: 52 72 00 00
+command: A0 5F 00 00
+#
+name: Lock
+type: parsed
+protocol: NECext
+address: 52 72 00 00
+command: 20 DF 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 52 72 00 00
+command: 20 DF 00 00
+#
+name: Rotation
+type: raw
+frequency: 37425
+duty_cycle: 0.330000
+data: 9450 4694 565 603 570 1782 544 624 565 597 570 1782 544 618 565 1755 570 619 544 618 570 1782 544 618 544 624 570 1782 538 1782 570 1782 26 200000
+#
+name: Timer
+type: parsed
+protocol: NECext
+address: 52 72 00 00
+command: C0 3F 00 00
+#
+name: Turbo
+type: parsed
+protocol: NECext
+address: 52 72 00 00
+command: A0 5F 00 00

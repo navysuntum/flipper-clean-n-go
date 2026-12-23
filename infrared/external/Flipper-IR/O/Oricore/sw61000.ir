@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 08 00 00 00
+command: 0A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 08 00 00 00
+command: 0B 00 00 00

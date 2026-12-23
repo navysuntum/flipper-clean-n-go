@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: C4 00 00 00
+#
+name: Brightness
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 94 00 00 00
+#
+name: Light
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 80 00 00 00
+#
+name: MIST_MODE
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 96 00 00 00

@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C1 3E 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C3 3C 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CB 34 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C2 3D 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C2 3D 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C1 3E 00 00
+#
+name: Input_Optical
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C1 3E 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C9 36 00 00
+#
+name: Input_wifi
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DC 23 00 00
+#
+name: Pair
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CA 35 00 00

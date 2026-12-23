@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 3A C5 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 5F A0 00 00
+#
+name: Play_pause
+type: raw
+frequency: 38732
+duty_cycle: 0.330000
+data: 7946 187 608 133 133 4528 554 582 554 587 554 582 549 587 554 582 554 582 554 582 554 587 554 1696 554 1691 549 1696 549 1696 554 1691 549 1696 554 582 554 1696 554 582 554 1691 554 582 554 1691 554 582 554 582 554 1696 554 1696 554 1696 554 582 554 1696 554 582 554 1696 554 1696 554 582 554 582 554 41483 4101 133 80 181 21 6752 554 200000
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 4B B4 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 43 BC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 0E F1 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 4A B5 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 44 BB 00 00
+#
+name: Menu
+type: raw
+frequency: 12757
+duty_cycle: 0.330000
+data: 794 107 53 12555 229 896 106 10118 21 2197 74 2171 53 2192 26 2246 48 2165 48 3360 3408 200000
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 20 DF 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 48 B7 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 17 E8 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 18 E7 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 15 EA 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 19 E6 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 16 E9 00 00
+#
+name: Power
+type: raw
+frequency: 37947
+duty_cycle: 0.330000
+data: 213 2037 554 1696 554 41467 8986 2272 554 96827 576 200000

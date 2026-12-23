@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Red
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 04 FB 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 07 F8 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 47 B8 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 09 F6 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 03 FC 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 13 EC 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 12 ED 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 38203
+duty_cycle: 0.330000
+data: 111 993 63 2177 559 571 506 624 559 571 559 571 559 1675 559 571 559 571 559 571 559 1675 559 1675 559 1681 559 1681 559 571 559 1675 559 1675 554 1680 559 37579 8970 2256 559 96006 8980 2273 538 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 57 A8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: AD AD 00 00
+command: 45 BA 00 00

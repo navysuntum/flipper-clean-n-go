@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: raw
+frequency: 35744
+duty_cycle: 0.330000
+data: 9568 2253 587 96105 9565 2253 585 95611 9597 2249 590 95833 9634 2253 593 96105 9626 2254 589 96074 9659 2253 589 96106 9589 2253 588 96116 9573 2253 587 96118 9558 2253 586 96121 9561 2254 587 96122 9552 2254 587 96127 9550 2255 587 96126 9539 2254 586 96133 9544 2254 586 96127 9541 2254 586 96133 9554 2254 586 96129 9553 2254 587 96107 9572 2254 587 200000
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 07 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 19 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0F 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 00 00 00 00
+#
+name: 6
+type: raw
+frequency: 36041
+duty_cycle: 0.330000
+data: 9489 2251 582 96046 9511 2251 584 96064 9511 2251 585 96010 9667 2250 593 95987 9671 2251 591 96033 9551 2251 586 96041 9672 2251 590 96051 9535 2251 585 96057 9525 2251 585 96051 9554 2251 586 96059 9555 2251 586 96052 9604 2251 587 96017 9612 2251 588 95648 9668 2251 597 200000
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0C 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1F 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1B 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0A 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 05 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1E 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Menu
+type: raw
+frequency: 34734
+duty_cycle: 0.330000
+data: 1641 676 161 2063 78 1980 97 194 50 223 2197 4521 588 568 589 568 589 567 589 567 589 567 590 567 591 567 590 1674 589 1674 587 1674 587 1674 588 1674 589 1673 590 1673 589 1674 589 567 589 567 589 1674 589 567 590 1674 590 1674 591 567 591 567 591 567 591 1674 591 568 590 1675 590 568 592 568 591 1675 591 1674 589 1674 589 39843 9654 2254 589 96108 9549 2253 586 96105 9673 2252 590 96101 9568 2252 586 96115 9550 2252 586 96115 9576 2252 589 96108 9596 2253 589 96114 9569 2253 587 96117 9587 2253 588 96118 9586 2254 588 96121 9582 2254 588 96121 9631 2255 592 96105 9652 2255 596 95587 29 2512 1902 480 443 424 3500 2255 589 96114 9565 2255 588 96118 9557 2255 587 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 12 00 00 00
+#
+name: Eq
+type: raw
+frequency: 36410
+duty_cycle: 0.330000
+data: 9393 2252 576 96082 9400 2253 576 96079 9403 2252 577 200000
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: Prt
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 08 00 00 00
+#
+name: Scn
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 09 00 00 00

@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 1A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0F 00 00 00
+#
+name: Play_Pause
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 50 00 00 00

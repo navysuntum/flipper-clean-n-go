@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Mute
+type: raw
+frequency: 38208
+duty_cycle: 0.330000
+data: 532 1697 554 1696 548 1697 559 1697 559 571 559 1691 559 1691 559 566 559 566 559 566 559 1691 559 566 559 1691 559 566 548 566 559 1691 559 1691 559 1691 559 566 559 1697 559 39329 8986 2272 559 95649 8975 2273 559 95643 8980 2268 559 95638 8980 2273 549 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 14 00 00 00
+#
+name: A1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 17 00 00 00
+#
+name: A2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 12 00 00 00
+#
+name: A3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: A4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Audio
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 51 00 00 00
+#
+name: B1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: B2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: B3
+type: raw
+frequency: 38152
+duty_cycle: 0.330000
+data: 559 95622 8980 2284 543 95643 8986 2267 549 200000
+#
+name: B4
+type: raw
+frequency: 38156
+duty_cycle: 0.330000
+data: 8975 2267 554 95659 8980 2273 559 95659 8986 2267 559 95654 8986 2267 549 200000
+#
+name: Copy
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0F 00 00 00
+#
+name: Full_Screen_Adj
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 01 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+name: Modify
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 52 00 00 00
+#
+name: Osd
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: Pip
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: Scale
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 53 00 00 00

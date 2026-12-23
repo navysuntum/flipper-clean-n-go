@@ -1,0 +1,260 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 44 BB 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: B5 4A 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: B3 4C 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 53 AC 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 17 E8 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 43 BC 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 18 E7 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 45 BA 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 1A E5 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 42 BD 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0E F1 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 11 EE 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0D F2 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 10 EF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0B F4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 4D B2 00 00
+#
+name: 3d
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 12 ED 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 19 E6 00 00
+#
+name: Delete
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0C F3 00 00
+#
+name: Digit_0
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 00 FF 00 00
+#
+name: Digit_1
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 01 FE 00 00
+#
+name: Digit_2
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 02 FD 00 00
+#
+name: Digit_3
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 03 FC 00 00
+#
+name: Digit_4
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 04 FB 00 00
+#
+name: Digit_5
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 05 FA 00 00
+#
+name: Digit_6
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 06 F9 00 00
+#
+name: Digit_7
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 07 F8 00 00
+#
+name: Digit_8
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 08 F7 00 00
+#
+name: Digit_9
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 09 F6 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 5B A4 00 00
+#
+name: Explorer
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 16 E9 00 00
+#
+name: Format_Scroll
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 14 EB 00 00
+#
+name: Function_Blue
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 55 AA 00 00
+#
+name: Function_Green
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0A F5 00 00
+#
+name: Function_Red
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 57 A8 00 00
+#
+name: Function_Yellow
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 41 BE 00 00
+#
+name: Mouse
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 47 B8 00 00
+#
+name: Page_down
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 1E E1 00 00
+#
+name: Page_up
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 1F E0 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 0F F0 00 00
+#
+name: R_Video
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: '9041 4507 573 573 573 573 573 573 573 573 573 573 573 573 573 1694 573 573 573 573 573 573 573 573 573 573 573 573 573 573 573 1694 573 573 573 1694 573 1694 573 573 573 573 573 1694 573 573 573 573 573 573 573 573 573 573 573 1694 573 1694 573 573 573 1694 573 1694 573 1694 573 46560 9041 2267 573 96193
+#
+name: Subtitle
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 1B E4 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 40 40 00 00
+command: 1D E2 00 00

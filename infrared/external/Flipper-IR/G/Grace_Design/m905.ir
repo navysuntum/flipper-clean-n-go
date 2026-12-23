@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0D 5F 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 5E 5F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0B 5F 00 00
+#
+name: adat
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 29 5F 00 00
+#
+name: Aes
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 2C 5F 00 00
+#
+name: Bal
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 23 5F 00 00
+#
+name: Cue
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 25 5F 00 00
+#
+name: Dim
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 73 5F 00 00
+#
+name: MON_CUE
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 79 5F 00 00
+#
+name: MONO_l-r
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 76 5F 00 00
+#
+name: op_tog_preset
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 5D 5F 00 00
+#
+name: Pair
+type: parsed
+protocol: NECext
+address: E0 87 00 00
+command: 03 5F 00 00
+#
+name: S_PDIF
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 2A 5F 00 00
+#
+name: SPKR_1
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 40 5F 00 00
+#
+name: SPKR_2
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 43 5F 00 00
+#
+name: SPKR_3
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 45 5F 00 00
+#
+name: SUBMUTE_solo
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 70 5F 00 00
+#
+name: TALK
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 7A 5F 00 00
+#
+name: Toslink
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 26 5F 00 00
+#
+name: unbal
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 20 5F 00 00
+#
+name: Unpair
+type: parsed
+protocol: NECext
+address: E0 87 00 00
+command: 05 5F 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 2F 5F 00 00
+#
+name: X-feed
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 75 5F 00 00

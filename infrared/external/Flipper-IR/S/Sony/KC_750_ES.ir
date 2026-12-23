@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Record
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 36 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 38 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 34 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 32 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 33 00 00 00
+#
+name: Eject
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 16 00 00 00
+#
+name: Monitor
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 17 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 31 00 00 00

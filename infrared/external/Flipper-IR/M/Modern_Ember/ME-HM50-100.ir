@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: raw
+frequency: 21094
+duty_cycle: 0.330000
+data: 208 11136 26 96912 3541 7755 528 96416 9018 2278 528 96416 128 11162 11290 200000
+#
+name: DOWN_LIGHT
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: EMBER_BED
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: EMBER_BED_BRIGHTNESS
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: Flame
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: FLAME_BRIGHTNESS
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: Flame_speed
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: Heater
+type: raw
+frequency: 35187
+duty_cycle: 0.330000
+data: 2512 106 2538 6150 528 96245 8965 2272 528 96234 9002 2272 528 96234 9002 2267 528 200000
+#
+name: Temp
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1F 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00

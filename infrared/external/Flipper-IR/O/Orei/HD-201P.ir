@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 1B E4 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 42 BD 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 42 BD 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 42 BD 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 42 BD 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 1B E4 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 17 E8 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 1B E4 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 59 A6 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 42 BD 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 1A E5 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 17 E8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 04 FB 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 04 FB 00 00
+#
+name: Input_1
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 00 FF 00 00
+#
+name: Input_2
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 43 BC 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 16 E9 00 00
+#
+name: Resolution
+type: parsed
+protocol: NECext
+address: 86 E7 00 00
+command: 0F F0 00 00

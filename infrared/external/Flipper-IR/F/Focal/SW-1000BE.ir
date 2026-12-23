@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 80 75 00 00
+command: 1E E1 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 75 00 00
+command: 02 FD 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 75 00 00
+command: 16 E9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 75 00 00
+command: 1A E5 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 80 75 00 00
+command: 1A E5 00 00
+#
+name: Input_cinema
+type: parsed
+protocol: NECext
+address: 80 75 00 00
+command: 1E E1 00 00
+#
+name: Input_HiFi
+type: parsed
+protocol: NECext
+address: 80 75 00 00
+command: 0D F2 00 00
+#
+name: Input_User
+type: parsed
+protocol: NECext
+address: 80 75 00 00
+command: 1F E0 00 00
+#
+name: Night
+type: parsed
+protocol: NECext
+address: 80 75 00 00
+command: 12 ED 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 80 75 00 00
+command: 17 E8 00 00

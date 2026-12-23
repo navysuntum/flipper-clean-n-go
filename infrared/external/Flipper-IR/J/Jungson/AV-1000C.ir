@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 06 F9 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 45 BA 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 41 BE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 49 B6 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 03 FC 00 00
+#
+name: Eq
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 0A F5 00 00
+#
+name: EQ-
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 02 FD 00 00
+#
+name: Input_bypass
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 08 F7 00 00
+#
+name: Input_digital
+type: parsed
+protocol: NECext
+address: 07 C4 00 00
+command: 00 FF 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 01 FE 00 00
+#
+name: Language
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 07 F8 00 00
+#
+name: Level
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 48 B7 00 00
+#
+name: Level_1
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 40 BF 00 00
+#
+name: Level-
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 44 BB 00 00
+#
+name: Listen
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 04 FB 00 00
+#
+name: Speaker_setup
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 05 FA 00 00
+#
+name: Test
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 09 F6 00 00
+#
+name: Treble
+type: parsed
+protocol: NECext
+address: 07 FF 00 00
+command: 0B F4 00 00

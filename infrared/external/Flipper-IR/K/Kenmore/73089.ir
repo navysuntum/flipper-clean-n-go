@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 11 EE 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 11 EE 00 00
+#
+name: Cool
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 09 F6 00 00
+#
+name: Energy_saver
+type: parsed
+protocol: NECext
+address: 81 66 00 00
+command: 82 7D 00 00
+#
+name: Fan_only
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 07 F8 00 00
+#
+name: Hi
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 00 FF 00 00
+#
+name: Low
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 04 FB 00 00
+#
+name: Medium
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 01 FE 00 00
+#
+name: Temp_down
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 0D F2 00 00
+#
+name: Temp_up
+type: parsed
+protocol: NECext
+address: 08 F5 00 00
+command: 0E F1 00 00

@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: raw
+frequency: 40691
+duty_cycle: 0.330000
+data: 320 341 288 341 288 341 288 346 288 656 597 341 288 661 602 662 288 341 288 346 288 341 288 346 288 341 608 656 288 88986 250 342 288 341 288 341 288 341 266 662 602 342 288 656 608 656 293 341 288 341 293 341 288 341 293 341 602 662 288 138938 250 347 288 341 282 347 288 656 602 656 602 656 602 656 288 341 288 341 288 341 288 341 288 341 602 662 288 88981 250 347 282 342 288 346 288 656 602 656 602 656 602 656 288 341 288 341 288 341 288 341 288 341 602 662 288 138938
+#
+name: PowerOn
+type: raw
+frequency: 39878
+duty_cycle: 0.330000
+data: 298 336 288 341 288 346 288 341 282 662
+#
+name: Blue
+type: raw
+frequency: 39803
+duty_cycle: 0.330000
+data: 330 331 277 341 282 342 288 341 288 656
+#
+name: Yellow
+type: raw
+frequency: 39961
+duty_cycle: 0.330000
+data: 298 342 288 341 288 341 288 341 288 661
+#
+name: Green
+type: raw
+frequency: 39566
+duty_cycle: 0.330000
+data: 314 336 272 341 272 341 288 341 288 656
+#
+name: Red
+type: raw
+frequency: 39626
+duty_cycle: 0.330000
+data: 309 341 277 347 288 341 288 346 288 656
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 01 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 00 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 02 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 43 00 00 00
+#
+name: Back
+type: raw
+frequency: 40045
+duty_cycle: 0.330000
+data: 320 341 288 341 288 346 288 341 288 661
+#
+name: Navigate_down
+type: raw
+frequency: 40242
+duty_cycle: 0.330000
+data: 309 341 288 341 288 341 288 341 288 656 608 341 288 661 602 662 288 341 288 346 602 342 288 656 608 341 288 89312
+#
+name: Navigate_right
+type: raw
+frequency: 40344
+duty_cycle: 0.330000
+data: 298 342 288 341 288 341 288 341 288 661 602 342 288 656 602 656 293 341 293 336 597 341 288 341 288 656 602 89312
+#
+name: Ok
+type: raw
+frequency: 39661
+duty_cycle: 0.330000
+data: 320 330 293 341 288 341 298 342 282 646
+#
+name: Navigate_left
+type: raw
+frequency: 40308
+duty_cycle: 0.330000
+data: 309 341 288 341 288 341 288 341 288 661 602 352 288 650 602 656 288 341 288 341 602 342 288 341 288 656 288 341 288 88997
+#
+name: Navigate_up
+type: raw
+frequency: 40094
+duty_cycle: 0.330000
+data: 309 341 288 346 288 341 288 346 288 656 602 342 288 661 602 662 288 341 288 341 602 347 288 656 602 656 288 89018
+#
+name: Preset
+type: raw
+frequency: 39661
+duty_cycle: 0.330000
+data: 320 341 288 346 288 341 288 346 288 656
+#
+name: Switch_to_AppleTV
+type: raw
+frequency: 39954
+duty_cycle: 0.330000
+data: 298 342 288 346 288 341 288 346 288 656
+#
+name: Switch_to_Xbox
+type: raw
+frequency: 39800
+duty_cycle: 0.330000
+data: 304 341 272 341 288 341 288 341 288 656

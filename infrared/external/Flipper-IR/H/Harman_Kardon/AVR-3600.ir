@@ -1,0 +1,284 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: BF 40 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 84 74 00 00
+command: 50 AF 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 84 74 00 00
+command: 52 AD 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 84 74 00 00
+command: 51 AE 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: B7 48 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 84 7B 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9E 61 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9D 62 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8E 71 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8D 72 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8C 73 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8B 74 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 8A 75 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 89 76 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 88 77 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 87 78 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9F 60 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C0 3F 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 84 74 00 00
+command: 54 AB 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 84 74 00 00
+command: 53 AC 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 84 74 00 00
+command: 55 AA 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: BE 41 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C8 37 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C1 3E 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: BD 42 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C7 38 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: B8 47 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 9A 65 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: C2 3D 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 84 7B 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: C1 3E 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 99 66 00 00
+#
+name: audio_effect
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: A7 58 00 00
+#
+name: Disc_menu
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: EC 13 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: B4 4B 00 00
+#
+name: Input_cable_sat
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: B0 4F 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D0 2F 00 00
+#
+name: Input_game
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: B2 4D 00 00
+#
+name: Input_media_server
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: B3 4C 00 00
+#
+name: Input_radio
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 81 7E 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: B1 4E 00 00
+#
+name: InputTheBridge
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: F1 0E 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 5C A3 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 84 74 00 00
+command: 56 A9 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: DB 24 00 00
+#
+name: Surround_mode
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: A8 57 00 00
+#
+name: Video_Modes
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: FB 04 00 00

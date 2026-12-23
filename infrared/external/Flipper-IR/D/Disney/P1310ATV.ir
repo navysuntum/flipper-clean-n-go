@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 2B 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 23 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 23 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 23 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 6F 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 17 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 13 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 67 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 0B 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 07 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 7F 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 3F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 6B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 5B 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 53 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 5F 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 23 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 43 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 4F 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 7B 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 23 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 23 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 4B 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 4B 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 00 E1 00 00
+command: DF 2B 00 00

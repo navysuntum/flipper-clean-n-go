@@ -1,0 +1,428 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 61 00 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B1 4E 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: CD 32 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: CD 32 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: C5 3A 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: CD 32 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 1A 00 00 00
+#
+name: --
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 19 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 18 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 17 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 16 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 15 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 14 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 13 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 12 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 11 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 10 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: C0 3F 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 08 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: CD 32 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 01 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 03 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 09 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 00 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 02 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B4 4B 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B1 4E 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B3 4C 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: CD 32 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B2 4D 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: B0 4F 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 08 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 08 00 00 00
+#
+name: Contrast_Down
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 47 00 00 00
+#
+name: Format_Toggle
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: AD 52 00 00
+#
+name: Input_Video2
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 56 00 00 00
+#
+name: Multi
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: CC 33 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: CA 35 00 00
+#
+name: Auto_Adjust
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 1F 00 00 00
+#
+name: Brightness_down
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 4B 00 00 00
+#
+name: Brightness_Up
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 4A 00 00 00
+#
+name: Color_temp
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 45 BA 00 00
+#
+name: Contrast_up
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 46 00 00 00
+#
+name: Display_toggle
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 0F 00 00 00
+#
+name: DVD_HD_Toggle
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 1C E3 00 00
+#
+name: HD_1
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: EB 14 00 00
+#
+name: HD_2
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: DC 23 00 00
+#
+name: HD_3
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 40 BF 00 00
+#
+name: Input_dvd_hd4
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 61 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 0A 00 00 00
+#
+name: Input_rgb1
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: C1 3E 00 00
+#
+name: Input_rgb2
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: C2 3D 00 00
+#
+name: Input_rgb3
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: C3 3C 00 00
+#
+name: Input_video1
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 55 00 00 00
+#
+name: Input_video3
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 57 00 00 00
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 41 BE 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 44 BB 00 00
+#
+name: Pip
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 82 7D 00 00
+#
+name: Pointer
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: C9 36 00 00
+#
+name: Proceed
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: C4 3B 00 00
+#
+name: RGB_PC_Toggle
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 58 00 00 00
+#
+name: S-video
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 0A 00 00 00
+#
+name: Service_menu
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 5F 00 00 00
+#
+name: Sharpness_down
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 4F 00 00 00
+#
+name: Sharpness_up
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 4E 00 00 00
+#
+name: Side_by_side
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 81 7E 00 00
+#
+name: Single
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: 83 7C 00 00
+#
+name: Sleep_timer
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 1E 00 00 00
+#
+name: VIDEO_1
+type: parsed
+protocol: NEC
+address: 18 00 00 00
+command: 0A 00 00 00
+#
+name: Wide
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: AD 52 00 00
+#
+name: Zoom_-
+type: parsed
+protocol: NECext
+address: 18 18 00 00
+command: CB 34 00 00

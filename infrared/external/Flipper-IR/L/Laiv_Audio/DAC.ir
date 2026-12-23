@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 52 00 00 00
+#
+name: -
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 5D A2 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 56 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 5E A1 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 5B A4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 5F A0 00 00
+#
+name: +
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 59 A6 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 1F E0 00 00
+#
+name: Enter
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 5A A5 00 00
+#
+name: input_+
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 58 A7 00 00
+#
+name: Input_-
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 5C A3 00 00
+#
+name: NOS_OS
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 1B E4 00 00
+#
+name: Phase
+type: parsed
+protocol: NECext
+address: 40 7F 00 00
+command: 1E E1 00 00
+#
+name: Skip_back
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 54 00 00 00
+#
+name: Skip_fwd
+type: parsed
+protocol: NEC
+address: 49 00 00 00
+command: 50 00 00 00
+#
+name: Vol_+
+type: parsed
+protocol: NECext
+address: 02 FC 00 00
+command: FA 05 00 00
+#
+name: Vol_-
+type: parsed
+protocol: NECext
+address: 02 FC 00 00
+command: EC 13 00 00

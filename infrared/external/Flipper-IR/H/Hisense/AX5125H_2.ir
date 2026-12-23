@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: raw
+frequency: 38948
+duty_cycle: 0.330000
+data: 362 13163 517 576 554 576 549 1696 549 576 554 576 554 571 549 576 554 571 549 1696 549 1696 554 576 554 1702 533 1696 549 1696 554 1696 554 1696 554 571 549 576 554 1696 554 571 549 576 554 1696 554 571 549 576 554 1696 554 1696 554 571 549 1696 554 1696 554 571 549 1696 549 1696 554 40112 8960 2266 554 96416
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 36 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 34 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 35 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 23 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 21 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 22 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 23 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 36 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 34 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 35 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 22 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 20 00 00 00
+#
+name: Bass_Down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 38 00 00 00
+#
+name: Bass_Up
+type: raw
+frequency: 39133
+duty_cycle: 0.330000
+data: 101 13429 314 790 234 891 261 1984 549 576 554 571 549 576 554 576 528 597 522 1723 544 1696 554 576 549 1696 549 1696 554 1696 554 1696 554 1696 549 1696 549 1696 544 1696 554 576 549 1696 549 1696 549 576 554 571 549 576 554 576 554 571 549 1696 554 576 554 571 549 1696 544 1696 554 40102 2368 8848 549 96405
+#
+name: Bluetooth
+type: raw
+frequency: 38657
+duty_cycle: 0.330000
+data: 2709 10805 554 571 549 576 554 1702 522 576 544 576 549 576 554 576 549 576 549 1696 554 1696 549 576 554 1696 554 1696 549 1696 469 1781 352 1882 261 1984 234 891 133 992 101 2144 128 997 80 2170 101 1024 53 1077 48 1077 26 2224 80 2170 69 1035 16 2224 80 1045 21 2224 80 2170 80 40570
+#
+name: Dimmer_down
+type: raw
+frequency: 38482
+duty_cycle: 0.330000
+data: 224 2037 544 1696 549 576 554 576 549 1696 549 1696 554 1696 554 1696 554 571 544 576 554 1696 554 1691 549 576 554 576 554 571 549 576 554 1696 554 1691 549 40107 8949 2267 549 96421
+#
+name: Dimmer_up
+type: raw
+frequency: 33988
+duty_cycle: 0.330000
+data: 4586 134 4640 4154 549 576 554 576 554 1696 549 576 554 576 554 571 549 576 528 602 554 1696 549 1696 549 576 554 1696 554 1696 554 1696 549 1696 549 1701 549 1696 554 1696 554 576 554 1696 549 1696 549 1696 549 576 554 576 549 576 549 576 554 1696 554 571 544 576 554 576 554 1696 549 1696 549 40123
+#
+name: Eq
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3D 00 00 00
+#
+name: Off
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 20 00 00 00
+#
+name: Surr
+type: raw
+frequency: 39061
+duty_cycle: 0.330000
+data: 197 13339 512 576 554 576 549 1696 549 576 554 576 549 576 549 576 554 571 549 1696 554 1702 522 571 549 1696 554 1696 554 1696 549 1696 549 1696 554 1696 549 576 554 576 554 571 549 1696 544 1696 554 571 554 576 554 571 549 1696 554 1696 549 1696 549 576 554 571 549 1696 554 1696 544 40085
+#
+name: Treble_Down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: DF 00 00 00
+#
+name: Treble_Up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: DE 00 00 00

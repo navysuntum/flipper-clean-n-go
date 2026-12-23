@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 24 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 25 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 25 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 25 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 24 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 24 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 47 00 00 00
+#
+name: Channel
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 16 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 16 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 25 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 24 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 23 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 25 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 21 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 16 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 10 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 1B 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 1A 00 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NEC
+address: 77 00 00 00
+command: 17 00 00 00

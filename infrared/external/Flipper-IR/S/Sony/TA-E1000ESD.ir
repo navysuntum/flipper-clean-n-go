@@ -1,0 +1,302 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 25 00 00 00
+#
+name: Info
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 4B 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 12 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 15 00 00 00
+#
+name: Dpc_down
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 79 00 00 00
+#
+name: Dpc_left
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 7A 00 00 00
+#
+name: Dpc_right
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 7B 00 00 00
+#
+name: Dpc_up
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 78 00 00 00
+#
+name: Dynamics
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 33 00 00 00
+#
+name: Equalizer_band
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 20 00 00 00
+#
+name: Equalizer_slope
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 0D 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 25 00 00 00
+#
+name: Input_digital
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 40 00 00 00
+#
+name: Input_mix
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 2B 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 20 00 00 00
+#
+name: Input_tape1
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 23 00 00 00
+#
+name: Input_tape2
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 24 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 18 00 00 00
+#
+name: Input_vdp
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 19 00 00 00
+#
+name: Input_video1
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 22 00 00 00
+#
+name: Input_video2
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 1E 00 00 00
+#
+name: Input_video3
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 42 00 00 00
+#
+name: Input_video4
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 43 00 00 00
+#
+name: Input_video5
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 41 00 00 00
+#
+name: Inputtuner
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 21 00 00 00
+#
+name: Less_light
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 4D 00 00 00
+#
+name: Memory
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 0E 00 00 00
+#
+name: Parameter_main
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 77 00 00 00
+#
+name: Parameter_sub
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 74 00 00 00
+#
+name: Parametric_eq
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 2C 00 00 00
+#
+name: Preset_user
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 7E 00 00 00
+#
+name: Pro_logic_mode
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 5F 00 00 00
+#
+name: Sf-_church
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 03 00 00 00
+#
+name: Sf-_disco
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 05 00 00 00
+#
+name: Sf-_hall1
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 00 00 00 00
+#
+name: Sf-dolby_surround
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 09 00 00 00
+#
+name: Sf-hall2
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 01 00 00 00
+#
+name: Sf-jazz_club
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 04 00 00 00
+#
+name: Sf-live_concert
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 07 00 00 00
+#
+name: Sf-opera
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 02 00 00 00
+#
+name: Sf-stadium
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 06 00 00 00
+#
+name: Sf-theater
+type: parsed
+protocol: SIRC
+address: 10 00 00 00
+command: 08 00 00 00
+#
+name: Surround
+type: parsed
+protocol: SIRC
+address: 0C 00 00 00
+command: 3F 00 00 00
+#
+name: Test_tone
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 4A 00 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 55 00 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 54 00 00 00
+#
+name: Volume_rear_down
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 4F 00 00 00
+#
+name: Volume_rear_up
+type: parsed
+protocol: SIRC
+address: 12 00 00 00
+command: 4E 00 00 00

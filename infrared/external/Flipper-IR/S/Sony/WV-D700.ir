@@ -1,0 +1,428 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 54 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 19 00 00 00
+#
+name: Record
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1D 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 18 00 00 00
+#
+name: Exit
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 63 00 00 00
+#
+name: Guide
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 55 00 00 00
+#
+name: 0
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 09 00 00 00
+#
+name: --
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 63 00 00 00
+#
+name: 9
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 08 00 00 00
+#
+name: 8
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 07 00 00 00
+#
+name: 7
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 06 00 00 00
+#
+name: 6
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 00 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 2F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 2E 00 00 00
+#
+name: Blue
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 56 00 00 00
+#
+name: Green
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 57 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1C 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 1B 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 11 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 10 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 4D 00 00 00
+#
+name: Back
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 28 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 0F 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 11 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 18 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 10 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 0E 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 15 00 00 00
+#
+name: Audio_monitor
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 17 00 00 00
+#
+name: Auto_tracking
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 27 00 00 00
+#
+name: Counter_reset
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 46 00 00 00
+#
+name: Counter_Remain
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 41 00 00 00
+#
+name: Direction_down2
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 43 00 00 00
+#
+name: Direction_left2
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 62 00 00 00
+#
+name: Direction_right2
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 61 00 00 00
+#
+name: Direction_up2
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 42 00 00 00
+#
+name: Display
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 5A 00 00 00
+#
+name: Eject
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 16 00 00 00
+#
+name: Execute
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 51 00 00 00
+#
+name: Greater10
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 0A 00 00 00
+#
+name: High_speed_rewind
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 7D 00 00 00
+#
+name: Index_backward
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 57 00 00 00
+#
+name: Index_forward
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 56 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 4F 00 00 00
+#
+name: Input_select
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 4F 00 00 00
+#
+name: Jog
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 20 00 00 00
+#
+name: Line_1
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 35 00 00 00
+#
+name: Line_2
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 36 00 00 00
+#
+name: Manual_Tracking_Down
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 45 00 00 00
+#
+name: Manual_Tracking_Up
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 44 00 00 00
+#
+name: Quick_Timer
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 52 00 00 00
+#
+name: Select
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 18 00 00 00
+#
+name: Slow
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 23 00 00 00
+#
+name: Smart_Cue
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 5D 00 00 00
+#
+name: Smart_File
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 1C 00 00 00
+#
+name: Sp_ep
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 58 00 00 00
+#
+name: Timer
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 60 00 00 00
+#
+name: Tuner
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 43 00 00 00
+#
+name: Tv_video
+type: parsed
+protocol: SIRC
+address: 0B 00 00 00
+command: 2A 00 00 00
+#
+name: Tvvcr
+type: parsed
+protocol: SIRC
+address: 02 00 00 00
+command: 2A 00 00 00
+#
+name: Vcr_plus
+type: parsed
+protocol: SIRC15
+address: BA 00 00 00
+command: 60 00 00 00

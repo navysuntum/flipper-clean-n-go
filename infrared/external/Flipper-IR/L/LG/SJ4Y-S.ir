@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 4F 00 00 00
+#
+name: Pause
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 4F 00 00 00
+#
+name: Stop
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 4F 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 16 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 17 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1E 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1E 00 00 00
+#
+name: Auto_power_off
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C8 00 00 00
+#
+name: Auto_power_on
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C7 00 00 00
+#
+name: Asc
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 96 00 00 00
+#
+name: Bass_blast
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1D 00 00 00
+#
+name: Cinema
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 90 00 00 00
+#
+name: Function
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 8A 00 00 00
+#
+name: Rear_level_down
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 37 00 00 00
+#
+name: Rear_level_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 38 00 00 00
+#
+name: Woofer_level_down
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C9 00 00 00
+#
+name: Woofer_level_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: CA 00 00 00

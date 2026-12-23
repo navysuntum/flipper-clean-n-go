@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: raw
+frequency: 40117
+duty_cycle: 0.330000
+data: 101 1056 26 1104 48 1082 32 1077 74 1056 80 2160 442 688 448 682 549 1691 549 1691 554 1686 554 1686 549 1685 549 581 554 1686 554 1686 549 1685 549 1691 549 581 554 582 549 581 554 582 549 1691 549 581 549 581 549 581 549 1685 549 1691 549 1691 549 1691 549 581 549 1685 549 200000
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 02 00 00 00
+#
+name: Volume_up
+type: raw
+frequency: 38903
+duty_cycle: 0.330000
+data: 106 3302 53 1056 48 1082 74 1056 101 1029 181 2059 549 581 549 1685 528 581 554 1686 549 1685 549 1691 549 1691 549 581 549 1685 549 39781 8986 2267 554 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 11 00 00 00
+#
+name: Bluetooth_Input
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0C 00 00 00
+#
+name: Optical_Input
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 57 00 00 00

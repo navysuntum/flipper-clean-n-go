@@ -1,0 +1,194 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 69 00 00 00
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 4B 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Stop
+type: raw
+frequency: 37524
+duty_cycle: 0.330000
+data: 2368 624 1168 618 565 624 1168 624 1162 630 1173 624 1173 619 1168 624 565 624 565 624 554 630 565 624 1157 629 565 629 581 613 565 629 1168 624 565 624 565 624 560 624 565 13824 2362 624 1168 624 565 651 1168 624 1157 629 1168 624 1162 624 1168 624 565 624 560 624 565 624 576 613 1162 624 560 624 565 624 565 624 1173 619 565 624 576 613 565 624 560 13845
+#
+name: Exit
+type: raw
+frequency: 37342
+duty_cycle: 0.330000
+data: 2362 624 1173 624 565 624 1162 624 1162 624 1162 624 1178 614 1162 624 560 650 576 613 570 619 565 624 1162 630 576 624 576 618 565 624 1168 624 565 624 576 613 560 624 565 13824 2357 624 1168 624 565 624 1173 613 1168 624 1157 624 1168 624 1162 624 565 624 586 603 576 613 565 624 1178 635 565 624 554 630 565 624 1168 624 560 624 565 624 560 624 560 13824
+#
+name: Guide
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2E 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 30 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 77 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Back
+type: raw
+frequency: 37206
+duty_cycle: 0.330000
+data: 2368 624 1173 619 560 629 1173 619 1162 624 1168 624 1173 613 1168 624 565 651 570 619 565 624 565 629 1173 624 560 624 570 619 565 624 1162 630 565 629 565 629 565 629 565 13824 2368 624 1162 624 565 624 1168 624 1173 613 1173 619 1162 624 1168 624 565 624 565 624 576 624 581 603 1162 651 565 624 576 613 565 624 1162 624 565 624 565 624 560 624 565 13824
+#
+name: Arrowdown
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: Auto_sound
+type: raw
+frequency: 37588
+duty_cycle: 0.330000
+data: 2368 624 1178 603 1168 624 1162 624 1168 624 544 640 1162 624 565 624 565 651 565 624 565 624 544 645 1162 630 560 629 565 629 565 629 1152 634 565 624 1162 624 1178 614 570 13216 2362 624 1162 624 1173 624 1157 624 1168 624 560 624 1162 624 565 624 560 624 565 624 565 624 565 624 1168 645 576 613 560 624 565 624 1168 624 565 624 1173 608 1168 624 560 13221
+#
+name: Cinema
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 43 00 00 00
+#
+name: Dimmer
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 10 00 00 00
+#
+name: Game
+type: raw
+frequency: 37373
+duty_cycle: 0.330000
+data: 2341 651 565 629 592 624 560 624 1168 624 1162 624 1168 624 1178 608 565 624 565 624 565 624 565 624 1168 624 560 624 560 629 565 624 1162 624 560 629 1162 630 560 629 565 14427 2362 630 565 629 565 629 565 629 1168 624 1157 629 1200 618 1168 624 576 613 576 608 565 624 565 624 1162 630 586 608 554 640 565 629 1173 619 560 624 1162 630 560 629 565 14453
+#
+name: Music
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 49 00 00 00
+#
+name: Night
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 20 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 31 00 00 00
+#
+name: Standard
+type: raw
+frequency: 37238
+duty_cycle: 0.330000
+data: 2368 618 1162 624 565 624 1162 624 1168 624 1178 619 565 624 565 624 565 624 554 630 565 624 565 624 1162 624 560 624 560 629 565 624 1184 624 565 624 1173 608 1178 614 565 13824 2362 624 1178 614 560 624 1162 624 1162 630 1178 614 565 624 554 635 565 624 565 624 565 624 565 624 1162 630 549 640 565 629 565 629 1168 624 560 624 1162 630 1168 624 592 13824
+#
+name: Sub_volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 5D 00 00 00
+#
+name: Sub_volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 5C 00 00 00
+#
+name: Voice
+type: raw
+frequency: 37008
+duty_cycle: 0.330000
+data: 2362 630 1168 624 565 624 565 624 1162 630 1162 624 1162 630 565 629 554 640 565 629 565 629 592 624 1168 624 565 624 581 613 570 624 1173 613 565 624 1178 614 565 629 565 14427 2346 646 1162 624 576 613 560 624 1178 614 1168 624 1162 624 565 624 565 624 570 619 560 624 565 624 1168 624 581 603 586 603 586 630 1168 624 565 624 1173 619 570 624 565 14427

@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 9C 00 00 00
+#
+name: Play_pause
+type: raw
+frequency: 19721
+duty_cycle: 0.330000
+data: 602 480 1002 16 21 2096 122 1995 197 859 101 960 74 987 74 987 74 2048 101 2021 122 939 96 200000
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 9D 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 40803
+duty_cycle: 0.330000
+data: 8512 4282 522 1600 522 1600 522 534 522 534 517 539 517 1600 522 539 522 1600 522 539 522 539 224 1893 48 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00
+#
+name: Eject
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: 99 00 00 00

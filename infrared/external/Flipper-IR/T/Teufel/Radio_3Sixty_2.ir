@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: B9 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: BD 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: BD 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: BD 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: BD 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: BA 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: B9 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: B9 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: E1 00 00 00
+#
+name: Channel
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: E7 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: E7 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: AE 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: BD 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: B9 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: EA 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: BD 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: BA 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: E7 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: E2 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: E2 00 00 00
+#
+name: Favorite
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: ED 00 00 00
+#
+name: P1
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: FB 00 00 00
+#
+name: P2
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: BB 00 00 00
+#
+name: P3
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: EB 00 00 00
+#
+name: P4
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: AB 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: EA 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: FD 00 00 00
+command: FC 00 00 00

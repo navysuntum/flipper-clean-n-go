@@ -1,0 +1,212 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: A6 59 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 54 AB 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: C0 3F 00 00
+#
+name: Dvr
+type: raw
+frequency: 17030
+duty_cycle: 0.330000
+data: 8959 4507 532 566 532 1697 532 1697 532 566 532 1697 538 560 527 571 532 566 532 566 527 571 479 619 372 726 319 779 271 1958 292 806 186 912 138 960 138 2091 164 934 111 987 58 1040 63 2182 74 1040 1124 1078 58 2198 2266 3296 5572 47302 282 10960 101 200000
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 0A F5 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 09 F6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 08 F7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 07 F8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 06 F9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 05 FA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 04 FB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 03 FC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 02 FD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 01 FE 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 0D F2 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 55 AA 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 0F F0 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 34 CB 00 00
+#
+name: Volume_down
+type: raw
+frequency: 29886
+duty_cycle: 0.330000
+data: 8954 4507 532 572 532 1697 527 1697 532 566 522 1696 532 566 532 566 532 572 532 566 532 566 527 571 532 566 479 619 372 1857 346 752 191 907 138 960 84 1041 58 2160 42 4395 4447 168107 8970 2272 522 200000
+#
+name: Mute
+type: raw
+frequency: 37541
+duty_cycle: 0.330000
+data: 106 13387 13503 81521 42 108523 591 10651 164 97158 836 10422 165 200000
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 33 CC 00 00
+#
+name: Volume_up
+type: raw
+frequency: 38331
+duty_cycle: 0.330000
+data: 4703 8758 532 572 532 1697 532 1697 532 566 527 1697 532 566 527 571 532 566 532 566 532 566 532 572 532 566 532 566 532 1692 532 566 532 566 532 1697 532 1697 532 566 532 566 532 561 532 1697 532 566 532 572 532 566 532 566 532 1692 532 1697 532 1697 532 566 532 1697 532 1702 527 45718 8975 2278 532 96790 8964 2278 522 200000
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 47 B8 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 48 B7 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 16 E9 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 38473
+duty_cycle: 0.330000
+data: 532 513 79 1014 164 2065 532 566 532 572 532 566 532 566 527 571 532 1697 527 1697 532 566 532 566 527 571 532 1697 527 1697 532 1697 532 572 532 566 532 1697 532 1708 516 1697 532 45692 8975 2273 517 200000
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 19 E6 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 17 E8 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 15 EA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 21 DE 00 00
+#
+name: Apps
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 57 A8 00 00
+#
+name: Last
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: BB 44 00 00
+#
+name: Live
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: A6 59 00 00
+#
+name: Netflix
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 63 9C 00 00
+#
+name: Settings
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 43 BC 00 00

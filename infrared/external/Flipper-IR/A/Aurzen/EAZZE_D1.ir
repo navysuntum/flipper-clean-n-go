@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 5D A2 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 05 FA 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 9E 61 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8C 73 00 00
+#
+name: Volume_dowm
+type: raw
+frequency: 38542
+duty_cycle: 0.330000
+data: 554 4854 5418 -4341 63 1003 127 2059 532 556 532 1660 532 1660 527 1665 532 1665 532 1660 532 1670 516 556 527 1665 532 1660 532 556 532 556 532 556 532 556 532 1660 532 1660 532 550 532 550 532 1660 527 1675 516 1665 532 1660 532 550 532 40662 8884 2214 544 200000
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 86 79 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 85 7A 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 45 BA 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 98 67 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C5 3A 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D2 2D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C1 3E 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CE 31 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 99 66 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CA 35 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DC 23 00 00
+#
+name: Focus
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DA 25 00 00

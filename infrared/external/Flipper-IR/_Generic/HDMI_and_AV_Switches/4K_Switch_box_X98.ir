@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 01 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 04 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 05 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 46 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 08 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 09 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4A 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0C 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0D 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4E 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 41 00 00 00
+#
+name: Volume_up
+type: raw
+frequency: 38018
+duty_cycle: 0.330000
+data: 8954 2251 559 95835 8964 2257 559 95830 8938 2283 559 95835 8970 2256 549 200000
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 4C 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: Back
+type: raw
+frequency: 38105
+duty_cycle: 0.330000
+data: 8954 2256 559 95835 8964 2252 559 95830 8964 2252 559 95830 8964 2257 559 95841 8964 2252 559 95835 8964 2252 559 95830 8964 2252 559 95830 8964 2268 543 95814 8975 2251 564 95846 8948 2257 559 95830 8964 2252 559 95819 8964 2252 559 95814 8959 2251 559 95825 8959 2257 559 95819 8964 2252 559 95830 8964 2252 554 95819 8964 2252 559 95814 8964 2252 559 95814 8959 2257 559 95819 8964 2257 549 200000
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1A 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 50 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 13 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 51 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 34143
+duty_cycle: 0.330000
+data: 6612 6833 564 1670 559 609 516 598 532 598 538 592 292 833 164 988 1162 83942 8970 2251 549 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 40 00 00 00
+#
+name: Button
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 52 00 00 00
+#
+name: Backspace
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 42 00 00 00
+#
+name: FFD
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 54 00 00 00
+#
+name: Rev
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 55 00 00 00
+#
+name: Settings
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 43 00 00 00

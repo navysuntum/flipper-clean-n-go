@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 05 FA 00 00
+#
+name: Input1
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 05 FA 00 00
+#
+name: Input2
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 08 F7 00 00
+#
+name: Input3
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 09 F6 00 00
+#
+name: Input4
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 0A F5 00 00
+#
+name: Input5
+type: parsed
+protocol: NECext
+address: 02 FF 00 00
+command: 0D F2 00 00

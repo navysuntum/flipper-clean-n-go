@@ -1,0 +1,182 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8D 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8E 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 83 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8A 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8B 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 86 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 89 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 88 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 87 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8F 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8C 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 88 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C7 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C9 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C5 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C8 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C6 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 81 00 00 00
+#
+name: Blank_video
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8A 00 00 00
+#
+name: DVI-D_YPbPr
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 87 00 00 00
+#
+name: Freeze
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8B 00 00 00
+#
+name: Hdmi
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 86 00 00 00
+#
+name: KeyStone_+
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 85 00 00 00
+#
+name: KeyStone_-
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 84 00 00 00
+#
+name: Look
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 89 00 00 00
+#
+name: Re-sync
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C4 00 00 00
+#
+name: S-video
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 83 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C3 00 00 00
+#
+name: Vga
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8E 00 00 00
+#
+name: Video
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8D 00 00 00

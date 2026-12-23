@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: 1E E1 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: D2 08 00 00
+command: 0D F2 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: 9E 61 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: 9E 61 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: 9E 61 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: 90 6F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 05 FA 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: 8F 70 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 02 FD 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: 9B 64 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: 9D 62 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: 9E 61 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: 9C 63 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: 9A 65 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 04 FB 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 04 FB 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: 1E E1 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 5D A2 00 00
+#
+name: Surround_Toggle
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 9B 64 00 00
+#
+name: Test_tone
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 9A 65 00 00

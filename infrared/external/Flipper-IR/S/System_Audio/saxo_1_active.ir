@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 0D F2 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 12 ED 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 07 F8 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 05 FA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 02 FD 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 02 FD 00 00
+#
+name: Bt_pair
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 15 EA 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 0D F2 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 0C F3 00 00
+#
+name: Input_optical1
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 0F F0 00 00
+#
+name: Input_optical2
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 0E F1 00 00
+#
+name: Input_rca
+type: parsed
+protocol: NECext
+address: 08 F6 00 00
+command: 08 F7 00 00

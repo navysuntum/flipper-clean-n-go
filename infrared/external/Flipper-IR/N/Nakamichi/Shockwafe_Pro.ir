@@ -1,0 +1,410 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 02 01 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 06 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 06 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 06 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 03 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 05 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 04 00 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 06 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 06 00 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 01 01 00 00
+#
+name: Bt_pairing
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 11 00 00 00
+#
+name: Center_vol01
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0E 01 00 00
+#
+name: Center_vol08
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0E 08 00 00
+#
+name: Center_vol10
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0E 0A 00 00
+#
+name: Center_vol2
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0E 02 00 00
+#
+name: Center_vol3
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0E 03 00 00
+#
+name: Center_vol4
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0E 04 00 00
+#
+name: Center_vol5
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0E 05 00 00
+#
+name: Center_vol6
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0E 06 00 00
+#
+name: Center_vol7
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0E 07 00 00
+#
+name: Center_vol9
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0E 09 00 00
+#
+name: Center_voloo
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0E 00 00 00
+#
+name: Demo
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 13 00 00 00
+#
+name: Eq_action
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 14 00 00 00
+#
+name: Eq_bass_boost
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 17 01 00 00
+#
+name: Eq_dolby
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 14 03 00 00
+#
+name: Eq_drama
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 14 01 00 00
+#
+name: Eq_dts
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 14 02 00 00
+#
+name: Eq_game
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 18 00 00 00
+#
+name: Eq_news
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 16 05 00 00
+#
+name: Eq_sports
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 15 00 00 00
+#
+name: Eq_sub_low
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 19 01 00 00
+#
+name: Eq_sub_off
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 19 02 00 00
+#
+name: Eq_sw_music
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 17 00 00 00
+#
+name: Eq_tv
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 16 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 02 04 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 02 05 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 02 01 00 00
+#
+name: Input_hdmi3
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 02 02 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 02 03 00 00
+#
+name: Input_tv_hdmi1
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 02 00 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 02 06 00 00
+#
+name: Rear_balance
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0C 01 00 00
+#
+name: Rear_balance-
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0C 00 00 00
+#
+name: Rear_vol100
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0B 00 00 00
+#
+name: Rear_vol101
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0B 01 00 00
+#
+name: Rear_vol102
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0B 02 00 00
+#
+name: Rear_vol103
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0B 03 00 00
+#
+name: Rear_vol104
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0B 04 00 00
+#
+name: Rear_vol105
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0B 05 00 00
+#
+name: Rear_vol106
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0B 06 00 00
+#
+name: Rear_vol107
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0B 07 00 00
+#
+name: Rear_vol108
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0B 08 00 00
+#
+name: Rear_vol109
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0B 09 00 00
+#
+name: Rear_vol110
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0B 0A 00 00
+#
+name: Sub_woofer_vol100
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0A 00 00 00
+#
+name: Sub_woofer_vol101
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0A 01 00 00
+#
+name: Sub_woofer_vol102
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0A 02 00 00
+#
+name: Sub_woofer_vol103
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0A 03 00 00
+#
+name: Sub_woofer_vol104
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0A 03 00 00
+#
+name: Sub_woofer_vol105
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0A 05 00 00
+#
+name: Sub_woofer_vol106
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0A 06 00 00
+#
+name: Sub_woofer_vol107
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0A 07 00 00
+#
+name: Sub_woofer_vol108
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0A 08 00 00
+#
+name: Sub_woofer_vol109
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0A 09 00 00
+#
+name: Sub_woofer_vol110
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0A 0A 00 00
+#
+name: Surround_off
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0D 01 00 00
+#
+name: Surround_on
+type: parsed
+protocol: NECext
+address: FF 88 00 00
+command: 0D 00 00 00

@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: CE 31 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: CD 32 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: 8E 71 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: 90 6F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: 8F 70 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: CD 32 00 00
+#
+name: Bal
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: 91 6E 00 00
+#
+name: Co1
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: 8D 72 00 00
+#
+name: Co2
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: D2 2D 00 00
+#
+name: Dim
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: CC 33 00 00
+#
+name: FILTERS
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: CF 30 00 00
+#
+name: Hdmi_arc
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: 92 6D 00 00
+#
+name: OPT1
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: D0 2F 00 00
+#
+name: OPT2
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: D1 2E 00 00
+#
+name: Rca
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: D3 2C 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 18 FF 00 00
+command: 93 6C 00 00

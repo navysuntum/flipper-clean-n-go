@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 54 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 47 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 09 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 05 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 01 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 43 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1D 00 00 00
+#
+name: Beleuchtung
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 08 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 20 00 00 00
+#
+name: Input_bt
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1F 00 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 24 00 00 00
+#
+name: Input_opt
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 23 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4E 00 00 00
+#
+name: Input_USB
+type: raw
+frequency: 21020
+duty_cycle: 0.330000
+data: 8986 4507 564 572 559 1707 559 571 559 571 564 572 564 572 564 582 543 571 559 1707 559 571 244 2028 111 78769 8420 2870 11290 200000
+#
+name: Preset_game
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 28 00 00 00
+#
+name: Preset_Movie
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 40 00 00 00
+#
+name: Preset_Music
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 48 00 00 00
+#
+name: Preset_Night
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 21 00 00 00
+#
+name: Preset_Normal
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0E 00 00 00
+#
+name: Preset_Voice+
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 25 00 00 00
+#
+name: Sub_Minus
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 57 00 00 00
+#
+name: Sub_Plus
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 17 00 00 00

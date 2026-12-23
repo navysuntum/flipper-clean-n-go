@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 98 6F 00 00
+command: 19 E6 00 00
+#
+name: Delay
+type: raw
+frequency: 38417
+duty_cycle: 0.330000
+data: 565 1701 549 587 554 582 549 1707 554 1707 554 1702 549 1707 554 1707 554 582 554 1707 554 1707 554 582 554 587 554 1702 549 587 554 1707 554 1702 549 587 554 582 549 587 554 1702 549 587 554 1707 554 582 554 582 554 1702 549 1707 554 1707 554 38528 9040 2272 549 96256 9040 2272 549 96261 9040 2272 549 96240 9034 2278 554 96246 9040 2272 549 200000
+#
+name: Eco
+type: parsed
+protocol: NECext
+address: 98 6F 00 00
+command: 03 FC 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 98 6F 00 00
+command: 08 F7 00 00
+#
+name: Speed
+type: parsed
+protocol: NECext
+address: 98 6F 00 00
+command: 04 FB 00 00
+#
+name: Temperature_dowm
+type: parsed
+protocol: NECext
+address: 98 6F 00 00
+command: 09 F6 00 00
+#
+name: Temperature_Up
+type: parsed
+protocol: NECext
+address: 98 6F 00 00
+command: 05 FA 00 00

@@ -1,0 +1,266 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: C0 3F 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: C8 37 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: C7 38 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: C9 36 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 42 3D 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 7C 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 7B 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: C8 37 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: CA 35 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 2C 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 2D 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: CB 34 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 2B 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: A3 DC 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 42 3D 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 42 3D 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: C9 36 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 6F 10 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 6F 10 00 00
+#
+name: HDMI_OUT_2_ON
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: 21 5E 00 00
+#
+name: Input_Av5
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 88 F7 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: C6 39 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 9E E1 00 00
+#
+name: HDMI_Out_1_OFF
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: B0 CF 00 00
+#
+name: HDMI_out_1_On
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: 20 5F 00 00
+#
+name: HDMI_Out_2_OFF
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: B1 CE 00 00
+#
+name: Input_av1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 84 FB 00 00
+#
+name: Input_av2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 85 FA 00 00
+#
+name: Input_av3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 86 F9 00 00
+#
+name: Input_av4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 87 F8 00 00
+#
+name: Input_av6
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 89 F6 00 00
+#
+name: Input_av7
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 8A F5 00 00
+#
+name: Input_v-aux
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 7D 00 00 00
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 80 FF 00 00
+#
+name: Option
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 6E 11 00 00
+#
+name: Pop_up
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: A7 D8 00 00
+#
+name: Preset_next
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: CD 32 00 00
+#
+name: Preset_Prev
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: CC 33 00 00
+#
+name: Scene_Bd_Dvd
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 18 67 00 00
+#
+name: Scene_net
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 1A 65 00 00
+#
+name: Scene_radio
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 1B 64 00 00
+#
+name: Scene_tv
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 19 66 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 41 3E 00 00
+#
+name: Sleep
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 33 00 00 00

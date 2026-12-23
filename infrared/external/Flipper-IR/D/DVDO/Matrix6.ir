@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 97 68 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 98 67 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 98 67 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 93 6C 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 98 67 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 80 7F 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 81 7E 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 97 68 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 94 6B 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 92 6D 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 97 68 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 96 69 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 98 67 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 95 6A 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 94 6B 00 00
+#
+name: Zone1-1
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 86 79 00 00
+#
+name: Zone1-2
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 87 78 00 00
+#
+name: Zone1-3
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 88 77 00 00
+#
+name: Zone1-4
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 89 76 00 00
+#
+name: Zone1-5
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 8A 75 00 00
+#
+name: Zone1-6
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: 8B 74 00 00
+#
+name: Zone2-1
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: A6 59 00 00
+#
+name: Zone2-2
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: A7 58 00 00
+#
+name: Zone2-3
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: A8 57 00 00
+#
+name: Zone2-4
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: A9 56 00 00
+#
+name: Zone2-5
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: AA 55 00 00
+#
+name: Zone2-6
+type: parsed
+protocol: NECext
+address: 84 20 00 00
+command: AB 54 00 00

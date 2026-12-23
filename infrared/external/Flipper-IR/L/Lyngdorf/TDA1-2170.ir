@@ -1,0 +1,302 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0E 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 33 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 19 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 19 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 19 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 30 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 08 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 07 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 06 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 00 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 81 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 80 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 31 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 10 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 13 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 32 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 16 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0B 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0C 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 19 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0D 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0F 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0F 00 00 00
+#
+name: Input_analog
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0E 00 00 00
+#
+name: Input_Analog_4Rca_Hd
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 9D 00 00 00
+#
+name: Input_Analog1_Rca
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 9E 00 00 00
+#
+name: Input_Analog2_Rca
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 9F 00 00 00
+#
+name: Input_Analog3_Rca_Hd
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: A0 00 00 00
+#
+name: Input_Analog5_RcaHd
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: A1 00 00 00
+#
+name: Input_Analog6_Xlr
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: A2 00 00 00
+#
+name: Input_digital
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 1F 00 00 00
+#
+name: Input_Digital_10_Hdmi
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 9A 00 00 00
+#
+name: Input_Digital1_Coaxial
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 91 00 00 00
+#
+name: Input_Digital12_Hdmi_Arc
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 9C 00 00 00
+#
+name: Input_Digital2_Coaxial
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 92 00 00 00
+#
+name: Input_Digital3_Optical
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 93 00 00 00
+#
+name: Input_Digital4_Optical
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 94 00 00 00
+#
+name: Input_Digital5_Optical
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 95 00 00 00
+#
+name: Input_Digital6_Optical
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 96 00 00 00
+#
+name: Input_Digital7_Usb
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 97 00 00 00
+#
+name: Input_Digital8_Hdmi
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 98 00 00 00
+#
+name: Input_Digital9_Hdmi
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 99 00 00 00
+#
+name: InputDigital11_Hdmi
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 9B 00 00 00

@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 43 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 57 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 5F 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 6B 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 47 00 00
+#
+name: Record_mute
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 4F 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 6B 00 00
+#
+name: Counter_reset
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 3F 00 00
+#
+name: Monitor_Source_Tape
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 23 00 00
+#
+name: Review
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 4B 00 00
+#
+name: Zero_return
+type: parsed
+protocol: NECext
+address: 73 80 00 00
+command: F1 6F 00 00

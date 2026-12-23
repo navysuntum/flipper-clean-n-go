@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C5 3A 00 00
+#
+name: DPL
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DC 23 00 00

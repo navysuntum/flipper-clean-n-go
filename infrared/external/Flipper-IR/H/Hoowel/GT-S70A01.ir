@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 40 00 00 00
+#
+name: Channel_down
+type: raw
+frequency: 38075
+duty_cycle: 0.330000
+data: 186 918 496 602 490 1728 522 1707 522 1707 522 1707 522 1707 522 582 522 1707 528 1706 522 1707 522 582 522 576 522 1707 522 576 522 576 528 576 522 582 522 576 522 1707 522 1707 528 576 522 1707 528 1706 522 1707 522 1707 522 40859 8949 2261 522 96379 2202 200000
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 41 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 53 00 00 00
+#
+name: Channel_up
+type: raw
+frequency: 38910
+duty_cycle: 0.330000
+data: 554 582 522 576 522 576 528 576 522 582 517 1707 528 576 522 582 522 1707 522 1707 522 1707 522 1707 528 1706 522 576 522 1707 522 1707 522 582 522 1707 528 576 522 582 522 576 522 576 522 582 522 576 522 1707 522 582 522 1707 522 1707 522 1707 522 1707 522 1707 522 1707 522 40859 8949 2256 522 96379 8949 2256 522 96379 8954 2256 522 200000
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 03 00 00 00
+#
+name: Menu
+type: raw
+frequency: 36890
+duty_cycle: 0.330000
+data: 602 1627 138 944 261 837 522 1707 522 582 522 1707 522 582 522 576 522 576 528 1706 522 1707 522 582 522 1707 512 40864 8949 2256 522 200000
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0F 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 06 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 4D 00 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 29132
+duty_cycle: 0.330000
+data: 602 12870 501 581 522 576 522 576 528 576 522 582 522 1707 522 582 522 576 522 1707 522 1707 522 1707 522 1707 522 1707 528 576 522 1707 522 1707 522 1707 522 1707 522 576 522 1707 389 709 186 918 128 2101 133 997 53 1045 21 1077 1098 1136 2234 200000
+#
+name: Ok
+type: raw
+frequency: 39000
+duty_cycle: 0.330000
+data: 560 576 522 576 522 582 522 576 522 576 528 1701 522 576 528 576 522 1707 522 1707 522 1707 522 1707 522 1707 522 582 522 1707 522 1707 522 576 522 1707 522 576 522 1707 522 576 528 576 522 1707 522 576 522 1707 522 576 522 1707 522 576 528 1706 522 1707 522 582 522 1707 522 40864 8949 2256 522 96379 8949 2256 522 200000
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 49 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 47 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 52 00 00 00
+#
+name: Netflix
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 30 00 00 00
+#
+name: PRIME
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 33 00 00 00
+#
+name: Tv
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 1C 00 00 00
+#
+name: YouYube
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 31 00 00 00

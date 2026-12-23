@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 39 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 38 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 34 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 32 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 33 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 15 00 00 00
+#
+name: Display_CD
+type: raw
+frequency: 24189
+duty_cycle: 0.330000
+data: 1943 619 458 619 457 619 457 619 962 619 967 619 461 619 460 619 966 619 967 619 966 619 966 619 458 24887 1942 618 453 618 453 618 454 618 912 618 921 618 452 618 452 618 939 618 958 618 920 618 938 618 447 24888 1923 619 455 619 457 619 459 619 973 619 985 619 472 619 472 619 999 620 1009 620 1017 620 1024 620 489 200000
+#
+name: DISPLAY_MD
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 18 00 00 00
+#
+name: Forward_MD
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 2C 00 00 00
+#
+name: Next_track
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 31 00 00 00
+#
+name: Next_Track_MD
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 21 00 00 00
+#
+name: Pause_MD
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 29 00 00 00
+#
+name: Play_MD
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 2A 00 00 00
+#
+name: Previous_track
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 30 00 00 00
+#
+name: Previous_Track_MD
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 20 00 00 00
+#
+name: Revers_MD
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 2B 00 00 00
+#
+name: Stop_MD
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 28 00 00 00

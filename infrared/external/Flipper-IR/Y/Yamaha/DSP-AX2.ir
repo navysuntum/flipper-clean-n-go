@@ -1,0 +1,188 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1E 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1D 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: 6_1_Sound
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 97 00 00 00
+#
+name: CABLE_Audio-Eingang
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: C0 00 00 00
+#
+name: CD_Audio-Eingang
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 15 00 00 00
+#
+name: CD-R_Audio-Eingang
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 19 00 00 00
+#
+name: Church_Sound
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8A 00 00 00
+#
+name: Concert_Sound
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8F 00 00 00
+#
+name: DTS_Suround_Sound
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 93 00 00 00
+#
+name: DTV_Audio-Eingang
+type: raw
+frequency: 27688
+duty_cycle: 0.330000
+data: 202 11008 48 96277 2314 107 2421 6315 512 95802
+#
+name: DVD_Audio-Eingang
+type: raw
+frequency: 38400
+duty_cycle: 0.330000
+data: 880 101 901 11568 490 598 490 1744 517 597 490 1744 517 1739 490 1712 517 1717 517 597 517 1717 517 597 517 1717 517 597 517 597 522 598 517 597 517 1717 517 1739 490 598 517 597 517 597 522 598 517 597 522 1718 517 1717 522 598 517 1717 522 1712 522 1718 517 1717 501 1712 517 597 522 598 517 39893 8858 2283 517 95808
+#
+name: Effect
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 56 00 00 00
+#
+name: Entertainment_Sound
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8E 00 00 00
+#
+name: Hall_1_Sound
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 88 00 00 00
+#
+name: Hall_2_Sound
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 89 00 00 00
+#
+name: Jazz_Sound
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8B 00 00 00
+#
+name: lauter
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: leiser
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Movie_1_Sound
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 91 00 00 00
+#
+name: Movie_2_Sound
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 92 00 00 00
+#
+name: PHONO_Audio-Eingang
+type: raw
+frequency: 37758
+duty_cycle: 0.330000
+data: 8922 2288 522 95803 8869 2283 522 95808 8869 2283 538 95787 8869 2288 517 95808 8864 2288 522 95803 8869 2283 501 95808 8869 2283 517 95808 8869 2283 517 95808 2442 8726 250 96043 4874 107 4981 1195 522 95808 8869 2283 501 95824 8869 2288 517 95808 8869 2288 522 95803 2629 8528 202 203627
+#
+name: Rock_Sound
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8C 00 00 00
+#
+name: SAT_Audio-Eingang
+type: raw
+frequency: 37327
+duty_cycle: 0.330000
+data: 112 1040 234 1979 522 1712 517 1717 522 1712 517 597 522 1712 517 597 522 1712 517 597 522 598 517 597 517 597 522 1712 522 598 522 1712 522 598 522 1712 522 598 522 592 517 1733 485 1712 522 1712 517 597 522 1712 517 597 522 1712 517 1717 522 592 517 597 522 39899 8864 2288 522 95808
+#
+name: Stadium_Sound
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8D 00 00 00
+#
+name: TAPE_Audio-Eingang
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 18 00 00 00
+#
+name: Theater_Sound
+type: raw
+frequency: 39466
+duty_cycle: 0.330000
+data: 1669 11787 394 704 282 1952 469 651 336 1898 522 1712 517 1717 522 1712 522 598 517 1717 522 598 522 1712 522 598 522 592 517 597 522 598 517 1717 522 598 517 597 517 597 522 598 517 1717 522 598 517 597 517 1717 517 1717 522 1712 522 1712 490 1744 389 725 229 2005 261 1973 186 912 154 40262 1162 9990 256 96069
+#
+name: TUNER_Audio-Eingang
+type: raw
+frequency: 38489
+duty_cycle: 0.330000
+data: 160 986 37 1040 90 2134 517 597 522 1712 517 1717 522 1712 522 39894
+#
+name: V-AUX_Audio_Eingang
+type: raw
+frequency: 38208
+duty_cycle: 0.330000
+data: 8933 2288 517 95808 8869 2283 512 95808 8869 2288 517 95808 8869 2283 522 95808 8869 2283 517 95808 8869 2288 522 95803 8869 2293 485 95808 8869 2283 517 95808 8864 2288 522 95808 8869 2283 517 95808 8869 2288 522 95803 8869 2283 522 95808 8869 2288 522 95803 8869 2283 522 95808 8869 2299 485 95808 8869 2283 517 95808 8869 2288 522 95803 8880 2288 522 95803 8869 2283 522 95803 8842 2310 522 95808 1114 102 1216 8730 149 96144 8864 2288 522 95808 8869 2283 517 95803 8869 2288 522 95803 8864 2288 522 310816
+#
+name: VCR1_Audio-Eingang
+type: raw
+frequency: 16940
+duty_cycle: 0.330000
+data: 96373 11152 117 11051 11168 85130 378 10790 485 95808 8869 2283 522 261430
+#
+name: VCR2_Audio-Eingang
+type: raw
+frequency: 38591
+duty_cycle: 0.330000
+data: 1141 10064 309 96021 8858 2283 517 95808 8869 2283 522 95808 8869 2288 522 95808 8869 2288 517 95813 8869 2283 517 281333

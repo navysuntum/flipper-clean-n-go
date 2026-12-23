@@ -1,0 +1,218 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 14 EB 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 0F F0 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 0F F0 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 12 ED 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 17 E8 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 15 EA 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 11 EE 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 1B E4 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 19 E6 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 0D F2 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 1F E0 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 1D E2 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 09 F6 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 1E E1 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 0A F5 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 0E F1 00 00
+#
+name: Channel_down
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 946 885 917 856 946 831 1807 856 921 856 916 1747 1807 1743 921 885 917 856 921 856 916 860 916 93000
+#
+name: Volume_down
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 975 836 900 885 900 860 1816 835 922 884 900 864 921 860 925 1776 1795 856 954 831 925 1731 946 93000
+#
+name: Mute
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 950 856 1795 1776 1795 856 954 831 925 860 900 885 925 831 929 1751 950 831 1820 1751 954 91930 925 856 1795 1776 1795 856 954 831 950 835 925 860 925 856 904 1776 925 856 1795 1755 921 93000
+#
+name: Channel_up
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 921 856 916 860 946 856 1807 856 921 856 917 1747 1832 1718 917 860 917 856 946 860 1807 93000
+#
+name: Volume_up
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 950 860 925 860 925 856 1795 856 929 856 929 856 900 885 900 1776 1791 860 925 861 925 856 929 93000
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 0F F0 00 00
+#
+name: Power
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 925 860 925 860 925 860 1791 860 925 860 925 860 921 860 900 885 900 1780 896 885 1791 860 925 92854 921 885 900 860 950 835 1790 885 900 885 900 860 925 860 921 864 921 1755 925 860 1790 885 900 93000
+#
+name: Power_toggle
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 925 885 896 860 925 860 1791 885 900 860 950 831 929 856 925 860 925 1752 925 860 1816 835 925 93000
+#
+name: Band_next
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 950 860 900 885 925 860 1815 835 950 831 900 1780 925 856 1790 1780 900 860 1791 1776 925 91964 920 856 925 860 925 860 1791 860 925 860 925 1751 926 859 1816 1756 896 885 1791 1755 921 93000
+#
+name: Input_Aux
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 925 860 1841 1727 1790 889 896 860 950 835 925 860 925 856 900 885 900 1780 1792 855 925 92851 950 860 1790 1780 1791 860 896 889 925 856 900 860 925 860 925 860 925 1751 1791 884 925 93000
+#
+name: Input_cd
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 900 885 1820 1727 1787 889 896 864 921 860 925 860 925 860 925 860 896 885 900 885 900 1776 900 93000
+#
+name: Input_tape
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 925 860 1790 1780 1790 860 925 860 921 860 929 855 900 885 900 885 925 1751 1790 1755 925 91979 900 889 1790 1751 1790 889 896 889 896 860 925 860 925 860 921 864 950 1726 1791 1776 900 93000
+#
+name: Input_tape_mon
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 900 860 1795 1776 1816 835 925 860 921 864 896 889 921 860 896 889 896 889 925 831 925 860 925 93000
+#
+name: Input_Tuner
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 954 856 1794 1776 1795 856 929 856 924 860 900 885 900 885 925 831 929 856 925 1751 1819 92852 921 889 1791 1751 1791 885 900 860 950 835 921 861 928 856 925 860 900 885 900 1776 1795 93000
+#
+name: Input_video
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 945 860 1791 1780 1791 860 925 860 921 860 925 860 900 885 900 885 896 860 925 1781 895 864 946 93000
+#
+name: Memory
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 942 860 917 856 921 856 1861 831 892 881 921 1747 917 856 1832 1719 1807 860 917 1772 946 93000
+#
+name: Preset_next
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 941 860 1807 1743 1803 860 917 885 945 1718 921 856 1832 831 917 860 916 856 892 1772 917 89783 913 860 1807 1743 1836 856 917 860 917 1747 917 856 1808 856 917 860 917 856 921 1743 946 93000
+#
+name: Preset_Prev
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 946 855 1807 1743 1836 856 917 860 917 1743 921 856 1832 831 917 860 917 856 921 857 945 90642 917 856 1832 1747 1808 856 917 860 917 1743 946 831 1832 831 917 860 917 885 917 860 917 93000
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 84 4D 00 00
+command: 1A E5 00 00
+#
+name: Store
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 970 831 1828 1723 1803 860 917 885 917 1747 1804 1747 942 831 1808 860 942 1718 917 93000

@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: raw
+frequency: 38176
+duty_cycle: 0.330000
+data: 4533 4512 522 1702 522 1707 522 1707 522 592 522 592 522 592 522 592 522 603 506 1707 522 1707 522 1707 522 587 517 592 522 587 522 587 522 587 522 1702 522 1702 522 1702 522 1707 522 592 522 592 522 592 469 645 154 592 522 592 522 1707 522 592 517 1707 522 1702 522 1702 522 1707 522 46864
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 07 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 02 00 00 00

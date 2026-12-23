@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: FE 01 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 1A E5 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 58 A7 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 55 AA 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 57 A8 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 80 7F 00 00
+#
+name: Home
+type: raw
+frequency: 38324
+duty_cycle: 0.330000
+data: 532 566 559 571 564 566 559 1702 564 1697 564 566 564 1702 564 566 559 1702 564 1697 559 1702 549 200000
+#
+name: Back
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 30 CF 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 20 DF 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 60 9F 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: E0 1F 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 38182
+duty_cycle: 0.330000
+data: 559 566 564 1702 564 566 559 1702 559 1702 564 1702 564 566 564 1702 564 566 559 571 564 566 559 571 564 566 559 1702 559 566 570 1691 559 571 564 566 559 571 564 566 559 571 564 1697 559 571 564 1702 564 1697 559 1702 564 1702 564 1697 559 1702 559 571 564 1697 559 571 564 40950 9034 4518 564 566 559 1702 564 566 559 1702 559 1702 564 1697 559 571 564 1697 559 571 564 566 559 571 564 566 559 571 564 1697 559 571 564 1697 564 566 559 566 564 566 559 566 559 571 564 1702 564 566 564 1702 564 1697 559 1702 564 1702 564 1697 559 1702 564 566 559 1702 559 571 554 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: C0 3F 00 00
+#
+name: change_monitor_left
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 68 97 00 00
+#
+name: change_monitor_right
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 69 96 00 00
+#
+name: Full_screen
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 21 DE 00 00
+#
+name: launch_KODI
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: B3 4C 00 00
+#
+name: OSD_side_menu
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 06 F9 00 00
+#
+name: start_menu
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 0E F1 00 00
+#
+name: subtitles_on_off
+type: parsed
+protocol: NECext
+address: BA A0 00 00
+command: 83 7C 00 00

@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 97 68 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 9E 61 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 9D 62 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 9F 60 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 97 68 00 00
+#
+name: Input_line1_2
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 94 6B 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 9A 65 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 96 69 00 00

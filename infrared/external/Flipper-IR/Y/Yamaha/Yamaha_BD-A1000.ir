@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 82 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 83 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 85 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B7 00 00 00
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: EB 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: EC 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: EA 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: E9 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 87 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 86 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: CF 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B3 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B6 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: CF 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B5 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B4 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 80 00 00 00
+#
+name: Last
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 86 00 00 00
+#
+name: Next
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: BA 00 00 00
+#
+name: Page_down
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: BA 00 00 00
+#
+name: Page_up
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B9 00 00 00
+#
+name: Previous
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B9 00 00 00
+#
+name: Selection
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B8 00 00 00

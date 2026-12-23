@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 05 00 00 00
+#
+name: In_Out_Mode
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 11 00 00 00
+#
+name: Master
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 19 00 00 00
+#
+name: Multi_Zone_Enable
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 10 00 00 00
+#
+name: Slave
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1F 00 00 00
+#
+name: Zone_1
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 02 00 00 00
+#
+name: Zone_2
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 01 00 00 00
+#
+name: ZONE_3
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 04 00 00 00
+#
+name: Zone_4
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 07 00 00 00
+#
+name: Zone_5
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1B 00 00 00
+#
+name: Zone_6
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 16 00 00 00
+#
+name: Zone_7
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 18 00 00 00
+#
+name: Zone_In_Out_A
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0A 00 00 00
+#
+name: Zone_In_Out_B
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0C 00 00 00

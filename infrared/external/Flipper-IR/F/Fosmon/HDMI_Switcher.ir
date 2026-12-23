@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: FIRE_TV
+type: raw
+frequency: 30660
+duty_cycle: 0.330000
+data: 3376 10186 544 581 549 581 549 581 554 576 549 576 549 581 549 581 549 581 549 1712 554 1707 549 1712 549 1712 554 1707 549 1712 549 1712 554 1707 549 1712 549 581 549 1712 554 576 549 1712 549 581 549 581 554 576 554 576 549 1712 549 581 554 1712 549 581 554 1712 549 1712 554 1712 549 39627 8997 2293 549 96160 9008 2293 549 204336 389 10939 11328 85386 730 10560 101 96603 234 200000
+#
+name: PlayStation_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00
+#
+name: Playstation_5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 52 00 00 00
+#
+name: Retro
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+name: Xbox
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 17 00 00 00

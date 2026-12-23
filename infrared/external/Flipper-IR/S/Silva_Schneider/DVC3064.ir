@@ -1,0 +1,560 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 3A 00 00 00
+#
+name: Play
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 31 00 00 00
+#
+name: Pause
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 38 00 00 00
+#
+name: Record
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 09 00 00 00
+#
+name: Stop
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 39 00 00 00
+#
+name: Exit
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 46 00 00 00
+#
+name: Guide
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 58 00 00 00
+#
+name: 0
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 44 00 00 00
+#
+name: --
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 46 00 00 00
+#
+name: 9
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 43 00 00 00
+#
+name: 8
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 42 00 00 00
+#
+name: 7
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 41 00 00 00
+#
+name: 6
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 40 00 00 00
+#
+name: 5
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 3F 00 00 00
+#
+name: 4
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 3E 00 00 00
+#
+name: 3
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 3D 00 00 00
+#
+name: 2
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 3C 00 00 00
+#
+name: 1
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 3B 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 76 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 75 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 33 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 32 00 00 00
+#
+name: Vcr_rewind
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 02 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 48 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 47 00 00 00
+#
+name: Menu
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 4B 00 00 00
+#
+name: Home
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 67 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 45 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 48 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 5A 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 59 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 47 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 30 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 30 00 00 00
+#
+name: Angle
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 4C 00 00 00
+#
+name: Audio
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 4F 00 00 00
+#
+name: Bookmark
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 61 00 00 00
+#
+name: Eject
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 36 00 00 00
+#
+name: In_out_select
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 4548 4454 559 544 584 1672 584 1648 558 1673 584 544 558 1673 584 1643 613 515 559 1672 584 544 559 544 584 544 613 1618 584 544 584 543 559 1673 584 1648 584 1643 588 1643 588 539 613 515 559 1672 584 1649 582 544 584 519 584 544 608 519 584 1648 584 1643 588 544 584 544 559 1668 613 43912 4551 4451 559 544 609 93000
+#
+name: Input_Aux
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 4547 4430 613 515 584 1647 584 1644 613 1643 588 514 613 1598 634 1643 559 543 613 1622 580 544 585 518 609 544 584 1648 609 494 584 519 609 1644 613 515 588 544 584 539 588 1623 580 1673 613 1618 584 1622 634 1618 613 1643 588 1623 609 1643 589 539 583 519 609 498 605 523 634 490 584 43940 4551 4451 589 518 609 93000
+#
+name: Input_dvd
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: F1 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 56 00 00 00
+#
+name: Input_next2
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 56 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: B1 00 00 00
+#
+name: Input_vcr
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: F1 00 00 00
+#
+name: Input_vcr2
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: F1 00 00 00
+#
+name: Lock
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 3F 00 00 00
+#
+name: Program
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 57 00 00 00
+#
+name: Random
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 51 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 53 00 00 00
+#
+name: Repeat_A-B
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 55 00 00 00
+#
+name: Search
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 62 00 00 00
+#
+name: Setup
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 56 00 00 00
+#
+name: Step
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 38 00 00 00
+#
+name: Title
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 4A 00 00 00
+#
+name: Tv_vcr
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 15 00 00 00
+#
+name: Tv_video
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 15 00 00 00
+#
+name: Vcr_audio
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: C1 00 00 00
+#
+name: Vcr_channel_down
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 89 00 00 00
+#
+name: Vcr_channel_up
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 82 00 00 00
+#
+name: VCR_CIk_Cnt
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 4C 00 00 00
+#
+name: Vcr_clear
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 1F 00 00 00
+#
+name: Vcr_cmskip
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: DD 00 00 00
+#
+name: Vcr_Direction_Down
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 89 00 00 00
+#
+name: Vcr_Direction_Left
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 83 00 00 00
+#
+name: Vcr_Direction_Right
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 90 00 00 00
+#
+name: Vcr_Direction_Up
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 82 00 00 00
+#
+name: Vcr_display
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 4C 00 00 00
+#
+name: Vcr_eject
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 00 00 00 00
+#
+name: VCR_Fastforward
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 03 00 00 00
+#
+name: Vcr_menu
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 16 00 00 00
+#
+name: Vcr_pause
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0B 00 00 00
+#
+name: Vcr_play
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 08 00 00 00
+#
+name: Vcr_power_toggle
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 14 00 00 00
+#
+name: Vcr_random
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: DD 00 00 00
+#
+name: Vcr_repeat
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: B6 00 00 00
+#
+name: VCR_RepeatA-B
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 48 00 00 00
+#
+name: Vcr_search
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 41 00 00 00
+#
+name: Vcr_select
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 8E 00 00 00
+#
+name: Vcr_step
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0B 00 00 00
+#
+name: Vcr_stop
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 01 00 00 00
+#
+name: Vcr0
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 04 00 00 00
+#
+name: Vcr1
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 05 00 00 00
+#
+name: Vcr2
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 06 00 00 00
+#
+name: Vcr3
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 07 00 00 00
+#
+name: Vcr4
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0C 00 00 00
+#
+name: Vcr5
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0D 00 00 00
+#
+name: Vcr6
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0E 00 00 00
+#
+name: Vcr7
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 0F 00 00 00
+#
+name: Vcr8
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 1C 00 00 00
+#
+name: Vcr9
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 1D 00 00 00
+#
+name: Zoom
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 64 00 00 00

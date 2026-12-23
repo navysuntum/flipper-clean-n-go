@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 6C 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 95 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 6D 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 86 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 85 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: C5 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 88 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: C5 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: D2 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: C1 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: CE 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: CA 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: DC 00 00 00

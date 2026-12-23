@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 59 A6 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 1B E4 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 1A E5 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 55 AA 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 54 AB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 0B F4 00 00
+#
+name: Cd
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 4C B3 00 00
+#
+name: Dab
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 4D B2 00 00
+#
+name: Digital
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 86 79 00 00
+#
+name: Internet_radio
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 90 6F 00 00
+#
+name: Phono
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 98 67 00 00

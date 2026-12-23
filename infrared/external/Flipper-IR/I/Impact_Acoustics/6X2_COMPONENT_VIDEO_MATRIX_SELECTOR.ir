@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 12 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 5F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 1F 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 1F 00 00 00
+#
+name: Input_Green1
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 12 00 00 00
+#
+name: Input_Green2
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0A 00 00 00
+#
+name: Input_Green3
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 49 00 00 00
+#
+name: Input_Green4
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 09 00 00 00
+#
+name: Input_Green5
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 42 00 00 00
+#
+name: Input_Green6
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 06 00 00 00
+#
+name: Input_Red1
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 1C 00 00 00
+#
+name: Input_Red2
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 17 00 00 00
+#
+name: Input_Red3
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 05 00 00 00
+#
+name: Input_Red4
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 45 00 00 00
+#
+name: Input_Red5
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 50 00 00 00
+#
+name: Input_Red6
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 46 00 00 00

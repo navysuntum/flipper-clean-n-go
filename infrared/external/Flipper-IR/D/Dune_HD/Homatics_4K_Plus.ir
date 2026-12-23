@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: raw
+frequency: 39076
+duty_cycle: 0.330000
+data: 8992
+#
+name: Channel_up
+type: raw
+frequency: 39213
+duty_cycle: 0.330000
+data: 9008
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 47 00 00 00
+#
+name: Back
+type: raw
+frequency: 39111
+duty_cycle: 0.330000
+data: 8992
+#
+name: Navigate_down
+type: raw
+frequency: 39199
+duty_cycle: 0.330000
+data: 8997
+#
+name: Navigate_right
+type: raw
+frequency: 39183
+duty_cycle: 0.330000
+data: 8992
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 19 00 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 39116
+duty_cycle: 0.330000
+data: 9002
+#
+name: Navigate_up
+type: raw
+frequency: 38852
+duty_cycle: 0.330000
+data: 8981
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 88 00 00 00
+command: 21 00 00 00

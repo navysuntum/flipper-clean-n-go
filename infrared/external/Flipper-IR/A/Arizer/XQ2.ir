@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Fan_High
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 07 00 00 00
+#
+name: Fan_Low
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 09 00 00 00
+#
+name: Fan_Medium
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 04 00 00 00
+#
+name: Fan_off
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 01 00 00 00
+#
+name: Light_control
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1E 00 00 00
+#
+name: Temp_down
+type: raw
+frequency: 37899
+duty_cycle: 0.330000
+data: 564 1654 26 1104 564 1681 564 572 559 1681 559 571 564 572 564 572 564 572 559 1681 559 571 559 1681 559 571 564 1676 564 1676 564 1676 559 1681 559 39819 9039 2262 564 96113 9039 2262 554 200000
+#
+name: Temp_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 05 00 00 00

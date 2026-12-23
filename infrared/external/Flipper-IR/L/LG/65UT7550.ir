@@ -1,0 +1,200 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: raw
+frequency: 21477
+duty_cycle: 0.330000
+data: 6658 4512 471 560 472 561 443 1685 454 562 465 562 472 562 472 562 469 562 466 1685 453 1685 445 561 445 1684 440 1684 473 1684 470 1684 421 1684 453 1684 453 1684 471 560 437 1684 465 561 442 561 446 561 449 561 452 561 455 561 458 1685 458 561 461 1685 452 1685 445 1685 439 1684 454 40116 7937 2393 476 200000
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: B0 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: BA 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 10 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 19 00 00 00
+#
+name: 8
+type: raw
+frequency: 20785
+duty_cycle: 0.330000
+data: 3031 10113 48 17853 49 2188 48 2161 145 2082 289 1897 478 562 478 562 428 562 473 1685 462 1685 456 561 457 561 456 561 455 1685 449 1685 448 1685 448 561 451 561 451 1685 446 1684 445 1684 447 40110 727 107116 8941 2255 552 200000
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 17 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 16 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 15 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 14 00 00 00
+#
+name: 3
+type: raw
+frequency: 20833
+duty_cycle: 0.330000
+data: 48 2161 437 1738 466 1685 454 1684 446 1684 451 560 442 560 441 1684 456 560 438 560 438 560 438 560 439 560 439 1684 454 1684 447 560 452 1683 453 1683 462 1683 413 40105 8476 2256 552 96162 8942 2252 552 96160 8942 2252 551 200000
+#
+name: 2
+type: raw
+frequency: 40826
+duty_cycle: 0.330000
+data: 8328 2257 524 96173 8582 2258 508 96177 8504 2257 552 200000
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 11 00 00 00
+#
+name: Blue
+type: raw
+frequency: 20833
+duty_cycle: 0.330000
+data: 48 1012 97 1012 195 2029 474 40110 6984 3264 193 96508 8720 2257 538 96161 7979 2257 508 96163 8941 2254 552 96160 8932 2254 552 200000
+#
+name: Yellow
+type: raw
+frequency: 23747
+duty_cycle: 0.330000
+data: 7327 4510 506 559 521 559 506 1683 507 559 507 559 508 559 508 559 552 559 537 1682 538 1682 552 558 552 1682 552 1682 552 1681 552 1681 552 1681 552 1681 552 1680 552 557 552 557 552 557 552 1680 552 1680 552 557 552 557 552 557 552 1680 552 1680 552 1680 551 557 552 557 552 1681 552 40101 8615 2256 552 312024 8939 2253 552 96138 8939 2253 552 96137 8939 2254 552 96138 8940 2255 552 200000
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 71 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 72 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 8E 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 8F 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 01 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00
+#
+name: Channel_up
+type: raw
+frequency: 20724
+duty_cycle: 0.330000
+data: 8058 2259 444 96142 8949 2254 552 96140 8939 2252 551 96133 8938 2252 552 96139 8932 2253 552 96137 8487 2257 508 200000
+#
+name: Volume_up
+type: raw
+frequency: 20408
+duty_cycle: 0.330000
+data: 49 1064 243 1949 451 1683 486 559 503 1682 522 1682 524 1681 552 1681 552 1681 552 557 552 1681 552 557 552 557 552 557 552 557 552 557 551 556 552 1680 551 556 552 1679 552 1679 551 1679 552 1678 551 1678 551 1678 552 40094 8941 2256 508 96138 7513 2258 431 200000
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 7C 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 28 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 41 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 06 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 44 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 07 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 40 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00
+#
+name: Settings
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 43 00 00 00

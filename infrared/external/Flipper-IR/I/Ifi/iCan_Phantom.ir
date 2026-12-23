@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1C 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 23 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 22 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 17 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1E 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 25 00 00 00
+#
+name: Ok
+type: raw
+frequency: 38051
+duty_cycle: 0.330000
+data: 8909 4479 543 572 525 572 551 560 548 559 551 572 525 572 551 1679 544 572 525 1692 525 1679 549 1679 551 1692 524 1692 551 1679 545 572 525 1692 524 573 550 559 542 1692 525 572 551 559 1098 572 525 572 551 1679 543 1692 524 572 551 1679 547 1678 551 572 525 1692 551 1678 544 39762 8910 2253 551 200000
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 16 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38041
+duty_cycle: 0.330000
+data: 8885 4493 551 558 545 572 525 572 551 559 550 558 542 572 525 1692 551 558 1098 1692 525 1693 551 1679 543 1692 525 1692 545 558 544 1679 551 1692 525 572 551 1679 544 1692 525 1692 551 558 549 558 551 572 525 572 551 1679 545 558 551 558 544 572 525 1692 525 1679 548 1679 551 39773 8909 2253 550 95757 8929 2252 525 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 15 00 00 00
+#
+name: AC
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 21 00 00 00
+#
+name: ESL
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1A 00 00 00
+#
+name: Gain
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 20 00 00 00
+#
+name: iEMatch
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 27 00 00 00
+#
+name: Impedance
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 28 00 00 00
+#
+name: Tube
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 19 00 00 00
+#
+name: X_Space
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 1F 00 00 00
+#
+name: XBass
+type: parsed
+protocol: NEC
+address: 40 00 00 00
+command: 18 00 00 00

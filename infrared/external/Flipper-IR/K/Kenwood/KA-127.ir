@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: C9 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 07 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 06 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9A 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9B 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9D 00 00 00
+#
+name: Next
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: CF 00 00 00
+#
+name: Previous
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: CE 00 00 00

@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 43 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: 2HR
+type: raw
+frequency: 38148
+duty_cycle: 0.330000
+data: 538 571 564 1692 559 571 564 566 559 566 559 566 559 1723 527 566 559 1691 559 566 559 1691 559 1691 559 1691 559 1691 559 566 559 1691 564 39665 8959 2262 559 95777 8959 2262 559 199249 8964 4508 564 566 564 566 559 566 559 566 559 566 559 571 559 571 564 577 548 1692 564 1692 559 1691 559 1691 559 1691 564 1692 559 1691 559 1691 559 566 559 1702 548 566 559 566 559 1691 559 566 559 1691 559 566 559 1691 564 566 559 1691 564 1692 559 571 570 1680 559 571 559 1691 559 39659 8959 2262 559 95798 8959 2267 559 234902 8954 4512 559 566 559 571 559 571 564 566 559 566 559 566 570 560 564 566 564 1692 559 1691 559 1691 559 1691 559 1691 559 1691 564 1692 564 1692 548 572 564 1692 564 566 564 566 559 566 559 571 559 1691 559 571 559 1691 559 571 564 1692 559 1691 559 1702 548 1692 559 566 559 1691 559 39665 8959 2262 559 95777 8959 2267 549 200000
+#
+name: 4HR
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4A 00 00 00
+#
+name: Fan_On_Off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+name: Fan_Speed_1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Fan_Speed_2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: Fan_Speed_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5A 00 00 00
+#
+name: Light_On_Off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00
+#
+name: Night_light
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00

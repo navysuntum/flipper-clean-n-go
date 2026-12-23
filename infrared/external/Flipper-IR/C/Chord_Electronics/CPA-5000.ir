@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 5F 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 0F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 5B 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 7B 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 77 00 00
+#
+name: Balance_down
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 73 00 00
+#
+name: Balance_up
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 53 00 00
+#
+name: Input_Line_Down
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 77 00 00
+#
+name: Input_Line_Up
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 7B 00 00
+#
+name: Input_line1
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 43 00 00
+#
+name: Input_line2
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 2B 00 00
+#
+name: Input_line3
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 47 00 00
+#
+name: Input_line4
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 27 00 00
+#
+name: Input_line5
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 4B 00 00
+#
+name: Input_tape1
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 3F 00 00
+#
+name: Input_tape2
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 2F 00 00
+#
+name: Input_tape3
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 37 00 00
+#
+name: Input_tape4
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 07 00 00
+#
+name: Input_tape5
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 57 00 00
+#
+name: Main
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 6B 00 00
+#
+name: Op1
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 0B 00 00
+#
+name: Op1_2
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 1B 00 00
+#
+name: Op2
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 3B 00 00
+#
+name: Tape
+type: parsed
+protocol: NECext
+address: 0F 01 00 00
+command: DE 67 00 00

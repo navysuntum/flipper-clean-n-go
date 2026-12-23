@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 15 EA 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 19 E6 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 16 E9 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 1A E5 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 01 FE 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 05 FA 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 00 FF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 02 FD 00 00
+#
+name: Menu
+type: raw
+frequency: 38232
+duty_cycle: 0.330000
+data: 8893 4508 435 563 797 90112 4942 2287 440 95763 8891 2280 549 200000
+#
+name: Back
+type: parsed
+protocol: NECext
+address: D2 04 00 00
+command: 54 AB 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 83 7C 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 43703
+duty_cycle: 0.330000
+data: 7345 4506 471 562 471 1683 487 562 518 562 503 1683 503 562 503 1683 503 1682 504 1682 519 1682 504 562 504 562 504 562 519 562 519 562 504 562 504 1682 504 561 504 1682 519 561 504 561 504 562 519 562 504 1682 504 562 504 1682 490 561 519 1682 519 1682 504 1682 505 1682 519 561 504 42053 8486 4506 549 561 535 1682 548 561 548 561 548 1681 549 561 549 1681 549 1681 548 1681 548 1681 549 560 549 560 549 560 549 560 548 560 549 560 549 1681 549 560 536 1681 549 560 549 560 549 560 549 560 549 1681 549 560 549 1681 549 560 549 1681 549 1680 549 1680 548 1680 549 559 548 200000
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 97 68 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 84 7B 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 82 7D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 04 00 00
+command: CB 34 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 9F 60 00 00
+#
+name: Bd_dvd
+type: parsed
+protocol: NECext
+address: D2 04 00 00
+command: 8C 73 00 00
+#
+name: Cbl_sat
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 0E F1 00 00
+#
+name: Game
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 0D F2 00 00
+#
+name: Tv_cd
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 09 F6 00 00
+#
+name: Vcr_dvr
+type: parsed
+protocol: NECext
+address: D2 03 00 00
+command: 0F F0 00 00

@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Scene-A-Off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 02 00 00 00
+#
+name: Scene-A-On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 03 00 00 00
+#
+name: Scene-B-Off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 00 00 00 00
+#
+name: Scene-B-On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 01 00 00 00
+#
+name: Scene-C-Off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 06 00 00 00
+#
+name: Scene-C-On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 07 00 00 00
+#
+name: Scene-D-Off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 04 00 00 00
+#
+name: Scene-D-On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 05 00 00 00
+#
+name: Scene-E-Off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0A 00 00 00
+#
+name: Scene-E-On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0B 00 00 00
+#
+name: Scene-F-Off
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 08 00 00 00
+#
+name: Scene-F-On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 09 00 00 00
+#
+name: Scene-G-Off
+type: raw
+frequency: 38703
+duty_cycle: 0.330000
+data: 469 6736 1824 4533 554 582 522 614 528 586 554 1728 208 901 128 1013 314 822 261 848 346 1936 368 1888 448 1802 288 848 234 2016 266 2016 234 2022 208 2042 234 902 181 2069 192 2069 208 2048 234 907 261 848 288 848 154 982 240 2016 528 613 448 666 261 880 528 1722 554 1723 213 2021 528 1728 501 40240 1770 134 7104 2282 554 96784
+#
+name: Scene-G-On
+type: raw
+frequency: 10648
+duty_cycle: 0.330000
+data: 170 13435 512 586 522 614 528 586 554 1728 528 586 554 587 528 608 528 581 560 1722 517 1728 528 1722 554 582 528 1722 554 1728 528 1728 528 1722 554 1723 528 1722 528 1728 554 1723 528 581 554 582 528 608 528 586 554 587 528 613 528 586 554 587 528 1722 554 1723 533 1723 549 1707 554 40198 9008 2282 554 96806
+#
+name: Scene-H-Off
+type: raw
+frequency: 38497
+duty_cycle: 0.330000
+data: 9066 4539 533 587 528 608 528 581 554 1723 528 586 554 587 528 613 528 586 554 1723 528 1722 528 1728 554 587 528 1722 554 1723 528 1722 528 1728 554 587 528 613 528 1722 314 1936 421 720 314 827 314 800 261 880 208 2042 208 2069 240 874 234 907 208 2048 208 2069 208 2042 234 2016 234 40523 202 11088 160 97152
+#
+name: Scene-H-On
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0D 00 00 00
+#
+name: Scene-I
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 13 00 00 00
+#
+name: Scene-J
+type: raw
+frequency: 38350
+duty_cycle: 0.330000
+data: 240 293 8533 4533 554 582 549 587 538 576 554 1728 528 586 554 587 549 587 528 581 554 1723 533 1723 549 1707 554 582 549 1701 554 1723 533 1723 549 1707 554 582 549 1701 560 581 554 587 533 1723 549 592 528 581 554 582 549 1701 560 581 554 1702 533 1728 528 581 554 1723 528 1722 554 1702 554 40203 9013 2277 549 96784
+#
+name: Scene-K
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 16 00 00 00
+#
+name: Scene-L
+type: raw
+frequency: 38473
+duty_cycle: 0.330000
+data: 3402 320 186 368 4746 4566 528 581 554 582 528 608 533 1728 517 613 528 586 554 587 528 608 528 1722 533 1723 554 1728 528 586 554 1723 528 1722 533 1723 554 1728 522 1723 549 587 528 1722 549 592 528 1728 549 592 528 581 554 582 528 608 362 1888 528 613 528 1728 522 614 528 1722 528 1722 554 1728 528 40229 5824 640 2522 2278 554 96806

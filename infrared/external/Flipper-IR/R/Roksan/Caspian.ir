@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 09 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 1C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 11 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 0E 00 00 00
+#
+name: Input_left
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 12 00 00 00
+#
+name: Input_right
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 0A 00 00 00
+#
+name: Ops_2_Ch
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 0F 00 00 00
+#
+name: OPS_5_1
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: A0 00 00 00
+#
+name: Ops_HLC_Dinamics
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 60 00 00 00
+#
+name: OPS_Pro_Logic
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: E0 00 00 00
+#
+name: Setup_DAC
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 0C 00 00 00
+#
+name: Setup_Delay
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 20 00 00 00
+#
+name: Setup_Level_Trim
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 14 00 00 00
+#
+name: Setup_Test_Tone
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: Setup_Trim_+
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 13 00 00 00
+#
+name: Setup_Trim_-
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 0B 00 00 00

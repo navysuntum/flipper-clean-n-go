@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 95 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 92 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 92 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 8F 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 8F 00 00 00
+#
+name: Clean_Wave
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 9F 00 00 00
+#
+name: Multi_Wave
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 96 00 00 00
+#
+name: Z1_Power_off
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A1 00 00 00
+#
+name: Z1_Power_On
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A0 00 00 00
+#
+name: Z2_Power_Off
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A3 00 00 00
+#
+name: Z2_Power_On
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A2 00 00 00
+#
+name: Z3_Power_Off
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A5 00 00 00
+#
+name: Z3_Power_On
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A4 00 00 00
+#
+name: Z4_Power_Off
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A7 00 00 00
+#
+name: Z4_power_On
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A6 00 00 00
+#
+name: Z5_Power_Off
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A9 00 00 00
+#
+name: Z5_Power_On
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: A8 00 00 00

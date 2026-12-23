@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 5A 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 1A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 19 00 00 00
+#
+name: Record
+type: parsed
+protocol: SIRC15
+address: B9 00 00 00
+command: 19 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 18 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 1C 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 1B 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 18 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 14 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 14 00 00 00
+#
+name: Memory_next
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2489 534 666 534 637 563 1240 538 1260 542 653 543 1260 563 637 538 686 513 1260 563 662 513 1285 518 1281 518 1256 543 682 538 637 563 637 539 1284 538 1235 588 1239 538 1260 11937 2464 538 662 538 657 543 1260 538 1260 563 662 538 1235 542 683 538 662 535 1239 542 658 563 1235 563 1235 542 1260 538 657 543 682 518 658 563 1235 543 1256 543 1260 538 1260 11937 2465 538 662 563 686 534 1239 538 1260 543 658 538 1260 542 658 538 662 538 1260 538 662 538 1260 538 1260 563 1264 513 687 513 657 542 658 563 1235 542 1256 563 1239 563 1235 93000
+#
+name: Memory_play
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2461 543 682 518 1256 543 657 588 1239 559 662 518 1285 514 658 538 687 513 1260 543 683 513 1260 543 1256 543 1260 559 637 543 683 517 683 539 1234 542 1281 538 1239 538 1260 11938 2490 514 657 543 1285 513 658 538 1285 538 637 563 1235 542 658 563 687 513 1285 513 687 513 1260 542 1281 518 1285 514 682 518 658 543 682 513 1260 563 1260 517 1260 538 1260 11938 2465 538 683 518 1285 514 657 543 1256 543 657 563 1239 539 657 563 637 563 1235 563 662 518 1256 567 1285 513 1285 513 662 538 657 543 658 543 1282 516 1260 538 1260 538 1285 93000
+#
+name: Memory_previous
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2465 538 1285 538 1235 543 683 518 1281 513 662 538 1260 538 687 513 662 538 1260 538 662 538 1260 538 1260 538 1260 568 658 538 663 537 662 538 1260 538 1260 563 1264 514 1256 11340 2465 559 1264 513 1285 513 662 538 1285 513 687 513 1314 484 687 513 687 513 1285 513 662 538 1260 538 1260 543 1256 543 658 538 662 538 662 539 1260 564 1260 563 1260 514 1260 11340 2461 563 1235 542 1285 513 662 559 1264 513 662 538 1285 534 641 538 686 513 1260 538 662 559 1239 538 1260 538 1285 514 687 513 687 534 641 539 1285 513 1260 538 1289 513 1260 93000
+#
+name: Photo
+type: parsed
+protocol: SIRC15
+address: B9 00 00 00
+command: 15 00 00 00
+#
+name: Search_next
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 56 00 00 00
+#
+name: Search_previous
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 57 00 00 00
+#
+name: Slow
+type: parsed
+protocol: SIRC
+address: 07 00 00 00
+command: 23 00 00 00
+#
+name: Start_Stop
+type: parsed
+protocol: SIRC15
+address: B9 00 00 00
+command: 19 00 00 00
+#
+name: Telephoto
+type: parsed
+protocol: SIRC15
+address: D9 00 00 00
+command: 1A 00 00 00
+#
+name: Wide-Angle
+type: parsed
+protocol: SIRC15
+address: D9 00 00 00
+command: 1B 00 00 00

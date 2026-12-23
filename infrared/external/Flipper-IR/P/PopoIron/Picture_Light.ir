@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: AD CF 00 00
+command: 47 B8 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: AD CF 00 00
+command: 45 BA 00 00
+#
+name: 30_Minute_Timer
+type: parsed
+protocol: NECext
+address: AD CF 00 00
+command: FF 00 00 00
+#
+name: 60_Minute_Timer
+type: parsed
+protocol: NECext
+address: AD CF 00 00
+command: 07 F8 00 00
+#
+name: 90_Minutes_Timer
+type: raw
+frequency: 38854
+duty_cycle: 0.330000
+data: 8802 4520 551 1702 551 571 551 1702 550 1702 551 571 537 1702 538 571 551 1702 551 1702 551 1703 524 1703 538 1704 551 572 522 572 521 1704 551 1704 551 1704 536 572 521 1704 522 1704 1025 573 468 573 501 573 491 573 422 1704 521 573 464 573 456 1704 505 1704 495 1704 503 1705 453 36208 1282 9839 459 96138 330 10889 49 200000
+#
+name: Brighter
+type: parsed
+protocol: NECext
+address: AD CF 00 00
+command: 09 F6 00 00
+#
+name: CW
+type: parsed
+protocol: NECext
+address: AD CF 00 00
+command: 43 BC 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: AD CF 00 00
+command: 15 EA 00 00
+#
+name: NW
+type: parsed
+protocol: NECext
+address: AD CF 00 00
+command: 44 BB 00 00
+#
+name: ww
+type: parsed
+protocol: NECext
+address: AD CF 00 00
+command: 40 BF 00 00

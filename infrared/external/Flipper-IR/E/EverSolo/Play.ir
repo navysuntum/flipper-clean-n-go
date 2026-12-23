@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 61 9E 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 19 E6 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 57 A8 00 00
+#
+name: Reverse
+type: raw
+frequency: 36653
+duty_cycle: 0.330000
+data: 132 972 479 683 511 662 538 1728 559 603 559 603 559 1734 559 603 559 1734 559 1734 559 1734 549 200000
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 1C E3 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 40 BF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 15 EA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 4D B2 00 00
+#
+name: Display_Cycle
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 58 A7 00 00
+#
+name: Display_On_Off
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 44 BB 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 26 D9 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 5C A3 00 00

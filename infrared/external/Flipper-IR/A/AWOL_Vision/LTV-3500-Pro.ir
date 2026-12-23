@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 0F F0 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 5B A4 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 5C A3 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 27 D8 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 25 DA 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 28 D7 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 24 DB 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 26 D9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 CE 00 00
+command: 1A E5 00 00

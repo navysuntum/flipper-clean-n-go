@@ -1,0 +1,176 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: DC 23 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 84 7B 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 84 7B 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 84 7B 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 9F 60 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C0 3F 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 84 7B 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 81 7E 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C8 37 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C1 3E 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 80 7F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C7 38 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 81 7E 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 82 7D 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 84 7B 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 83 7C 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 80 7F 00 00
+#
+name: EqPreset
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CF 30 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C5 3A 00 00
+#
+name: Inputcd
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C4 3B 00 00
+#
+name: Inputcdr
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D5 2A 00 00
+#
+name: InputPhoto
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C2 3D 00 00
+#
+name: InputProcessor
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: E6 19 00 00
+#
+name: InputSetup
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 54 AB 00 00
+#
+name: Inputtape
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: CC 33 00 00
+#
+name: Inputtuner
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: 81 7E 00 00
+#
+name: Inputtv
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: D3 2C 00 00
+#
+name: LevelSettings
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: DE 21 00 00
+#
+name: SpeakerSetup
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: 53 AC 00 00

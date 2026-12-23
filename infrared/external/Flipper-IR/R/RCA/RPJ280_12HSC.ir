@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: C8 37 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: B4 4B 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 8B 74 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 86 79 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: DC 23 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 8A 75 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 89 76 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 8D 72 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 8E 71 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: B2 4D 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: BB 44 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: 84 7B 00 00
+#
+name: Power
+type: raw
+frequency: 38171
+duty_cycle: 0.330000
+data: 80 2165 426 656 277 1963 538 582 496 629 389 736 314 1936 549 1696 549 1696 549 576 549 576 549 576 549 581 496 1754 549 576 554 576 549 576 549 1696 554 1696 549 1696 549 1696 549 576 549 44512 8917 2272 549 96267 1514 9670 512 96277 592 10586 549 96256 8901 2267 549 96267 8901 2267 549 96256 8906 2267 549 96251 8901 2267 549 96256 8906 2267 549 96272 8901 2272 549 96240 8901 2267 554 96251 8901 2267 549 96256 8901 2283 517 96240 8901 2267 554 96251 8901 2267 549 96256 8896 2272 549 96251 8901 2267 549 96245 8901 2272 549 96240 8901 2267 554 96235 8901 2272 549 96235 8901 2267 549 96251 8922 2272 549 96245 8901 2272 549 96251 8896 2272 549 96245 8901 2267 554 96235 8901 2267 549 96245 8901 2272 549 96251 8901 2277 512 96240 8906 2272 549 96261 8901 2267 554 96246 8906 2267 549 96224 8896 2266 554 96219 8896 2266 549 96208 8901 2267 554 96224 8901 2267 549 96224 8901 2267 549 96240 8896 2272 549 96219 8901 2267 528 96213 8917 2267 554 96219 8901 2267 554 96224 8901 2267 554 96219 8896 2272 549 96219 8896 2277 522 96224 8896 2272 549 96219 8896 2272 549 96219 8901 2267 549 96213 8901 2267 549 96213 8896 2282 517 96213 8896 2272 549
+#
+name: Flip
+type: parsed
+protocol: NECext
+address: 08 16 00 00
+command: B5 4A 00 00

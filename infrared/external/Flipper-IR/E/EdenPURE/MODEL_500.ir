@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 58 A4 00 00
+command: 00 FF 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 58 A4 00 00
+command: 00 FF 00 00
+#
+name: Air_Sensor
+type: parsed
+protocol: NECext
+address: 58 A4 00 00
+command: 05 FA 00 00
+#
+name: Function
+type: parsed
+protocol: NECext
+address: 58 A4 00 00
+command: 01 FE 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 58 A4 00 00
+command: 06 F9 00 00
+#
+name: Speed
+type: parsed
+protocol: NECext
+address: 58 A4 00 00
+command: 04 FB 00 00
+#
+name: UvLight
+type: parsed
+protocol: NECext
+address: 58 A4 00 00
+command: 02 FD 00 00

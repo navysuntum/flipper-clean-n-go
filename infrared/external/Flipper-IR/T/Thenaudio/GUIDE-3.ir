@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: DE 00 00 00
+command: 01 00 00 00
+#
+name: Input1
+type: parsed
+protocol: NEC
+address: DE 00 00 00
+command: 01 00 00 00
+#
+name: Input2
+type: parsed
+protocol: NEC
+address: DE 00 00 00
+command: 02 00 00 00
+#
+name: Input3
+type: parsed
+protocol: NEC
+address: DE 00 00 00
+command: 03 00 00 00

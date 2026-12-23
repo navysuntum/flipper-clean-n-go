@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Display_off
+type: raw
+frequency: 37235
+duty_cycle: 0.330000
+data: 2202 11371 538 587 368 800 128 1013 1141 5621 400 1813 554 1654 560 1653 554 1654 560 1648 554 1654 560 1648 554 587 560 586 474 667 368 773 320 826 240 1968 554 587 560 1648 533 587 560 1653 554 1654 560 1648 554 1654 560 586 554 1654 560 586 554 1654 560 40517 3264 7968 554 96736
+#
+name: Display_on
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 51 00 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0F 00 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 10 00 00 00

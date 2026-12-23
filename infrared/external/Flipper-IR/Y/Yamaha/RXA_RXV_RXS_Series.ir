@@ -1,0 +1,536 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 27 58 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5A A5 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 59 A6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 58 A7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 57 A8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 56 A9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 55 AA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 54 AB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 53 AC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 52 AD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 51 AE 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 7F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 7E 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: A2 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 66 99 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: Input_airplay
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 91 EE 00 00
+#
+name: Input_Alexa
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 1C 63 00 00
+#
+name: INPUT_AMAZON_MUSIC
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 18 67 00 00
+#
+name: input_audio_1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 65 1A 00 00
+#
+name: input_audio_2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 68 17 00 00
+#
+name: Input_Audio_3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 7C 03 00 00
+#
+name: Input_Audio_4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 7F 00 00 00
+#
+name: INPUT_AUDIO_5
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: AC D3 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 55 00 00 00
+#
+name: Input_Av_1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 53 2C 00 00
+#
+name: Input_AV_2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 56 29 00 00
+#
+name: Input_AV_3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 59 26 00 00
+#
+name: Input_AV_4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 5C 23 00 00
+#
+name: INPUT_AV_5
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 5F 20 00 00
+#
+name: INPUT_AV_6
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 62 1D 00 00
+#
+name: Input_AV_7
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 76 09 00 00
+#
+name: input_bd_dvd
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 00 7F 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: BE C1 00 00
+#
+name: Input_cable_sat
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: C0 3F 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 06 79 00 00
+#
+name: Input_cdr
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 19 00 00 00
+#
+name: INPUT_DEEZER
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: A2 DD 00 00
+#
+name: Input_dock
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 4A B5 00 00
+#
+name: Input_dtv
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 54 00 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: C1 00 00 00
+#
+name: Input_hdmi_1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 47 38 00 00
+#
+name: Input_HDMI_2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4A 35 00 00
+#
+name: Input_HDMI_3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4D 32 00 00
+#
+name: Input_HDMI_4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 50 2F 00 00
+#
+name: Input_HDMI_5
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 70 0F 00 00
+#
+name: Input_HDMI_6
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 73 0C 00 00
+#
+name: INPUT_HDMI_7
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 98 E7 00 00
+#
+name: Input_juke
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 95 EA 00 00
+#
+name: INPUT_MC_LINK
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: D5 AA 00 00
+#
+name: Input_md_tape
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 18 00 00 00
+#
+name: Input_Multi_Channel
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 87 00 00 00
+#
+name: Input_Napster
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 89 FB 00 00
+#
+name: Input_net
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 3F C0 00 00
+#
+name: Input_net_radio
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6F 10 00 00
+#
+name: Input_net_usb
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: A8 D7 00 00
+#
+name: Input_pandora
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 85 FA 00 00
+#
+name: Input_Pc_Mcx
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6C 13 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 14 00 00 00
+#
+name: Input_qobuz
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 9E E1 00 00
+#
+name: Input_radiko
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 9A E5 00 00
+#
+name: Input_rhapsody
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 75 0A 00 00
+#
+name: INPUT_RHAPSODY_NAPSTER
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 75 0A 00 00
+#
+name: INPUT_SCENE_1_BD_DVD
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 00 7F 00 00
+#
+name: INPUT_SCENE_2_TV
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 03 7C 00 00
+#
+name: INPUT_SCENE_3_CD_NET
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 06 79 00 00
+#
+name: INPUT_SCENE_4_RADIO
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 09 76 00 00
+#
+name: Input_Scroll_Down
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 23 5C 00 00
+#
+name: Input_Scroll_Up
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 1F 60 00 00
+#
+name: Input_server
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6C 12 00 00
+#
+name: Input_sirius
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 39 00 00 00
+#
+name: INPUT_SIRIUS_INTERNET_RADIO
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 81 FE 00 00
+#
+name: Input_spotify
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 8D F2 00 00
+#
+name: INPUT_TIDAL
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: A6 D9 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 09 76 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 03 7C 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 72 0D 00 00
+#
+name: INPUT_USB_NET
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 3F C0 00 00
+#
+name: Input_vaux
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 55 00 00 00
+#
+name: Input_vcr
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 0F 00 00 00
+#
+name: Input_xm
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: B4 00 00 00
+#
+name: NPUT_DVR
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 13 00 00 00

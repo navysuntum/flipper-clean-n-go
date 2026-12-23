@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: 10
+type: raw
+frequency: 37756
+duty_cycle: 0.330000
+data: 9071 2283 554 96944 9071 2273 564 96940 9071 2273 570 96923 9082 2272 564 96945 9076 2273 559 96934 9082 2272 564 96950 9071 2273 564 96940 6880 200000
+#
+name: 100
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: 20
+type: raw
+frequency: 38718
+duty_cycle: 0.330000
+data: 676 97 58 10507 351 97147 1066 10278 378 200000
+#
+name: 40
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: 60
+type: raw
+frequency: 32655
+duty_cycle: 0.330000
+data: 4943 497 5450 -5290 170 5563 564 96913 202 11152 68 97404 9071 2283 548 96924 9071 2278 554 96928 9071 2273 564 96924 9071 2273 564 96918 9071 2273 564 96913 9071 2273 564 96918 9066 2278 564 96918 122 217542 68 11302 11380 86070 3471 7873 554 200000
+#
+name: 80
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: Brightness_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: Brightness_Up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00

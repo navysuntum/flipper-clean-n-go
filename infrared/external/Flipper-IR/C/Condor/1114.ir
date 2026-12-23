@@ -1,0 +1,218 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8C 73 00 00
+#
+name: Pause
+type: raw
+frequency: 38593
+duty_cycle: 0.330000
+data: 8964 4524 559 1670 559 550 554 555 559 555 559 550 559 550 554 555 559 561 554 1675 559 550 559 1675 554 1675 554 1675 564 1665 559 1670 559 1681 559 1681 559 1675 559 1675 559 1675 559 555 559 550 559 1675 559 1681 559 550 554 555 559 555 559 550 532 1702 426 1808 324 790 244 876 191 40699 154 11120 240 200000
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 88 77 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 82 7D 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D6 29 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 87 78 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C4 3B 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8B 74 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8A 75 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C8 37 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8F 70 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 8E 71 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CC 33 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 93 6C 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 92 6D 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 96 69 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D9 26 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 84 7B 00 00
+#
+name: Red
+type: raw
+frequency: 39262
+duty_cycle: 0.330000
+data: 8964 4524 559 1675 559 550 548 556 559 550 452 657 399 710 346 763 319 795 292 1937 319 790 266 1963 292 1937 266 1963 244 1990 244 2006 218 1995 239 2001 218 891 191 918 191 2043 218 891 164 945 159 950 138 2102 159 950 138 2091 164 2092 138 944 138 2096 164 2065 191 2038 186 928 159 40657 900 10348 373 200000
+#
+name: Forward
+type: raw
+frequency: 38844
+duty_cycle: 0.330000
+data: 138 13360 202 2011 212 897 159 950 164 945 164 945 159 950 138 971 138 982 138 2096 164 945 138 2091 164 2065 164 2081 148 2070 138 2091 138 2102 138 2102 138 971 90 2144 111 2118 111 2118 111 998 84 1025 63 2177 106 998 84 2145 111 998 84 1025 63 1051 58 2176 111 2123 111 1009 90 40710 9002 2251 549 200000
+#
+name: Play_pause
+type: raw
+frequency: 38559
+duty_cycle: 0.330000
+data: 164 13318 234 1990 239 870 191 923 191 918 191 918 186 923 218 891 212 908 218 2016 292 817 266 1963 346 1883 394 1846 436 1782 559 1675 559 1681 554 1686 559 550 554 555 554 1675 554 555 559 550 554 1675 559 1691 543 555 559 1675 559 1675 559 550 559 1670 559 1670 559 550 554 560 554 40390 9002 2246 544 200000
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 98 67 00 00
+#
+name: Channel_down
+type: raw
+frequency: 32474
+duty_cycle: 0.330000
+data: 8964 4518 554 1675 559 550 559 550 559 555 559 550 554 555 559 550 559 555 559 1670 554 555 559 1681 548 1670 554 1675 559 1675 559 1670 559 1675 559 1681 559 550 554 555 372 737 266 843 186 928 127 971 106 2123 111 998 63 2171 58 2171 31 2198 2229 200000
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 86 79 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 9C 63 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 80 7F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 85 7A 00 00
+#
+name: Menu
+type: raw
+frequency: 38802
+duty_cycle: 0.330000
+data: 8991 4513 543 1670 554 555 559 550 559 550 559 555 559 550 554 555 559 561 559 1675 559 550 554 1675 554 1686 543 1670 559 1670 554 1675 559 1681 559 1681 554 555 559 1670 559 550 554 1675 559 550 554 560 543 1681 554 555 527 1702 452 657 346 1883 319 790 244 1990 239 1990 191 923 138 40731 16 200000
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C3 3C 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D2 2D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C1 3E 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CE 31 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 99 66 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CA 35 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DC 23 00 00
+#
+name: Media
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D0 2F 00 00

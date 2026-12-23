@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 42 00 00 00
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4D 00 00 00
+#
+name: Yellow
+type: raw
+frequency: 38159
+duty_cycle: 0.330000
+data: 47 259313 8943 4518 532 593 532 572 532 598 532 593 532 572 532 598 532 598 532 566 506 1755 532 1702 532 1702 324 186150 8943 2257 559 249739 20 150 468 5057 42 200000
+#
+name: Green
+type: raw
+frequency: 38393
+duty_cycle: 0.330000
+data: 506 1702 532 1702 532 1729 532 1702 538 1702 532 1729 532 1702 522 571 564 1702 532 572 559 571 554 571 532 1702 559 571 532 566 559 1702 532 566 559 1702 538 1696 554 1691 548 566 554 1680 559 39873 8980 2252 554 165536 10 200000
+#
+name: Red
+type: raw
+frequency: 35529
+duty_cycle: 0.330000
+data: 623 454 26 7830 532 6230 31 2177 447 7414 341 200000
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1B 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1A 00 00 00
+#
+name: Channel_down
+type: raw
+frequency: 38080
+duty_cycle: 0.330000
+data: 1924 9260 522 96091 8943 2257 532 96070 8970 2262 543 181995 90 200000
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1E 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 00 00 00 00
+#
+name: Channel_up
+type: raw
+frequency: 38181
+duty_cycle: 0.330000
+data: 506 566 532 598 532 1702 532 598 532 598 538 1702 532 572 559 1702 532 1702 548 1676 559 571 559 1675 559 39873 8975 2257 554 96043 8970 2251 544 200000
+#
+name: Volume_up
+type: raw
+frequency: 38395
+duty_cycle: 0.330000
+data: 8964 4492 559 566 554 571 532 572 559 571 554 571 532 572 559 571 559 571 532 1702 559 1675 559 1702 532 1702 554 1680 559 1702 532 1702 559 1675 554 1702 538 566 559 566 554 576 532 572 559 566 554 571 532 572 559 571 554 1675 559 1702 538 1696 532 156721 8970 2251 544 200000
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 42 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 42 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 14 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 12 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 17 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00

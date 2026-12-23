@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 02 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 02 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1E 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 02 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 03 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: C1 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 04 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9F 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 2F 00 00 00
+#
+name: Alarm
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: A0 00 00 00
+#
+name: Folder+
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8E 00 00 00
+#
+name: Folder-
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 8F 00 00 00
+#
+name: Next
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 03 00 00 00
+#
+name: Previous
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 04 00 00 00
+#
+name: Sleep
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4F 00 00 00

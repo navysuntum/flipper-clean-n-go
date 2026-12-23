@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: On
+type: raw
+frequency: 26975
+duty_cycle: 0.330000
+data: 80 11349 11349 85461 1818 107 7157 2272 560 96277

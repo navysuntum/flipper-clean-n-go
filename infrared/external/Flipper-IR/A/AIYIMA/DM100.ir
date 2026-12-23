@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: EE 11 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: EE 11 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: 14 EB 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: 13 EC 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: 11 EE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: 2D D2 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: BB 44 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: AA 55 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: 0C F3 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: FE 01 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: DC 23 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: ED 12 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: FD 02 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: BF 40 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: 01 FE 00 00
+#
+name: Fn
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: 10 EF 00 00
+#
+name: Mouse
+type: parsed
+protocol: NECext
+address: DA 9B 00 00
+command: 12 ED 00 00

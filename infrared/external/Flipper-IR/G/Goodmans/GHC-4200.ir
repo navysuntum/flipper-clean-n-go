@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 50 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 5F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 40 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 5D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 42 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 42 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 50 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 4C 00 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 52 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 4E 00 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 13 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0F 00 00 00
+#
+name: Movie
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 56 00 00 00
+#
+name: Music
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 17 00 00 00
+#
+name: Stereo
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 54 00 00 00
+#
+name: Test
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 03 00 00 00
+#
+name: VLI
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 16 00 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 02 00 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_Front_Left_Down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 43 00 00 00
+#
+name: Volume_Front_Left_Up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 5E 00 00 00
+#
+name: Volume_Front_Right_Down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 41 00 00 00
+#
+name: Volume_Front_Right_Up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 5C 00 00 00
+#
+name: Volume_sub_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 12 00 00 00
+#
+name: Volume_sub_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 0E 00 00 00

@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Ventilator_+
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 04 00 00 00
+#
+name: Ventilator_-
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 06 00 00 00
+#
+name: Ventilator_Modus
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 05 00 00 00
+#
+name: Ventilator_mute
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 07 00 00 00
+#
+name: Ventilator_nicken
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 09 00 00 00
+#
+name: Ventilator_power
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 01 00 00 00
+#
+name: Ventilator_rotieren
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 02 00 00 00
+#
+name: Ventilator_Timer
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 03 00 00 00

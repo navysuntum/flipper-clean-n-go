@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: CA 55 00 00
+command: 43 BC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 1E E1 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: CA 55 00 00
+command: 42 BD 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 16 E9 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 11 EE 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 1D E2 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 14 EB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 08 E6 00 00
+command: 1A E5 00 00

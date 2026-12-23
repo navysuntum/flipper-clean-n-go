@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: EA 15 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 1F E0 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 1F E0 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 1F E0 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 1F E0 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 61 9E 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: BD 42 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 60 9F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 12 ED 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 12 ED 00 00
+#
+name: Bass_Down
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 63 9C 00 00
+#
+name: Bass_Up
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 62 9D 00 00
+#
+name: Cec
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 1E E1 00 00
+#
+name: Eq
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 1D E2 00 00
+#
+name: Skip
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 18 E7 00 00
+#
+name: Srs
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 1C E3 00 00
+#
+name: Sub_down
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 65 9A 00 00
+#
+name: Sub_up
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 64 9B 00 00
+#
+name: Treble_Down
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 67 98 00 00
+#
+name: Treble_Up
+type: parsed
+protocol: NECext
+address: 45 BD 00 00
+command: 66 99 00 00

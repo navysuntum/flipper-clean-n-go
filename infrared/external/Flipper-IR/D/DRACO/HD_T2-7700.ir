@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 17 E8 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 0A F5 00 00
+#
+name: Volume_down
+type: raw
+frequency: 38075
+duty_cycle: 0.330000
+data: 372 108316 468 108220 100 108593 570 10667 84 97366 8959 2294 548 96886 8959 2278 559 96891 8964 2273 559 96891 8959 2278 564 96881 8959 2278 554 200000
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 08 F7 00 00
+#
+name: Volume_up
+type: raw
+frequency: 38096
+duty_cycle: 0.330000
+data: 8948 2278 564 96918 8970 2278 559 96918 170 200000
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 18 E7 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 41 BE 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 48 B7 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 07 F8 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 06 F9 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 14985
+duty_cycle: 0.330000
+data: 143 13318 186 2059 191 2070 186 2064 191 2065 186 2064 191 945 164 2108 170 2064 186 944 191 939 191 945 191 945 164 972 186 944 191 939 191 945 191 2065 218 2032 244 2012 244 892 196 929 164 966 164 2092 191 945 218 918 212 918 218 912 218 2038 271 1985 271 1985 266 864 244 2012 271 41830 303 10907 11210 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 1A E5 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 1C E3 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 19 E6 00 00
+#
+name: CH_+
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 09 F6 00 00
+#
+name: CH_-
+type: raw
+frequency: 38014
+duty_cycle: 0.330000
+data: 8954 2278 559 96897 8959 2278 559 96891 8959 2278 559 96891 8964 2300 532 96881 8964 2273 559 96891 8959 2278 559 96865 8970 2278 564 96881 8959 2278 559 96881 8964 2273 559 96881 8959 2278 559 96886 8959 2283 549 200000
+#
+name: EPG
+type: raw
+frequency: 37984
+duty_cycle: 0.330000
+data: 8964 2273 559 96870 8959 2289 548 96860 8975 2273 559 205558 8948 2278 549 200000
+#
+name: Subtitle
+type: parsed
+protocol: NECext
+address: DF 00 00 00
+command: 01 FE 00 00

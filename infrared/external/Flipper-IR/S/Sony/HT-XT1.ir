@@ -1,0 +1,308 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 69 00 00 00
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 10 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 32 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 39 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 38 00 00 00
+#
+name: Exit
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2374 650 1171 625 571 625 1171 625 1171 625 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 571 13825 2371 625 1171 625 571 625 1171 625 1171 650 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 571 103825
+#
+name: Guide
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2E 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 34 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 33 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 30 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 77 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Back
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2373 625 1171 625 571 625 1171 625 1171 625 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 650 571 625 1171 625 571 625 571 625 571 625 571 13825 2371 625 1171 625 571 625 1171 625 1171 625 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 571 650 571 625 571 103825
+#
+name: Return
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2373 625 1171 625 571 625 1171 625 1171 625 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 650 1171 625 571 625 571 625 571 625 571 13825 2371 625 1171 625 571 625 1171 625 1171 625 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 626 571 626 1171 625 571 625 571 626 571 650 571 103825
+#
+name: Down_arrow
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Up_arrow
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: Adv_Auto_Volume
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 62 00 00 00
+#
+name: Bt_pair
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2373 625 1171 625 1171 625 1171 625 571 650 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 1171 625 571 625 571 13225 2371 625 1171 625 1171 625 1171 625 571 625 1171 625 1171 625 1171 625 571 650 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 1171 625 571 625 571 103225
+#
+name: Function_down
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 6A 00 00 00
+#
+name: Function_up
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 69 00 00 00
+#
+name: Input_analog
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 1D 00 00 00
+#
+name: Input_bluetooth
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2374 625 1171 625 571 625 571 625 571 625 1171 650 1171 625 1171 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 1171 625 571 625 571 14425 2371 625 1171 625 571 625 571 625 571 625 1171 625 1171 625 1171 625 571 625 571 650 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 1171 625 571 625 571 104425
+#
+name: Input_hdmi1
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 10 00 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 11 00 00 00
+#
+name: Input_hdmi3
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 12 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 44 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 6A 00 00 00
+#
+name: Night
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 20 00 00 00
+#
+name: SF_Clear_Audio_Plus
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2374 625 1171 625 1171 625 1171 625 1171 625 571 625 1171 625 571 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 1171 625 1171 625 596 13225 2371 625 1171 625 1171 625 1171 625 1171 625 571 625 1171 625 571 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 1171 625 1171 625 571 103225
+#
+name: Sf_game
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2374 625 571 625 571 625 571 625 1171 625 1171 625 1171 625 1171 625 571 625 596 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 1171 625 571 625 571 14425 2371 625 571 625 571 625 571 625 1171 625 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 1171 625 596 625 571 625 571 625 1171 625 571 625 1171 625 571 625 571 104425
+#
+name: Sf_movie
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 43 00 00 00
+#
+name: Sf_music
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 49 00 00 00
+#
+name: SF_Portable_Audio
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2374 625 1171 625 571 625 571 625 1171 625 1171 625 571 625 571 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 1171 625 1171 625 571 14425 2371 625 1171 625 571 625 596 625 1171 625 1171 625 571 625 571 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 1171 625 1171 625 571 104425
+#
+name: Sf_sports
+type: parsed
+protocol: SIRC20
+address: 10 0D 00 00
+command: 18 00 00 00
+#
+name: Sf_standard
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2374 625 1171 625 571 625 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 596 625 1171 625 571 625 1171 625 1171 625 571 13825 2371 625 1171 625 571 625 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 1171 625 1196 625 571 103825
+#
+name: Skip_forward
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 31 00 00 00
+#
+name: Sound_field
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 6E 00 00 00
+#
+name: Sound_field_down
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 6F 00 00 00
+#
+name: Sound_field_up
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 6E 00 00 00
+#
+name: Sw_volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 5D 00 00 00
+#
+name: Sw_volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 5C 00 00 00
+#
+name: System_Power_Off
+type: parsed
+protocol: SIRC15
+address: 04 00 00 00
+command: 37 00 00 00
+#
+name: Voice
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2374 625 1171 625 571 625 571 625 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 1171 625 596 625 571 14425 2371 625 1171 625 571 625 571 625 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 571 625 1171 625 571 625 571 104425

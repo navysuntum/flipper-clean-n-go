@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 14 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 1C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 13 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 1B 00 00 00
+#
+name: Aux
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 0F 00 00 00
+#
+name: Cd
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 0E 00 00 00
+#
+name: Dvd
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 0D 00 00 00
+#
+name: Phono
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 0C 00 00 00
+#
+name: Tape
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 11 00 00 00
+#
+name: Tuner
+type: parsed
+protocol: Samsung32
+address: 87 00 00 00
+command: 12 00 00 00

@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Exit
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 27 00 00 00
+#
+name: Guide
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 1A 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 58 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 2E 00 00 00
+#
+name: Mute_toggle
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 3F 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 59 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 2F 00 00 00
+#
+name: Cursor_down
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 58 00 00 00
+#
+name: Cursor_right
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 57 00 00 00
+#
+name: Cursor_left
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 56 00 00 00
+#
+name: Cursor_up
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 59 00 00 00
+#
+name: Power
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 2A 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 2A 00 00 00
+#
+name: Cursor_enter
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: F4 00 00 00
+#
+name: Input_hdmi_1
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: B7 00 00 00
+#
+name: Input_HDMI_2
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: B6 00 00 00
+#
+name: Input_HDMI_3
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: B5 00 00 00
+#
+name: Input_HDMI_4
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: B4 00 00 00
+#
+name: INPUT_SCROLL
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: A3 00 00 00
+#
+name: Menu_Home
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 08 00 00 00
+#
+name: Option
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: EC 00 00 00
+#
+name: Quick_panel
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 7C 00 00 00
+#
+name: Tcl_home
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 7F 00 00 00

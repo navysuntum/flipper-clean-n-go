@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Dvr
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 89 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: raw
+frequency: 32209
+duty_cycle: 0.330000
+data: 538 480 47 2043 308 1793 511 539 511 1590 506 1579 532 1569 532 27004 5455 166 106 6998 532 1580 500 529 308 1793 303 769 159 891 79 2017 132 913 31 2070 58 3120 3188 18870 47 3099 95 1990 207 865 79 2022 308 1793 410 1691 506 25952 8484 4273 511 1590 506 539 506 1595 506 544 511 539 511 1590 506 539 399 1686 303 763 154 1942 180 870 84 2017 106 1990 79 3073 3152 200000
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9B 00 00 00
+#
+name: Back
+type: raw
+frequency: 40005
+duty_cycle: 0.330000
+data: 31 12694 148 1942 207 838 132 1969 282 768 234 816 234 1883 506 518 383 118 511 1115 506 539 506 1616 479 545 506 1595 506 1590 506 539 506 1595 511 539 506 1579 532 518 532 513 532 1564 532 518 532 545 506 523 522 539 511 539 506 1590 506 1595 506 544 511 1590 506 1579 532 1580 511 1579 532 25974 8468 4262 506 1584 532 518 532 1574 527 513 532 513 532 1569 532 545 506 1595 511 539 506 1579 532 513 532 1564 532 1569 532 518 532 1569 532 529 522 1568 532 518 532 1596 511 1590 506 1590 506 544 506 1595 511 539 506 528 532 1585 527 507 532 513 532 518 522 1568 532 518 538 1590 506 26987 8490 4256 532 1564 532 513 532 1569 532 518 538 539 511 1590 506 539 522 1563 532 513 527 1569 532 518 532 1564 532 1564 532 513 532 1569 532 513 532 1590 506 539 506 528 532 1564 532 518 532 529 527 507 532 513 532 513 532 1569 532 1569 538 512 532 1564 532 1590 506 1568 548 1569 522 200000
+#
+name: Navigate_down
+type: raw
+frequency: 40280
+duty_cycle: 0.330000
+data: 148 865 180 865 207 838 319 715 532 540 506 539 506 1595 506 544 511 1590 506 1590 506 1595 511 1579 532 1580 506 1579 532 529 511 25963 8484 4246 532 1564 527 518 532 1569 532 518 538 512 532 1564 532 513 532 1569 532 518 538 1590 506 539 506 1590 506 1595 516 524 522 1563 527 518 532 1564 532 513 532 518 532 518 532 518 538 512 538 539 506 1590 522 528 527 1558 532 1574 516 1569 532 1564 532 1569 532 1569 532 518 532 26988 8484 4262 532 1569 532 513 532 1564 532 540 506 544 506 1595 495 555 522 1563 532 513 532 1564 532 518 532 1569 532 1569 532 513 532 1569 532 518 532 1596 511 539 511 539 506 539 516 513 532 513 532 513 532 1569 532 518 532 1569 532 1564 532 1564 532 1569 538 1563 532 1590 511 534 496 200000
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 82 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 84 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 83 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 40237
+duty_cycle: 0.330000
+data: 532 2588 74 2022 159 891 111 1990 356 678 207 870 186 864 186 864 282 763 308 737 356 694 383 667 410 1691 506 1590 506 1595 511 1590 506 1590 506 1595 506 1595 511 1579 532 545 511 27014 128 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 1C 00 00 00
+#
+name: Acoustic_Eq
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9F 00 00 00
+#
+name: ADVANCE_SURROUND
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9F 00 00 00
+#
+name: Am
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 8B 00 00 00
+#
+name: Auto_surround
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9F 00 00 00
+#
+name: Cd
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 4C 00 00 00
+#
+name: Dvd
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 85 00 00 00
+#
+name: Effect_Ch_-
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 41 00 00 00
+#
+name: Effect_Ch_Sel_+
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 42 00 00 00
+#
+name: Effect_Channel_Sel
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 56 00 00 00
+#
+name: Fm
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 8A 00 00 00
+#
+name: Signal_select
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 56 00 00 00
+#
+name: Standard
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 5E 00 00 00
+#
+name: Stereo
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9F 00 00 00
+#
+name: Tv
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0C 00 00 00

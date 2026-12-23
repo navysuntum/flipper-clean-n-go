@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 1A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 19 00 00 00
+#
+name: Record
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 1E 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 18 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 1C 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 30 00 00 00
+#
+name: CD_Skip_Next
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 31 00 00 00
+#
+name: CD_Skip_Previous
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 30 00 00 00
+#
+name: CD_Sync_Standby
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 32 00 00 00
+#
+name: Cd_sync_start
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 19 00 00 00
+#
+name: Cd_sync_stop
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 18 00 00 00
+#
+name: Counter_memory
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 0E 00 00 00
+#
+name: Counter_reset
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 0F 00 00 00
+#
+name: Display
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 4B 00 00 00
+#
+name: Fast_Rewind
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 1B 00 00 00
+#
+name: Monitor
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 17 00 00 00
+#
+name: Rec_muting
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 1F 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: SIRC
+address: 0E 00 00 00
+command: 31 00 00 00

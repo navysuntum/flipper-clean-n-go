@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 24 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 36 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 35 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 23 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 21 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 22 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 20 00 00 00
+#
+name: BASS_+
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: DE 00 00 00
+#
+name: BASS_-
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 37 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 29 00 00 00
+#
+name: Eq
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3B 00 00 00
+#
+name: LVL
+type: raw
+frequency: 38931
+duty_cycle: 0.330000
+data: 1776 11770 554 571 549 576 549 1701 549 576 549 576 554 576 554 576 554 571 549 1696 549 1701 554 571 549 1696 549 1701 549 1701 549 1701 554 1696 554 1696 554 576 554 1696 554 1696 554 1696 554 1696 554 576 554 571 549 576 554 1696 549 576 554 576 554 576 554 571 549 1701 554 1696 554 40139 8992 2266 554 200000
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3C 00 00 00
+#
+name: Surround
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 31 00 00 00
+#
+name: Treble_+
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: DF 00 00 00
+#
+name: Treble_-
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 38 00 00 00

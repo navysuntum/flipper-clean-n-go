@@ -1,0 +1,140 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Pause
+type: parsed
+protocol: SIRC20
+address: 5A 1C 00 00
+command: 19 00 00 00
+#
+name: Blue
+type: raw
+frequency: 40813
+duty_cycle: 0.330000
+data: 421 619 1162 619 1168 12416 2362 624 570 624 1168 624 1173 619 570 619 570 624 1168 624 1168 624 570 624 1173 619 570 624 1168 624 1168 624 570 624 1173 619 570 619 570 624 570 624 1168 624 1168 624 1173 12160
+#
+name: Yellow
+type: parsed
+protocol: SIRC20
+address: 5A 1C 00 00
+command: 69 00 00 00
+#
+name: Green
+type: parsed
+protocol: SIRC20
+address: 5A 1C 00 00
+command: 68 00 00 00
+#
+name: Red
+type: raw
+frequency: 40835
+duty_cycle: 0.330000
+data: 592 608 554 624 570 624 1168 624 1173 619 570 624 1168 624 570 624 1168 624 1168 624 570 619 1168 624 570 624 576 618 560 624 1168 624 1168 618 1168 11573 2362 624 1168 618 1168 624 1168 624 570 624 570 624 1168 624 1168 618 570 624 1168 624 570 624 1168 624 1168 650 528 624 1162 624 570 624 570 624 570 624 1168 618 1168 624 1168 11813
+#
+name: Forward
+type: parsed
+protocol: SIRC20
+address: 5A 1C 00 00
+command: 1C 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: SIRC20
+address: 5A 1C 00 00
+command: 1A 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC20
+address: 5A 1C 00 00
+command: 1B 00 00 00
+#
+name: Channel_down
+type: raw
+frequency: 39322
+duty_cycle: 0.330000
+data: 544 1706 522 1718 496 576 522 576 522 576 528 576 528 576 522 1712 522 1712 522 1707 522 576 528 576 528 576 522 582 522 582 522 582 517 581 522 582 522 576 522 1707 528 576 528 576 522 582 522 1712 522 1707 522 1707 528 1706 522 582 522 1707 517 1707 522 1707 522 47019 4405 4533 490 1707 522 1707 522 1712 522 582 522 582 522 576 522 576 522 576 522 1707 522 1712 522 1707 501 576 522 576 522 576 522 576 528 576 528 576 522 582 522 582 522 582 522 1707 522 576 522 576 522 576 528 1706 522 1712 517 1707 522 1707 528 576 528 1706 522 1707 522 1707 528 47013
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0F 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 07 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC20
+address: 5A 1C 00 00
+command: 2C 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC20
+address: 5A 1C 00 00
+command: 42 00 00 00
+#
+name: Back
+type: parsed
+protocol: SIRC20
+address: 5A 1C 00 00
+command: 43 00 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 40935
+duty_cycle: 0.330000
+data: 501 725 1168 624 570 624 570 624 576 618 1168 624 1168 624 1168 12421 2341 624 570 624 1173 619 570 619 1168 624 1168 624 1168 624 570 624 565 619 1168 624 570 624 1168 624 1168 624 576 618 1168 624 570 624 570 624 570 624 1168 624 1173 619 1168 12160
+#
+name: Navigate_right
+type: raw
+frequency: 40353
+duty_cycle: 0.330000
+data: 1189 624 1162 12422 2362 624 570 624 570 624 1173 619 1168 618 1168 624 1168 624 570 624 576 618 1168 618 570 624 1168 624 1168 624 570 624 1168 618 570 624 570 624 570 624 1168 624 1173 619 1168 12160
+#
+name: Ok
+type: parsed
+protocol: SIRC20
+address: 5A 1C 00 00
+command: 3D 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC20
+address: 5A 1C 00 00
+command: 3B 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC20
+address: 5A 1C 00 00
+command: 39 00 00 00
+#
+name: Power
+type: raw
+frequency: 40627
+duty_cycle: 0.330000
+data: 80 1120 1120 602 165 1024 272 922 346 848 373 1419 496 698 741 1045 1168 624 570 624 1168 624 570 624 576 618 570 619 1168 624 1146 624 1168 13008 2362 624 1168 624 565 624 1168 624 570 619 1168 624 570 624 570 624 570 624 1168 624 570 619 1168 624 1168 624 570 624 1168 624 565 619 570 619 570 624 1168 624 1168 624 1168 12768
+#
+name: Open_Close
+type: parsed
+protocol: SIRC20
+address: 5A 1C 00 00
+command: 16 00 00 00

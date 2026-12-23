@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 44 9F 00 00
+command: 08 F7 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 20 9F 00 00
+command: 1D E2 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 20 9F 00 00
+command: 40 BF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 20 9F 00 00
+command: 44 BB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 20 9F 00 00
+command: FF 00 00 00
+#
+name: Amz_Mel_Mix_Favs_P2_G
+type: parsed
+protocol: NECext
+address: 20 9F 00 00
+command: 7A 85 00 00
+#
+name: Amz_TUT_P3_Y
+type: parsed
+protocol: NECext
+address: 20 9F 00 00
+command: 7B 84 00 00
+#
+name: Input_down
+type: parsed
+protocol: NECext
+address: 20 9F 00 00
+command: 1C E3 00 00
+#
+name: Input_up
+type: parsed
+protocol: NECext
+address: 20 9F 00 00
+command: 48 B7 00 00
+#
+name: Play_Pause
+type: parsed
+protocol: NECext
+address: 44 9F 00 00
+command: 08 F7 00 00
+#
+name: Repeat_-_track_-_album_B
+type: parsed
+protocol: NECext
+address: 44 9F 00 00
+command: FF 00 00 00
+#
+name: RP_Mellow_Mix_P1_R
+type: parsed
+protocol: NECext
+address: 20 9F 00 00
+command: 79 86 00 00
+#
+name: Settings
+type: parsed
+protocol: NECext
+address: 20 9F 00 00
+command: 65 9A 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NECext
+address: 44 9F 00 00
+command: FF 00 00 00
+#
+name: Skip_back
+type: parsed
+protocol: NECext
+address: 44 9F 00 00
+command: 04 FB 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 44 9F 00 00
+command: 00 FF 00 00

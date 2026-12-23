@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00
+#
+name: Cd
+type: raw
+frequency: 36497
+duty_cycle: 0.330000
+data: 415 13083 271 902 1183 1046 111 3313 84 2150 218 2043 271 1990 319 811 63 2203 271 865 84 2193 314 811 132 5526 399 1862 532 598 298 1968 538 598 351 1915 559 571 479 651 346 784 244 902 175 2075 559 571 532 1729 559 571 559 1707 559 1707 559 1707 559 39617 8986 2278 559 96347 8986 2272 559 96347 8986 2278 549 200000
+#
+name: Coax
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 18 00 00 00
+#
+name: Display
+type: raw
+frequency: 38246
+duty_cycle: 0.330000
+data: 1796 11713 548 1708 559 577 559 1707 559 1707 559 1718 548 1708 559 1707 559 571 559 571 559 1702 559 571 559 577 559 571 559 571 559 571 559 1707 559 1707 548 577 559 1707 559 571 559 571 559 571 559 577 532 598 559 571 506 1755 559 571 559 1702 554 1707 554 1718 543 1707 559 577 559 40753 346 200000
+#
+name: Net
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 3F C0 00 00
+#
+name: Netzwerk
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 19 00 00 00
+#
+name: Phono
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 14 00 00 00
+#
+name: Tuner
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 16 00 00 00

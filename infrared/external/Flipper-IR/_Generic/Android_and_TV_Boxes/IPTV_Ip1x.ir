@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 03 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 00 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 42 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 48 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00
+#
+name: Reverse
+type: raw
+frequency: 38656
+duty_cycle: 0.330000
+data: 8964 4486 554 566 559 571 559 571 564 566 559 566 324 806 164 993 26 200000
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 17 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 55 00 00 00
+#
+name: Volume_up
+type: raw
+frequency: 31908
+duty_cycle: 0.330000
+data: 8970 4486 564 566 559 566 559 566 559 571 559 571 564 566 559 566 559 566 559 1675 559 1675 559 1670 559 1675 559 1675 559 1670 559 1686 543 1675 564 1670 559 1670 559 566 559 571 271 1990 2261 200000
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: Home
+type: raw
+frequency: 38301
+duty_cycle: 0.330000
+data: 479 625 559 571 559 566 559 566 559 571 559 571 559 1670 559 1675 559 1675 559 1670 559 1675 559 1675 554 1670 559 1675 559 1675 559 566 559 1675 559 1675 559 566 559 566 559 571 559 571 564 566 559 1670 554 571 559 571 564 1670 559 1675 559 1675 559 1670 559 40507 8996 2278 549 200000
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1B 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5A 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00

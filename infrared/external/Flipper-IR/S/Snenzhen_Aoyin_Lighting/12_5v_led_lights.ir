@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: 2h
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: 4h
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 43 00 00 00
+#
+name: 6h
+type: raw
+frequency: 40334
+duty_cycle: 0.330000
+data: 8479 2276 555 96970 9041 2273 554 96974 9032 2275 555 96974 9038 2273 555 96979 9029 2274 555 96984 9031 2273 555 96973 9033 2274 555 96988 9040 2273 555 96983 9042 2275 555 96978 8128 2276 510 96980 7870 2279 490 200000
+#
+name: 8h
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Candle
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: Light
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00

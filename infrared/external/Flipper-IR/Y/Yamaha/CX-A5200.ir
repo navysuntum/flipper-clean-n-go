@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: raw
+frequency: 37801
+duty_cycle: 0.330000
+data: 9018 2272 560 96512 8954 2272 560 96496
+#
+name: Mute
+type: raw
+frequency: 34681
+duty_cycle: 0.330000
+data: 9018 2272 554 96523 8954 2272 554 96523
+#
+name: Volume_up
+type: raw
+frequency: 37792
+duty_cycle: 0.330000
+data: 426 10864 160 96885 8949 2272 554 96512
+#
+name: Menu
+type: raw
+frequency: 38513
+duty_cycle: 0.330000
+data: 9002 2272 560 239242
+#
+name: Back
+type: raw
+frequency: 37657
+duty_cycle: 0.330000
+data: 9029 2267 533 96496 8965 2272 554 96496
+#
+name: Navigate_down
+type: raw
+frequency: 37803
+duty_cycle: 0.330000
+data: 9013 2277 554 96528 8954 2272 554 96518
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: Ok
+type: raw
+frequency: 37635
+duty_cycle: 0.330000
+data: 9018 2272 554 96534 8954 2272 554 96534
+#
+name: Navigate_left
+type: raw
+frequency: 37622
+duty_cycle: 0.330000
+data: 9018 2272 560 96528 8954 2272 565 96512
+#
+name: Navigate_up
+type: raw
+frequency: 37782
+duty_cycle: 0.330000
+data: 9008 2277 554 96528 8928 2304 517 96512
+#
+name: HDMI_OUT_1_or_2
+type: raw
+frequency: 34671
+duty_cycle: 0.330000
+data: 9018 2272 560 96517 8933 2272 544 96533

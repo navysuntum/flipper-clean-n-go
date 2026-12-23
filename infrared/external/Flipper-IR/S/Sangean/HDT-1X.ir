@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 23 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 53 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 4B 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 47 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 43 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 3F 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 3B 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 37 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 33 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 2F 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 2B 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 0B 00 00
+#
+name: Amfmtoggle
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 1B 00 00
+#
+name: Frequency
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 0F 00 00
+#
+name: Hdseekdown
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 17 00 00
+#
+name: Hdseekup
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 07 00 00
+#
+name: Preset
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 4F 00 00
+#
+name: Seekdown
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 13 00 00
+#
+name: Seekup
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 03 00 00
+#
+name: Tunedown
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 57 00 00
+#
+name: Tuneup
+type: parsed
+protocol: NECext
+address: 01 C0 00 00
+command: FF 27 00 00

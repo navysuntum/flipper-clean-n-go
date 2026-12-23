@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 09 02 00 00
+command: 60 50 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 09 03 00 00
+command: 60 50 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 1A 08 00 00
+command: 60 50 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 02 00 00
+command: 20 50 00 00

@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9C 00 00 00
+#
+name: AC_Dry_Fan
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 9D 00 00 00
+#
+name: Speed
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 96 00 00 00
+#
+name: Temp_down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 95 00 00 00
+#
+name: Temp_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 94 00 00 00

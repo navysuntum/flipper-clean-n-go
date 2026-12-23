@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 81 31 00 00
+command: 4C B3 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 81 31 00 00
+command: 4B B4 00 00
+#
+name: Input_aux1
+type: parsed
+protocol: NECext
+address: 81 31 00 00
+command: 10 EF 00 00
+#
+name: Input_aux2
+type: parsed
+protocol: NECext
+address: 81 31 00 00
+command: 0F F0 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 81 31 00 00
+command: 11 EE 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: 81 31 00 00
+command: 12 ED 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NECext
+address: 81 31 00 00
+command: 18 E7 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 81 31 00 00
+command: 13 EC 00 00

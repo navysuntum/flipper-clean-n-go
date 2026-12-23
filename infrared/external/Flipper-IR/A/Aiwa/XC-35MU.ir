@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 57 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 57 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 6B 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 2B 00 00
+#
+name: -
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 3B 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 27 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 23 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 1F 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 1B 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 17 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 13 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 0F 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 0B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 07 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 4B 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 0B 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 0B 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 03 00 00
+#
+name: 1_all
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 17 00 00
+#
+name: Next_disc
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 0F 00 00
+#
+name: Prev_disc
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 13 00 00
+#
+name: Program
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 37 00 00
+#
+name: Random
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 4F 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 6F 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 72 A0 00 00
+command: F1 47 00 00

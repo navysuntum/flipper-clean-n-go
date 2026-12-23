@@ -1,0 +1,242 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 31 00 00 00
+#
+name: Record
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 09 00 00 00
+#
+name: Exit
+type: raw
+frequency: 24603
+duty_cycle: 0.330000
+data: 3658 4533 393 1721 446 594 425 1725 475 1725 444 597 476 1726 476 598 476 600 492 1730 507 603 461 1732 462 1733 463 606 478 1734 479 606 478 593 478 1721 479 593 479 1723 494 594 523 596 494 598 508 1727 494 593 508 592 523 1722 523 594 523 1725 523 1726 509 1727 523 599 523 1717 523 45393 4256 4526 523 585 523 99754 4448 4524 523 583 523 200000
+#
+name: Guide
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 57 00 00 00
+#
+name: 0
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 44 00 00 00
+#
+name: 9
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 43 00 00 00
+#
+name: 8
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 42 00 00 00
+#
+name: 7
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 41 00 00 00
+#
+name: 6
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 40 00 00 00
+#
+name: 5
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 3F 00 00 00
+#
+name: 4
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 3E 00 00 00
+#
+name: 3
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 3D 00 00 00
+#
+name: 2
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 3C 00 00 00
+#
+name: 1
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 3B 00 00 00
+#
+name: Blue
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 51 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 51 00 00 00
+#
+name: Green
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 53 00 00 00
+#
+name: Red
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 53 00 00 00
+#
+name: Forward
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 34 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 38 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 35 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 32 00 00 00
+#
+name: Volume_dowm
+type: raw
+frequency: 20512
+duty_cycle: 0.330000
+data: 195 8656 244 1778 244 650 147 1858 244 1727 243 600 196 1730 292 602 294 604 294 1733 438 606 441 1736 436 1735 483 609 485 1738 479 610 482 597 481 1723 474 595 475 597 474 1727 467 1727 463 600 464 1729 458 596 412 594 457 1723 449 1724 445 596 446 598 400 1727 437 600 437 1716 431 45327 4350 4525 523 585 523 99728 4431 4521 522 583 511 200000
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 33 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 5A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 4B 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 45 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 48 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 5A 00 00 00
+#
+name: Ok
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 59 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 47 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: 30 00 00 00
+#
+name: Av
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 56 00 00 00
+#
+name: Clear
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 1F 00 00 00
+#
+name: Disp
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 4C 00 00 00
+#
+name: Dvd
+type: parsed
+protocol: Samsung32
+address: 2D 00 00 00
+command: F1 00 00 00
+#
+name: Setup
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 16 00 00 00
+#
+name: Vcr
+type: parsed
+protocol: NEC
+address: 6E 00 00 00
+command: 15 00 00 00
+#
+name: VHS
+type: raw
+frequency: 20224
+duty_cycle: 0.330000
+data: 5884 4533 478 595 483 1725 479 1726 431 1726 431 600 483 1730 480 1730 479 603 434 1732 479 605 483 606 483 608 484 1737 431 609 483 611 484 1725 480 1723 480 595 434 596 435 599 436 1728 433 1730 481 1731 432 1726 482 596 437 1725 482 1727 482 1726 434 599 486 601 438 601 486 590 487 40297 8011 2293 458 97729 7990 2294 468 200000

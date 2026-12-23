@@ -1,0 +1,170 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: A1 5E 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: B1 4E 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: B0 4F 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: B6 49 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 23 DC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: A0 5F 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: B5 4A 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: 22 DD 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: B4 4B 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: B4 4B 00 00
+#
+name: Disc
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: A6 59 00 00
+#
+name: Input_am
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: A1 5E 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: A5 5A 00 00
+#
+name: Input_fm
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: A2 5D 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: AF 50 00 00
+#
+name: Input_video1
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: A8 57 00 00
+#
+name: Input_video2
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: A9 56 00 00
+#
+name: Input_video3
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: AA 55 00 00
+#
+name: Input_video4
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: AB 54 00 00
+#
+name: Input_video5
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: AC 53 00 00
+#
+name: Input_video6
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: AD 52 00 00
+#
+name: Local
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: B3 4C 00 00
+#
+name: Preset_next
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: A3 5C 00 00
+#
+name: Preset_Prev
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: A4 5B 00 00
+#
+name: Search_down
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: B8 47 00 00
+#
+name: Search_up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: B7 48 00 00
+#
+name: Source_down
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: BB 44 00 00
+#
+name: Source_up
+type: parsed
+protocol: NECext
+address: 87 7C 00 00
+command: BA 45 00 00

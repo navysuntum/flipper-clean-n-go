@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Green
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: A4 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: AA 00 00 00
+command: 05 00 00 00

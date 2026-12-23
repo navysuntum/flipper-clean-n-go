@@ -1,0 +1,182 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 36 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 5A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 5A 00 00 00
+#
+name: Guide
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 5A 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 2F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 2E 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 5A 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 36 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 13 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 35 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 29 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 36 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 33 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 5A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 34 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 35 00 00 00
+#
+name: Reset
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 7B 00 00 00
+#
+name: Apa
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2436 589 613 584 613 588 613 584 613 588 609 589 1211 588 1212 589 609 588 1212 588 609 588 1212 589 1212 584 613 588 1239 584 613 588 1212 584 613 588 1212 584 613 588 614 13758 2414 610 587 614 587 610 587 614 587 610 587 610 1191 610 1191 610 587 610 1191 610 587 610 1191 610 1186 614 587 610 1190 610 587 610 1190 610 587 610 1217 610 587 610 587 13789 2414 610 587 611 587 614 588 610 587 614 587 609 1190 610 1212 588 588 610 1212 588 587 610 1211 588 1212 588 613 584 1212 588 588 610 1212 588 613 585 1212 588 613 584 613 93000
+#
+name: Freeze
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2436 593 1208 588 1212 588 1212 588 609 588 609 593 1208 588 1212 588 609 593 1208 588 613 588 1208 588 1212 588 609 593 1208 588 609 593 1208 588 609 593 1208 588 613 588 609 11965 2431 593 1208 588 1212 588 1234 588 613 588 609 589 1212 588 1209 592 609 588 1209 592 609 588 1212 588 1208 589 613 589 1208 589 613 588 1208 593 609 588 1208 593 609 588 609 11965 2436 588 1208 593 1208 588 1212 588 609 588 613 588 1208 593 1234 588 609 593 1208 588 609 593 1208 588 1213 588 609 588 1212 588 609 588 1212 588 609 588 1212 588 609 588 613 11986 2415 588 1208 588 1212 588 1208 593 609 589 609 588 1212 588 1212 588 609 588 1212 588 609 588 1238 588 1208 593 609 588 1208 593 609 588 1212 588 609 588 1212 588 609 588 613 11961 2435 588 1212 588 1212 588 1208 592 609 588 609 588 1212 588 1212 588 609 588 1212 588 609 588 1212 588 1212 589 609 588 1212 614 609 588 1213 588 609 588 1212 588 609 593 609 93000
+#
+name: Input_a
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 2B 00 00 00
+#
+name: Input_b
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 2C 00 00 00
+#
+name: Input_c
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 6F 00 00 00
+#
+name: Input_d
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 70 00 00 00
+#
+name: Input_E
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 71 00 00 00
+#
+name: Input_F
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 06 00 00 00
+#
+name: Input_s-video
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 5F 00 00 00
+#
+name: Input_video
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 2A 00 00 00
+#
+name: Keystone
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2436 588 609 593 1208 588 635 588 1238 563 1212 588 1212 588 609 588 613 588 1208 588 613 588 1208 592 1208 588 613 588 1234 562 639 563 1212 588 609 588 1212 588 609 588 613 12562 2436 588 609 588 1238 563 613 588 1208 588 1212 588 1208 588 639 588 609 588 1238 563 608 588 1212 588 1212 588 610 587 1212 588 609 588 1212 589 608 588 1212 588 609 588 613 12561 2436 588 613 589 1208 588 613 589 1207 593 1209 588 1212 589 608 589 613 588 1234 563 613 588 1259 563 1212 588 609 588 1213 588 609 588 1212 588 609 593 1208 588 613 588 609 12566 2432 588 613 588 1208 593 609 588 1212 589 1208 588 1212 588 609 588 613 588 1208 588 613 589 1208 589 1212 588 609 588 1212 614 610 588 1212 589 613 584 1212 588 613 588 635 93000
+#
+name: Pic_muting
+type: parsed
+protocol: SIRC15
+address: 54 00 00 00
+command: 24 00 00 00

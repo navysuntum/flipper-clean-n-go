@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 14 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 14 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 14 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 54 00 00 00
+#
+name: Volume_dowm
+type: raw
+frequency: 39255
+duty_cycle: 0.330000
+data: 8997 4571 464 597 512 1712 517 597 544 570 544 570 544 1685 544 1685 544 597 517 1712 517 597 517 1733 485 1712 538 1691 538 576 544 570 544 1712 517 1712 517 1712 517 1712 544 570 544 1685 533 571 538 571 538 571 538 598 122 187 202 598 517 592 517 1712 517 597 517 1712 544 1685 544 1685 544 41184 8949 4544 517 592 517 1712 538 576 544 570 544 570 544 1685 533 1712 517 597 517 1712 517 597 517 1712 538 1686 538 1691 544 570 544 570 544 1712 517 1712 506 1712 517 1712 544 570 544 1685 538 571 538 571 538 598 96 314 101 592 517 592 517 597 96 266 154 1712 517 597 544 1685 522 1686 544 1685 538 41371
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 43 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 13 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 1A 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 1A 00 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 5F 00 00 00
+#
+name: input_BT
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 35 00 00 00
+#
+name: Input_Coax
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 32 00 00 00
+#
+name: Input_MOBILE
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 31 00 00 00
+#
+name: Input_AES_EBU
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 33 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 37 00 00 00
+#
+name: Input_rca
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 36 00 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 30 00 00 00
+#
+name: Input_xlr
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 34 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: 62 00 00 00
+command: 50 00 00 00

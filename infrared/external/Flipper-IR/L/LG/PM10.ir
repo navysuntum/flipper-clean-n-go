@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 81 47 00 00
+command: 95 6A 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 81 47 00 00
+command: 96 69 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 81 47 00 00
+command: 9B 64 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 81 47 00 00
+command: 99 66 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 81 47 00 00
+command: 97 68 00 00
+#
+name: Power
+type: raw
+frequency: 33419
+duty_cycle: 0.330000
+data: 389 13062 481 1701 456 586 341 666 281 694 330 692 329 665 327 639 336 1730 443 1701 495 1700 477 1700 460 586 481 585 456 585 455 1701 487 586 462 1700 498 584 424 585 428 586 454 584 468 584 478 584 477 1701 514 584 497 1700 514 1699 527 1701 527 1699 527 1699 527 1699 527 585 527 200000

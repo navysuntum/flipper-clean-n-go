@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 08 F7 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 09 F6 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 09 F6 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 09 F6 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 09 F6 00 00
+#
+name: Next_track
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 0A F5 00 00
+#
+name: Previous_track
+type: parsed
+protocol: NECext
+address: 87 7B 00 00
+command: 0B F4 00 00

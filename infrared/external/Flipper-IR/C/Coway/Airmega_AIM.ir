@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 84 7B 00 00
+#
+name: Auto
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 80 7F 00 00
+#
+name: Light
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 87 78 00 00
+#
+name: Oscillate
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 86 79 00 00
+#
+name: Speed
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 83 7C 00 00
+#
+name: Timer_+
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 81 7E 00 00
+#
+name: Timer_-
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 82 7D 00 00

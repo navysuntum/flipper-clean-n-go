@@ -1,0 +1,296 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 0D F2 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 13 EC 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 11 EE 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 0C F3 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 10 EF 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 00 FF 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 14 EB 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 08 F7 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 04 FB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 15 EA 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 09 F6 00 00
+#
+name: 1
+type: raw
+frequency: 23252
+duty_cycle: 0.330000
+data: 7311 2286 460 96118 7286 2286 411 96118 7889 2285 480 96116 9472 96115 8921 2261 551 96115 8921 2261 551 96115 8901 2261 550 96114 8921 2261 551 96114 8921 2260 551 96114 8921 2260 551 96114 8921 2260 551 96114 8921 2260 551 200000
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 07 F8 00 00
+#
+name: Play_pause
+type: raw
+frequency: 38287
+duty_cycle: 0.330000
+data: 8854 2258 550 96095 8938 2254 550 96094 8943 2253 551 96094 8943 2254 551 96095 8943 2254 551 200000
+#
+name: Reverse
+type: raw
+frequency: 38151
+duty_cycle: 0.330000
+data: 8938 4501 551 571 524 576 524 576 551 572 524 576 524 576 551 572 524 576 524 1704 512 1687 551 1705 524 1705 1077 572 524 578 524 1705 524 1732 525 1706 465 600 464 574 462 600 461 600 440 574 413 601 436 601 442 575 404 1734 462 1709 477 1710 295 200000
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 0B F4 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 54 AB 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 5B A4 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 0F F0 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 17 E8 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 16 E9 00 00
+#
+name: Home
+type: raw
+frequency: 38112
+duty_cycle: 0.330000
+data: 8921 4521 524 574 551 570 550 574 524 574 551 570 524 574 524 574 559 570 550 1685 551 1703 524 1703 524 1685 524 1703 524 574 551 570 524 1685 551 1703 524 1703 551 1685 551 570 524 574 524 574 551 1703 524 574 550 570 524 574 524 574 551 1703 524 1703 1102 570 524 1685 551 42165 8912 2260 551 96114 8921 2260 546 96114 8921 2260 551 96114 8921 2260 551 96115 8921 2260 551 96115 8913 2260 551 96115 8921 2260 551 200000
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 4F B0 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 0A F5 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 0E F1 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 02 FD 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 06 F9 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 43 BC 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 57 A8 00 00
+#
+name: A-b
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 4D B2 00 00
+#
+name: Angle
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 46 B9 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 45 BA 00 00
+#
+name: Browser
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 4A B5 00 00
+#
+name: Cm_skip
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 40 BF 00 00
+#
+name: Confirm
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 49 B6 00 00
+#
+name: Copy
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 55 AA 00 00
+#
+name: Dvd
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 01 FE 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 52 AD 00 00
+#
+name: Goto
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 1A E5 00 00
+#
+name: Ins_replay
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 44 BB 00 00
+#
+name: Ins_replay_1
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 44 BB 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 56 A9 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 4C B3 00 00
+#
+name: Select
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 4E B1 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 41 BE 00 00
+#
+name: Slow
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 5A A5 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 59 A6 00 00
+#
+name: TV_Sys
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 58 A7 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 48 B7 00 00

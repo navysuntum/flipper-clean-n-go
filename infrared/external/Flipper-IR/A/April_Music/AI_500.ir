@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 18 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 43 00 00 00
+#
+name: Volume_up
+type: raw
+frequency: 20833
+duty_cycle: 0.330000
+data: 384 13048 466 602 471 576 429 603 289 762 96 973 47 1025 486 603 478 1710 472 1710 430 1737 473 1710 459 1710 461 1736 419 1709 452 1709 443 601 448 1709 450 1735 398 575 438 601 419 1708 446 601 441 601 445 575 441 601 436 601 399 1708 424 1708 445 601 437 1708 432 1734 448 1708 426 39964 8920 4525 525 575 551 570 551 575 525 575 551 570 551 574 525 574 547 1704 525 1704 551 1686 547 1703 525 1703 551 1686 547 1703 525 1703 551 574 525 1703 551 1686 547 570 540 574 525 1703 551 574 525 574 547 570 540 574 525 574 547 1704 525 1704 551 575 525 1704 551 1686 551 1704 525 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 40 00 00 00
+#
+name: Aux
+type: raw
+frequency: 40358
+duty_cycle: 0.330000
+data: 223 101 511 206 577 128 43 233 6448 4526 526 575 552 570 526 575 526 574 548 569 526 574 526 574 549 1704 486 1703 542 1685 547 1702 525 1702 551 1684 547 1702 525 1702 552 573 525 1702 552 1684 547 1702 525 572 547 568 552 572 525 1701 551 572 525 572 547 568 551 572 525 1701 552 1683 547 1701 526 572 548 1701 525 39962 6792 233 1865 2260 547 200000
+#
+name: Balanced
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 44 00 00 00
+#
+name: Bypass
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 4B 00 00 00
+#
+name: Cd
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 45 00 00 00
+#
+name: Digital
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 49 00 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 42 00 00 00
+#
+name: Ipod
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 4A 00 00 00
+#
+name: Tuner
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 46 00 00 00

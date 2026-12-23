@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 3A 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 38 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: A0 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 60 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 40 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 40 00 00 00
+#
+name: PRESET_VOLUME_30
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 78 00 00 00
+#
+name: BACKWARD_PREVIOUS
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: D2 00 00 00
+#
+name: BT_PAIRING
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 98 00 00 00
+#
+name: Favorite
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 99 00 00 00
+#
+name: FORWARD_NEXT
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 52 00 00 00
+#
+name: MUTE_TOGGLE
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 20 00 00 00
+#
+name: PLAY_PAUSE
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 18 00 00 00
+#
+name: SOURCE_AUX
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 02 00 00 00
+#
+name: SOURCE_BLUETOOTH
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 2A 00 00 00
+#
+name: SOURCE_COAXIAL
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: E0 00 00 00
+#
+name: SOURCE_HDMI
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 88 00 00 00
+#
+name: SOURCE_OPTICAL
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0A 00 00 00
+#
+name: SOURCE_WIFI
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 30 00 00 00

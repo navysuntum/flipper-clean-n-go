@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: +
+type: raw
+frequency: 37021
+duty_cycle: 0.330000
+data: 9316 4550 554 603 554 576 580 572 554 598 554 571 580 572 554 598 554 571 580 1713 548 1718 554 1712 580 1713 548 1713 554 1712 575 1718 554 1718 495 1771 575 1718 196 2086 260 876 111 1014 580 572 554 598 554 571 580 577 554 603 554 576 580 1713 548 1718 554 1712 580 1713 554 1712 543 258518 4362 1659 3034 2518 538 200000

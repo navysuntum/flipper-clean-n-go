@@ -1,0 +1,278 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 5F A0 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 16 E9 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 1A E5 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 15 EA 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 17 E8 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 4A B5 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 45 BA 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 00 FF 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 09 F6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 08 F7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 07 F8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 06 F9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 05 FA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 04 FB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 03 FC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 02 FD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 01 FE 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 18 E7 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 19 E6 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 0B F4 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 0A F5 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 50 AF 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 4A B5 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 45 BA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 13 EC 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 13 EC 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 0E F1 00 00
+#
+name: Auto_tracking
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 52 AD 00 00
+#
+name: Channel_skip
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 4F B0 00 00
+#
+name: Clock_Counter
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 51 AE 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 4E B1 00 00
+#
+name: Index
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 14 EB 00 00
+#
+name: Input_antenna
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 855 2995 1340 2307 1199 2308 1194 1142 627 1138 598 1142 623 1143 598 454 627 1797 598 484 572 1851 569 512 598 1826 594 458 627 1822 598 57719 855 2991 1368 2282 1223 2278 1170 1196 598 1142 594 1142 598 1167 598 458 623 1797 627 454 598 1827 568 512 598 1826 594 487 598 1826 594 57692 880 2995 1365 2282 1224 2282 1195 1171 598 1138 598 1138 627 1142 598 454 627 1798 622 458 598 1822 627 458 598 1822 598 483 598 1826 623 93000
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 00 FF 00 00
+#
+name: Input_video
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 826 3023 1336 2364 1141 2365 1140 1171 565 1196 573 483 573 1876 544 1880 544 537 544 512 569 1880 544 512 544 1876 569 512 544 1880 544 57769 801 3024 1364 2336 1145 2336 1165 1171 594 1142 623 462 569 1875 544 1855 598 483 569 512 573 1851 594 462 623 1822 574 482 598 1826 623 57719 825 2995 1340 2336 1199 2307 1194 1142 599 1166 598 458 594 1826 627 1797 627 454 598 483 573 1851 598 454 626 1797 623 462 623 1797 623 93000
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 4B B4 00 00
+#
+name: Reset
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 4C B3 00 00
+#
+name: Set_down
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 42 BD 00 00
+#
+name: Set_up
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 41 BE 00 00
+#
+name: Speed
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 1E E1 00 00
+#
+name: Timer_Record
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 0D F2 00 00
+#
+name: Tracking_minus
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 44 BB 00 00
+#
+name: Tracking_plus
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 43 BC 00 00
+#
+name: Tv_vcr
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 12 ED 00 00
+#
+name: Tv_video
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 0C F3 00 00
+#
+name: Vcr_plus
+type: parsed
+protocol: NECext
+address: 80 7B 00 00
+command: 1D E2 00 00

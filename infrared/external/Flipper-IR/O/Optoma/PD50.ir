@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 40 BD 00 00
+command: 47 B8 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 40 BD 00 00
+command: 46 B9 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 40 BD 00 00
+command: 40 BF 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 40 BD 00 00
+command: 48 B7 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 40 BD 00 00
+command: 45 BA 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 13 EC 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 38294
+duty_cycle: 0.330000
+data: 452 4518 532 593 532 598 532 572 532 593 532 593 532 572 532 1729 532 572 532 1729 532 582 516 1729 538 1696 532 1702 532 1724 532 572 532 1729 532 1702 538 1696 532 1729 538 1712 522 1702 538 592 532 593 532 572 532 598 538 592 532 566 532 598 532 598 532 1697 532 1702 532 1729 532 41014 8943 4518 532 593 532 598 532 572 532 593 532 609 522 571 532 1729 532 572 532 1729 532 566 532 1729 538 1696 532 1702 538 1723 532 572 532 1729 527 1702 532 1702 532 1729 532 1702 532 1702 538 592 532 593 532 572 532 598 538 592 532 566 532 598 543 587 538 1696 532 1702 538 1723 532 41041 272 200000
+#
+name: Navigate_right
+type: raw
+frequency: 34330
+duty_cycle: 0.330000
+data: 506 592 532 1702 532 598 538 566 532 1729 532 1702 532 1702 538 41067 2112 200000
+#
+name: Ok
+type: raw
+frequency: 19939
+duty_cycle: 0.330000
+data: 8927 4518 532 620 506 598 511 619 484 673 1157 200000
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 40 BD 00 00
+command: 1E E1 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 40 BD 00 00
+command: 1B E4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 40 BD 00 00
+command: 0F F0 00 00
+#
+name: Data
+type: parsed
+protocol: NECext
+address: 40 BD 00 00
+command: 11 EE 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: 40 BD 00 00
+command: 49 B6 00 00

@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 7F 00 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 7E 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 52 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 53 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 98 00 00 00
+#
+name: CD_Phono
+type: raw
+frequency: 38261
+duty_cycle: 0.330000
+data: 452 614 506 1712 532 1713 532 1713 532 1713 532 588 532 1713 532 588 532 1713 532 588 532 588 527 593 532 588 532 1713 532 1713 532 588 532 1713 522 592 532 1713 532 588 532 588 532 588 532 588 532 1713 532 588 532 1713 532 588 532 1713 532 1713 532 1713 532 39990 8964 2278 527 96150 8959 2278 527 96145 8959 2278 532 96145 8959 2283 532 96145 8959 2283 532 96145 8959 2283 527 96145 8964 2289 516 96156 8954 2278 527 96145 8964 2278 532 96145 8964 2278 532 96145 8959 2283 532 96145 8959 2283 522 96144 8959 2283 532 96145 8964 2278 527 96145 8964 2278 522 200000
+#
+name: DVD_TV
+type: raw
+frequency: 38224
+duty_cycle: 0.330000
+data: 554 12912 490 614 479 1766 506 614 506 1712 532 1740 506 1712 532 1713 532 604 522 1712 532 588 532 1713 532 588 532 588 532 588 532 588 527 1718 532 1713 527 593 532 588 527 593 532 588 532 604 516 1713 532 1713 532 588 532 1713 532 1713 527 1718 532 1713 527 1718 532 588 527 619 506 255851 8959 2278 522 200000

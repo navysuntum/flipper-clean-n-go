@@ -1,0 +1,248 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 8A 9A 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 9C 88 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 9C 88 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 9C 88 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 91 93 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 81 A3 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 95 8F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 90 94 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 8C 98 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 94 90 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 8F 95 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 99 8B 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 9B 89 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 9C 88 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 9A 8A 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 98 8C 00 00
+#
+name: Dynamics
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 8D 97 00 00
+#
+name: Input_2Channel
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: A6 7E 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: AA 7A 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: A9 7B 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: AD 77 00 00
+#
+name: Input_sat
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: AF 75 00 00
+#
+name: Input_tape
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: AB 79 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: AC 78 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: AE 76 00 00
+#
+name: Input_vcr
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: B0 74 00 00
+#
+name: Input6channel
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: A7 7D 00 00
+#
+name: On_screen
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 89 9B 00 00
+#
+name: Preset_down
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 95 8F 00 00
+#
+name: Preset_up
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 94 90 00 00
+#
+name: Preset1
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 83 A1 00 00
+#
+name: Preset2
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 84 A0 00 00
+#
+name: Preset3
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 85 9F 00 00
+#
+name: Preset4
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 86 9E 00 00
+#
+name: Preset5
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 87 9D 00 00
+#
+name: Preset6
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 88 9C 00 00
+#
+name: Seek_down
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 9A 8A 00 00
+#
+name: Seek_up
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 9B 89 00 00
+#
+name: Tone_Bypass
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 8B 99 00 00
+#
+name: Tune_Down
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 99 8B 00 00
+#
+name: Tune_Up
+type: parsed
+protocol: NECext
+address: BA 22 00 00
+command: 98 8C 00 00

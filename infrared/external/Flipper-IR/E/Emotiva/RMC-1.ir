@@ -1,0 +1,392 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 85 7A 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 9C 63 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 99 66 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 99 66 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 99 66 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 63 9C 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: CA 35 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: CB 34 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 89 76 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 88 77 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C6 39 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C7 38 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 85 7A 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 80 7F 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C2 3D 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: D3 2C 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: D2 2D 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C3 3C 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 8A 75 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: CE 31 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DE 21 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 99 66 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 9D 62 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DA 25 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 99 66 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 98 67 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DB 24 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DD 22 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DD 22 00 00
+#
+name: Analog_balanced
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 7A 85 00 00
+#
+name: Analog_front
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 79 86 00 00
+#
+name: Analog_record
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 78 87 00 00
+#
+name: Dim
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 81 7E 00 00
+#
+name: Input_aes_ebu
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 6D 92 00 00
+#
+name: Input_analog_1
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 7F 80 00 00
+#
+name: Input_analog2
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 7E 81 00 00
+#
+name: Input_analog3
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 7D 82 00 00
+#
+name: Input_arc
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 77 88 00 00
+#
+name: Input_coax1
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 6C 93 00 00
+#
+name: Input_coax2
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 6B 94 00 00
+#
+name: Input_coax3
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 6A 95 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 75 8A 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 74 8B 00 00
+#
+name: Input_hdmi3
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 73 8C 00 00
+#
+name: Input_hdmi4
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 72 8D 00 00
+#
+name: Input_hdmi5
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 71 8E 00 00
+#
+name: Input_hdmi6
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 70 8F 00 00
+#
+name: Input_hdmi7
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 6F 90 00 00
+#
+name: Input_hdmi8
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 6E 91 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 8D 72 00 00
+#
+name: Input_optical1
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 69 96 00 00
+#
+name: Input_optical2
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 68 97 00 00
+#
+name: Input_optical3
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 6A 95 00 00
+#
+name: Input_previous
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 91 6E 00 00
+#
+name: Input1
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 85 7A 00 00
+#
+name: Input2
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C7 38 00 00
+#
+name: Input3
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C6 39 00 00
+#
+name: Input4
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 88 77 00 00
+#
+name: Input5
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 89 76 00 00
+#
+name: Input6
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: CB 34 00 00
+#
+name: Input7
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: CA 35 00 00
+#
+name: Input8
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 63 9C 00 00
+#
+name: Inputam_fm
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 8E 71 00 00
+#
+name: Inputtuner
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 84 7B 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 64 9B 00 00

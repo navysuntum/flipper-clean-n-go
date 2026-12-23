@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 31 EF 00 00
+command: 14 EB 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 31 EF 00 00
+command: 0D F2 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 31 EF 00 00
+command: 4C B3 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 31 EF 00 00
+command: 09 F6 00 00
+#
+name: Power
+type: raw
+frequency: 38132
+duty_cycle: 0.330000
+data: 8970 2272 554 95819 8980 2278 559 95825 8980 2278 559 95830 8980 2278 559 95835 8980 2273 559 95830 8980 2278 559 95835 8986 2278 559 95830 8986 2272 559 95830 8991 2273 559 95835 8986 2272 559 95841 8980 2278 559 95835 8986 2272 559 95846 8980 2273 559 95846 8975 2273 554 95835 8986 2272 559 95841 8980 2273 559 95830 8980 2278 559 95825 8986 2272 559 95825 8980 2278 559 95825 8980 2278 559 95825 8980 2273 559 95825 8980 2284 548 95830 8986 2272 559 95835 8986 2272 559 95841 8980 2273 549 200000
+#
+name: Aux_2_3
+type: raw
+frequency: 38235
+duty_cycle: 0.330000
+data: 8970 4507 559 1691 559 566 559 566 559 566 559 1697 559 1697 559 571 559 566 559 1707 458 200000
+#
+name: Aux1
+type: parsed
+protocol: NECext
+address: 31 EF 00 00
+command: 1B E4 00 00
+#
+name: Backlight
+type: parsed
+protocol: NECext
+address: 31 EF 00 00
+command: 16 E9 00 00
+#
+name: Bass_Down
+type: raw
+frequency: 38149
+duty_cycle: 0.330000
+data: 8975 4507 559 1697 559 566 559 571 559 566 559 1697 559 1697 559 92075 362 2272 559 95825 8980 2289 533 200000
+#
+name: Bass_Up
+type: parsed
+protocol: NECext
+address: 31 EF 00 00
+command: 00 FF 00 00
+#
+name: Phono
+type: parsed
+protocol: NECext
+address: 31 EF 00 00
+command: 20 DF 00 00
+#
+name: Tone
+type: parsed
+protocol: NECext
+address: 31 EF 00 00
+command: 1A E5 00 00
+#
+name: Xlr
+type: parsed
+protocol: NECext
+address: 31 EF 00 00
+command: 1F E0 00 00

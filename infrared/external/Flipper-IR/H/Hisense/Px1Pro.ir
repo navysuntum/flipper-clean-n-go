@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0B 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5B 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: BF 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 01 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 00 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 02 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 43 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4A 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4D 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 57 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 59 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 56 00 00 00
+#
+name: Power
+type: raw
+frequency: 38311
+duty_cycle: 0.330000
+data: 8938 4523 522 582 522 582 522 1712 522 582 522 582 469 635 261 843 53 26667 26 1051 389 1845 522 1712 522 1712 522 582 522 1712 522 1712 528 1706 528 1706 528 40549 8954 2262 522 96203 8965 2261 522 96203 8960 2261 522 96203 8960 2261 522 96203 8965 2261 528 96197 8960 2261 522 96203 8965 2261 522 96203 8960 2261 522 96203 8965 2261 522 96203 8965 2261 528 96197 8960 2261 522 96203 8965 2261 522 96203 8960 2261 528 96202 8965 2261 522 96203 8965 2261 528 96197 8960 2261 522 96203 8965 2261 522 96203 8965 2261 528 96197 8960 2261 522 96203 8965 2261 522 96203 8960 2261 528 200000

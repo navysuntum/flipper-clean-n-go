@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00
+#
+name: Source
+type: raw
+frequency: 37950
+duty_cycle: 0.330000
+data: 532 577 559 566 564 1686 564 561 564 566 564 1692 564 561 559 566 559 1691 564 1697 543 566 564 566 564 40902 8975 2267 564 96316 8964 2268 554 200000

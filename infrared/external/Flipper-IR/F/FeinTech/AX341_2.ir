@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 04 FB 00 00
+#
+name: Auto
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 00 FF 00 00
+#
+name: Down
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 16 E9 00 00
+#
+name: EARC
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 43 BC 00 00
+#
+name: In1
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 17 E8 00 00
+#
+name: In2
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 1A E5 00 00
+#
+name: In3
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 59 A6 00 00
+#
+name: In4
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 1B E4 00 00
+#
+name: Up
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 0F F0 00 00

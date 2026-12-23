@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: C9 36 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: C8 37 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: C8 37 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: C8 37 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: C9 36 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: C9 36 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: CE 31 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 89 76 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 89 76 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: C9 36 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: C4 3B 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: D6 29 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 89 76 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 80 7F 00 00
+#
+name: Search
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: C8 37 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 84 7B 00 00

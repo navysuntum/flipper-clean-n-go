@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause_toggle
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 21 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Mute_toggle
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 01 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 03 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: Input_analog
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0E 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0D 00 00 00
+#
+name: INPUT_DIGITAL
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0C 00 00 00
+#
+name: Input_hdmi_1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 15 00 00 00
+#
+name: Input_HDMI_2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 16 00 00 00
+#
+name: Input_HDMI_3
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 17 00 00 00
+#
+name: INPUT_SCROLL
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 19 00 00 00
+#
+name: Led
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1F 00 00 00
+#
+name: MODE_DIALOG
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 2B 00 00 00
+#
+name: Mode_night
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 2C 00 00 00
+#
+name: Mode_surround
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 04 00 00 00
+#
+name: SUB_LEVEL_DOWN
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0A 00 00 00
+#
+name: SUB_LEVEL_UP
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 07 00 00 00

@@ -1,0 +1,230 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 12 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 11 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 14 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 26 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 25 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 27 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 27 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 24 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 26 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 28 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 20 00 00 00
+#
+name: Home
+type: raw
+frequency: 19965
+duty_cycle: 0.330000
+data: 58 11168 26 96854 20 216257 15 108107 42 11200 26 96838 4762 230 5002 1259 543 96321 58 200000
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 20 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 22 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 26 00 00 00
+#
+name: Ok
+type: raw
+frequency: 38282
+duty_cycle: 0.330000
+data: 191 571 244 12470 559 571 559 571 559 571 559 571 559 582 554 598 538 571 564 566 559 1707 564 1702 559 1707 564 1702 559 1702 564 1702 548 1708 559 1702 559 1718 543 571 575 1697 548 572 559 571 559 1702 559 571 559 571 559 571 559 1707 559 571 559 1707 564 1702 559 571 559 1718 548 1702 559 39654 8980 2268 544 200000
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 27 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38273
+duty_cycle: 0.330000
+data: 8340 124 31 4987 175 945 111 1019 84 1046 90 1046 58 1072 58 1072 63 1067 58 1072 58 2208 138 2128 564 1702 559 1707 564 1702 559 1707 559 1707 564 1702 559 587 554 566 548 572 559 571 564 1702 559 1707 559 571 559 571 564 1702 559 1723 543 1707 564 1702 559 571 564 566 559 1707 564 1702 559 39649 8986 2256 549 200000
+#
+name: Power
+type: raw
+frequency: 37934
+duty_cycle: 0.330000
+data: 8970 4502 559 571 559 571 564 572 559 571 559 571 564 572 559 571 559 571 559 1702 559 1707 564 1702 559 1707 559 1707 559 1707 564 1702 543 1707 559 1707 559 571 559 571 564 572 559 1718 548 1702 559 571 559 571 559 571 324 1942 431 1835 319 1947 244 892 154 966 138 2128 164 2102 164 40049 47 11201 31 96881 20 324412 276 492 58 96 164 5740 2143 2257 554 96315 8986 2256 549 200000
+#
+name: Alarm
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 21 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 32 00 00 00
+#
+name: Dab
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 35 00 00 00
+#
+name: Eq
+type: raw
+frequency: 37414
+duty_cycle: 0.330000
+data: 564 1670 26 40176 202 11062 63 96817 330 411 484 10022 538 200000
+#
+name: Favorit
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: Fm
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 13 00 00 00
+#
+name: Internet
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 33 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 29 00 00 00
+#
+name: Scan
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 23 00 00 00
+#
+name: Sleep
+type: raw
+frequency: 38115
+duty_cycle: 0.330000
+data: 31 1073 559 571 564 1702 559 571 564 1702 559 1702 559 1707 559 39649 8980 2257 559 96321 8980 2257 549 200000
+#
+name: Spotify
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 34 00 00 00

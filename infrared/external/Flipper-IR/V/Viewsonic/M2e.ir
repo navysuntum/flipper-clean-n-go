@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: A8 57 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 1A E5 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: A7 58 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 83 7C 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 14 EB 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 82 7D 00 00
+#
+name: Menu
+type: raw
+frequency: 37892
+duty_cycle: 0.330000
+data: 9050 4534 544 1712 549 1717 549 581 549 581 554 582 554 576 549 581 554 1712 549 581 554 582 549 1717 554 576 549 1717 554 1712 554 1712 549 1712 549 581 554 582 554 582 549 581 522 1744 549 1717 394 736 314 816 186 2080 288 1978 261 2005 234 2032 213 923 154 976 128 2138 208 2058 181 39931 9024 2293 554 96198
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 16 E9 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 28 D7 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 37877
+duty_cycle: 0.330000
+data: 9018 2294 544 96181 9018 2294 549 96176
+#
+name: Navigate_right
+type: raw
+frequency: 37883
+duty_cycle: 0.330000
+data: 9008 2293 549 96181 9024 2293 549 96176
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 15 EA 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 37894
+duty_cycle: 0.330000
+data: 9018 2288 549 96149 9024 2293 549 96139
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0B F4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 17 E8 00 00
+#
+name: Auto_focus
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 92 6D 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: A2 5D 00 00

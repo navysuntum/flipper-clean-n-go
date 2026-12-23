@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: BE D4 00 00
+command: 14 EB 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: BE D4 00 00
+command: 10 EF 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: BE D4 00 00
+command: 07 F8 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: BE D4 00 00
+command: 0B F4 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 37415
+duty_cycle: 0.330000
+data: 608 570 1098 1094 53 2203 106 2155 80 2176 133 2123 74 1040 74 2182 106 1014 80 1040 106 2155 181 939 128 2128 240 880 186 2080 176 2074 288 1968 421 1835 288 186 26 619 160 960 288 832 213 907 133 987 213 907 186 934 106 1014 181 2075 394 1862 346 1915 474 1782 341 1915 474 1760 528 37840 8992 2320 528 96656 8997 2320 528 96656 8992 2320 528 96656 8997 2320 528 96618 8992 2320 528 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: BE D4 00 00
+command: 05 FA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: BE D4 00 00
+command: 12 ED 00 00
+#
+name: Auto_on
+type: parsed
+protocol: NECext
+address: BE D4 00 00
+command: 1E E1 00 00
+#
+name: Calibration
+type: parsed
+protocol: NECext
+address: BE D4 00 00
+command: 1B E4 00 00
+#
+name: Lumi_re
+type: parsed
+protocol: NECext
+address: BE D4 00 00
+command: 0C F3 00 00
+#
+name: P1
+type: parsed
+protocol: NECext
+address: BE D4 00 00
+command: 1A E5 00 00
+#
+name: P2
+type: parsed
+protocol: NECext
+address: BE D4 00 00
+command: 11 EE 00 00
+#
+name: P3
+type: parsed
+protocol: NECext
+address: BE D4 00 00
+command: 1D E2 00 00
+#
+name: Veille
+type: parsed
+protocol: NECext
+address: BE D4 00 00
+command: 15 EA 00 00

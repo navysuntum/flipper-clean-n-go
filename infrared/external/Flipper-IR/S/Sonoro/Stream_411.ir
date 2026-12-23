@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 97 68 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 5A A5 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 15 EA 00 00
+#
+name: 3
+type: raw
+frequency: 23374
+duty_cycle: 0.330000
+data: 3123 9549 507 566 499 566 476 566 479 566 480 1690 503 566 474 566 477 566 478 1690 501 1690 480 1690 505 566 475 566 496 1690 456 1690 494 1689 502 565 486 566 460 566 477 566 503 1690 504 566 501 565 470 565 470 1689 465 1689 528 1689 542 1689 542 565 556 1689 556 1689 556 1689 555 41037 8963 2251 555 312457 8957 4506 551 561 553 561 553 561 553 561 553 1685 553 561 553 561 553 561 553 1685 553 1685 553 1685 553 561 553 561 553 1685 553 1685 553 1685 553 561 553 561 553 561 553 561 553 1685 553 562 553 561 553 561 553 1685 553 1685 553 1685 553 1685 553 561 553 1686 553 1686 553 1686 553 41038 8958 2248 553 200000
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 5C A3 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 5D A2 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 55 AA 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 54 AB 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 96 69 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 59 A6 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 1B E4 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 1A E5 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 0B F4 00 00
+#
+name: Button
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 95 6A 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 10 E7 00 00
+command: 49 B6 00 00

@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: B_a_c_k
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 40 00 00 00
+#
+name: B_l_u_e
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 16 00 00 00
+#
+name: C_h_a_n_n_e_l_d_o_w_n
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 43 00 00 00
+#
+name: C_h_a_n_n_e_l_u_p
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 42 00 00 00
+#
+name: F_o_r_w_a_r_d
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 1D 00 00 00
+#
+name: G_r_e_e_n
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 0F 00 00 00
+#
+name: H_o_m_e
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 1F 00 00 00
+#
+name: M_e_n_u
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 1F 00 00 00
+#
+name: M_u_t_e
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 0B 00 00 00
+#
+name: N_a_v_i_g_a_t_e_d_o_w_n
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 12 00 00 00
+#
+name: N_a_v_i_g_a_t_e_l_e_f_t
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 13 00 00 00
+#
+name: N_a_v_i_g_a_t_e_r_i_g_h_t
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 14 00 00 00
+#
+name: N_a_v_i_g_a_t_e_u_p
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 11 00 00 00
+#
+name: O_k
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 15 00 00 00
+#
+name: P_l_a_y_P_a_u_s_e
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 19 00 00 00
+#
+name: P_o_w_e_r
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 0A 00 00 00
+#
+name: R_e_d
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 0E 00 00 00
+#
+name: R_e_v_e_r_s_e
+type: raw
+frequency: 38530
+duty_cycle: 0.330000
+data: 559 3873 79 2145 111 2123 138 2096 159 2091 202 891 159 950 191 2043 372 732 346 763 426 683 559 1675 554 566 559 1675 554 1675 559 550 554 1675 554 1675 559 1675 554 555 559 1675 559 41318 8980 2262 544 200000
+#
+name: V_o_l_u_m_e_d_o_w_m
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 41 00 00 00
+#
+name: V_o_l_u_m_e_u_p
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 1E 00 00 00
+#
+name: Y_e_l_l_o_w
+type: parsed
+protocol: NEC
+address: 06 00 00 00
+command: 17 00 00 00

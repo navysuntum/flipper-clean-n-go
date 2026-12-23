@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: raw
+frequency: 37170
+duty_cycle: 0.330000
+data: 9147 2266 539 95621 9150 2267 539 95616 9148 2265 538 95617 9145 2265 538 95617 9147 2265 538 95616 9146 2265 538 95617 9148 2265 539 200000
+#
+name: einaus
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 03 FC 00 00

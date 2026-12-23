@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 14 EB 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 08 F7 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 46 B9 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 25 DA 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: BC 43 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: BA 45 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 17 E8 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: BE 41 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38840
+duty_cycle: 0.330000
+data: 549 1717 528 1717 528 592 528 592 528 592 528 1717 528 1717 512 1717 528 592 528 1717 533 1712 528 1717 528 1717 528 592 528 592 533 592 533 1717 528 597 528 592 506 592 528 592 528 592 528 592 528 592 528 592 528 592 528 1717 528 1717 533 1712 528 1717 528 1717 533 1717 506 1718 528 1717 528 14517
+#
+name: Av-Mute
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 47 B8 00 00
+#
+name: Freeze
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 4C B3 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 54 AB 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 18 E9 00 00
+command: 4D B2 00 00

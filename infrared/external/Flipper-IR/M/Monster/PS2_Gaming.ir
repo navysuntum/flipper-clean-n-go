@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: D5 60 00 00
+command: 02 FD 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D5 60 00 00
+command: 04 FB 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: D5 60 00 00
+command: 04 FB 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: D5 60 00 00
+command: 02 FD 00 00
+#
+name: Subwoofer_down
+type: parsed
+protocol: NECext
+address: D5 60 00 00
+command: 0E F1 00 00
+#
+name: Subwoofer_up
+type: parsed
+protocol: NECext
+address: D5 60 00 00
+command: 00 FF 00 00
+#
+name: Surround_Toggle
+type: parsed
+protocol: NECext
+address: D5 60 00 00
+command: 08 F7 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: NECext
+address: D5 60 00 00
+command: 13 EC 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: NECext
+address: D5 60 00 00
+command: 0A F5 00 00
+#
+name: Volume_front_down
+type: parsed
+protocol: NECext
+address: D5 60 00 00
+command: 03 FC 00 00
+#
+name: Volume_front_up
+type: parsed
+protocol: NECext
+address: D5 60 00 00
+command: 07 F8 00 00

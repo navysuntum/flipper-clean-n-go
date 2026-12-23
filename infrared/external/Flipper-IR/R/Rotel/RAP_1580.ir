@@ -1,0 +1,170 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 80 7F 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 98 67 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 1E E1 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 83 12 00 00
+command: 13 EC 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 17 E8 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 18 E7 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 16 E9 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: DC 23 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 58 A7 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 1B E4 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 1E E1 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 1C E3 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 57 A8 00 00
+#
+name: Bypass
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: DB 24 00 00
+#
+name: Dim
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: DA 25 00 00
+#
+name: Display
+type: raw
+frequency: 21551
+duty_cycle: 0.330000
+data: 464 1634 456 1640 448 538 445 543 441 548 438 553 434 557 431 1672 453 569 455 574 487 579 519 583 520 1699 549 595 549 600 550 605 550 1719 549 615 550 1731 550 625 549 1741 550 636 549 1751 550 649 549 653 550 1769 550 664 549 1779 549 674 549 1790 550 685 550 1588 549 36271 8777 2289 550 90523 8750 2289 550 90502 8769 2290 550 90501 7435 2293 453 294837 8631 2292 550 90528 8781 2290 550 90520 8404 2292 550 90514 8782 2288 550 90500 8747 2288 550 90501 8777 2289 549 399831 8693 4572 550 1630 550 1638 550 534 550 539 550 545 550 550 550 554 550 1672 550 567 550 572 550 578 550 581 550 1698 550 594 550 599 540 603 550 1719 540 614 550 1730 550 625 550 1741 550 636 550 1752 550 648 550 652 550 1768 550 663 550 1779 550 674 550 1790 550 685 550 1589 540 36278 8779 2289 550 90516 8778 2289 550 90489 8781 2288 550 90514 8779 2288 550 90503 8778 2287 550 90517 8780 2289 550 90511 7298 2294 431 200000
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: D1 2E 00 00
+#
+name: Settings
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 42 BD 00 00
+#
+name: Subwoofer
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 1F E0 00 00
+#
+name: Surround+
+type: raw
+frequency: 44885
+duty_cycle: 0.330000
+data: 7263 2293 456 90344 8773 2288 549 90346 8766 2287 549 90345 8773 2285 550 90337 8776 2286 550 90379 8773 2285 550 90360 8774 2287 550 90336 8774 2285 549 90372 8775 2286 549 90368 8773 2286 549 345497 8733 4572 550 1631 537 1638 524 535 509 541 509 546 537 552 508 556 466 1673 479 569 452 575 425 580 408 584 375 1700 428 597 432 603 436 607 441 1723 450 619 457 1733 470 1765 289 200000
+#
+name: VIDEO_1
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 07 F8 00 00
+#
+name: Video_2
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 08 F7 00 00
+#
+name: Video_3
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 09 F6 00 00
+#
+name: Video_4
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 03 FC 00 00
+#
+name: Video_5
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 04 FB 00 00
+#
+name: Video_6
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 0D F2 00 00
+#
+name: Video_7
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 0B F4 00 00
+#
+name: Video_8
+type: parsed
+protocol: NECext
+address: 83 10 00 00
+command: 0C F3 00 00

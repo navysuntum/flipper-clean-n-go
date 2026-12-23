@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 17 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 17 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 17 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 17 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 12 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 5C 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 17 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 03 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 1E 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 57 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 1E 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 17 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 5E 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 12 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 5C 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 1E 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 58 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 58 00 00 00
+#
+name: Bass_Down
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 09 00 00 00
+#
+name: Bass_Up
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 05 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 1A 00 00 00
+#
+name: Input_ipod
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 59 00 00 00
+#
+name: Reset
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 5B 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NEC
+address: 20 00 00 00
+command: 5E 00 00 00

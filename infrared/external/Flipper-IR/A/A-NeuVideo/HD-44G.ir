@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: 01 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: A2 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: A1 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: A1 00 00 00
+#
+name: All
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: B0 00 00 00
+#
+name: Edid
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: B7 00 00 00
+#
+name: Input1
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: 01 00 00 00
+#
+name: Input2
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: 02 00 00 00
+#
+name: Input3
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: 03 00 00 00
+#
+name: Input4
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: 04 00 00 00
+#
+name: Lock
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: B5 00 00 00
+#
+name: Memory
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: B4 00 00 00
+#
+name: Mode_2h24-3d
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: E1 00 00 00
+#
+name: Mode_4h36
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: E3 00 00 00
+#
+name: Mode_5h36m
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: E4 00 00 00
+#
+name: Mode_6h36-3d
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: E5 00 00 00
+#
+name: Mode1fss
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: E0 00 00 00
+#
+name: Mode3h24m-3d
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: E2 00 00 00
+#
+name: Mode7h36m-3d
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: E6 00 00 00
+#
+name: Off
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: B1 00 00 00
+#
+name: Output1
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: 10 00 00 00
+#
+name: Output2
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: 20 00 00 00
+#
+name: Output3
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: 30 00 00 00
+#
+name: Output4
+type: parsed
+protocol: NEC
+address: 83 00 00 00
+command: 40 00 00 00

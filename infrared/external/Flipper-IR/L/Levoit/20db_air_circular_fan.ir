@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 07 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 01 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 05 00 00 00
+#
+name: Rotate
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 02 00 00 00
+#
+name: Speed_+
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 04 00 00 00
+#
+name: Speed_-
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 06 00 00 00
+#
+name: Tilt
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 09 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 05 00 00 00
+command: 03 00 00 00

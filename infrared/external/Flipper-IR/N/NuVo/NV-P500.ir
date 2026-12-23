@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 1A E5 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 13 EC 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 12 ED 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 11 EE 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 04 FB 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 10 EF 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 01 FE 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 00 FF 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 05 FA 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 02 FD 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 07 F8 00 00
+#
+name: Eq_movie
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 17 E8 00 00
+#
+name: Eq_music
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 15 EA 00 00
+#
+name: EQ_Night
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 14 EB 00 00
+#
+name: EQ_Voice
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 16 E9 00 00
+#
+name: Input_Player
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 1A E5 00 00
+#
+name: Input_rca
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 1B E4 00 00
+#
+name: Input_toslink
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 18 E7 00 00
+#
+name: Subwoofer_down
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 08 F7 00 00
+#
+name: Subwoofer_up
+type: parsed
+protocol: NECext
+address: 84 DB 00 00
+command: 09 F6 00 00

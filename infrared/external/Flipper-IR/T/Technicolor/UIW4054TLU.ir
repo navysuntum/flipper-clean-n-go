@@ -1,0 +1,242 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: A6 59 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 52 AD 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 52 AD 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 54 AB 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 48 B7 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 61 9E 00 00
+#
+name: Guide
+type: raw
+frequency: 38186
+duty_cycle: 0.330000
+data: 374 280 324 619 639 594 349 280 325 280 638 624 635 595 353 280 635 280 324 280 349 280 354 280 320 623 320 88048 374 280 324 619 635 599 349 280 324 304 614 619 639 594 374 255 639 280 324 304 324 280 349 280 325 623 320 93000
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 0A F5 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 09 F6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 08 F7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 07 F8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 06 F9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 05 FA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 04 FB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 03 FC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 02 FD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 01 FE 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 53 AC 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 51 AE 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 0F F0 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 34 CB 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 24 DB 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 25 DA 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 33 CC 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 23 DC 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 47 B8 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 47 B8 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: BB 44 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 48 B7 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 16 E9 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 18 E7 00 00
+#
+name: Ok_select
+type: raw
+frequency: 38186
+duty_cycle: 0.330000
+data: 374 280 324 619 664 570 324 305 324 280 639 624 610 619 324 309 320 280 639 280 349 280 324 284 345 624 349 88021 370 280 349 599 663 570 320 309 349 255 634 624 639 594 349 280 349 255 664 254 374 255 349 280 324 599 370 93000
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 17 E8 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 15 EA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 21 DE 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 21 DE 00 00
+#
+name: Films
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 83 7C 00 00
+#
+name: Netflix
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 63 9C 00 00
+#
+name: Options
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 43 BC 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 16 20 00 00
+command: 0D F2 00 00

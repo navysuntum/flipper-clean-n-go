@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0D 6A 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 4E 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 4E 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 4E 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0D 6A 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 47 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 40 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0B 6A 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1C 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0D 6A 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 07 6A 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 4E 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 08 6A 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0B 6A 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 10 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 10 00 00 00
+#
+name: Input_aux1
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 41 00 00 00
+#
+name: Input_aux2
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0B 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 57 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1A 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1F 00 00 00

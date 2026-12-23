@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: B4 4B 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C8 37 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C1 3E 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: C7 38 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 84 74 00 00
+command: FF 00 00 00
+#
+name: Audio_feedback
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: EA 15 00 00
+#
+name: Bass_down
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: ED 12 00 00
+#
+name: Bass_up
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: EC 13 00 00
+#
+name: Harman_volume
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: AF 50 00 00
+#
+name: Input_aux_in
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: B4 4B 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: BA 45 00 00
+#
+name: Input_hdmi_arc
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: B9 46 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 80 70 00 00
+command: F9 06 00 00
+#
+name: Stereo
+type: parsed
+protocol: NECext
+address: 82 72 00 00
+command: A8 57 00 00

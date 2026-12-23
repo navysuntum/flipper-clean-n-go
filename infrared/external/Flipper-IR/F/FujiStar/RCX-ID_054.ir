@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 5B 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 1F 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 57 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 56 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 48 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 4F 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 08 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 1A 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 4B 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 03 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 0A 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 48 00 00 00
+#
+name: Navigate_right
+type: raw
+frequency: 38599
+duty_cycle: 0.330000
+data: 548 12790 42 3291 84 2150 271 1963 372 758 175 929 271 843 346 1888 554 1680 554 560 548 561 554 560 554 1680 554 1680 554 1680 554 560 548 1692 538 1675 554 1675 548 566 554 560 554 560 554 560 554 560 548 561 554 560 554 560 548 1681 554 1675 554 1686 543 1681 548 1681 554 39083 8868 2246 554 94859 8874 2251 548 94913 8874 2251 554 94928 8874 2246 554 94939 8874 2251 554 94950 8874 2251 554 94976 8884 2252 554 94923 8890 2251 548 94950 8879 2246 554 94971 8884 2252 554 94960 8884 2252 554 94950 8884 2252 554 94939 8879 2251 548 95009 8863 2262 538 95003 8884 2252 554 94992 8884 2252 554 94971 8884 2252 548 94924 8879 2246 554 94918 8884 2246 554 94944 8890 2240 548 94972 8879 2251 554 94950 8895 2246 554 94976 8879 2251 554 94918 8868 2246 554 94886 8874 2246 548 94902 8874 2251 543 94913 8884 2252 554 94950 8879 2251 554 94998 8884 2268 538 94998 8884 2252 554 94976 8879 2251 548 94934 8874 2262 538 94880 8874 2251 544 200000
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 06 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 47 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 1A 00 00 00
+#
+name: Favorite
+type: parsed
+protocol: NEC
+address: 8E 00 00 00
+command: 03 00 00 00

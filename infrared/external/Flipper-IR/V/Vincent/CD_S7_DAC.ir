@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 14 00 00 00
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0F 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 14 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 03 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 0E 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 00 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 10 00 00 00
+command: 1A 00 00 00

@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 0A F5 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 4B B4 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 4C B3 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 4C B3 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 0E F1 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 4C B3 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 4B B4 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 4A B5 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 0C F3 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 0E F1 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 4B B4 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 4E B1 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 4C B3 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 4D B2 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 4A B5 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 0B F4 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 0B F4 00 00
+#
+name: Aspect
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 5C A3 00 00
+#
+name: Auto
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 5B A4 00 00
+#
+name: Blank
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 3A C5 00 00
+#
+name: D_Zoom_In
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 2B D4 00 00
+#
+name: D_Zoom_Out
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 2E D1 00 00
+#
+name: Freeze
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 3B C4 00 00
+#
+name: Function
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 5D A2 00 00
+#
+name: Keystone_down
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 2D D2 00 00
+#
+name: Keystone_up
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 2A D5 00 00
+#
+name: Timer
+type: parsed
+protocol: NECext
+address: 84 F4 00 00
+command: 5A A5 00 00

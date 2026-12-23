@@ -1,0 +1,212 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 80 7F 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 91 6E 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 97 68 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 96 69 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: DF 20 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: DE 21 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: DD 22 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: DC 23 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: DB 24 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: DA 25 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: D9 26 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: D8 27 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: CF 30 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: C0 3F 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: CC 33 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: C3 3C 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: C9 36 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: CB 34 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: C2 3D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: C4 3B 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: C5 3A 00 00
+#
+name: Input_Video4
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 86 79 00 00
+#
+name: Am_Fm_Toggle
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 9E 61 00 00
+#
+name: Direct_tune
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: C8 37 00 00
+#
+name: Input_audio1
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 80 7F 00 00
+#
+name: Input_audio2
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 81 7E 00 00
+#
+name: Input_audio3
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 82 7D 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 87 78 00 00
+#
+name: Input_video1
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 83 7C 00 00
+#
+name: Input_video2
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 84 7B 00 00
+#
+name: Input_video3
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 85 7A 00 00
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 95 6A 00 00
+#
+name: Mode_51
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: D2 2D 00 00
+#
+name: Mode_mono
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 9F 60 00 00
+#
+name: Mode_surround
+type: parsed
+protocol: NECext
+address: 03 F0 00 00
+command: 92 6D 00 00

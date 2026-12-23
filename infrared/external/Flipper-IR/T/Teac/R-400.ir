@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 1F E0 00 00
+#
+name: BlankScan
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 0F F0 00 00
+#
+name: Cdsync
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 54 AB 00 00
+#
+name: Deck1_Pause
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 01 FE 00 00
+#
+name: Deck1_Play_Fwd
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 03 FC 00 00
+#
+name: Deck1_Play_Rev
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 04 FB 00 00
+#
+name: Deck1_Record
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 0D F2 00 00
+#
+name: Deck1_Rewind
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 05 FA 00 00
+#
+name: Deck1_Stop
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 00 FF 00 00
+#
+name: Deck1CounterClear
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 4A B5 00 00
+#
+name: Deck1FastForward
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 02 FD 00 00
+#
+name: Deck1Rec_Mute
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 06 F9 00 00
+#
+name: Deck2_CounterClear
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 0A F5 00 00
+#
+name: Deck2_FastForward
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 12 ED 00 00
+#
+name: Deck2_Pause
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 11 EE 00 00
+#
+name: Deck2_Play_Fwd
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 13 EC 00 00
+#
+name: Deck2_Play_Rev
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 14 EB 00 00
+#
+name: Deck2_Rec_Mute
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 16 E9 00 00
+#
+name: Deck2_Record
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 17 E8 00 00
+#
+name: Deck2_Rewind
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 15 EA 00 00
+#
+name: Deck2_stop
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 10 EF 00 00
+#
+name: Dub_Start_High
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 1A E5 00 00
+#
+name: Dub_Start_Normal
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 19 E6 00 00
+#
+name: Intro_check
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 0B F4 00 00
+#
+name: Parallel_Record
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 56 A9 00 00
+#
+name: Sync_Rev
+type: parsed
+protocol: NECext
+address: 82 78 00 00
+command: 1B E4 00 00

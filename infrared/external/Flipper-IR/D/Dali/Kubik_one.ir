@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 30 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 31 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 43 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 32 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 40 00 00 00
+#
+name: A
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 45 00 00 00

@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: B_l_u_e
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: G_r_e_e_n
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0A 00 00 00
+#
+name: I_n_p_u_t_1
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1E 00 00 00
+#
+name: I_n_p_u_t_2
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0A 00 00 00
+#
+name: I_n_p_u_t_3
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0D 00 00 00
+#
+name: I_n_p_u_t_4
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: P_o_w_e_r
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 02 00 00 00
+#
+name: R_e_d
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1E 00 00 00
+#
+name: Y_e_l_l_o_w
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0D 00 00 00

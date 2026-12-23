@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 4D B2 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 1F E0 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 1E E1 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 1D E2 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 42 BD 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 03 FC 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 50 AF 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 07 F8 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 54 AB 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 5B A4 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 17 E8 00 00
+#
+name: Menu
+type: raw
+frequency: 38787
+duty_cycle: 0.330000
+data: 8954 4443 516 572 527 571 522 571 527 571 527 571 506 592 500 593 506 598 506 1718 506 1718 500 1718 500 1718 500 1729 415 673 186 907 63 2171 271 827 84 2140 292 801 84 2140 271 1953 346 747 159 2065 426 678 186 2038 495 593 372 1852 500 598 506 587 506 1718 500 593 500 1718 506 41158 3375 7841 485 200000
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 47 B8 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 4F B0 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 0A F5 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 0E F1 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 02 FD 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 06 F9 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 43 BC 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 57 A8 00 00
+#
+name: Next
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 0B F4 00 00
+#
+name: Prev
+type: parsed
+protocol: NECext
+address: 00 9F 00 00
+command: 0F F0 00 00

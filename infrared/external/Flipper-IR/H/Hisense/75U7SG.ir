@@ -1,0 +1,164 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 0B 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 01 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 00 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 02 00 00 00
+#
+name: Menu
+type: raw
+frequency: 37994
+duty_cycle: 0.330000
+data: 31 40646 47 2193 191 150 31 1873 564 572 564 572 564 572 564 572 559 1691 564 577 564 577 564 588 548 1686 564 1686 559 1691 564 1686 564 572 564 1686 554 200000
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4A 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 04 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 57 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 59 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 5A 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 56 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00
+#
+name: Account
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: E5 00 00 00
+#
+name: Chromecast_Settings
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: E4 00 00 00
+#
+name: Disney+
+type: raw
+frequency: 37915
+duty_cycle: 0.330000
+data: 8975 4523 564 577 564 572 564 1686 559 577 564 577 564 572 564 572 564 572 564 1697 548 1686 564 572 564 1686 564 1686 564 1686 58 72603 9012 2273 564 96950 9007 2273 554 200000
+#
+name: Free_tv
+type: parsed
+protocol: NECext
+address: 04 FC 00 00
+command: 02 FD 00 00
+#
+name: KiD
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: E8 00 00 00
+#
+name: Netflix
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 4C 00 00 00
+#
+name: Prime_video
+type: raw
+frequency: 38303
+duty_cycle: 0.330000
+data: 8970 4523 564 572 559 577 564 1686 564 566 564 572 564 572 564 572 564 577 564 1686 564 1686 564 572 564 1686 559 1686 564 1686 564 1702 554 1686 564 1686 564 1686 559 1691 138 998 58 168992 15 5425 58 368 692 172 2234 2272 554 200000
+#
+name: Quick_Input
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: E2 00 00 00
+#
+name: Tv
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 40 00 00 00
+#
+name: Voice
+type: raw
+frequency: 38023
+duty_cycle: 0.330000
+data: 564 1660 79 2166 538 603 538 598 564 572 564 572 564 572 559 1691 554 1686 564 572 564 1686 559 1691 564 1686 564 1686 564 1686 564 577 564 1686 564 1702 554 1686 564 1692 564 572 564 572 564 572 564 1686 564 572 564 572 564 572 564 572 564 1686 564 1686 564 1686 559 40438 9018 2267 554 200000
+#
+name: Youtube
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 49 00 00 00
+#
+name: Button
+type: raw
+frequency: 38004
+duty_cycle: 0.330000
+data: 564 1654 2228 -15 564 1686 538 1712 554 150294 9002 2283 538 200000

@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 03 FC 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 91 6E 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 49 B6 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 56 A9 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 52 AD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 92 6D 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 4B B4 00 00
+#
+name: Back
+type: raw
+frequency: 38297
+duty_cycle: 0.330000
+data: 544 597 522 598 528 1717 528 597 528 1717 522 598 528 592 522 598 522 1723 538 1696 544 576 544 1701 544 43813 8992 2266 549 96565 8992 2272 544 96565 8997 2267 544 96565 8992 2266 544 96570 8997 2267 544 96565 8997 2267 544 96565 8992 2266 549 96565 8992 2272 544 96560 8992 2266 544 96570 8992 2272 544 96570 8997 2267 544 96570 8997 2267 544 96565 8997 2267 544 96560 8992 2266 549 96565 8992 2266 544 96565 8992 2266 544 96560 8997 2267 544 96565 8997 2267 544 96565 8992 2266 544 96570 8992 2272 544 96565 8992 2266 544 96565 8997 2267 544 96565 8997 2267 544 96570 8997 2267 544 96560 8992 2266 544 96560 8992 2266 549 200000
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 48 B7 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 40 BF 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 0A F5 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 4C B3 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 44 BB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 0C F3 00 00
+#
+name: ondemead_korea
+type: parsed
+protocol: NECext
+address: 00 6E 00 00
+command: 0C F3 00 00

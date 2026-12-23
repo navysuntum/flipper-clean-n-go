@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 00 FF 00 00
+#
+name: a1_a-b
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 04 FB 00 00
+#
+name: a2_a-c
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 05 FA 00 00
+#
+name: b6_brightness
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 12 ED 00 00

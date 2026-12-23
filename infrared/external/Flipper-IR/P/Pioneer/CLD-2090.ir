@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Green
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 1E 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 43 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 10 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 17 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 11 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 28 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 2F 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A8 00 00 00
+command: 1C 00 00 00

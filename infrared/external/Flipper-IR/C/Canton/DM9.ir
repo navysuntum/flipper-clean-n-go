@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 10 EF 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 09 F6 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 1E E1 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 0A F5 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 1D E2 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 1D E2 00 00
+#
+name: Bluetooth_pairing
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 1C E3 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 10 EF 00 00
+#
+name: Input_prev
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 18 E7 00 00
+#
+name: Play_mode
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 11 EE 00 00
+#
+name: Sound
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 12 ED 00 00

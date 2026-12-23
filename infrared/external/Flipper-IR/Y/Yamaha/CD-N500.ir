@@ -1,0 +1,206 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 10 EE 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 19 E7 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 18 E6 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 17 E9 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 16 E8 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 15 EB 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 14 EA 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 13 ED 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 12 EC 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 11 EF 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 06 F8 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 15 6B 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 05 FB 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 09 77 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 0A 74 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 17 69 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 16 68 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 12 6C 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 14 6A 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 15 6B 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 13 6D 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 11 6F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 60 9E 00 00
+#
+name: A_b
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 09 F7 00 00
+#
+name: Clear
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 0D F3 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 0A F4 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 08 76 00 00
+#
+name: Now_playing
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 18 66 00 00
+#
+name: Open_Close
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 01 FF 00 00
+#
+name: Program
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 0C F2 00 00
+#
+name: Pure_direct
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 6E 90 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 08 F6 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 1B E5 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 79 86 00 00
+command: 6F 91 00 00

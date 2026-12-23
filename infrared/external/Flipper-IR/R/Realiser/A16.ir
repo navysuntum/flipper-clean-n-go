@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 03 00 00 00
+command: 31 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 03 00 00 00
+command: 30 00 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 38911
+duty_cycle: 0.330000
+data: 1386 12171 554 1718 554 1718 554 587 554 582 554 582 554 587 554 582 554 582 554 587 554 582 549 1717 554 1718 554 1718 554 1718 554 1718 554 1718 554 582 554 1718 554 582 554 1718 554 1718 554 582 554 1718 549 587 554 1718 554 587 554 1718 554 587 554 582 554 1718 554 582 554 1718 554 39291 9008 2272 554 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 03 00 00 00
+command: 56 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 03 00 00 00
+command: 11 00 00 00

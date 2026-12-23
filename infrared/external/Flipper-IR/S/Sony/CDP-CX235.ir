@@ -1,0 +1,194 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 32 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 38 00 00 00
+#
+name: 0
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 20 00 00 00
+#
+name: 9
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 08 00 00 00
+#
+name: 8
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 07 00 00 00
+#
+name: 7
+type: raw
+frequency: 24239
+duty_cycle: 0.330000
+data: 1939 621 493 620 1030 620 1131 644 560 619 571 619 571 619 571 618 1169 618 571 618 571 618 571 617 1168 25816 2363 614 572 614 1169 614 1169 614 572 614 571 614 571 614 572 614 1169 613 571 613 572 613 572 613 1168 25813 2364 612 571 612 1169 637 1169 612 572 612 572 612 572 612 572 612 1169 612 571 612 572 612 572 612 1169 25812 2364 611 572 611 1169 611 1169 611 571 611 572 611 572 611 572 611 1169 611 572 611 572 611 572 611 1169 25836 2340 610 597 610 1169 610 1169 610 572 610 572 610 572 610 572 610 1169 610 572 610 572 610 572 610 1169 25836 2340 610 572 610 1169 610 1169 610 572 610 572 610 572 610 572 610 1169 610 572 610 572 610 572 610 1169 200000
+#
+name: 6
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 00 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 2F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 2E 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 34 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 39 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 33 00 00 00
+#
+name: Ok
+type: raw
+frequency: 22493
+duty_cycle: 0.330000
+data: 4668 623 2051 623 1510 623 1019 623 487 623 1020 25222 1871 621 920 621 997 620 475 620 1029 620 480 620 533 620 535 619 1145 619 571 619 571 619 571 619 1169 25217 2364 616 1169 615 1169 615 571 615 1169 615 571 615 571 615 571 615 1169 615 571 615 571 615 596 615 1169 200000
+#
+name: Check_CD_Tracks
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 0D 00 00 00
+#
+name: Discs_to_Play
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 1D 00 00 00
+#
+name: Group
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 4C 00 00 00
+#
+name: Last_track
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 30 00 00 00
+#
+name: Memo_scan
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 6B 00 00 00
+#
+name: Next_disc
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 3E 00 00 00
+#
+name: Next_track
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 31 00 00 00
+#
+name: Previous_disc
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 3D 00 00 00
+#
+name: Program
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 1F 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 2C 00 00 00
+#
+name: Select_disc
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 4A 00 00 00
+#
+name: Select_track
+type: raw
+frequency: 24065
+duty_cycle: 0.330000
+data: 1953 621 948 621 938 621 929 621 440 621 463 620 1028 620 485 620 989 620 490 620 491 620 546 620 1119 24620 2364 619 1169 619 1144 619 1145 620 573 620 573 620 1146 620 533 620 1079 620 505 620 494 620 507 620 1021 24621 2124 620 1003 620 1000 620 1015 620 487 620 488 620 989 620 487 620 1011 620 475 620 499 621 473 621 934 24646 1928 621 941 621 940 621 924 621 453 621 498 621 971 620 484 620 983 620 474 620 475 645 500 620 1009 200000
+#
+name: Shuffle
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 35 00 00 00
+#
+name: Time_text
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 28 00 00 00

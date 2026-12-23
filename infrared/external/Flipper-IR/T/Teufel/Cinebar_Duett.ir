@@ -1,0 +1,224 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 06 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 11 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 42 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 42 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 42 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 42 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 01 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 42 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 43 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 46 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 46 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1E 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 18 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 18 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 51 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 46 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 01 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 42 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 43 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 18 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1D 00 00 00
+#
+name: Input_Hdmi
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 12 00 00 00
+#
+name: Power_Toggle
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1D 00 00 00
+#
+name: Dyn_Off
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 49 00 00 00
+#
+name: Dyn_Ultra
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 59 00 00 00
+#
+name: Dyn_Wide
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 19 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 06 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 02 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 03 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 04 00 00 00
+#
+name: Movie
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 40 00 00 00
+#
+name: Music
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 08 00 00 00
+#
+name: Night
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 21 00 00 00
+#
+name: Sub_volume_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0A 00 00 00
+#
+name: Sub_volume_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0B 00 00 00
+#
+name: Tone
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4B 00 00 00
+#
+name: Voice
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 25 00 00 00

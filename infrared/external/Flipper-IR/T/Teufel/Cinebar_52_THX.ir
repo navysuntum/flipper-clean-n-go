@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 42 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 42 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 46 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1E 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 18 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 42 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 42 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 1D 00 00 00
+#
+name: Bgc
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4F 00 00 00
+#
+name: Lip_sync
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4A 00 00 00
+#
+name: Src
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 02 00 00 00
+#
+name: Src-
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 43 00 00 00
+#
+name: Sub
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0A 00 00 00
+#
+name: Surround
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0E 00 00 00
+#
+name: Tone
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 4B 00 00 00

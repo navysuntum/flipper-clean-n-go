@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 2B D4 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 5B A4 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 2A D5 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 5A A5 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 1B E4 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 5D A2 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 4A B5 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 5E A1 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 5C A3 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 02 FD 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 04 FB 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 0F F0 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 03 FC 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 01 FE 00 00
+#
+name: Power
+type: raw
+frequency: 38244
+duty_cycle: 0.330000
+data: 9021 4539 549 1763 548 632 548 640 548 636 549 638 549 633 549 635 549 631 549 1770 549 637 448 301057 8968 2288 548 97253 8968 2279 549 97236 8968 2310 548 97262 8968 2285 548 97263 8968 2284 548 97248 8968 2281 548 97249 8968 2277 549 97261 8968 2285 549 97250 8963 2285 548 97245 8964 2287 549 97237 8965 2286 548 97243 8968 2279 549 97250 8968 2281 549 97259 8967 2281 548 97232 8968 2273 549 97241 8968 2296 549 97255 8968 2296 548 97245 8968 2277 549 97245 8968 2285 549 97242 8968 2287 548 97261 8968 2278 548 97256 8966 2275 549 97243 8968 2295 548 97252 8969 2285 549 97246 8968 2285 549 97253 8968 2282 548 97249 8967 2277 548 97250 8968 2278 548 97254 8968 2274 549 97235 8960 2297 548 97252 8969 2301 548 97268 8960 2285 549 97253 8958 2281 548 97255 8958 2282 548 97252 8969 2281 540 97262 8968 2276 548 97230 8962 2296 549 97248 8959 2301 548 97257 8787 2290 535 200000

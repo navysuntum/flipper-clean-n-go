@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: BF 40 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: 7F 80 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: 37 C8 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: D7 28 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: 57 A8 00 00
+#
+name: HDMI_4
+type: parsed
+protocol: NECext
+address: 3F 8B 00 00
+command: 97 68 00 00

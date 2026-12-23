@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 34 CB 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 35 CA 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 32 CD 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 21 DE 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 11 EE 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 0D F2 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 20 DF 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 10 EF 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 51 AE 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 56 A9 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 57 A8 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 55 AA 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 50 AF 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 0C F3 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 6D 92 00 00
+#
+name: Cd
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 6E 91 00 00
+#
+name: DAB+
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 6B 94 00 00
+#
+name: Fm
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 6C 93 00 00
+#
+name: Menue
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 7F 80 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 11 AA 00 00
+command: 53 AC 00 00

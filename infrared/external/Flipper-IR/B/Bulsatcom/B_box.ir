@@ -1,0 +1,170 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D0 2F 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 0B F4 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C7 38 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 96 69 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D9 26 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 04 FB 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 89 76 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 0E F1 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 0A F5 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 9C 63 00 00
+#
+name: VOL-
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 86 79 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 98 67 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C5 3A 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CE 31 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: DC 23 00 00
+#
+name: Apps
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: E5 1A 00 00
+#
+name: B_Box
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 2A D5 00 00
+#
+name: Backward
+type: raw
+frequency: 38481
+duty_cycle: 0.330000
+data: 2064 11413 522 1712 522 582 496 608 522 582 496 608 522 582 501 603 522 582 501 1733 528 576 528 1706 528 1706 528 1706 528 1706 528 1706 528 1706 528 1706 528 576 528 1706 522 1707 522 576 522 576 522 576 522 576 522 576 522 1707 522 576 522 582 522 1712 522 1712 522 1712 522 1712 522 200000
+#
+name: CH+
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 80 7F 00 00
+#
+name: CH-
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 81 7E 00 00
+#
+name: Down
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: D2 2D 00 00
+#
+name: EPG
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 2B D4 00 00
+#
+name: Left
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 99 66 00 00
+#
+name: Prev
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 2D D2 00 00
+#
+name: Right
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: C1 3E 00 00
+#
+name: Settings
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 4F B0 00 00
+#
+name: Up
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: CA 35 00 00
+#
+name: Vol_+
+type: parsed
+protocol: NECext
+address: 01 FD 00 00
+command: 85 7A 00 00

@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 18 E7 00 00
+#
+name: OPTIC
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 04 FB 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 12 34 00 00
+command: 40 BF 00 00

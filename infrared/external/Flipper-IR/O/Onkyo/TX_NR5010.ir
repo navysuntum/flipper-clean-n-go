@@ -1,0 +1,332 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: DE 21 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: DD 22 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: DC 23 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: DB 24 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: DA 25 00 00
+#
+name: 5
+type: raw
+frequency: 38435
+duty_cycle: 0.330000
+data: 8846 2274 546 95280 8831 2274 546 95279 8825 2273 546 200000
+#
+name: 4
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: D8 27 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: D7 28 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: D6 29 00 00
+#
+name: 1
+type: raw
+frequency: 20512
+duty_cycle: 0.330000
+data: 1365 10732 482 563 486 1678 483 563 485 563 487 1678 482 563 484 1678 481 1678 479 562 1010 562 482 562 483 563 484 563 485 563 485 563 485 1678 480 562 482 1678 478 562 480 1677 477 562 480 1677 477 1677 475 562 478 1677 475 562 478 1677 474 562 477 1677 474 562 476 562 477 42956 7612 2276 441 95282 8642 2275 532 95278 8839 2273 546 95277 8840 2271 546 95276 8852 2271 545 200000
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: C0 3F 00 00
+#
+name: Home
+type: raw
+frequency: 21141
+duty_cycle: 0.330000
+data: 473 95281 8836 2274 546 95276 8819 2272 546 95275 8817 2271 545 200000
+#
+name: Back
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 54 AB 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 54 AB 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 97 68 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: CB 34 00 00
+#
+name: +10
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 95 6A 00 00
+#
+name: ch_down
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 41 BE 00 00
+#
+name: ch_up
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 40 BF 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 95 6A 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 55 AA 00 00
+#
+name: Dynamic_EQ_Off
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 8B 00 00
+#
+name: Dynamic_EQ_On
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 8C 00 00
+#
+name: Dynamic_Vol_Light
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 81 00 00
+#
+name: Dynamic_Vol_Medium
+type: raw
+frequency: 20231
+duty_cycle: 0.330000
+data: 346 44694 8915 2244 548 96090 8915 2242 548 200000
+#
+name: Dynamic_Vol_Off
+type: parsed
+protocol: NECext
+address: D2 1E 00 00
+command: 50 80 00 00
+#
+name: Game
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D2 2D 00 00
+#
+name: Input_am
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 47 B8 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9F 60 00 00
+#
+name: Input_bd_dvd
+type: raw
+frequency: 20408
+duty_cycle: 0.330000
+data: 49 589 148 1678 485 1678 477 562 477 562 475 1677 466 1677 459 561 458 1676 450 1676 445 561 444 561 443 560 441 1675 435 1675 431 560 431 560 430 560 429 1675 425 1675 422 1675 422 559 429 559 432 1674 499 1674 452 1674 485 559 485 39607 8833 2272 546 95280 8845 2273 546 95277 8840 2272 546 95277 8843 2272 546 95277 8847 2272 546 95277 8840 2272 546 200000
+#
+name: Input_bluetooth
+type: raw
+frequency: 38993
+duty_cycle: 0.330000
+data: 8745 4508 522 571 548 1673 548 571 548 571 522 1700 522 571 535 1673 548 1673 548 571 548 1673 548 1673 535 1673 548 1673 548 571 548 571 522 571 548 571 548 571 508 571 535 571 548 1673 548 571 548 1674 548 571 522 571 548 1673 548 1673 548 1673 548 571 548 571 522 571 1109 43570 8428 2278 508 200000
+#
+name: Input_cbl_sat
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: Input_fm
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 46 B9 00 00
+#
+name: Input_game1
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: Input_game2
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9D 62 00 00
+#
+name: Input_net
+type: raw
+frequency: 41175
+duty_cycle: 0.330000
+data: 8233 2275 507 95277 8843 2271 546 95276 8843 2270 546 95275 8839 2270 546 95275 8845 2270 546 95275 8843 2270 546 200000
+#
+name: Input_pc
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9C 63 00 00
+#
+name: Input_phono
+type: raw
+frequency: 20408
+duty_cycle: 0.330000
+data: 931 9151 487 95281 8559 2275 533 95277 8850 2272 546 95276 8842 2271 546 200000
+#
+name: Input_stb_dvr
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0F F0 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0B F4 00 00
+#
+name: Input_tv_cd
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 09 F6 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: 9E 61 00 00
+#
+name: MOVIE_TV
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D0 2F 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: D2 AC 00 00
+command: D1 2E 00 00
+#
+name: NAVI_DOWN
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: NAVI_LEFT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 84 7B 00 00
+#
+name: NAVI_RIGHT
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: NAVI_UP
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 82 7D 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 53 AC 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 5D A2 00 00
+#
+name: Thx
+type: raw
+frequency: 20680
+duty_cycle: 0.330000
+data: 8027 4488 463 562 465 1677 461 561 462 561 462 1676 455 561 456 1676 451 1676 448 561 449 561 449 1676 444 1676 442 561 443 1676 441 1676 440 560 442 561 444 1676 442 1676 442 1676 442 561 444 561 445 1676 443 561 445 1676 445 561 448 561 949 1676 450 1676 450 561 453 1676 452 39610 8037 2277 462 95282 7330 2276 483 95279 7303 2276 422 200000
+#
+name: Top_menu
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 88 77 00 00

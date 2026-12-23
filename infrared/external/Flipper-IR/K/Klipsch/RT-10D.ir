@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 01 FE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 00 FF 00 00
+#
+name: AdaptRmCorr
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 06 F9 00 00
+#
+name: EQ_Depth
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 12 ED 00 00
+#
+name: EQ_Flat
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 10 EF 00 00
+#
+name: EQ_Punch
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 11 EE 00 00
+#
+name: Low_Pass_Down
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 03 FC 00 00
+#
+name: Low_Pass_Up
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 02 FD 00 00
+#
+name: Movie_Recall
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 21 DE 00 00
+#
+name: Movie_Save
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 29 D6 00 00
+#
+name: Music_Recall
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 20 DF 00 00
+#
+name: Music_Save
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 28 D7 00 00
+#
+name: Night_Recall
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 22 DD 00 00
+#
+name: Night_Save
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 2A D5 00 00
+#
+name: Phase_Down
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 05 FA 00 00
+#
+name: Phase_Up
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 04 FB 00 00
+#
+name: User1_Recall
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 1B E4 00 00
+#
+name: User1_Save
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 23 DC 00 00
+#
+name: User2_Recall
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 1C E3 00 00
+#
+name: User2_Save
+type: parsed
+protocol: NECext
+address: 11 51 00 00
+command: 24 DB 00 00

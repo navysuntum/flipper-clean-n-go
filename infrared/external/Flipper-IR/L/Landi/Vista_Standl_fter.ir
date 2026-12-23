@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 86 79 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 85 7A 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 84 7B 00 00
+#
+name: Leistung
+type: raw
+frequency: 37037
+duty_cycle: 0.330000
+data: 108 11077 202 96281 8936 2252 525 96041 8943 2252 525 96041 8943 2251 525 96041 8943 2251 525 200000
+#
+name: Rotation
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 81 7E 00 00
+#
+name: Set
+type: parsed
+protocol: NECext
+address: 00 FC 00 00
+command: 82 7D 00 00

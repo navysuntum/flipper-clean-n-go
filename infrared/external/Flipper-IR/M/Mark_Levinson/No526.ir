@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: BB 44 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: D9 26 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 8B 74 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 8B 74 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 8A 75 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: CE 31 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 88 77 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: C3 3C 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: D1 2E 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: C4 3B 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: CE 31 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: CE 31 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: C7 38 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: C7 38 00 00
+#
+name: Balance
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: BD 42 00 00
+#
+name: Clarify
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: D0 2F 00 00
+#
+name: Input_down
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: BB 44 00 00
+#
+name: Input_up
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: BC 43 00 00
+#
+name: Polarity
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: BF 40 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: CF 30 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 84 42 00 00
+command: 89 76 00 00

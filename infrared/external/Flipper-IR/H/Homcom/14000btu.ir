@@ -1,0 +1,260 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 18 80 00 00
+command: 80 08 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 18 81 00 00
+command: 80 08 00 00
+#
+name: 16_Cool
+type: raw
+frequency: 33210
+duty_cycle: 0.330000
+data: 1355 11658 497 581 498 581 498 581 497 1683 497 1679 497 580 497 581 497 584 497 1679 497 580 497 1679 489 583 497 580 497 580 496 580 496 1682 496 579 496 579 496 579 496 582 496 579 496 579 496 579 496 1681 496 578 496 578 496 578 496 1680 496 577 496 577 496 577 496 580 496 576 495 576 495 576 495 579 495 575 495 575 495 575 495 578 495 575 495 575 495 575 495 578 495 574 495 574 495 574 495 578 495 574 495 1674 495 574 495 578 495 1674 495 1674 495 1674 495 573 547 200000
+#
+name: 16c_Heat
+type: raw
+frequency: 32567
+duty_cycle: 0.330000
+data: 522 12551 402 610 243 820 170 873 190 1974 417 1708 467 584 341 689 301 718 300 1787 433 583 467 1681 484 585 431 1681 498 581 484 582 498 585 484 582 497 581 497 581 497 584 497 581 497 581 497 580 497 1682 496 579 497 580 497 580 497 1682 496 579 496 579 496 579 496 582 496 579 496 579 496 579 492 582 496 578 496 578 496 578 496 582 496 578 496 578 496 578 496 581 496 578 496 578 493 578 496 581 496 578 496 1677 496 578 496 581 496 578 496 1677 496 1677 496 1677 549 200000
+#
+name: 17c_Cool
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 80 88 00 00
+#
+name: 17c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 88 00 00
+#
+name: 18c_Cool
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 80 48 00 00
+#
+name: 18c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 48 00 00
+#
+name: 19c_Cool
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 80 C8 00 00
+#
+name: 19c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 C8 00 00
+#
+name: 20c_Cool
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 80 28 00 00
+#
+name: 20c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 28 00 00
+#
+name: 21c_Cool
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 80 A8 00 00
+#
+name: 21c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 A8 00 00
+#
+name: 22c_Cool
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 80 68 00 00
+#
+name: 22c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 68 00 00
+#
+name: 23c_Cool
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 80 E8 00 00
+#
+name: 23c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 E8 00 00
+#
+name: 24c_Cool
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 80 18 00 00
+#
+name: 24c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 18 00 00
+#
+name: 25c_Cool
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 80 98 00 00
+#
+name: 25c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 98 00 00
+#
+name: 26c_Cool
+type: raw
+frequency: 29398
+duty_cycle: 0.330000
+data: 2211 10663 498 582 463 583 446 583 440 1685 472 1681 472 583 390 583 393 587 412 1708 437 583 405 1682 450 587 438 584 360 689 315 742 287 1843 474 583 365 663 270 742 241 798 242 794 214 820 215 820 215 1922 408 584 340 689 242 794 216 1948 455 1682 449 584 339 1787 451 587 340 715 242 794 216 847 216 850 217 847 171 847 217 847 217 850 218 847 218 847 170 873 170 877 170 873 170 873 170 873 170 876 172 873 170 1971 469 584 341 719 241 794 215 1918 408 584 340 688 241 200000
+#
+name: 26c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 58 00 00
+#
+name: 27c_Cool
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 80 D8 00 00
+#
+name: 27c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 D8 00 00
+#
+name: 28c_Cool
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 80 38 00 00
+#
+name: 28c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 38 00 00
+#
+name: 29c_Cool
+type: raw
+frequency: 25428
+duty_cycle: 0.330000
+data: 6764 5500 497 580 497 580 486 581 497 1683 497 1679 497 580 497 580 497 584 497 1679 497 580 497 1679 497 583 497 580 497 580 497 580 497 1682 497 580 497 580 497 580 497 584 497 580 497 580 497 580 497 1682 497 580 497 580 497 580 497 1682 497 1679 497 1679 497 580 497 1682 497 580 497 580 497 580 497 583 497 580 497 580 497 580 497 584 497 580 497 580 497 580 497 584 497 580 497 580 497 580 497 584 487 580 497 1679 497 580 497 583 497 580 497 580 497 580 497 1678 549 200000
+#
+name: 29c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 B8 00 00
+#
+name: 30c_Cool
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 80 78 00 00
+#
+name: 30c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 78 00 00
+#
+name: 31c_Cool
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 80 F8 00 00
+#
+name: 31c_Heat
+type: parsed
+protocol: NECext
+address: 18 15 00 00
+command: 80 F8 00 00
+#
+name: Cool_Mode
+type: parsed
+protocol: NECext
+address: 18 81 00 00
+command: 80 48 00 00
+#
+name: Dehumidifier_Mode
+type: parsed
+protocol: NECext
+address: 18 41 00 00
+command: 80 48 00 00
+#
+name: Fan_mode
+type: parsed
+protocol: NECext
+address: 18 21 00 00
+command: 80 48 00 00
+#
+name: Fan1
+type: parsed
+protocol: NECext
+address: 18 89 00 00
+command: 80 08 00 00
+#
+name: Fan2
+type: parsed
+protocol: NECext
+address: 18 89 00 00
+command: 40 08 00 00
+#
+name: Fan3
+type: parsed
+protocol: NECext
+address: 18 89 00 00
+command: 20 08 00 00
+#
+name: Heat_mode
+type: parsed
+protocol: NECext
+address: 18 11 00 00
+command: 80 48 00 00
+#
+name: swing_off
+type: parsed
+protocol: NECext
+address: 18 81 00 00
+command: 80 08 00 00
+#
+name: swing_on
+type: parsed
+protocol: NECext
+address: 18 81 00 00
+command: 84 08 00 00

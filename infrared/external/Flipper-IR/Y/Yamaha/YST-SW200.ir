@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 7B 00 00 00
+command: 4D 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 7B 00 00 00
+command: 4C 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 7B 00 00 00
+command: 4B 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7B 00 00 00
+command: 45 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7B 00 00 00
+command: 44 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7B 00 00 00
+command: 40 00 00 00
+#
+name: Hi_cut
+type: parsed
+protocol: NEC
+address: 7B 00 00 00
+command: 46 00 00 00
+#
+name: Hi_cut-
+type: parsed
+protocol: NEC
+address: 7B 00 00 00
+command: 47 00 00 00
+#
+name: Memory
+type: parsed
+protocol: NEC
+address: 7B 00 00 00
+command: 4A 00 00 00
+#
+name: Output
+type: parsed
+protocol: NEC
+address: 7B 00 00 00
+command: 41 00 00 00

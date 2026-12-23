@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: raw
+frequency: 37906
+duty_cycle: 0.330000
+data: 9050 2294 549 96427 9024 2298 554 96422 9024 2298 554 200000
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 09 00 00 00

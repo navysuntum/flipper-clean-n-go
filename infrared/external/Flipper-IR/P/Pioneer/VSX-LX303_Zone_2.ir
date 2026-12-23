@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9C 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 59 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 59 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 57 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9C 00 00 00
+#
+name: Input_bd_dvd
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9C 00 00 00
+#
+name: Input_bt_audio
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9C 00 00 00
+#
+name: Input_cbl_sat
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Input_game
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9D 00 00 00
+#
+name: Input_net
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9C 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Input_strmbox
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 58 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 9E 00 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 99 00 00 00
+#
+name: Preset_next
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 59 00 00 00
+#
+name: Preset_Prev
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 59 00 00 00

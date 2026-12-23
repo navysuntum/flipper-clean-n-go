@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 16 E9 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 15 EA 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 14 EB 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 17 E8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 18 E7 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 0F F0 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 10 EF 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 11 EE 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 13 EC 00 00
+#
+name: 1
+type: raw
+frequency: 38314
+duty_cycle: 0.330000
+data: 8922 4534 528 592 528 592 266 854 48 1066 21 32464 10 1094 74 2160 528 1712 528 592 528 1712 528 1712 528 1706 522 43307 8933 2293 528 200000
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 45 BA 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 5B A4 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 00 FF 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 08 F7 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 04 FB 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 42 BD 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 0C F3 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 09 F6 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 04 FB 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 08 F7 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 00 FF 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 0D F2 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 02 FD 00 00
+#
+name: Power_1
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 02 FD 00 00
+#
+name: +10
+type: parsed
+protocol: NECext
+address: 80 72 00 00
+command: 1C E3 00 00
+#
+name: Clear
+type: raw
+frequency: 37768
+duty_cycle: 0.330000
+data: 608 1621 485 592 522 592 522 1712 522 1712 528 592 522 592 522 598 528 592 528 1706 522 1712 522 592 522 598 528 1706 522 1712 528 1712 528 43306 8917 2288 528 95930 8922 2288 528 200000

@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 43 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: Green
+type: raw
+frequency: 37659
+duty_cycle: 0.330000
+data: 570 4192 4367 4523 570 598 570 598 570 598 570 598 564 598 564 598 570 598 570 598 570 1680 570 1675 570 1675 564 1681 559 1681 570 1680 570 1675 570 1675 564 598 570 598 570 598 570 598 564 598 564 598 570 1675 564 614 554 1675 570 1675 570 1675 564 1681 564 1681 570 1675 570 598 570 1680 570 39590 9172 2262 570 96246 9140 2257 560 200000
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: Blue_Dark
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: Blue_Light
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: Blue_Submarine
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: Fade_Effect
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: Jump_Effect
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5A 00 00 00
+#
+name: Light_dowm
+type: raw
+frequency: 37716
+duty_cycle: 0.330000
+data: 570 2534 6015 4523 564 598 564 598 564 598 564 598 564 598 564 598 570 592 570 592 570 1675 564 1681 559 1675 564 1681 570 1675 564 1681 570 1675 570 1675 564 598 564 1681 570 598 570 598 559 1675 570 592 570 1675 564 598 564 1681 570 598 570 1675 564 1681 570 598 570 1675 570 592 570 1686 554 39536 9140 2257 564 96198 9146 2272 549 200000
+#
+name: Light_Up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4A 00 00 00
+#
+name: Pink
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: Pink_Dark
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+name: Purple
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Smooth_Effect
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 42 00 00 00
+#
+name: White
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Yellow_Light
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00

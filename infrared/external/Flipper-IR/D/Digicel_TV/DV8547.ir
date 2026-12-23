@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 96 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: D9 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 89 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 84 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 8C 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 95 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: DD 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 86 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 81 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 9C 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 85 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 80 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 91 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 88 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: C5 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: D2 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: C1 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: CE 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: 99 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: CA 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: B3 00 00 00
+command: DC 00 00 00

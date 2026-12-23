@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input_Bass_Down
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: Input_Bass_Up
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 01 00 00 00

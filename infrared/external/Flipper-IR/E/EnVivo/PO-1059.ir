@@ -1,0 +1,248 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 61 9E 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 7D 82 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 7C 83 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 7E 81 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 77 88 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6D 92 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6B 94 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6A 95 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 69 96 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 68 97 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 67 98 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 66 99 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 65 9A 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 64 9B 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 63 9C 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 52 AD 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 51 AE 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 7F 80 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 76 89 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 7A 85 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 75 8A 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 70 8F 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 7B 84 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 60 9F 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 73 8C 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 77 88 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 77 88 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 76 89 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 74 8B 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 73 8C 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 73 8C 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 70 8F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 62 9D 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 62 9D 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6C 93 00 00
+#
+name: Output
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 71 8E 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 79 86 00 00
+#
+name: Repeat_A-B
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 78 87 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6F 90 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 50 AF 00 00
+#
+name: Subtitle
+type: parsed
+protocol: NECext
+address: 86 E4 00 00
+command: 6E 91 00 00

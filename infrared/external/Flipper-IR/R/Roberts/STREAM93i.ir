@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 03 00 00 00
+#
+name: Play
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 13 00 00 00
+#
+name: Pause
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 04 00 00 00
+#
+name: Stop
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 0C 00 00 00
+#
+name: Guide
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 1E 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 1C 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 17 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 20 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 60 00 00 00
+#
+name: Menu
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 1A 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 17 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 07 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 1E 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 0F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 1F 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: E0 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: E0 00 00 00
+#
+name: Alarm
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 05 00 00 00
+#
+name: Mode
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 0B 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 14 00 00 00
+#
+name: Snooze
+type: parsed
+protocol: Samsung32
+address: 88 00 00 00
+command: 1E 00 00 00

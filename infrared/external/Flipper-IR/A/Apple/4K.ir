@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 03 01 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 06 01 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 5F 01 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 09 01 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 03 01 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 03 01 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0C 01 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 06 01 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 5C 01 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 09 01 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0A 01 00 00
+#
+name: Skip_back
+type: parsed
+protocol: NECext
+address: E5 87 00 00
+command: 25 01 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: E5 87 00 00
+command: 23 01 00 00

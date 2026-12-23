@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 17 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 13 00 00 00
+#
+name: 110Hz
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 14 00 00 00
+#
+name: 140Hz
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 19 00 00 00
+#
+name: 50Hz
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1C 00 00 00
+#
+name: 80Hz
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00

@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 12 ED 00 00
+#
+name: Eco
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 4F B0 00 00
+#
+name: Fan_speed_down
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 4E B1 00 00
+#
+name: Fan_speed_up
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 0E F1 00 00
+#
+name: Light
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 66 99 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 02 FD 00 00
+#
+name: Remote_Sense_On_Off
+type: parsed
+protocol: NECext
+address: 01 0F 00 00
+command: 75 47 00 00
+#
+name: Sleep
+type: raw
+frequency: 21180
+duty_cycle: 0.330000
+data: 7932 2262 473 97356 7751 2261 457 97356 8564 2258 534 97352 8893 2257 547 97354 8881 2256 547 97351 8892 2256 547 97347 8886 2254 547 200000
+#
+name: Temp_Timer_Down
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 13 EC 00 00
+#
+name: Temp_Timer_Up
+type: parsed
+protocol: NECext
+address: 01 FF 00 00
+command: 1A E5 00 00
+#
+name: Timer
+type: raw
+frequency: 22222
+duty_cycle: 0.330000
+data: 450 1718 470 572 489 572 547 571 547 571 547 571 547 1715 547 570 547 570 547 1714 547 1714 547 1712 547 39525 8895 2270 548 97387 8891 2255 547 200000

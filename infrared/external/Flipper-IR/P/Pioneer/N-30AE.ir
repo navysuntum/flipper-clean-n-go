@@ -1,0 +1,200 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Info
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Home_media
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Input_musicserver
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Input_netservice
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: AF 00 00 00
+command: 2A 00 00 00
+#
+name: Input_previous
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Input_usbfront
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Input_usbrear
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Less_light
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Net_radiomenu
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Now_playing
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Options
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Setup
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NEC
+address: A7 00 00 00
+command: 20 00 00 00

@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 14 00 00 00
+#
+name: ARC_A_ON_OFF
+type: raw
+frequency: 38087
+duty_cycle: 0.330000
+data: 399 705 548 1702 559 39755 9012 2273 559 96294 8996 2278 559 96273 8996 2278 554 200000
+#
+name: OUT_A_MUTE
+type: raw
+frequency: 38277
+duty_cycle: 0.330000
+data: 538 1702 559 571 559 1707 559 571 559 1702 564 566 559 571 564 566 559 571 559 1702 559 571 559 1702 554 571 564 1697 559 1702 559 1702 559 39782 9002 2278 538 200000
+#
+name: Out_A1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 17 00 00 00
+#
+name: Out_A2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 12 00 00 00
+#
+name: out_A3
+type: raw
+frequency: 38250
+duty_cycle: 0.330000
+data: 559 1686 543 571 559 1702 559 571 564 566 559 1702 559 1702 559 571 559 571 559 1697 559 571 564 1697 554 39750 8996 2284 549 200000
+#
+name: out_A4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: OUT_B_MUTE
+type: raw
+frequency: 38512
+duty_cycle: 0.330000
+data: 543 566 559 1702 559 571 564 1697 559 571 559 571 559 1702 559 571 559 1702 564 566 559 1697 559 566 559 1697 559 1697 559 566 559 1702 538 200000
+#
+name: out_B1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: out_B2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: out_B3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 05 00 00 00
+#
+name: OUT_B4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 03 00 00 00
+#
+name: OUT_C1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+name: OUT_C2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: OUT_C3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0F 00 00 00
+#
+name: OUT_C4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 51 00 00 00
+#
+name: OUT_D1
+type: raw
+frequency: 38213
+duty_cycle: 0.330000
+data: 559 2353 6052 2273 559 96161 8980 2278 549 200000
+#
+name: OUT_D2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 52 00 00 00
+#
+name: OUT_D3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 01 00 00 00
+#
+name: OUT_D4
+type: raw
+frequency: 38472
+duty_cycle: 0.330000
+data: 8975 4513 559 571 164 966 138 992 559 566 559 566 559 566 554 571 554 571 548 1697 559 1697 559 1697 559 1697 559 1697 559 1697 559 1697 559 1697 559 1697 554 566 559 1697 559 566 559 566 559 571 559 1697 559 566 559 571 559 1697 559 566 559 1697 559 1713 548 1697 559 566 559 1697 549 200000

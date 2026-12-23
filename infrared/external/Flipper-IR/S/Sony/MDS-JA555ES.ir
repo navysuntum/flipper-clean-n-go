@@ -1,0 +1,410 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 66 00 00 00
+#
+name: Info
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 18 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 2A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 29 00 00 00
+#
+name: Record
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 2D 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 28 00 00 00
+#
+name: Exit
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 0F 00 00 00
+#
+name: 0
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 09 00 00 00
+#
+name: --
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 0F 00 00 00
+#
+name: 9
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 08 00 00 00
+#
+name: 8
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 07 00 00 00
+#
+name: 7
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 06 00 00 00
+#
+name: 6
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 05 00 00 00
+#
+name: 5
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 04 00 00 00
+#
+name: 4
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 03 00 00 00
+#
+name: 3
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 02 00 00 00
+#
+name: 2
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 01 00 00 00
+#
+name: 1
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 00 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 2C 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 2B 00 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 20 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 71 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 72 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 28 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 15 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 15 00 00 00
+#
+name: 11
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 40 00 00 00
+#
+name: 12
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 41 00 00 00
+#
+name: 13
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 42 00 00 00
+#
+name: 14
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 43 00 00 00
+#
+name: 15
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 44 00 00 00
+#
+name: 16
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 45 00 00 00
+#
+name: 17
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 46 00 00 00
+#
+name: 18
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 47 00 00 00
+#
+name: 19
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 48 00 00 00
+#
+name: 20
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 49 00 00 00
+#
+name: 21
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 4A 00 00 00
+#
+name: 22
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 4B 00 00 00
+#
+name: 23
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 4C 00 00 00
+#
+name: 24
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 4D 00 00 00
+#
+name: 25
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 4E 00 00 00
+#
+name: Aspace
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 33 00 00 00
+#
+name: Date_present
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 1A 00 00 00
+#
+name: Date_recorded
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 1B 00 00 00
+#
+name: Display2
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 2493 508 634 615 585 615 560 615 1210 586 1186 619 581 615 610 590 585 640 1156 644 556 643 1156 669 1131 665 1135 640 614 557 639 566 1210 611 1189 590 634 586 585 615 1185 13190 2440 585 556 644 560 640 556 644 1156 644 1181 640 560 640 585 615 585 615 1156 640 585 615 1160 615 1210 590 1181 644 556 615 585 640 1185 615 1185 615 585 615 556 640 1160 13214 2385 619 610 590 581 644 581 615 1160 640 1156 619 610 615 585 615 557 614 1235 615 560 615 1185 640 1160 640 1185 615 556 619 581 644 1156 640 1160 640 585 615 585 615 1156 93000
+#
+name: Eject
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 16 00 00 00
+#
+name: Fader
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 69 00 00 00
+#
+name: Filter
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 58 00 00 00
+#
+name: Greater10
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 0A 00 00 00
+#
+name: Menu_no
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 6A 00 00 00
+#
+name: Mscan
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 34 00 00 00
+#
+name: Music_sync
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 3F 00 00 00
+#
+name: P_hold
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 57 00 00 00
+#
+name: Play_continue
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 1D 00 00 00
+#
+name: Play_program
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 1F 00 00 00
+#
+name: Play_shuffle
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 1E 00 00 00
+#
+name: Power_toggle2
+type: parsed
+protocol: SIRC
+address: 11 00 00 00
+command: 15 00 00 00
+#
+name: Rec_mode
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 60 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 26 00 00 00
+#
+name: Repeat_A-B
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 27 00 00 00
+#
+name: Scroll
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 19 00 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 21 00 00 00
+#
+name: Time
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 1C 00 00 00
+#
+name: TRecord
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 30 00 00 00
+#
+name: Write_character
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 36 00 00 00
+#
+name: Write_name
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 3C 00 00 00
+#
+name: Write_number
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 37 00 00 00
+#
+name: Yes
+type: parsed
+protocol: SIRC
+address: 0F 00 00 00
+command: 6B 00 00 00

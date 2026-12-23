@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2F 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: Boot
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2E 00 00 00
+#
+name: Audio
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 12 00 00 00
+#
+name: Clearaudio+
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2372 626 1170 626 1170 626 1170 626 1170 626 570 626 1195 626 570 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 1170 626 570 13226 2370 626 1170 626 1170 626 1170 626 1170 626 570 626 1170 626 570 626 570 626 570 626 595 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 1170 626 570 13226
+#
+name: Folderdown
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 2E 00 00 00
+#
+name: Folderup
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2373 626 1170 626 1170 626 1170 626 1170 626 570 626 1170 626 570 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 570 626 595 626 570 14426 2370 626 1170 626 1170 626 1170 626 1170 626 570 626 1170 626 570 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 570 14426
+#
+name: Inputanalog
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 6C 00 00 00
+#
+name: Inputbluetooth
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2373 626 1170 626 570 626 570 626 570 626 1170 626 1170 626 1170 626 570 626 595 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 1170 626 570 626 570 14426 2370 626 1170 626 570 626 570 626 570 626 1170 626 1170 626 1170 626 570 626 570 626 570 626 570 626 1170 626 595 626 570 626 570 626 1170 626 570 626 1170 626 570 626 570 14426
+#
+name: Inputoptical
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 44 00 00 00
+#
+name: Night
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 20 00 00 00
+#
+name: Surround
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 6E 00 00 00
+#
+name: Swcolumeup
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 5C 00 00 00
+#
+name: Swvolumedown
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 5D 00 00 00
+#
+name: Voice
+type: raw
+frequency: 40000
+duty_cycle: 0.330000
+data: 2373 625 1171 625 571 625 571 625 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 571 625 1171 625 596 625 571 625 571 625 1171 625 571 625 1171 625 571 625 571 14425 2371 625 1171 625 571 625 571 625 1171 625 1171 625 1171 625 571 625 571 625 571 625 571 625 571 625 1171 625 571 625 571 625 571 625 1171 625 596 625 1171 625 571 625 571 14425

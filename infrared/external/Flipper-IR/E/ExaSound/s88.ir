@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: D2 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: 88 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: CA 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: DC 00 00 00
+#
+name: Display_off
+type: raw
+frequency: 38175
+duty_cycle: 0.330000
+data: 9024 2266 549 96432 8981 2267 554 96432 8992 2266 554 96432 8992 2266 554 96427 8992 2261 549 96432 8992 2266 549 96427 8992 2266 549 200000
+#
+name: Input_Back
+type: raw
+frequency: 38171
+duty_cycle: 0.330000
+data: 602 96176 8976 2266 554 96160 8986 2262 549 96160 8992 2261 549 96155 8965 2288 416 200000
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: B2 00 00 00
+command: C1 00 00 00

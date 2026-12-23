@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Ch1_Momentary
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 03 00 00 00
+#
+name: Ch1_Off
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 01 00 00 00
+#
+name: Ch1_On
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 14 00 00 00
+#
+name: Ch1_Toggle
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 02 00 00 00
+#
+name: Ch2_Momentary
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 07 00 00 00
+#
+name: Ch2_Off
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 00 00 00 00
+#
+name: Ch2_On
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 05 00 00 00
+#
+name: Ch2_Toggle
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 06 00 00 00
+#
+name: Ch3_Momentary
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 0B 00 00 00
+#
+name: Ch3_Off
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 04 00 00 00
+#
+name: Ch3_On
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 09 00 00 00
+#
+name: Ch3_Toggle
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 0A 00 00 00
+#
+name: Ch4_Momentary
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 0F 00 00 00
+#
+name: Ch4_Off
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 08 00 00 00
+#
+name: Ch4_On
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 0D 00 00 00
+#
+name: Ch4_Toggle
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 0E 00 00 00
+#
+name: Ch5_Momentary
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 13 00 00 00
+#
+name: Ch5_Off
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 0C 00 00 00
+#
+name: Ch5_On
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 11 00 00 00
+#
+name: Ch5_Toggle
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 12 00 00 00
+#
+name: Ch6_Momentary
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 1B 00 00 00
+#
+name: Ch6_Off
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 10 00 00 00
+#
+name: Ch6_On
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 19 00 00 00
+#
+name: Ch6_Toggle
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 1A 00 00 00
+#
+name: Group_Off
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 17 00 00 00
+#
+name: Group_On
+type: parsed
+protocol: NEC
+address: 0C 00 00 00
+command: 1F 00 00 00

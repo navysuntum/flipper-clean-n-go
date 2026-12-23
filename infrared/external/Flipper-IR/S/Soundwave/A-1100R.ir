@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 0E 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 0F 00 00 00
+#
+name: Input_Aux_Video
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: E0 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 0B 00 00 00
+#
+name: Input_phono
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 20 00 00 00
+#
+name: Input_tape
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 14 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: Samsung32
+address: 80 00 00 00
+command: 60 00 00 00

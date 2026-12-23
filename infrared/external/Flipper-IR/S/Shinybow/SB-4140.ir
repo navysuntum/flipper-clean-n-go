@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 98 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 1C 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 1C 00 00 00
+#
+name: Input_Video1-1
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 0F 00 00 00
+#
+name: Input_Video1-2
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 10 00 00 00
+#
+name: Input_Video1-3
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 12 00 00 00
+#
+name: Input_Video1-4
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 13 00 00 00
+#
+name: Input_Video2-1
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 04 00 00 00
+#
+name: Input_Video2-2
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 05 00 00 00
+#
+name: Input_Video2-3
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 06 00 00 00
+#
+name: Input_Video2-4
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 0D 00 00 00
+#
+name: Input_Video3-1
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 1E 00 00 00
+#
+name: Input_Video3-2
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 00 00 00 00
+#
+name: Input_Video3-3
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 1B 00 00 00
+#
+name: Input_Video3-4
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 18 00 00 00
+#
+name: Input_Video4-1
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 1F 00 00 00
+#
+name: Input_Video4-2
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 1A 00 00 00
+#
+name: Input_Video4-3
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 17 00 00 00
+#
+name: Input_Video4-4
+type: parsed
+protocol: NEC
+address: 28 00 00 00
+command: 16 00 00 00

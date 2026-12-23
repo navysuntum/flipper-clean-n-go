@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5A 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 43 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: Brightness
+type: raw
+frequency: 38255
+duty_cycle: 0.330000
+data: 1951 11537 543 593 554 598 559 593 559 593 554 598 559 593 559 593 554 598 559 1670 559 1681 543 1665 559 1665 559 1665 554 1670 559 1670 559 1670 559 593 559 593 559 1670 559 593 559 593 554 598 559 1670 559 593 559 1665 554 1670 559 598 559 1665 559 1665 559 1665 554 598 559 1675 548 39281 9007 2241 559 95563 8996 2246 564 95553 9002 2240 549 200000

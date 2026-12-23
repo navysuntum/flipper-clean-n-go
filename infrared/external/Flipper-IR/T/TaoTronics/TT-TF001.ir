@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 8C 00 00 00
+#
+name: Mist
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 86 00 00 00
+#
+name: Oscillate
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 9C 00 00 00
+#
+name: Speed
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 88 00 00 00
+#
+name: Style
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 87 00 00 00
+#
+name: Timing
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 95 00 00 00

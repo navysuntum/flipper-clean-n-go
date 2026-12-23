@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 5E 3F 00 00
+command: A1 99 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 5F 3F 00 00
+command: A0 99 00 00
+#
+name: input_+
+type: parsed
+protocol: NECext
+address: 5C 3F 00 00
+command: A3 99 00 00
+#
+name: Input_-
+type: parsed
+protocol: NECext
+address: 5D 3F 00 00
+command: A2 99 00 00
+#
+name: OS_NOS
+type: parsed
+protocol: NECext
+address: 5B 3F 00 00
+command: A4 99 00 00
+#
+name: Phase
+type: parsed
+protocol: NECext
+address: 59 3F 00 00
+command: A6 99 00 00

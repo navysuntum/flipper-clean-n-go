@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 0E 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 0D 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 05 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 09 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 06 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 06 00 00 00
+#
+name: Balance_left
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 0A 00 00 00
+#
+name: Balance_right
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 08 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 0E 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 0C 00 00 00
+#
+name: Phase
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 02 00 00 00
+#
+name: SSP
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 04 00 00 00
+#
+name: Tape
+type: parsed
+protocol: NEC
+address: 0E 00 00 00
+command: 00 00 00 00

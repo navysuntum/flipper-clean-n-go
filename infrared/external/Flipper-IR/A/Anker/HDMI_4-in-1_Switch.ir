@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input_1
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 07 00 00 00
+#
+name: Input_2
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1B 00 00 00
+#
+name: Input_3
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 08 00 00 00
+#
+name: Input_4
+type: raw
+frequency: 38579
+duty_cycle: 0.330000
+data: 629 1611 522 1680 544 1685 544 1680 544 1680 544 1680 544 1680 544 1680 544 570 549 1680 549 1680 549 1680 544 1680 544 1680 544 565 544 565 549 571 549 565 549 565 549 565 549 560 544 565 544 1680 544 1680 544 1680 544 40165 1072 200000
+#
+name: Input_left
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 05 00 00 00
+#
+name: Input_right
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 09 00 00 00

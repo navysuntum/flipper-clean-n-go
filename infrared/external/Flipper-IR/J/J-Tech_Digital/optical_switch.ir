@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 17 00 00 00
+#
+name: Input_1
+type: raw
+frequency: 37951
+duty_cycle: 0.330000
+data: 3402 4496 554 576 544 576 544 576 549 576 549 576 554 571 549 576 554 576 549 1701 549 1701 554 1696 554 1696 554 1696 533 1696 554 1696 549 1696 549 1696 549 576 554 1696 554 1696 554 1696 554 571 549 1696 544 576 554 571 549 1696 549 576 554 571 549 576 549 1701 549 576 549 1696 549 39472 8970 2272 549 95600
+#
+name: Input_2
+type: raw
+frequency: 37992
+duty_cycle: 0.330000
+data: 629 1749 6576 2272 549 95573
+#
+name: Input_3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1C 00 00 00

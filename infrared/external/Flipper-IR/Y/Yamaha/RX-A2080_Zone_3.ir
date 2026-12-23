@@ -1,0 +1,254 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: EE 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: ED 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 60 1F 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: FE 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: FF 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5D 22 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: FD 00 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 46 39 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 46 39 00 00
+#
+name: Input_Hdmi4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 52 2D 00 00
+#
+name: Input_USB
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 74 0B 00 00
+#
+name: HDMI_Out_1_OFF
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: 20 5F 00 00
+#
+name: HDMI_out_1_On
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: B0 CF 00 00
+#
+name: HDMI_Out_2_OFF
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: 21 5E 00 00
+#
+name: HDMI_out_2_On
+type: parsed
+protocol: NECext
+address: 7E 81 00 00
+command: B1 CE 00 00
+#
+name: Input_airplay
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 93 EC 00 00
+#
+name: Input_am
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 57 28 00 00
+#
+name: Input_audio1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 67 18 00 00
+#
+name: Input_audio2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 6A 15 00 00
+#
+name: Input_audio3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 7E 01 00 00
+#
+name: Input_audio4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 81 FE 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: F0 00 00 00
+#
+name: Input_av1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 55 2A 00 00
+#
+name: Input_av2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 58 27 00 00
+#
+name: Input_av3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 5B 24 00 00
+#
+name: Input_av4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 5E 21 00 00
+#
+name: Input_av5
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 61 1E 00 00
+#
+name: Input_av6
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 64 1B 00 00
+#
+name: Input_av7
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 78 07 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: C8 B7 00 00
+#
+name: Input_fm
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5A 25 00 00
+#
+name: Input_hdmi1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 49 36 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4C 33 00 00
+#
+name: Input_hdmi3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4F 30 00 00
+#
+name: Input_net
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 41 BE 00 00
+#
+name: Input_net_radio
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 71 0E 00 00
+#
+name: Input_pandora
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 87 F8 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: F1 00 00 00
+#
+name: Input_server
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6E 11 00 00
+#
+name: Input_sirius
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 83 FC 00 00
+#
+name: Input_spotify
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 8F F0 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: F3 00 00 00

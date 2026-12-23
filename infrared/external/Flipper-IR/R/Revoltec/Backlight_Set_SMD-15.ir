@@ -1,0 +1,194 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 14 EB 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 05 FA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 19 E6 00 00
+#
+name: 3500_Kelvin
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 0D F2 00 00
+#
+name: 5500_Kelvin
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 1D E2 00 00
+#
+name: 6500_Kelvin
+type: raw
+frequency: 39718
+duty_cycle: 0.330000
+data: 544 1701
+#
+name: 7_smooth
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 00 FF 00 00
+#
+name: 7_step
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 0E F1 00 00
+#
+name: 8500_Kelvin
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 1B E4 00 00
+#
+name: Blue_down
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 13 EC 00 00
+#
+name: Blue_up
+type: raw
+frequency: 36245
+duty_cycle: 0.330000
+data: 8922 4502 522 576 549 1701 522 582 544 576 544 581 522 576 549 576 544 581 517 1701 538 587 522 1702 544 1680 549 1701 522 1702 544 581 522 1712 528 1680 549 576 517 1728 522 576 517 1728 48 1045 1093 27 1120 163045
+#
+name: Breath
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 02 FD 00 00
+#
+name: changes_speed_2min
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 04 FB 00 00
+#
+name: changes_speed_4min
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 03 FC 00 00
+#
+name: changes_speed_6min
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 1F E0 00 00
+#
+name: Change_color_down
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 0A F5 00 00
+#
+name: Change_color_up
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 10 EF 00 00
+#
+name: color_favorite_1
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 0F F0 00 00
+#
+name: color_favorite_2
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 06 F9 00 00
+#
+name: color_favorite_3
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 07 F8 00 00
+#
+name: color_favorite_4
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 08 F7 00 00
+#
+name: color_favorite_5
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 1A E5 00 00
+#
+name: color_favorite_6
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 09 F6 00 00
+#
+name: color_favorite_7
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 16 E9 00 00
+#
+name: Green_down
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 1C E3 00 00
+#
+name: Green_up
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 11 EE 00 00
+#
+name: Mem_color_favorite
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 17 E8 00 00
+#
+name: M_smooth
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 01 FE 00 00
+#
+name: Night
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 12 ED 00 00
+#
+name: Red_down
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 18 E7 00 00
+#
+name: Red_up
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 0B F4 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 0C F3 00 00

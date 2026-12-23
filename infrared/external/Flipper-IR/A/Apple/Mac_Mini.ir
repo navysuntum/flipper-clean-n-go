@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0C 86 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 05 86 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 05 86 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 05 86 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 06 86 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 09 86 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0C 86 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0C 86 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0A 86 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0A 86 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 03 86 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 05 86 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0C 86 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 06 86 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 05 86 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 09 86 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0A 86 00 00
+#
+name: Pair
+type: parsed
+protocol: NECext
+address: E0 87 00 00
+command: 02 86 00 00
+#
+name: Unpair
+type: parsed
+protocol: NECext
+address: E0 87 00 00
+command: 04 86 00 00

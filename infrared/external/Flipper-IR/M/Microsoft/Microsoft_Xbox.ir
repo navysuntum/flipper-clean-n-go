@@ -1,0 +1,314 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 17 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 17 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 1B 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 37 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 4B 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 2F 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 4F 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 5F 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 63 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 47 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 5B 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 3F 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 3B 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 07 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 03 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 0B 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 8B 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 7F 00 00
+#
+name: Audio
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 7B 00 00
+#
+name: Cancel
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 0F 00 00
+#
+name: Caption
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Digest
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Echo+
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Echo-
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 6B 00 00
+#
+name: Ezview
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Favorite
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Keycon
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 53 00 00
+#
+name: Keycon_b
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 9B 00 00
+#
+name: Less_light
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Logo
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Next
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 23 00 00
+#
+name: P_scan
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Previous
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 27 00 00
+#
+name: Remain
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 13 00 00
+#
+name: Reserved
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Searchsong
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 67 00 00
+#
+name: Slide
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Slow
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 2B 00 00
+#
+name: Step
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 83 00 00
+#
+name: Tuning+
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 FA 00 00
+#
+name: Tuning-
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 33 00 00
+#
+name: Videoselect
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 37 00 00
+#
+name: Vocal
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 8F 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 66 20 00 00
+command: F3 73 00 00

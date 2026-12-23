@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 1_AppleTV
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 05 00 00 00
+#
+name: 2_NextTV
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 07 00 00 00
+#
+name: 3_DVD
+type: raw
+frequency: 37641
+duty_cycle: 0.330000
+data: 570 10795 11375 85686 9098 2267 564 96502 9098 2262 554 200000
+#
+name: 4_tbd
+type: raw
+frequency: 37703
+duty_cycle: 0.330000
+data: 9087 2262 564 96486 9082 2267 564 96481 9082 2267 554 200000
+#
+name: 5_tbd
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1B 00 00 00

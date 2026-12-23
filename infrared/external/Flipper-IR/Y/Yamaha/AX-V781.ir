@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6D 92 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 68 97 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6C 93 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: CB B4 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: CA B5 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: raw
+frequency: 38244
+duty_cycle: 0.330000
+data: 8964 4508 559 566 564 1692 559 566 559 1697 564 1718 244 37025 559 561 564 1692 559 566 559 566 559 561 554 200000
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 84 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 37905
+duty_cycle: 0.330000
+data: 8970 2262 564 96428 8975 2262 559 96417 4224 200000
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38021
+duty_cycle: 0.330000
+data: 1407 12059 559 561 564 1692 559 566 564 1692 564 1708 548 1692 564 1692 564 566 559 1697 564 566 564 1697 564 566 564 566 559 566 559 566 564 1692 559 1697 564 566 564 1697 564 1692 564 1692 559 566 564 561 564 1692 559 566 564 1692 559 566 559 566 564 561 559 1691 559 1697 564 566 559 39867 8980 2262 564 96422 8975 2262 564 96428 8975 2262 549 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 47 38 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4A 35 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4D 32 00 00
+#
+name: HDMI_4
+type: raw
+frequency: 37887
+duty_cycle: 0.330000
+data: 404 700 164 2092 538 560 564 1692 559 566 564 561 564 566 564 566 564 1692 564 566 564 566 564 566 564 566 564 1697 564 566 564 1692 564 561 564 1692 559 1697 564 1692 564 1708 548 566 564 1692 564 566 559 566 559 41009 8964 2262 586 96384 8970 2262 559 96422 8970 2262 564 96417 8975 2262 564 96433 8975 2262 554 200000
+#
+name: HDMI_5
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 70 0F 00 00

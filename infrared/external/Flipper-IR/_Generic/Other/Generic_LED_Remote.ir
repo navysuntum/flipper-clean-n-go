@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Home
+type: raw
+frequency: 38244
+duty_cycle: 0.330000
+data: 8976 2256 544 95706 8954 2256 544 95728 8960 2256 549 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00

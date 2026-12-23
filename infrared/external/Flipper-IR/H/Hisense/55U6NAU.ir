@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 12 ED 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: CA 35 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 4B B4 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 43 BC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 0E F1 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 4A B5 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 44 BB 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 14 EB 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 20 DF 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 48 B7 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 17 E8 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 18 E7 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 15 EA 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 19 E6 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 16 E9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 0D F2 00 00
+#
+name: EPG
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 1D E2 00 00
+#
+name: Netflix
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 2D D2 00 00
+#
+name: Numbers
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: CC 33 00 00
+#
+name: Pvr
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 5E A1 00 00
+#
+name: Subtitle
+type: raw
+frequency: 33755
+duty_cycle: 0.330000
+data: 532 1638 79 2134 111 2113 170 950 106 2118 298 1920 399 123 532 1185 1727 465 532 1686 532 1692 532 588 532 582 532 582 532 582 532 588 522 582 532 588 532 582 532 1692 532 1692 351 1867 532 39884 8959 2257 512 200000
+#
+name: Tv
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 1B E4 00 00
+#
+name: Txt
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 45 BA 00 00
+#
+name: Youtube
+type: raw
+frequency: 37457
+duty_cycle: 0.330000
+data: 8954 4491 516 577 532 582 532 588 532 582 532 582 532 582 532 588 532 582 532 1686 532 1686 532 1692 532 1686 532 1702 527 1681 532 582 532 1681 532 588 532 1686 532 577 532 1686 532 582 532 1686 532 577 532 1686 527 1686 532 582 532 1686 532 588 532 1686 532 577 244 118 84 1766 532 582 532 39868 2207 9003 512 200000

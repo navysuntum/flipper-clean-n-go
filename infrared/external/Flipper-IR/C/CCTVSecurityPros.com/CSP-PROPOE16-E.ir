@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 92 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8D 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8E 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8F 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 89 00 00 00
+#
+name: 5
+type: raw
+frequency: 20408
+duty_cycle: 0.330000
+data: 196 13185 475 570 478 569 476 569 473 569 425 569 466 569 463 568 460 568 458 1690 520 1690 490 1689 521 1689 507 1689 522 1689 522 1689 523 1689 536 567 536 1689 521 567 536 1690 489 568 448 568 433 568 461 1691 463 1691 471 569 482 1692 484 570 493 1692 490 1693 491 1692 492 570 471 40102 388 10613 439 96361 6790 2253 433 96362 8955 2248 551 96355 8955 2246 551 96358 8946 2246 551 200000
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8B 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 85 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 86 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 87 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 84 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 96 00 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 20408
+duty_cycle: 0.330000
+data: 49 13341 464 569 464 568 462 568 415 568 465 568 450 568 457 567 488 567 457 1689 506 1689 522 1689 537 1689 551 1689 551 1689 551 1688 551 1688 551 566 551 1688 537 566 551 1688 551 1689 551 566 551 566 551 1688 551 1688 551 566 539 1688 551 566 551 566 551 1689 551 1688 551 566 551 40099 7240 2254 468 200000
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 99 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9E 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9B 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 95 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 88 00 00 00
+#
+name: -
+type: raw
+frequency: 20527
+duty_cycle: 0.330000
+data: 341 12921 469 569 472 569 472 569 425 569 468 568 465 568 461 568 458 568 474 1690 551 1689 506 1689 536 1689 537 1689 551 1689 551 1689 551 1689 551 566 551 567 551 567 551 567 537 567 537 567 551 567 537 1689 537 1689 551 1689 537 1689 551 1689 551 1689 551 1689 551 1689 537 566 537 40101 8719 2250 551 200000
+#
+name: Shift
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 94 00 00 00

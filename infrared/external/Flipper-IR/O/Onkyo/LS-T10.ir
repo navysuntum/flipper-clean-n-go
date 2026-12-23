@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 06 F9 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: D2 1B 00 00
+command: 5C A3 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: D2 1B 00 00
+command: 5C A3 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: D2 1B 00 00
+command: 5C A3 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 05 FA 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 02 FD 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: CB 34 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 06 F9 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 48 B7 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NECext
+address: D2 08 00 00
+command: 9E 61 00 00
+#
+name: Sound_mode
+type: parsed
+protocol: NECext
+address: D2 06 00 00
+command: 5B A4 00 00
+#
+name: Subwoofer_down
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: 43 BC 00 00
+#
+name: Subwoofer_up
+type: parsed
+protocol: NECext
+address: D2 07 00 00
+command: 42 BD 00 00

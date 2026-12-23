@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 0E F1 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 14 EB 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 00 FF 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 00 FF 00 00
+#
+name: Dh1
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 02 FD 00 00
+#
+name: Dh2
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 03 FC 00 00
+#
+name: Dh3
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 04 FB 00 00
+#
+name: High_Vol_Down
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 36 C9 00 00
+#
+name: High_Vol_Up
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 35 CA 00 00
+#
+name: Hp_Vol_Down
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 16 E9 00 00
+#
+name: Hp_Vol_Up
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 15 EA 00 00
+#
+name: Input_av
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 0E F1 00 00
+#
+name: Input_Optical-1
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 0C F3 00 00
+#
+name: Input_Optical-2
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 0D F2 00 00
+#
+name: Low_Vol_Down
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 18 E7 00 00
+#
+name: Low_Vol_Up
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 17 E8 00 00
+#
+name: Mode_auto
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 07 F8 00 00
+#
+name: Mode_movie
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 08 F7 00 00
+#
+name: Mode_music
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 09 F6 00 00
+#
+name: Mode_none
+type: parsed
+protocol: NECext
+address: 80 F4 00 00
+command: 0A F5 00 00

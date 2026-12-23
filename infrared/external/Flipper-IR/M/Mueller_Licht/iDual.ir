@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 02 FD 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 01 FE 00 00
+#
+name: blau
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 15 EA 00 00
+#
+name: Dunkler
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 10 EF 00 00
+#
+name: Farbpalette_1
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 1A E5 00 00
+#
+name: Farbpalette_2
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 0F F0 00 00
+#
+name: Farbwechsel
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 18 E7 00 00
+#
+name: gelb
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 07 F8 00 00
+#
+name: Gruen
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 08 F7 00 00
+#
+name: heller
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 09 F6 00 00
+#
+name: Kamin
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 0D F2 00 00
+#
+name: Kerzenlicht
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 11 EE 00 00
+#
+name: Nachtlicht
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 12 ED 00 00
+#
+name: Natur
+type: raw
+frequency: 27539
+duty_cycle: 0.330000
+data: 576 12906 224 906 1130 1078 149 9904 53 2181 101 2133 128 2106 128 2106 154 2075 154 2080 176 4288 154 3195 202 934 1136 3312 208 2021 256 858 74 2160 261 853 80 2154 261 1973 261 1973 288 40394 128 200000
+#
+name: Nebel
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 19 E6 00 00
+#
+name: Party
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 0C F3 00 00
+#
+name: Romantisch
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 06 F9 00 00
+#
+name: Rot
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 0E F1 00 00
+#
+name: Sonne
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 0A F5 00 00
+#
+name: Sonnenuntergang
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 05 FA 00 00
+#
+name: Winter
+type: parsed
+protocol: NECext
+address: 02 FE 00 00
+command: 03 FC 00 00

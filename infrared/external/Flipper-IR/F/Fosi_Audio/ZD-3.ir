@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: FA 01 00 00
+command: 06 F9 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: FA 01 00 00
+command: 0A F5 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: FA 01 00 00
+command: 04 FB 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: FA 01 00 00
+command: 07 F8 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: FA 01 00 00
+command: 02 FD 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: FA 01 00 00
+command: 03 FC 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: FA 01 00 00
+command: 05 FA 00 00
+#
+name: Bt
+type: parsed
+protocol: NECext
+address: FA 01 00 00
+command: 15 EA 00 00
+#
+name: Coax
+type: raw
+frequency: 38169
+duty_cycle: 0.330000
+data: 2170 11307 559 587 543 1675 559 571 559 1681 559 1675 559 1675 559 1681 559 1681 559 1681 564 566 559 571 564 582 548 572 559 571 559 571 559 571 559 1681 564 566 559 571 564 1676 559 571 559 571 559 571 559 571 559 571 559 1681 559 1675 554 571 559 1681 559 1675 559 1675 559 1681 559 40891 8991 2257 559 96038 7236 4001 549 200000
+#
+name: Hdmi
+type: parsed
+protocol: NECext
+address: FA 01 00 00
+command: 13 EC 00 00
+#
+name: Opt
+type: parsed
+protocol: NECext
+address: FA 01 00 00
+command: 08 F7 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: FA 01 00 00
+command: 11 EE 00 00

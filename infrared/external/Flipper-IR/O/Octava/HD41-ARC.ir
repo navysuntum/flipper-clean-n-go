@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 08 F7 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 07 F8 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 06 F9 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 05 FA 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 04 FB 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 02 FD 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 1A E5 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 0C F3 00 00
+#
+name: Button
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 09 F6 00 00
+#
+name: A
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 12 ED 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 0D F2 00 00
+#
+name: B
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 1E E1 00 00
+#
+name: C
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 01 FE 00 00
+#
+name: D
+type: parsed
+protocol: NECext
+address: 00 FB 00 00
+command: 03 FC 00 00
+#
+name: Led
+type: raw
+frequency: 21008
+duty_cycle: 0.330000
+data: 476 1704 511 1701 525 1701 559 569 524 1700 550 1700 524 1699 524 594 524 568 550 567 524 594 524 1699 524 593 524 568 550 567 524 1699 550 1698 524 1698 524 1699 550 40986 8913 2278 524 96009 8940 2259 524 200000

@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 41 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: Red
+type: raw
+frequency: 31602
+duty_cycle: 0.330000
+data: 564 123398 123972 -110426 543 582 559 571 559 571 559 577 564 572 559 577 564 582 548 572 559 1686 559 1686 564 1686 564 1686 564 1681 559 1686 559 1686 559 1686 580 572 548 572 564 572 564 1686 564 1681 559 577 564 1681 559 577 564 1686 564 1686 559 1686 324 817 68 1062 20 2214 36 1100 1146 1099 2245 200000
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00

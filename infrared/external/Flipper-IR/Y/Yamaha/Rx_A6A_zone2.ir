@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: raw
+frequency: 37700
+duty_cycle: 0.330000
+data: 8992 2273 557 96841 8994 2268 557 96849 8993 2271 557 96857 8995 2270 557 200000
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DC 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DA 00 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 45 3A 00 00

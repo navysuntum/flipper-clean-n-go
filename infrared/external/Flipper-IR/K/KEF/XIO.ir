@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 05 00 00 00
+#
+name: Mute
+type: raw
+frequency: 38180
+duty_cycle: 0.330000
+data: 8959 2262 559 96203 8970 2262 559 96198 8970 2262 559 96187 8975 2267 559 96198 8970 2278 543 96187 8975 2262 559 96198 8970 2262 559 96198 8970 2262 559 96203 8970 2262 559 96198 8970 2278 548 96188 8975 2262 559 96198 8970 2262 544 200000
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 06 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 54 00 00 00
+#
+name: Tv
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 11 00 00 00
+#
+name: Wifi
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0C 00 00 00

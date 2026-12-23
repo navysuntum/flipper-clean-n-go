@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_up
+type: raw
+frequency: 39797
+duty_cycle: 0.330000
+data: 1248 1232 378 624 378 928 432 2426 384 629 384 1530 405 2128 384 1829 384 624 384 1824 400 2725 362 2427 384 85168 224 992 261 437 261 720 261 288016
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: E6 00 00 00

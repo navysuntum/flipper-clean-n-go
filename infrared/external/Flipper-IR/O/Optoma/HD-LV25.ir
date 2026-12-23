@@ -1,0 +1,266 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C3 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 91 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8D 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8E 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 83 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8A 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8B 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 86 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 89 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 88 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 87 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8F 00 00 00
+#
+name: Av_mute
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8A 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8C 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 88 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C5 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C7 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C9 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: CA 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C8 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C6 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 81 00 00 00
+#
+name: 3d
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 93 00 00 00
+#
+name: Audio_hidden
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8A 00 00 00
+#
+name: Brightness
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 87 00 00 00
+#
+name: Contrast
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 86 00 00 00
+#
+name: Energy_saving
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 96 00 00 00
+#
+name: Freeze
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8B 00 00 00
+#
+name: Hdmi
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 86 00 00 00
+#
+name: Keystone+
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 85 00 00 00
+#
+name: Keystone-
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 84 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 95 00 00 00
+#
+name: Mouse_l-click
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: CB 00 00 00
+#
+name: Mouse_r-click
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: CC 00 00 00
+#
+name: Mouse_switch
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 3E 00 00 00
+#
+name: Overscan
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 89 00 00 00
+#
+name: Page_down
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C2 00 00 00
+#
+name: Page_up
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C1 00 00 00
+#
+name: Resync
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C4 00 00 00
+#
+name: S-video
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 83 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: C3 00 00 00
+#
+name: Vga
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8E 00 00 00
+#
+name: Video
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 8D 00 00 00
+#
+name: Zoom
+type: parsed
+protocol: NEC
+address: 32 00 00 00
+command: 89 00 00 00

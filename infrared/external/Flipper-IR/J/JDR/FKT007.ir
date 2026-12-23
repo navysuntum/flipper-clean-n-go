@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0A 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 12 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 04 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 06 00 00 00
+#
+name: Ok
+type: raw
+frequency: 38071
+duty_cycle: 0.330000
+data: 564 12924 554 566 559 566 559 566 564 566 564 566 564 566 564 566 564 566 564 1686 559 1691 564 1686 559 1691 564 1686 559 1691 554 1686 559 1691 564 566 564 566 564 566 564 566 564 566 564 566 564 566 564 561 564 1686 559 1686 564 1686 554 1686 564 1686 559 1691 564 1686 559 1691 564 40060 8986 2262 559 96481 8980 2262 564 96476 8980 2262 544 200000
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 02 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 00 00 00 00

@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Preset_1_linear
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 01 00 00 00
+#
+name: Preset_2_Hauskurve
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 02 00 00 00
+#
+name: Preset_3_Punch
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 05 00 00 00
+#
+name: Preset_4_Loudness
+type: parsed
+protocol: NEC
+address: 35 00 00 00
+command: 00 00 00 00

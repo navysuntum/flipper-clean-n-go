@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 8E 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 86 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: DF 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 80 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 83 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: D4 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: DC 00 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 38273
+duty_cycle: 0.330000
+data: 8938 4475 559 566 527 598 532 566 554 1696 532 566 474 194112 8943 2246 522 200000
+#
+name: Navigate_right
+type: raw
+frequency: 38617
+duty_cycle: 0.330000
+data: 8943 4486 543 571 532 593 527 571 559 1691 532 566 559 566 532 593 532 566 559 1691 527 1697 532 1697 559 566 522 1696 559 1697 532 1692 532 1692 554 1696 532 1697 532 1692 559 1691 527 1707 516 593 527 571 559 1691 532 566 559 566 532 593 532 566 256 200000
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 9B 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 97 00 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38284
+duty_cycle: 0.330000
+data: 8906 4507 516 593 399 699 218 907 58 2166 63 18987 95 2113 399 726 532 1697 532 593 527 571 559 1697 532 577 554 566 532 1697 559 1697 532 566 554 1696 527 1697 532 593 532 1692 532 1692 554 571 532 39729 8916 2273 532 95633 8916 2273 532 95628 8916 2268 522 200000
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: D7 00 00 00
+#
+name: Aspect
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 82 00 00 00
+#
+name: Display
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 8A 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: C3 00 00 00

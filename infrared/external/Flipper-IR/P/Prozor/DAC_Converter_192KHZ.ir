@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 08 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 1A 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 02 00 00 00
+#
+name: Coaxial
+type: raw
+frequency: 37810
+duty_cycle: 0.330000
+data: 9045 2251 554 95867 9002 2246 549 95509
+#
+name: Off
+type: raw
+frequency: 38040
+duty_cycle: 0.330000
+data: 9029 2251 554 95414 8965 2251 554 95419 3509 7707 32 203146
+#
+name: On
+type: raw
+frequency: 37842
+duty_cycle: 0.330000
+data: 9045 2245 549 95461 8976 2245 549 95461
+#
+name: Toslink
+type: parsed
+protocol: NEC
+address: 80 00 00 00
+command: 0A 00 00 00

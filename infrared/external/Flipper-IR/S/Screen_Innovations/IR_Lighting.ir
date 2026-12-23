@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 20 13 00 00
+command: 41 BE 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 20 13 00 00
+command: 40 BF 00 00

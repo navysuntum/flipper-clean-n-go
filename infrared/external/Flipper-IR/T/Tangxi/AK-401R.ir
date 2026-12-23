@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 09 F6 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 00 BF 00 00
+command: 05 FA 00 00

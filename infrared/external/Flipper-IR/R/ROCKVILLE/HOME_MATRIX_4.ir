@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 0E 00 00 00
+#
+name: Volume+
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 0A 00 00 00
+#
+name: FM_Auto
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 1C 00 00 00
+#
+name: FM_Ch_+
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 1D 00 00 00
+#
+name: FM_Ch_-
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 1E 00 00 00
+#
+name: Mic_1_Priority
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 0F 00 00 00
+#
+name: MP3_Fwd
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 08 00 00 00
+#
+name: MP3_Play
+type: raw
+frequency: 38008
+duty_cycle: 0.330000
+data: 8998 2292 552 96464 8997 2291 552 96464 8998 2294 552 200000
+#
+name: MP3_Rew
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 10 00 00 00
+#
+name: volume_-
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 0C 00 00 00
+#
+name: Z1_Input
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 0D 00 00 00
+#
+name: Z1_Vol_+
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 0B 00 00 00
+#
+name: Z1_Vol_-
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 13 00 00 00
+#
+name: z2_input
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 06 00 00 00
+#
+name: Z2_Vol_-
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 04 00 00 00
+#
+name: Z2_Vol_+
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 02 00 00 00
+#
+name: Z3_Input
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 07 00 00 00
+#
+name: Z3_Vol_+
+type: raw
+frequency: 34499
+duty_cycle: 0.330000
+data: 8406 4546 441 1716 461 632 241 307676 8996 2292 552 96447 8997 2294 552 96446 8754 2295 523 96449 8725 2295 552 200000
+#
+name: Z3_Vol_-
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 05 00 00 00
+#
+name: Z4_Input
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 00 00 00 00
+#
+name: Z4_Vol_+
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 1F 00 00 00
+#
+name: Z4_Vol_-
+type: parsed
+protocol: NEC
+address: 4D 00 00 00
+command: 01 00 00 00

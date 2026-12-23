@@ -1,0 +1,104 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 60 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 32 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 32 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 32 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 0E 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 62 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 0D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 3F 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 3F 00 00 00
+#
+name: Input_Audio_Aux
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 60 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 63 00 00 00
+#
+name: Input_coaxial
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 61 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 65 00 00 00
+#
+name: Music
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 34 00 00 00
+#
+name: News
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 36 00 00 00
+#
+name: Normal
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 35 00 00 00
+#
+name: Pair
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 30 00 00 00

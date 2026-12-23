@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 43 00 00 00
+#
+name: Al_atoire
+type: raw
+frequency: 20547
+duty_cycle: 0.330000
+data: 146 420 3866 4539 504 576 505 575 506 575 521 575 537 575 523 574 537 574 552 575 523 1684 552 1684 552 1683 552 1684 552 1684 552 1684 552 1684 552 1685 552 575 538 575 552 1685 524 575 538 575 524 575 523 1685 537 575 523 1685 490 1685 476 575 506 1685 457 1685 434 1686 484 576 448 1686 445 40078 8991 2263 552 96480 8991 2261 552 96439 8989 2258 552 96442 8987 2259 552 200000
+#
+name: BLANC
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: BLEU
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: Intensit_+
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: Intensit_-
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00
+#
+name: JAUNE
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+name: ROUGE
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: VERT
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00

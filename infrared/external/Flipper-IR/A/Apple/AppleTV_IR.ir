@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 5F 01 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: E5 87 00 00
+command: 31 01 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 06 01 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 5F 01 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 09 01 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 03 01 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 03 01 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 03 01 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0C 01 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 06 01 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 5C 01 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 09 01 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 0A 01 00 00
+#
+name: Chapter_next
+type: parsed
+protocol: NECext
+address: E5 87 00 00
+command: 23 01 00 00
+#
+name: Chapter_Previous
+type: parsed
+protocol: NECext
+address: E5 87 00 00
+command: 25 01 00 00
+#
+name: Pair
+type: parsed
+protocol: NECext
+address: E0 87 00 00
+command: 02 01 00 00
+#
+name: Reboot
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 18 01 00 00
+#
+name: Unpair
+type: parsed
+protocol: NECext
+address: E0 87 00 00
+command: 04 01 00 00
+#
+name: Video_mode
+type: parsed
+protocol: NECext
+address: EE 87 00 00
+command: 17 01 00 00

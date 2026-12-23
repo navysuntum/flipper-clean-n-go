@@ -1,0 +1,212 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 77 88 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 6E 91 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 6E 91 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 7C 83 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 68 97 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 25 DA 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 78 87 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 3B C4 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 74 8B 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 75 8A 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 37 C8 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 70 8F 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 71 8E 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 33 CC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 6C 93 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 6D 92 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 76 89 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 2F D0 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 32 CD 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 2D D2 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 7E 81 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 63 9C 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 35 CA 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 7F 80 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 30 CF 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 30 CF 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 73 8C 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 2D D2 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 3E C1 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 31 CE 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 66 99 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 35 CA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 23 DC 00 00
+#
+name: Betv
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 22 DD 00 00
+#
+name: Vod
+type: parsed
+protocol: NECext
+address: 80 D0 00 00
+command: 30 CF 00 00

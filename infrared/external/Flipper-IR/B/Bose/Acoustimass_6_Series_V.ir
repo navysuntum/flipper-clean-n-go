@@ -1,0 +1,200 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 0F F0 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 20 DF 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 55 AA 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 56 A9 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 1A E5 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: E0 1F 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 58 A7 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 55 AA 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 57 A8 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 18 E7 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 02 FD 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 01 FE 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 19 E6 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 03 FC 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 90 6F 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 20 DF 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 60 9F 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: E0 1F 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: A0 5F 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: C0 3F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 4C B3 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 4C B3 00 00
+#
+name: Band_next
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 06 F9 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 0F F0 00 00
+#
+name: Input_cd
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1010 1514 534 461 534 462 534 461 538 457 538 1484 534 462 538 461 534 1458 560 1462 535 1457 564 1458 534 1436 560 483 538 1458 534 1462 534 487 534 50967 1063 1458 534 462 560 435 564 461 560 435 560 1436 534 488 560 435 564 1406 586 1458 564 1432 560 1406 590 1436 581 435 560 1437 560 1436 586 435 560 50965 1010 1458 586 461 539 461 534 462 534 461 534 1489 534 461 534 461 538 1458 560 1436 560 1432 560 1484 538 1432 560 462 564 1432 560 1432 560 487 538 93000
+#
+name: Input_fm
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 1032 1488 534 461 534 462 538 462 534 487 534 461 534 1462 534 1463 556 465 534 1458 534 1463 560 1433 560 1458 564 1432 560 461 534 466 534 1458 560 50997 1006 1463 555 461 560 466 534 461 534 462 534 462 534 1488 534 1436 560 461 534 1462 556 1463 535 1484 534 1436 560 1458 534 487 538 461 534 1458 534 50996 1007 1488 560 461 534 461 534 461 538 461 560 462 534 1458 538 1484 534 461 534 1462 534 1484 538 1458 534 1458 538 1484 534 462 560 435 539 1484 534 50993 1006 1467 556 461 534 462 564 461 534 461 534 461 534 1488 534 1436 556 466 534 1484 534 1436 560 1458 534 1462 560 1458 534 461 564 461 534 1458 534 93000
+#
+name: Input_tape
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 52 AD 00 00
+#
+name: Input_tv
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 0E F1 00 00
+#
+name: Input_vcr
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 0D F2 00 00
+#
+name: InputCD_DVD
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 53 AC 00 00
+#
+name: InputFM_AM
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 06 F9 00 00
+#
+name: Next_track
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 19 E6 00 00
+#
+name: Previous_track
+type: parsed
+protocol: NECext
+address: BA 4D 00 00
+command: 18 E7 00 00

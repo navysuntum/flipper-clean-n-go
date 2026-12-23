@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 98 00 00 00
+#
+name: Record
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 88 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9B 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 99 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8D 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9F 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9D 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 89 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: D8 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: D0 00 00 00
+#
+name: Reverse
+type: raw
+frequency: 38465
+duty_cycle: 0.330000
+data: 36 13526 26 1099 31 1099 31 1099 31 1099 31 1099 31 1099 31 1099 31 1099 31 2230 31 2235 31 2235 31 2246 20 2236 31 2235 36 2230 31 2230 31 1099 31 1099 31 2230 31 1099 31 2235 31 1105 26 2235 26 2240 20 2230 31 2235 31 1105 31 2235 58 1078 36 2230 58 1072 31 1099 31 40033 9050 2283 559 96097 9044 2284 549 200000
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 92 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 94 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 85 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 80 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 93 00 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 38404
+duty_cycle: 0.330000
+data: 9044 4529 543 571 559 571 559 571 559 571 564 572 564 572 564 572 564 572 564 1708 554 1702 559 1707 548 1708 378 1888 186 2075 138 2123 111 2155 84 1062 42 2214 74 1051 58 1078 58 1078 58 1078 58 1078 58 2208 58 2203 58 1072 58 2203 58 2208 58 2208 58 2203 58 2208 84 1052 58 40022 9044 2284 549 200000
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9A 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 87 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 8E 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 83 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 9C 00 00 00
+#
+name: Eq
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 81 00 00 00
+#
+name: Fav+
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C0 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 84 00 00 00

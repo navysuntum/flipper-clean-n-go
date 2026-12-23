@@ -1,0 +1,410 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: B6 00 00 00
+command: 18 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: CB 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: CB 00 00 00
+#
+name: Record
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: DE 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: C9 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 80 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 89 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 88 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 87 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 86 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 85 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 84 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 83 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 82 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 81 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 07 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 06 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 8C 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9A 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 99 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9B 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: C9 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9D 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9D 00 00 00
+#
+name: Am_Fm_Toggle
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 8F 00 00 00
+#
+name: Delay_down
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 4C 00 00 00
+#
+name: Delay_up
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 4D 00 00 00
+#
+name: Direct_tune
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9E 00 00 00
+#
+name: Eq_Preset
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: C5 00 00 00
+#
+name: Equalizer
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 0F 00 00 00
+#
+name: Greater10
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 0D 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 92 00 00 00
+#
+name: Input_dat
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 03 00 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: CC 33 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 90 00 00 00
+#
+name: Input_previous
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: D6 29 00 00
+#
+name: Input_tape1
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 94 00 00 00
+#
+name: Input_tape2
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 95 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 91 00 00 00
+#
+name: Input_video1
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 96 00 00 00
+#
+name: Input_video2
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 93 00 00 00
+#
+name: Input_video3
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 8A 00 00 00
+#
+name: Input_video4
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 59 00 00 00
+#
+name: Memory1
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 45 00 00 00
+#
+name: Memory2
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 46 00 00 00
+#
+name: Memory3
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 47 00 00 00
+#
+name: Next_disc
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 08 00 00 00
+#
+name: Next_track
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: CF 00 00 00
+#
+name: Phono_Play
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: C1 00 00 00
+#
+name: Phono_Stop
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: C0 00 00 00
+#
+name: Presets
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 9F 00 00 00
+#
+name: Previous_track
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: CE 00 00 00
+#
+name: Random
+type: parsed
+protocol: NEC
+address: B6 00 00 00
+command: 4F 00 00 00
+#
+name: Select_am
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 8E 00 00 00
+#
+name: Select_fm
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 8F 00 00 00
+#
+name: Surround_off
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D7 00 00 00
+#
+name: Surround_on
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: DF 00 00 00
+#
+name: Tape1FastForward
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D3 00 00 00
+#
+name: Tape1Pause
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D4 00 00 00
+#
+name: TAPE1Play
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D1 00 00 00
+#
+name: Tape1PlayReverse
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D0 00 00 00
+#
+name: Tape1Record
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D6 00 00 00
+#
+name: Tape1Rewind
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D2 00 00 00
+#
+name: TAPE1Stop
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: D5 00 00 00
+#
+name: Volume_center_down
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 0A 00 00 00
+#
+name: Volume_center_up
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: 0B 00 00 00
+#
+name: Volume_rear_down
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: C6 00 00 00
+#
+name: Volume_rear_up
+type: parsed
+protocol: NEC
+address: B8 00 00 00
+command: C7 00 00 00

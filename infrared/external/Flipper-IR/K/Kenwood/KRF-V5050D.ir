@@ -1,0 +1,182 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 80 7F 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 89 76 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 88 77 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 87 78 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 86 79 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 85 7A 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 84 7B 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 83 7C 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 82 7D 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 81 7E 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 03 FC 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: B8 03 00 00
+command: 06 F9 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 02 FD 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9A 65 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9C 63 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9B 64 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 54 AB 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: B8 02 00 00
+command: 01 FE 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 20000
+duty_cycle: 0.330000
+data: 100 1714 492 605 441 1713 482 604 432 578 478 578 476 604 472 578 470 577 467 603 464 577 462 577 458 603 456 577 453 577 450 603 448 576 445 1711 438 1711 433 1711 429 1686 447 1710 499 1710 552 1686 552 1710 417 43384 8916 2264 549 96300 8937 2261 549 96299 8938 2260 549 96299 8937 2260 549 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: B8 01 00 00
+command: 55 AA 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 9D 62 00 00
+#
+name: +10
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 0D F2 00 00
+#
+name: Cd_dvd
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 92 6D 00 00
+#
+name: Cine_Eq
+type: parsed
+protocol: NECext
+address: B8 06 00 00
+command: 48 B7 00 00
+#
+name: DISC_SKIP
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 08 F7 00 00
+#
+name: MD_TAPE
+type: raw
+frequency: 22371
+duty_cycle: 0.330000
+data: 447 576 430 575 448 577 552 1709 525 1708 551 1684 549 572 551 1683 549 572 552 572 525 574 549 572 551 572 525 574 549 572 552 572 525 1707 552 572 525 1707 551 572 525 1707 552 572 525 574 549 1707 525 574 549 1707 525 575 549 1708 525 575 549 1708 525 1708 552 573 525 44531 7603 2266 447 200000
+#
+name: Phono
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 90 6F 00 00
+#
+name: Tuner
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 91 6E 00 00
+#
+name: VIDEO_1
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 96 69 00 00
+#
+name: Video_2
+type: parsed
+protocol: NECext
+address: B8 00 00 00
+command: 02 FD 00 00

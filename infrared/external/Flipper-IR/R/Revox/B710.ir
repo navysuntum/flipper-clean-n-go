@@ -1,0 +1,26 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: raw
+frequency: 35665
+duty_cycle: 0.330000
+data: 8047 5741 466 584 466 1714 466 1714 466 1714 460 585 466 586 467 586 467 585 467 1714 466 1714 466 1714 466 1715 466 585 466 586 466 586 466 585 467 1715 466 585 467 1715 466 585 467 586 467 586 467 587 467 586 467 586 467 1716 467 1715 466 586 467 586 467 587 467 587 467 586 467 200000
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 0E 0F 00 00
+command: 0A 0B 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 0E 0F 00 00
+command: 04 05 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 0E 0F 00 00
+command: 03 04 00 00

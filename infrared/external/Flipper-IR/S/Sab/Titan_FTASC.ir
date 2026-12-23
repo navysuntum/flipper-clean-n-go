@@ -1,0 +1,170 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 1B 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 56 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 17 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 55 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 46 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 07 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 45 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 42 00 00 00
+#
+name: 2
+type: raw
+frequency: 22739
+duty_cycle: 0.330000
+data: 7476 4484 428 563 429 1712 427 564 428 563 429 563 429 1696 426 563 427 569 428 1696 425 563 427 1696 425 1695 425 1695 424 562 426 1696 425 1703 451 1696 425 1696 426 563 428 562 429 563 430 563 432 562 433 570 434 563 435 564 436 1696 435 1696 437 1696 439 1697 441 1696 443 1701 445 40398 5413 2263 483 96581 7559 2260 433 96585 8019 2262 473 200000
+#
+name: 1
+type: raw
+frequency: 20574
+duty_cycle: 0.330000
+data: 6270 4488 481 565 485 1733 484 566 487 567 489 566 490 1699 486 565 489 573 441 1698 487 600 489 1699 486 1699 486 1678 485 566 488 1698 485 1704 484 1699 435 566 486 566 488 566 488 566 488 566 488 1708 484 572 486 566 486 1698 482 1701 480 1697 479 1698 477 1699 477 566 479 1703 477 38230 197 107741 7965 2263 476 96585 7681 2261 447 200000
+#
+name: B_l_u_e
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 1D 00 00 00
+#
+name: C_h_a_n_n_e_l_d_o_w_n
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 11 00 00 00
+#
+name: C_h_a_n_n_e_l_u_p
+type: raw
+frequency: 20485
+duty_cycle: 0.330000
+data: 1855 8891 977 1715 487 567 933 566 491 1699 486 566 488 572 489 1699 484 566 485 1699 480 1698 478 1699 475 564 477 1698 472 1706 469 565 470 1698 466 565 467 565 468 1698 462 565 463 564 462 571 461 1697 455 565 455 1698 449 1697 444 564 444 1697 438 1697 434 1701 431 40409 8116 2259 504 96596 8777 2258 548 200000
+#
+name: e_x_i_t
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 4B 00 00 00
+#
+name: G_r_e_e_n
+type: raw
+frequency: 41577
+duty_cycle: 0.330000
+data: 7480 4483 517 562 486 1712 470 562 470 562 469 563 470 1696 486 562 486 568 501 1696 487 562 486 1695 518 1695 503 1695 504 561 504 1695 534 1702 548 562 519 1695 519 1694 520 1693 534 1711 521 562 548 562 548 568 548 1694 548 561 548 560 548 562 548 560 548 1694 548 1695 548 1699 548 40391 8930 2258 548 96589 8919 2257 547 96590 8920 2257 548 200000
+#
+name: G_u_i_d_e
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 5B 00 00 00
+#
+name: M_e_n_u
+type: raw
+frequency: 33093
+duty_cycle: 0.330000
+data: 7494 4484 952 1712 484 563 444 563 456 563 417 1696 456 563 460 569 425 1696 460 563 425 1696 408 1696 425 1696 425 562 427 1696 426 1703 427 1696 427 563 429 1696 429 562 431 563 431 563 432 563 433 570 433 563 434 1697 431 564 433 1696 432 1696 432 1695 432 1696 432 1701 432 40409 7256 2260 452 96599 8918 2259 548 96597 8507 2260 505 200000
+#
+name: M_u_t_e
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 44 00 00 00
+#
+name: N_a_v_i_g_a_t_e_d_o_w_n
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 0A 00 00 00
+#
+name: N_a_v_i_g_a_t_e_l_e_f_t
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 43 00 00 00
+#
+name: N_a_v_i_g_a_t_e_r_i_g_h_t
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 01 00 00 00
+#
+name: N_a_v_i_g_a_t_e_u_p
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 06 00 00 00
+#
+name: O_k
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 02 00 00 00
+#
+name: P_o_w_e_r
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 4D 00 00 00
+#
+name: R_e_d
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 5F 00 00 00
+#
+name: V_o_l_u_m_e_d_o_w_m
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 52 00 00 00
+#
+name: V_o_l_u_m_e_u_p
+type: parsed
+protocol: NEC
+address: 22 00 00 00
+command: 4E 00 00 00
+#
+name: Y_e_l_l_o_w
+type: raw
+frequency: 20348
+duty_cycle: 0.330000
+data: 344 10923 1037 1699 738 1700 442 1706 1424 1700 488 1700 486 1699 484 566 487 1699 483 572 486 1699 483 1699 481 566 483 565 484 566 485 1699 480 566 482 1703 479 40410 7959 2263 466 96592 8090 2259 504 96590 8928 2257 547 200000

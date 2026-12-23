@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: A7 58 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: B6 49 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: B4 4B 00 00
+#
+name: Volume_up
+type: raw
+frequency: 38123
+duty_cycle: 0.330000
+data: 8997 4577 550 1736 550 1722 550 613 550 1722 550 613 546 1722 550 613 550 1722 550 1722 550 613 550 1715 550 1750 550 627 544 627 550 1722 550 1722 550 1722 550 1722 550 613 550 613 550 613 550 1722 524 656 209 3236 1127 157571 8970 2330 550 76476 8970 4590 550 1736 524 1760 524 636 524 1746 524 636 524 1746 550 613 550 1714 524 1757 550 627 550 1722 550 1722 550 613 524 636 524 1746 524 1746 550 1717 550 1722 524 662 550 627 551 613 550 1722 550 613 524 1746 524 636 550 613 550 1722 550 1722 550 1722 550 613 550 1750 550 627 524 200000
+#
+name: Home
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: A9 56 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: A1 5E 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: A1 5E 00 00
+#
+name: Brightness
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: A7 58 00 00
+#
+name: Color
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: B4 4B 00 00
+#
+name: Duration
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: B6 49 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: AB CD 00 00
+command: A9 56 00 00
+#
+name: Temperature
+type: raw
+frequency: 38156
+duty_cycle: 0.330000
+data: 8963 4599 550 1737 550 1737 550 628 550 1736 550 628 550 1723 550 614 550 1723 550 1737 550 614 550 1723 550 1723 550 614 550 614 550 1723 550 1723 550 1723 550 1723 524 663 550 628 550 628 550 1723 524 637 209 3208 1127 157568 8997 2304 550 76477 8963 4591 550 1737 524 1747 524 637 524 1747 524 672 524 1760 550 614 550 1723 550 1723 550 614 550 1723 550 1723 550 614 524 637 524 1746 524 1760 550 1718 550 1723 550 614 550 614 550 614 550 1723 550 614 524 1747 524 637 550 614 550 1723 524 1772 550 1737 550 628 550 1723 550 614 524 200000

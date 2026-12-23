@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: Dunkler
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: heller
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Lichtfarbe_ndern
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: Timer_10_Minuten
+type: raw
+frequency: 34938
+duty_cycle: 0.330000
+data: 8954 4502 554 571 559 566 554 566 554 571 559 566 554 592 527 566 559 566 554 1696 559 1697 559 1697 559 1697 559 1691 559 1691 559 1691 554 1707 543 566 372 753 191 934 84 1062 1156 3324 138 3243 84 2172 84 2172 36 50166 218 200000
+#
+name: Timer_30_Minuten
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 43 00 00 00

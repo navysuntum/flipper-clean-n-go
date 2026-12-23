@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: AA BB 00 00
+command: 15 EA 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: AA BB 00 00
+command: 43 BC 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: AA BB 00 00
+command: 44 BB 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 21434
+duty_cycle: 0.330000
+data: 1213 11916 460 567 437 1686 459 567 417 1686 466 567 441 1686 475 567 460 1685 468 1685 420 1685 478 567 442 1685 426 1685 426 1685 474 567 435 1686 467 567 444 568 439 568 442 568 445 568 448 568 449 1686 463 568 445 1686 465 1686 465 1686 466 1686 440 1686 442 1686 444 568 456 1687 449 36933 1765 9102 459 95474 7949 2258 477 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: AA BB 00 00
+command: 09 F6 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: AA BB 00 00
+command: 45 BA 00 00
+#
+name: 1+2+3
+type: parsed
+protocol: NECext
+address: AA BB 00 00
+command: 0D F2 00 00
+#
+name: Bypass
+type: parsed
+protocol: NECext
+address: AA BB 00 00
+command: 07 F8 00 00
+#
+name: Input_1
+type: parsed
+protocol: NECext
+address: AA BB 00 00
+command: 4B B4 00 00
+#
+name: Input_2
+type: parsed
+protocol: NECext
+address: AA BB 00 00
+command: FF 00 00 00
+#
+name: Input_3
+type: parsed
+protocol: NECext
+address: AA BB 00 00
+command: 19 E6 00 00
+#
+name: Light
+type: parsed
+protocol: NECext
+address: AA BB 00 00
+command: 47 B8 00 00

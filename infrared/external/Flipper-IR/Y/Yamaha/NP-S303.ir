@@ -1,0 +1,260 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 26 59 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 05 7A 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 29 56 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 29 56 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 0E 71 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 16 69 00 00
+#
+name: Exit_1
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 16 69 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 23 5C 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 22 5D 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 21 5E 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 20 5F 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 1F 60 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 1E 61 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 1D 62 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 1C 63 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 1B 64 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 1A 65 00 00
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 0F 70 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 10 6F 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 10 6F 00 00
+#
+name: Channel-
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 09 76 00 00
+#
+name: Channel
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 0A 75 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 17 68 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 17 68 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 16 69 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 16 69 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 12 6D 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 14 6B 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 15 6A 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 13 6C 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 11 6E 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 02 7D 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 28 57 00 00
+#
+name: Input_net
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 26 59 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 27 58 00 00
+#
+name: Less_light
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 04 7B 00 00
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 08 77 00 00
+#
+name: Now_playing
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 18 67 00 00
+#
+name: Options
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 24 5B 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 06 79 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 0B 74 00 00
+#
+name: Shuffle
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 07 78 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 7D 82 00 00
+command: 0F 70 00 00

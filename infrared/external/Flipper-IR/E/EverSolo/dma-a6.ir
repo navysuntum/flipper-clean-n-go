@@ -1,0 +1,32 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 19 E6 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 57 A8 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 16 E9 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 40 BF 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 80 81 00 00
+command: 4D B2 00 00

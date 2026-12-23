@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+name: 1_combination
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+name: 2_in_wave
+type: raw
+frequency: 23616
+duty_cycle: 0.330000
+data: 31 1083 1124 1110 36 2198 159 2070 554 1680 554 1680 559 1675 559 1675 559 1675 559 1675 559 1675 559 566 554 571 559 566 554 571 554 1675 554 566 559 566 554 571 559 1675 554 1680 554 1675 554 1675 554 571 554 1675 559 39947 8943 2257 554 96155 8943 2251 554 96155 8943 2251 554 96150 8938 2256 554 96144 8938 2256 559 96139 8938 2256 559 96134 8938 2256 554 96139 8938 2256 554 96134 8938 2256 554 96134 8943 2251 554 96134 8943 2257 559 96129 8943 2251 554 96134 8948 2252 554 96128 8948 2257 559 96123 8948 2257 559 96123 96682 200000
+#
+name: 3_sequential
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: 4_slo_glo
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: 5_chasing
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: 6_slo_fade
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+name: 7_twinkle
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: 8_steady_on
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00

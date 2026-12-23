@@ -1,0 +1,248 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 4D B2 00 00
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 02 FD 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 10 EF 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 1E E1 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 4F B0 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 4A B5 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 01 FE 00 00
+#
+name: Volume_up
+type: raw
+frequency: 30413
+duty_cycle: 0.330000
+data: 8996 4518 554 576 564 572 564 572 559 571 564 572 564 1702 564 572 559 577 564 1702 564 1702 564 1713 548 1702 564 1702 564 572 564 1702 564 572 559 1702 559 1702 559 577 564 1702 564 572 559 571 559 1702 559 577 351 785 244 892 138 2123 191 939 84 2177 84 2177 84 1078 1172 1089 2261 200000
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 15 EA 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 14 EB 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 12 ED 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 0C F3 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 18 E7 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 17 E8 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 38010
+duty_cycle: 0.330000
+data: 1594 203 1807 9921 548 572 559 577 564 572 559 571 559 577 564 1702 564 572 559 571 559 1702 559 1702 559 1702 559 1702 559 1702 559 571 564 1697 559 577 564 572 559 1702 559 1702 559 571 559 1702 559 577 564 582 548 572 559 1702 559 577 564 572 564 1702 564 572 559 1702 559 1702 559 1702 564 41254 9018 2262 564 96865 9007 2262 559 96875 9012 2262 549 200000
+#
+name: Am_Fm
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 09 F6 00 00
+#
+name: B_Surround_volume_+
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 1A E5 00 00
+#
+name: B_Surround_volume_-
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 1B E4 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 06 F9 00 00
+#
+name: Center_Volume_+
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 45 BA 00 00
+#
+name: Center_Volume_-
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 48 B7 00 00
+#
+name: Dim
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 49 B6 00 00
+#
+name: Direct
+type: raw
+frequency: 15794
+duty_cycle: 0.330000
+data: 2863 91 58 203 271 10017 559 577 458 96 564 17 399 731 351 795 282 838 143 2123 351 785 138 992 138 2123 191 2070 244 2017 196 2070 90 2176 90 1072 1172 1105 2277 200000
+#
+name: Display
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 50 AF 00 00
+#
+name: hdmi_1
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 03 FC 00 00
+#
+name: HDMI_2
+type: raw
+frequency: 12770
+duty_cycle: 0.330000
+data: 2548 92 164 150 63 10491 404 92 58 576 244 892 196 940 138 992 84 1052 90 2176 186 950 79 1046 31 2241 79 2182 84 2177 84 2177 84 2177 31 3398 3429 200000
+#
+name: HDMI_3
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 05 FA 00 00
+#
+name: HDMI_4
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 1C E3 00 00
+#
+name: Mode_+
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 19 E6 00 00
+#
+name: MODE_-
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 11 EE 00 00
+#
+name: Stereo
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 13 EC 00 00
+#
+name: Sub_Volume_+
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 5A A5 00 00
+#
+name: Sub_Volume_-
+type: raw
+frequency: 37935
+duty_cycle: 0.330000
+data: 164 13377 13551 81585 26 326139 9002 2262 554 200000
+#
+name: Surround_volume_+
+type: raw
+frequency: 37921
+duty_cycle: 0.330000
+data: 9002 4518 564 572 559 593 543 577 564 572 564 572 559 1702 559 571 138 992 74 200000
+#
+name: Surround_volume_-
+type: raw
+frequency: 36032
+duty_cycle: 0.330000
+data: 9002 4518 564 572 564 572 564 572 559 571 564 572 559 1702 559 571 559 577 564 1702 564 1702 564 1697 564 1697 559 1702 559 577 554 1702 564 572 559 571 559 1702 559 577 564 572 564 572 298 144 452 230 244 2017 191 945 90 2176 36 1126 1172 270566 9012 2262 564 96881 9012 2262 549 200000
+#
+name: Tuner_Channel_+
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 1D E2 00 00
+#
+name: Tuner_Channel-
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 0B F4 00 00
+#
+name: Tuner_Freq_+
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 08 F7 00 00
+#
+name: Tuner_Freq_-
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 0A F5 00 00
+#
+name: Tuner_on_off
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 07 F8 00 00
+#
+name: Tv
+type: parsed
+protocol: NECext
+address: 20 5F 00 00
+command: 1F E0 00 00

@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9A 65 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B2 4D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B1 4E 00 00
+#
+name: Ok
+type: raw
+frequency: 36349
+duty_cycle: 0.330000
+data: 164 13318 404 1857 564 1697 559 566 564 566 484 646 431 699 559 566 564 1692 564 1692 564 566 564 1697 564 566 559 1697 559 566 399 1851 404 726 298 1963 431 699 250 2011 170 960 31 1121 1162 3334 84 6700 26 175755 47 7873 175 2065 164 966 58 2203 271 859 250 2011 431 699 271 1985 458 672 538 1718 564 566 564 1692 564 566 564 566 564 566 559 566 564 1692 564 561 564 1692 564 566 564 1692 564 1708 543 1697 559 1697 564 566 549 200000
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B3 4C 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B0 4F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 90 6F 00 00

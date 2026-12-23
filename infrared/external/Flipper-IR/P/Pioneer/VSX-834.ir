@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 12 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 0A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: AF 00 00 00
+command: 3B 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: D6 00 00 00
+#
+name: Back
+type: raw
+frequency: 40138
+duty_cycle: 0.330000
+data: 570 1600 528 522 522 1579 522 528 522 528 522 1600 528 522 522 1600 522 523 522 1600 501 523 522 1600 522 1600 512 528 522 1600 522 523 522 1574 522 528 522 1600 522 1600 522 1600 528 522 522 1579 522 528 522 523 522 1600 522 528 522 528 522 528 522 1600 522 528 522 1579 522 25254 8448 4250 522 1600 522 523 522 1606 522 523 522 523 522 1574 522 528 522 1600 522 523 522 1600 522 523 522 1600 522 1579 522 528 522 1600 522 528 522 1600 522 523 522 523 522 1579 522 528 522 528 522 523 522 523 522 523 522 1600 522 1600 522 528 522 1579 522 1600 522 1600 522 1600 522 1601 520 526 520 1601 521 1576 520 1601 521 526 520 1601 520 526 521 526 520 526 520 1601 520 1576 520 1601
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 81 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 82 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 84 00 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 40149
+duty_cycle: 0.330000
+data: 102 22 22 22 22 167903232 1074135040
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 80 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A5 00 00 00
+command: 1C 00 00 00

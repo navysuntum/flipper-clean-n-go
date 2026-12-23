@@ -1,0 +1,230 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 71 8E 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B2 4D 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 85 7A 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 85 7A 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 84 7B 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 85 7A 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 91 6E 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 91 6E 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 85 7A 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: AF 50 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: AE 51 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9A 65 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: AB 54 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B2 4D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B1 4E 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 85 7A 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B3 4C 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: B0 4F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 91 6E 00 00
+#
+name: Aspect
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 8A 75 00 00
+#
+name: Blank
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 93 6C 00 00
+#
+name: Color_mode
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 8F 70 00 00
+#
+name: Color_temp
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 2D D2 00 00
+#
+name: Contrast
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 2C D3 00 00
+#
+name: Freeze
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 92 6D 00 00
+#
+name: Gamma
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 7E 81 00 00
+#
+name: Input_a
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 71 8E 00 00
+#
+name: Input_b
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9D 62 00 00
+#
+name: Input_hdmi
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 73 8C 00 00
+#
+name: Input_hdmi2
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 77 88 00 00
+#
+name: Input_next
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 8C 73 00 00
+#
+name: Input_scart
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 72 8D 00 00
+#
+name: Input_video
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 70 8F 00 00
+#
+name: InputS-Video
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 9C 63 00 00
+#
+name: Memory
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 8B 74 00 00
+#
+name: Pattern
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 96 69 00 00
+#
+name: Skin_tone
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 2A D5 00 00
+#
+name: Zoom
+type: parsed
+protocol: NECext
+address: 83 55 00 00
+command: 8E 71 00 00

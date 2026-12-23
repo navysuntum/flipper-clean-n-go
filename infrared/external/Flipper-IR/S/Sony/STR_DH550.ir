@@ -1,0 +1,194 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Play
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Pause
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 3A 00 00 00
+#
+name: Stop
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 38 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2F 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 2E 00 00 00
+#
+name: Forward
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 31 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 30 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 30 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 14 00 00 00
+#
+name: Channel
+type: parsed
+protocol: SIRC20
+address: 10 01 00 00
+command: 31 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 77 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 53 00 00 00
+#
+name: Back
+type: raw
+frequency: 40404
+duty_cycle: 0.330000
+data: 2372 626 1170 626 570 626 1170 626 1170 626 1170 626 1170 626 1170 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 651 570 13826 2370 626 1170 626 570 626 1170 626 1170 626 1170 626 1170 626 1170 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 570 13826
+#
+name: Return
+type: raw
+frequency: 40404
+duty_cycle: 0.330000
+data: 2373 626 1170 626 570 626 1170 626 1170 626 1170 626 1195 626 1170 626 570 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 570 13826 2370 626 1170 626 570 626 1170 626 1170 626 1170 626 1170 626 1170 626 570 626 570 626 595 626 570 626 1170 626 570 626 570 626 570 626 1170 626 570 626 570 626 570 626 570 13826
+#
+name: Arrowdown
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 79 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7B 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 0C 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 7A 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: SIRC15
+address: B0 00 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 15 00 00 00
+#
+name: Input_am
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 1A 00 00 00
+#
+name: Input_bd_dvd
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 16 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: SIRC20
+address: 10 05 00 00
+command: 71 00 00 00
+#
+name: Input_fm
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 18 00 00 00
+#
+name: Input_game
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 7C 00 00 00
+#
+name: Input_video
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 22 00 00 00
+#
+name: Inputsacd_cd
+type: parsed
+protocol: SIRC15
+address: 30 00 00 00
+command: 25 00 00 00
+#
+name: Inputusb
+type: raw
+frequency: 40404
+duty_cycle: 0.330000
+data: 2371 628 1169 628 1169 628 1169 628 569 628 1169 628 569 628 569 628 569 628 569 628 569 628 569 628 1169 628 569 628 569 628 569 628 1169 628 569 628 1169 628 569 628 594 14428 2369 628 1169 628 1169 628 1168 628 568 628 1168 628 568 628 568 628 568 628 568 628 568 628 568 628 1168 628 568 628 568 628 568 628 1168 628 568 628 1168 628 568 628 568 14428
+#
+name: Options
+type: raw
+frequency: 40404
+duty_cycle: 0.330000
+data: 2370 629 1167 629 1167 629 567 654 567 629 1167 629 1167 629 1167 629 567 629 567 629 567 629 567 629 1167 629 567 629 567 629 567 629 1167 629 567 629 567 629 567 629 567 14429 2367 629 1167 629 1167 629 567 629 567 629 1167 629 1167 629 1167 654 567 629 567 629 567 629 567 629 1167 629 567 629 567 629 567 629 1167 629 567 629 567 629 567 629 567 14429

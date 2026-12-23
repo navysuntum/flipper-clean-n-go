@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 97 00 00 00
+#
+name: Left_Right
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 9C 00 00 00
+#
+name: Left_Right_1
+type: raw
+frequency: 38867
+duty_cycle: 0.330000
+data: 618 12854 192 906 208 933 181 933 202 934 517 1723 517 1723 522 619 490 619 517 1723 517 1723 517 1723 517 1728 517 624 517 624 496 1749 490 1755 490 624 517 624 517 1728 517 1728 517 1728 517 624 490 624 517 1728 517 1728 517 1728 517 624 517 624 517 624 490 1755 490 1755 490 624 517 40293 8944 2282 512 96149 8906 2304 517 200000
+#
+name: Speed
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 87 00 00 00
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 86 00 00 00
+#
+name: Up_Down
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 95 00 00 00
+#
+name: Up_Down_1
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 95 00 00 00

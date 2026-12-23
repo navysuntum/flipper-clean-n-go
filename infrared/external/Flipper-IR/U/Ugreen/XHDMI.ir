@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1E 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1F 00 00 00
+#
+name: a_-_b
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 04 00 00 00
+#
+name: A1
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 02 00 00 00
+#
+name: A2
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0D 00 00 00
+#
+name: A3
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0A 00 00 00
+#
+name: A4
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 12 00 00 00
+#
+name: A5
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: A6
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 10 00 00 00
+#
+name: Arc
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 5C 00 00 00
+#
+name: Audio
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1D 00 00 00
+#
+name: B1
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0E 00 00 00
+#
+name: B2
+type: raw
+frequency: 36631
+duty_cycle: 0.330000
+data: 9309 4475 573 1673 567 561 571 567 544 565 565 561 571 567 543 565 566 561 574 569 551 1688 580 1672 573 1683 553 1669 580 1713 543 32857 9339 2239 574 94777 9327 2239 574 200000
+#
+name: B3
+type: raw
+frequency: 35984
+duty_cycle: 0.330000
+data: 9254 4482 561 1688 554 568 590 564 582 570 552 568 576 563 580 569 552 567 574 563 583 1676 580 1691 559 1691 586 1678 587 1692 550 1692 580 1702 558 1697 250 64596 9284 2242 572 95488 9354 2233 574 200000
+#
+name: B4
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 09 00 00 00
+#
+name: B5
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 05 00 00 00
+#
+name: B6
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 01 00 00 00
+#
+name: Out_A
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 08 00 00 00
+#
+name: Out_B
+type: raw
+frequency: 36511
+duty_cycle: 0.330000
+data: 493 597 543 568 543 593 543 570 573 565 570 571 543 568 565 564 570 1675 565 1690 542 1690 570 1674 565 1689 542 1689 569 1674 564 1689 542 39738 9241 2242 567 95512 9324 2242 571 95537 9301 2242 569 200000
+#
+name: Select
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1A 00 00 00

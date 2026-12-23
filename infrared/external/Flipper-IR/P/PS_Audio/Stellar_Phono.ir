@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 30 00 00 00
+#
+name: 100ohm
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3C 00 00 00
+#
+name: 200ohm
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3D 00 00 00
+#
+name: 47kohm
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3E 00 00 00
+#
+name: 50ohm
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3B 00 00 00
+#
+name: Custom
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3F 00 00 00
+#
+name: Gain
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 37 00 00 00
+#
+name: Input_mm_mc
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 3A 00 00 00

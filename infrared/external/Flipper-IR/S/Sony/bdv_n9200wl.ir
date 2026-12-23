@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: SIRC15
+address: 50 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: SIRC15
+address: 50 00 00 00
+command: 14 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: SIRC15
+address: 50 00 00 00
+command: 12 00 00 00
+#
+name: Menu
+type: parsed
+protocol: SIRC15
+address: D0 00 00 00
+command: 69 00 00 00
+#
+name: Home
+type: parsed
+protocol: SIRC15
+address: D0 00 00 00
+command: 07 00 00 00
+#
+name: Back
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 7D 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 79 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 7B 00 00 00
+#
+name: Ok
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 7C 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 7A 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: SIRC20
+address: 10 02 00 00
+command: 78 00 00 00
+#
+name: Power
+type: parsed
+protocol: SIRC15
+address: 50 00 00 00
+command: 15 00 00 00

@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 6
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 27 00 00 00
+#
+name: 5
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 26 00 00 00
+#
+name: 4
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 25 00 00 00
+#
+name: 3
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 24 00 00 00
+#
+name: 2
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 23 00 00 00
+#
+name: 1
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 22 00 00 00
+#
+name: Power_off
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 0C 00 00 00
+#
+name: Power_on
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 0C 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 14 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 1F 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 15 00 00 00
+#
+name: Ok
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 21 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 06 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: Samsung32
+address: C0 00 00 00
+command: 03 00 00 00

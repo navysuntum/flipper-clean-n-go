@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 38 13 00 00
+command: 3C C3 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 38 13 00 00
+command: 8D 72 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 38 13 00 00
+command: 4D B2 00 00
+#
+name: A
+type: parsed
+protocol: NECext
+address: 38 13 00 00
+command: 1B E4 00 00
+#
+name: B
+type: parsed
+protocol: NECext
+address: 38 13 00 00
+command: 6B 94 00 00
+#
+name: C
+type: parsed
+protocol: NECext
+address: 38 13 00 00
+command: AA 55 00 00
+#
+name: Sources_bas
+type: parsed
+protocol: NECext
+address: 38 13 00 00
+command: 5E A1 00 00
+#
+name: Sources_haut
+type: parsed
+protocol: NECext
+address: 38 13 00 00
+command: 0A F5 00 00
+#
+name: Tonalit
+type: parsed
+protocol: NECext
+address: 38 13 00 00
+command: 3C C3 00 00
+#
+name: volume_bas
+type: parsed
+protocol: NECext
+address: 38 13 00 00
+command: 7C 83 00 00
+#
+name: volume_haut
+type: parsed
+protocol: NECext
+address: 38 13 00 00
+command: 9E 61 00 00

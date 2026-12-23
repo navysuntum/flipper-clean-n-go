@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: EF 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 16 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1F 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 17 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1E 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 1E 00 00 00
+#
+name: Auto_power_off
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C8 00 00 00
+#
+name: Auto_power_on
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C7 00 00 00
+#
+name: Asc
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 96 00 00 00
+#
+name: Cinema
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 90 00 00 00
+#
+name: Drc_off
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C4 00 00 00
+#
+name: Drc_on
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C3 00 00 00
+#
+name: Function
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 8A 00 00 00
+#
+name: Input_bluetooth
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: EF 00 00 00
+#
+name: Input_optical
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 31 00 00 00
+#
+name: Input_portable
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 7D 00 00 00
+#
+name: Standard
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: 36 00 00 00
+#
+name: Woofer_level_down
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: C9 00 00 00
+#
+name: Woofer_level_up
+type: parsed
+protocol: Samsung32
+address: 2C 00 00 00
+command: CA 00 00 00

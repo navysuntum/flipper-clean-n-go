@@ -1,0 +1,8 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Sync
+type: parsed
+protocol: NECext
+address: EA C2 00 00
+command: 0C F3 00 00

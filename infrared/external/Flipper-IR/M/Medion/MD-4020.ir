@@ -1,0 +1,248 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 10 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 23 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 19 00 00 00
+#
+name: Record
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 27 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 26 00 00 00
+#
+name: Exit
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 4758 574 1976 307 844 5112 294 673 483 677 320 802 427 2854 531 940 152 660 453 755 345 1728 478 1804 479 1886 315 863 376 1616 165 2097 500 1882 100 1976 530 647 431 4033 453 626 504 1671 556 776 307 587 535 885 164 1852 539 540 509 617 504 1861 534 432 509 1748 453 1779 397 1800 225 40918 151 1125 199 806 711 570 100 428 345 338 844 940 289 4011 178 93000
+#
+name: Guide
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 4182 518 556 308 2293 282 582 4850 453 699 401 677 561 566 453 1748 169 957 487 617 453 725 169 858 504 1804 479 1907 294 1727 427 940 294 1779 397 1860 397 1779 478 1701 474 708 371 1835 474 1805 345 2175 100 682 401 785 423 647 428 1778 397 5250 320 3009 324 1990 371 1779 345 40368 4599 308 3391 307 165 2462 530 93000
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 00 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 09 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 08 00 00 00
+#
+name: 7
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 8853 4639 505 544 556 880 199 647 479 1805 293 837 479 647 483 591 479 596 531 1804 427 1753 453 1723 587 621 423 1757 552 1619 560 1809 449 1697 509 1774 454 1860 427 1645 423 729 505 540 565 617 165 965 509 566 556 647 457 596 560 673 397 1783 449 1753 505 1779 397 1727 535 1749 642 40152 2470 363 3077 333 401 411 1846 2458 324 93000
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 06 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 05 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 04 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 03 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 02 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 01 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 24 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 23 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 22 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 12 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0B 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 11 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 14 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0E 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0D 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 12 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 14 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 15 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 13 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 11 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0A 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0A 00 00 00
+#
+name: Advance
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0F 00 00 00
+#
+name: Alt_Audio
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1B 00 00 00
+#
+name: Favourite
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 8904 4536 560 565 453 647 535 596 449 1805 165 940 556 574 475 596 530 600 556 1753 427 1775 479 1779 483 566 509 1852 401 1727 479 1933 298 1727 530 596 505 595 530 703 375 644 534 570 535 1697 586 596 505 596 504 1671 561 1670 504 1779 483 1749 479 1723 505 626 505 1778 479 1645 612 40204 6990 282 1661 2381 427 93000
+#
+name: LR_Audio
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1A 00 00 00
+#
+name: Replay
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 17 00 00 00
+#
+name: Text
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1C 00 00 00
+#
+name: Tv_radio
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0C 00 00 00

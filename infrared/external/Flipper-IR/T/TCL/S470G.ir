@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: A3 00 00 00
+#
+name: Info
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 3C 00 00 00
+#
+name: Guide
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 1A 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 2C 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 2E 00 00 00
+#
+name: Mute
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 3F 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 2D 00 00 00
+#
+name: Volume_up
+type: raw
+frequency: 39224
+duty_cycle: 0.330000
+data: 4021 4048 474 2027 469 2027 474 2027 469 2037 458 1024 469 1024 469 2027 474 1024 474 2022 469 2027 474 2022 469 2027 469 1029 464 1024 474 1024 474 1024 474 2022 469 2027 474 1024 474 2022 469 1024 469 1024 469 1024 469 1024 469 8891 3285 52741
+#
+name: Menu
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: EC 00 00 00
+#
+name: Home
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 08 00 00 00
+#
+name: Back
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 27 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 58 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 57 00 00 00
+#
+name: Ok
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: F4 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 56 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 59 00 00 00
+#
+name: Power
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 2A 00 00 00
+#
+name: Assistant
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 5C 00 00 00
+#
+name: Hdmi1
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: EF 00 00 00
+#
+name: Hdmi2
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: C1 00 00 00
+#
+name: Keyboard
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: CD 00 00 00
+#
+name: Profile
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 83 00 00 00
+#
+name: Settings
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: CF 00 00 00
+#
+name: TV_Plus
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: A5 00 00 00

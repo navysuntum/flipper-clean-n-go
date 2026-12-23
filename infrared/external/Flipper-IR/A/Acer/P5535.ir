@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 8C 73 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 4D B2 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 4D B2 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 4C B3 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 84 7B 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 4C B3 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: B2 4D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 4F B0 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 4D B2 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 4E B1 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: B1 4E 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 87 78 00 00
+#
+name: Aspect_ratio
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 60 9F 00 00
+#
+name: Empowering
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 80 7F 00 00
+#
+name: Freeze
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 8E 71 00 00
+#
+name: Hdmi1
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: A9 56 00 00
+#
+name: Hide
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 8F 70 00 00
+#
+name: Media_selection
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: A7 58 00 00
+#
+name: Resync
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 8D 72 00 00
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 5F A0 00 00
+#
+name: Video
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: A8 57 00 00

@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 0F F0 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 42 BD 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 16 E9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 04 FB 00 00
+#
+name: Auto
+type: raw
+frequency: 38298
+duty_cycle: 0.330000
+data: 2154 144 191 305 111 97 324 124 5492 4497 559 571 559 571 559 1702 559 1702 559 1713 554 1702 559 1702 559 571 559 571 564 1702 559 571 559 1702 559 1702 564 566 559 1702 559 571 548 572 559 571 559 571 559 566 559 571 559 571 559 571 559 571 559 1702 559 1702 559 1707 559 1702 559 1718 543 1702 559 1702 559 1702 564 38460 8986 2256 549 200000
+#
+name: EARC
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 43 BC 00 00
+#
+name: In1
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 17 E8 00 00
+#
+name: In2
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 1A E5 00 00
+#
+name: In3
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 59 A6 00 00
+#
+name: In4
+type: parsed
+protocol: NECext
+address: 7C 5A 00 00
+command: 1B E4 00 00

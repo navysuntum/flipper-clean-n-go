@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C4 00 00 00
+#
+name: Cooler
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C9 00 00 00
+#
+name: HOTTER
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: C8 00 00 00

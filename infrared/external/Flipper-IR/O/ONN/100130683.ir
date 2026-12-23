@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 12 ED 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 11 EE 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 13 EC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 08 F7 00 00
+#
+name: Power
+type: raw
+frequency: 22864
+duty_cycle: 0.330000
+data: 7435 4490 472 548 474 548 475 548 475 548 476 548 432 1662 473 1662 473 548 474 548 475 548 475 1662 430 548 474 548 475 1663 472 1662 473 548 474 548 474 548 475 1662 473 1662 473 548 474 548 474 548 475 548 475 1662 473 1662 472 548 430 548 474 1662 473 1662 472 1662 471 1662 428 43327 7454 2243 485 95974 7494 2244 512 95974 8872 2245 552 95975 8931 2245 551 95981 8900 2245 551 95981 8931 2246 551 95976 8937 2245 551 95972 8927 2246 551 95970 8931 2246 551 95978 8928 2246 551 95977 8930 2247 551 95983 8936 2247 551 95977 8937 2247 551 95988 8936 2247 551 95989 8936 2247 551 95985 8929 2247 551 95987 8936 2247 551 95986 8922 2247 551 96023 8930 2247 551 200000
+#
+name: Bass_Down
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 22 DD 00 00
+#
+name: Bass_Up
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 19 E6 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 06 F9 00 00
+#
+name: Treble_Down
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 24 DB 00 00
+#
+name: Treble_Up
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 25 DA 00 00

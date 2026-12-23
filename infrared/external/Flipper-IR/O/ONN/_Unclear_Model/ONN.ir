@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 20 DF 00 00
+#
+name: Play_pause
+type: raw
+frequency: 38310
+duty_cycle: 0.330000
+data: 3540 97 3647 6161 554 560 559 566 559 561 559 561 559 561 559 1675 564 1676 559 561 559 561 559 561 559 1686 548 561 564 561 559 1681 559 1675 559 561 559 1675 564 561 564 561 559 561 559 1675 559 561 559 561 564 561 554 560 559 1681 559 1675 559 1675 559 561 564 1676 559 1675 559 1675 559 43350 8938 2272 549 200000
+#
+name: Mute
+type: raw
+frequency: 35742
+duty_cycle: 0.330000
+data: 6020 7436 548 561 559 561 559 561 559 561 559 561 564 1676 559 1675 559 561 532 588 372 748 266 1968 490 635 218 902 138 2096 324 1910 372 748 143 1009 1162 3296 31 65174 8938 2278 554 200000
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 18 E7 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 12 ED 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 11 EE 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 13 EC 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 17 E8 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 0C F3 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 1F E0 00 00
+#
+name: +BASS
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 19 E6 00 00
+#
+name: BASS-
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 22 DD 00 00
+#
+name: BLUETOOTH
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 06 F9 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 1A E5 00 00
+#
+name: TALK
+type: parsed
+protocol: NECext
+address: 60 64 00 00
+command: 1D E2 00 00

@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: C5 3A 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: CE 31 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: CE 31 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: D0 2F 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: D0 2F 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: CE 31 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: CE 31 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: D2 2D 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 8C 73 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 80 7F 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: CA 35 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: DD 22 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: D6 29 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 95 6A 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: D0 2F 00 00
+#
+name: Return
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: D0 2F 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: D2 2D 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: C1 3E 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: CE 31 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 99 66 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: CA 35 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 45 BA 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 45 BA 00 00
+#
+name: Mouse
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 50 AF 00 00
+#
+name: Page_down
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: CD 32 00 00
+#
+name: Page_up
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 9A 65 00 00

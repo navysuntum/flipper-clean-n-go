@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power
+type: raw
+frequency: 35264
+duty_cycle: 0.330000
+data: 3573 698 4692 4479 565 561 565 561 565 560 565 560 564 1683 565 1683 564 560 565 559 564 1682 564 1682 564 1682 564 1681 564 558 564 558 564 1681 564 1681 564 1681 564 1681 564 1681 564 558 564 1681 564 558 564 558 564 1681 564 558 564 558 564 558 564 1681 564 558 564 1681 564 1680 564 558 564 39444 9190 2256 559 95564 9190 2256 564 200000
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 97 00 00 00
+#
+name: Oscillation_Horizontal
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 92 00 00 00
+#
+name: Oscillation_Vertical
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 93 00 00 00
+#
+name: Speed_down
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 8F 00 00 00
+#
+name: Speed_up
+type: parsed
+protocol: NEC
+address: 30 00 00 00
+command: 96 00 00 00

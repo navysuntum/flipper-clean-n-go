@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 57 00 00 00
+#
+name: Volume_dowm
+type: raw
+frequency: 38091
+duty_cycle: 0.330000
+data: 9002 2278 559 96054 9002 2278 559 96049 9002 2278 549 200000
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 14 00 00 00
+#
+name: Channel_up
+type: raw
+frequency: 38036
+duty_cycle: 0.330000
+data: 8996 2284 559 96043 9002 2283 564 96054 9002 2278 564 96044 9002 2283 549 200000
+#
+name: Volume_up
+type: raw
+frequency: 38103
+duty_cycle: 0.330000
+data: 559 215238 9002 2278 559 96049 8996 2284 564 96038 9002 2278 549 200000
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 17 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1A 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 15 00 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 38074
+duty_cycle: 0.330000
+data: 532 1713 548 566 559 1702 564 566 559 1702 559 39499 9012 2278 564 96060 9007 2278 559 96065 9002 2283 554 200000
+#
+name: Navigate_right
+type: raw
+frequency: 38117
+duty_cycle: 0.330000
+data: 52 2177 559 1702 559 566 559 1702 559 571 559 566 559 1702 580 561 548 1702 559 571 559 1702 559 571 564 1697 559 1702 564 566 559 1702 559 571 559 1702 559 39489 9007 2283 564 96049 9002 2278 559 96049 8996 2284 564 96044 8996 2284 549 200000
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1C 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 51 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 50 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0B 00 00 00

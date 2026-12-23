@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 37 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 2F 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 2B 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 27 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 23 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 1F 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 1B 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 17 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 13 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 57 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 53 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 7B 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 7F 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 03 00 00
+#
+name: Cd
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 37 00 00
+#
+name: Input_cd
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 37 00 00
+#
+name: Input_phono
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 33 00 00
+#
+name: Input_tape1
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 43 00 00
+#
+name: Input_video_tape2
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 3B 00 00
+#
+name: Inputam_fm
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 67 00 00
+#
+name: Inputtuner
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 47 00 00
+#
+name: Tape
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 43 00 00
+#
+name: Tune
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 0F 00 00
+#
+name: Tune-
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 0B 00 00
+#
+name: Vcr
+type: parsed
+protocol: NECext
+address: 51 C0 00 00
+command: F5 3B 00 00

@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 92 00 00 00
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 93 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 90 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 94 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: C1 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: C4 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: C0 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 8E 00 00 00
+#
+name: Cd
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: CA 00 00 00
+#
+name: Line
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: 96 00 00 00
+#
+name: Tuner
+type: parsed
+protocol: NEC
+address: 8B 00 00 00
+command: CF 00 00 00

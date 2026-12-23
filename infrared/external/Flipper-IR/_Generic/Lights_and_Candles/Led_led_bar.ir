@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: azul
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 06 F9 00 00
+#
+name: Branco
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 07 F8 00 00
+#
+name: Fade
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 13 EC 00 00
+#
+name: Flash
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0B F4 00 00
+#
+name: Off
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 02 FD 00 00
+#
+name: On
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 03 FC 00 00
+#
+name: Smooth
+type: raw
+frequency: 38139
+duty_cycle: 0.330000
+data: 400 96736 9008 2298 549 96565 8960 2298 549 96544 8986 2299 549 96539 9002 2294 549 96539 9008 2293 554 96544 9008 2293 549 96549 9002 2299 549 96549 9008 2293 549 96555 9008 2293 554 200000
+#
+name: Strobe
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0F F0 00 00
+#
+name: verde
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 05 FA 00 00
+#
+name: Vermelho
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 04 FB 00 00

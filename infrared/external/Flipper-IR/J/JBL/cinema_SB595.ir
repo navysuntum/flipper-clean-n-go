@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 28 D7 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 26 D9 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 53 AC 00 00
+#
+name: Bass
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 18 E7 00 00
+#
+name: Hdmi_In
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 6C 93 00 00
+#
+name: Jbl_mute
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: AD 52 00 00
+#
+name: Optical
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 4D B2 00 00
+#
+name: Treble
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 16 E9 00 00
+#
+name: TV_HDMI
+type: parsed
+protocol: NECext
+address: 02 BD 00 00
+command: 6D 92 00 00

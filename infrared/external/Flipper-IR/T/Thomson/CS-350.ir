@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 18 00 00 00
+#
+name: Play
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 07 00 00 00
+#
+name: Pause
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 07 00 00 00
+#
+name: Stop
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 03 00 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 37 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 07 00 00 00
+#
+name: Rewind
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 0E 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 06 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 0A 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 0F 00 00 00
+#
+name: Ok_select
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 03 00 00 00
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 3F 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 3F 00 00 00
+#
+name: Disc1
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 3C 00 00 00
+#
+name: Disc2
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 3D 00 00 00
+#
+name: Disc3
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 3E 00 00 00
+#
+name: Input_cd
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 18 00 00 00
+#
+name: Input_tape
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 17 00 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 1F 00 00 00
+#
+name: Next_disc
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 30 00 00 00
+#
+name: Next_track
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 2B 00 00 00
+#
+name: Previous_track
+type: parsed
+protocol: Samsung32
+address: 21 00 00 00
+command: 0B 00 00 00

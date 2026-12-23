@@ -1,0 +1,74 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 27 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 01 00 00 00
+#
+name: P
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 07 00 00 00
+#
+name: Audio_Vol_+
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 28 00 00 00
+#
+name: Audio_Vol
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 29 00 00 00
+#
+name: next_audio
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 26 00 00 00
+#
+name: Prev_Audio
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 25 00 00 00
+#
+name: Speed_+
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 03 00 00 00
+#
+name: Speed
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 08 00 00 00
+#
+name: Start_Stop
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 02 00 00 00
+#
+name: Time_+
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 05 00 00 00
+#
+name: Time_-
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 06 00 00 00

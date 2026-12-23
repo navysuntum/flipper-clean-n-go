@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 19 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 16 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 09 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 15 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 07 00 00 00
+#
+name: 3
+type: raw
+frequency: 23214
+duty_cycle: 0.330000
+data: 7323 4497 484 1685 485 1685 485 1685 485 556 438 1685 485 556 482 556 481 556 437 556 480 556 479 556 479 1686 482 556 479 1686 481 1685 480 1685 478 1686 475 1686 472 556 455 556 514 556 476 557 486 1686 487 557 504 557 505 557 506 1687 549 1687 536 1688 549 1688 549 559 549 1689 549 39676 8945 2273 549 200000
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 40 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 44 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 4A 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 17 00 00 00
+command: 47 00 00 00

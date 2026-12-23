@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Close
+type: parsed
+protocol: NEC
+address: 68 00 00 00
+command: 8C 00 00 00
+#
+name: Open
+type: parsed
+protocol: NEC
+address: 68 00 00 00
+command: 8D 00 00 00

@@ -1,0 +1,158 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C2 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: CA 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: CA 00 00 00
+#
+name: Channel-
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C2 00 00 00
+#
+name: Channel
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C1 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 87 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: CA 00 00 00
+#
+name: Arrowdown
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C2 00 00 00
+#
+name: Arrowright
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C4 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: CA 00 00 00
+#
+name: Arrowleft
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C3 00 00 00
+#
+name: Arrowup
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C1 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 81 00 00 00
+#
+name: Auto
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 86 00 00 00
+#
+name: Blank
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 8B 00 00 00
+#
+name: Down
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C7 00 00 00
+#
+name: Freeze
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 8E 00 00 00
+#
+name: Keystone_down
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 84 00 00 00
+#
+name: Keystone_up
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 85 00 00 00
+#
+name: Left
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C8 00 00 00
+#
+name: Right
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C9 00 00 00
+#
+name: Source
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 83 00 00 00
+#
+name: Status
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 88 00 00 00
+#
+name: Up
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: C6 00 00 00
+#
+name: Zoom_in
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 8A 00 00 00
+#
+name: Zoom_out
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 8D 00 00 00

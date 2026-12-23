@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Audio
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Color_System
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Input1
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Input2
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Input3
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Input4
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Input5
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Input6
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Resolution
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00
+#
+name: Signal_select
+type: parsed
+protocol: NEC
+address: A3 00 00 00
+command: C1 00 00 00

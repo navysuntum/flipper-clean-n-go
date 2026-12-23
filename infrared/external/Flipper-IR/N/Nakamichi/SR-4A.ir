@@ -1,0 +1,86 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 5C 00 00 00
+command: 03 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 5C 00 00 00
+command: 02 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 5C 00 00 00
+command: 00 00 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NEC
+address: 5C 00 00 00
+command: 00 00 00 00
+#
+name: 1_6
+type: parsed
+protocol: NEC
+address: 5C 00 00 00
+command: 09 00 00 00
+#
+name: 2_7
+type: parsed
+protocol: NEC
+address: 5C 00 00 00
+command: 0A 00 00 00
+#
+name: 3_8
+type: parsed
+protocol: NEC
+address: 5C 00 00 00
+command: 0B 00 00 00
+#
+name: 4_9
+type: parsed
+protocol: NEC
+address: 5C 00 00 00
+command: 0C 00 00 00
+#
+name: 5_10
+type: parsed
+protocol: NEC
+address: 5C 00 00 00
+command: 0D 00 00 00
+#
+name: Am
+type: parsed
+protocol: NEC
+address: 5C 00 00 00
+command: 06 00 00 00
+#
+name: Fm
+type: parsed
+protocol: NEC
+address: 5C 00 00 00
+command: 07 00 00 00
+#
+name: Seek_down
+type: parsed
+protocol: NEC
+address: 5C 00 00 00
+command: 05 00 00 00
+#
+name: Seek_up
+type: parsed
+protocol: NEC
+address: 5C 00 00 00
+command: 04 00 00 00
+#
+name: Shift
+type: parsed
+protocol: NEC
+address: 5C 00 00 00
+command: 08 00 00 00

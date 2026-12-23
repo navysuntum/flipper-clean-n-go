@@ -1,0 +1,44 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: AD CF 00 00
+command: 47 B8 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: AD CF 00 00
+command: 45 BA 00 00
+#
+name: Navigate_down
+type: raw
+frequency: 42682
+duty_cycle: 0.330000
+data: 492 1710 538 575 538 1710 538 1710 538 574 552 1710 538 575 537 1710 552 1709 552 1709 552 1709 537 1710 538 574 523 574 537 1709 552 1709 524 1709 552 574 537 1709 552 574 552 1709 524 574 552 574 523 574 537 574 537 1709 538 574 523 1709 538 574 538 1709 538 1710 538 1710 552 36316 8300 2290 537 200000
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: AD CF 00 00
+command: 43 BC 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: AD CF 00 00
+command: 44 BB 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 20533
+duty_cycle: 0.330000
+data: 487 1712 443 576 431 575 473 574 537 574 551 574 551 573 551 1707 551 572 551 1706 551 1706 551 1705 551 1705 551 1704 551 1704 551 570 551 1704 551 36285 8983 2283 551 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: AD CF 00 00
+command: 09 F6 00 00

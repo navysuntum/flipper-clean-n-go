@@ -1,0 +1,218 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C7 38 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 9D 62 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 99 66 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 99 66 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 99 66 00 00
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C2 3D 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: CC 33 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 9D 62 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 9D 62 00 00
+#
+name: Volume_down_1
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 9D 62 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 99 66 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DB 24 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DB 24 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DE 21 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DA 25 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 99 66 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 98 67 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DB 24 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 80 7F 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 80 7F 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 9D 62 00 00
+#
+name: Bassdown
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C1 3E 00 00
+#
+name: Bassup
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 83 7C 00 00
+#
+name: Inputaux
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C7 38 00 00
+#
+name: Inputbluetooth
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: CA 35 00 00
+#
+name: Inputcd
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 85 7A 00 00
+#
+name: Inputcoaxial
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 89 76 00 00
+#
+name: Inputfm
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 84 7B 00 00
+#
+name: Inputnext
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DA 25 00 00
+#
+name: Inputoptical
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 88 77 00 00
+#
+name: Inputphono
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C6 39 00 00
+#
+name: Inputprev
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 98 67 00 00
+#
+name: Inputusb
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: CB 34 00 00
+#
+name: Stereo_mono
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 8E 71 00 00
+#
+name: Trebledown
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: CD 32 00 00
+#
+name: Trebleup
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 8F 70 00 00

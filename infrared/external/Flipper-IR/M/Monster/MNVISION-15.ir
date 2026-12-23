@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Exit
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 03 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 48 00 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 50 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 11 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 14 00 00 00
+#
+name: Down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 55 00 00 00
+#
+name: Enter
+type: raw
+frequency: 31001
+duty_cycle: 0.330000
+data: 954 10342 543 96070 228 11068 68 96561 2100 97 2207 6891 548 96054 9023 2278 559 96065 9012 2284 564 96044 9023 2278 559 96065 9018 2283 564 96070 9018 2278 564 96070 9012 2284 559 96065 26 11270 11296 200000
+#
+name: Hdmi
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 9018 2272 559 96070 9018 2283 559 96091 9012 2278 559 96081 9012 2278 559 96065 9018 2283 564 96076 9012 2284 559 96070 9023 2278 559 96065 9018 2283 554 200000
+#
+name: Left
+type: raw
+frequency: 37997
+duty_cycle: 0.330000
+data: 79 11190 218 96406 9012 2284 559 96065 9012 2278 559 96059 9012 2278 559 96054 9018 2283 559 96054 9018 2278 559 96059 9012 2284 559 96054 9018 2278 559 96059 9012 2278 554 96059 9012 2278 559 96065 9012 2278 559 96065 9012 2284 559 96065 9007 2283 564 96054 9012 2278 559 96065 9007 2283 559 96070 9018 2278 559 96075 9012 2284 549 200000
+#
+name: Right
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: Tv
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1B 00 00 00

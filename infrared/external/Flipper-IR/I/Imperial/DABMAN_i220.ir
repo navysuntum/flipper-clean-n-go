@@ -1,0 +1,116 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 1B E4 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 1A E5 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 19 E6 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 18 E7 00 00
+#
+name: 1
+type: raw
+frequency: 39356
+duty_cycle: 0.330000
+data: 858 12704 288 1962 208 2042 208 922 106 1024 101 1024 101 1029 74 1056 80 2176 154 976 80 2176 154 2096 154 971 74 2176 154 2096 160 970 74 2176 160 2096 154 2102 181 2069 181 944 101 2149 186 944 101 1024 101 1029 101 1029 101 1029 106 1024 101 2149 208 922 133 2123 208 2048 234 2022 234 40475 421 10853 501 96608 842 10422 554 96544 8992 2272 554 96544 8992 2272 560 200000
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 12 ED 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 11 EE 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 0F F0 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 0D F2 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 03 FC 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 0E F1 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 05 FA 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 0C F3 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 0B F4 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 0A F5 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 09 F6 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 08 F7 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 00 FF 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 06 F9 00 00

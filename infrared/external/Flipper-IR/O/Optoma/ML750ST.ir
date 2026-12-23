@@ -1,0 +1,152 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 10 EF 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 13 EC 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 13 EC 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 35 CA 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 13 EC 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 36 C9 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 13 EC 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 34 CB 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 10 EF 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 33 CC 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 0D F2 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 39 C6 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 11 EE 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 10 EF 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 0F F0 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 13 EC 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 0E F1 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 0D F2 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 17 E8 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 17 E8 00 00
+#
+name: Aspect
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 58 A7 00 00
+#
+name: Hide
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 42 BD 00 00
+#
+name: Keystone_down
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 37 C8 00 00
+#
+name: Keystone_up
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 38 C7 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 19 E6 00 00

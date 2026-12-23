@@ -1,0 +1,218 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6B 94 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 68 97 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6A 95 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: CB B4 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: CA B5 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: A4 DB 00 00
+#
+name: Pop-up_menu
+type: raw
+frequency: 38002
+duty_cycle: 0.330000
+data: 8954 2267 549 96213 8938 2267 554 96198 8949 2267 554 96203 8960 2266 554 96187 8960 2266 554 96192 8960 2266 549 96192 8954 2267 549 96187 8960 2261 549 200000
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: A0 DF 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 6A 95 00 00
+#
+name: Return
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: BE C1 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 60 9F 00 00
+#
+name: Enchancer
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 94 00 00 00
+#
+name: Hdmi1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 47 38 00 00
+#
+name: Hdmi2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4A 35 00 00
+#
+name: Hdmi3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 4D 32 00 00
+#
+name: Hdmi4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 50 2F 00 00
+#
+name: Hdmi5
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 70 0F 00 00
+#
+name: Movie
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 88 00 00 00
+#
+name: Music
+type: raw
+frequency: 38068
+duty_cycle: 0.330000
+data: 410 13056 288 837 106 2150 213 917 133 2123 181 2075 181 2075 154 107 261 1728 208 133 341 443 106 2150 474 656 394 1862 554 571 549 576 554 576 554 576 554 1696 549 1701 554 576 554 576 554 1696 554 571 549 576 554 576 554 1702 554 571 549 1701 554 1702 554 576 554 1702 554 1702 554 1702 554 571 549 39813 8944 2266 549 96240 8965 2267 554 96203 8960 2266 554 96203 8960 2272 554 96214 8965 2267 554 96219 8965 2267 554 96230 8965 2272 554 96219 8960 2266 549 96224 8965 2267 554 96230 8960 2266 549 200000
+#
+name: On_screen
+type: raw
+frequency: 37991
+duty_cycle: 0.330000
+data: 8965 2267 549 96213 8954 2267 554 96219 8954 2272 554 96208 8960 2266 549 96208 8965 2267 554 96219 8960 2266 554 96208 8960 2266 554 96208 8965 2267 554 96230 8965 2267 554 200000
+#
+name: Option
+type: raw
+frequency: 37978
+duty_cycle: 0.330000
+data: 8970 2267 554 96208 8944 2266 554 96203 8960 2266 554 96203 8960 2266 549 96208 8960 2272 554 96208 8960 2266 549 96213 8960 2266 554 96208 8960 2266 554 200000
+#
+name: Pure_direct
+type: raw
+frequency: 37704
+duty_cycle: 0.330000
+data: 634 10587 517 96224 8954 2267 554 96224 8960 2272 554 96219 8960 2266 549 96229 8960 2266 549 96229 8965 2272 554 96224 8965 2267 549 96240 8960 2266 554 200000
+#
+name: Straight
+type: raw
+frequency: 38117
+duty_cycle: 0.330000
+data: 453 1803 549 576 554 1702 554 576 554 1702 554 576 554 1702 554 571 549 576 554 1702 554 576 554 1702 554 571 554 1702 554 39819 8949 2267 554 96219 8960 2266 549 96224 8965 2267 554 96230 8965 2267 554 96235 8965 2267 554 96219 8965 2267 554 96214 8960 2266 549 96213 8960 2266 554 96214 8965 2267 554 96224 8965 2267 549 96229 8965 2267 554 200000
+#
+name: Sur_Decode
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 8D 00 00 00
+#
+name: Top_menu
+type: raw
+frequency: 37973
+duty_cycle: 0.330000
+data: 8960 2266 554 96187 8944 2266 549 96181 8960 2266 554 96192 8960 2266 554 96187 8960 2266 554 96208 8960 2266 549 96203 8960 2272 554 200000
+#
+name: Usb
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 72 0D 00 00

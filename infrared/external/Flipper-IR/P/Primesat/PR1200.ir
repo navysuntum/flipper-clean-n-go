@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 1A E5 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 18 E7 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 17 E8 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 16 E9 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 15 EA 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 14 EB 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 13 EC 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 12 ED 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 11 EE 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 10 EF 00 00
+#
+name: Power
+type: raw
+frequency: 35323
+duty_cycle: 0.330000
+data: 9059 2301 549 96721 9323 2295 548 96718 9355 2293 550 200000
+#
+name: Cancel
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 1C E3 00 00
+#
+name: East
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 0E F1 00 00
+#
+name: Enter
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 1B E4 00 00
+#
+name: Limit
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 0F F0 00 00
+#
+name: Lock
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 19 E6 00 00
+#
+name: Reset
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 05 FA 00 00
+#
+name: SAT_+
+type: raw
+frequency: 21097
+duty_cycle: 0.330000
+data: 237 108345 9063 2298 532 96712 9062 2292 532 96709 9056 2292 533 96715 9061 2292 532 96719 9066 2292 533 200000
+#
+name: SAT_-
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 08 F7 00 00
+#
+name: Shift
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 06 F9 00 00
+#
+name: Store
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 0A F5 00 00
+#
+name: West
+type: parsed
+protocol: NECext
+address: 00 5F 00 00
+command: 09 F6 00 00

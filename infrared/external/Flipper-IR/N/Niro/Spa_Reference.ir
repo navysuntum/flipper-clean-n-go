@@ -1,0 +1,290 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Info
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 9089 4432 579 4432 583 4407 554 2223 533 2174 579 4457 558 4428 533 2203 579 2194 533 2198 533 2198 558 2173 579 2178 554 2223 533 4428 558 2198 583 4428 533 28472 9119 2198 558 87149 9069 2219 533 93000
+#
+name: Play
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 9067 4457 555 4432 554 2203 554 2203 529 2198 558 4457 554 2177 554 2198 554 2202 529 2198 558 2198 558 2173 554 2198 558 2202 525 4461 554 4457 529 4461 554 30734 9087 2178 554 93000
+#
+name: Pause
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 9066 4457 554 4462 553 2178 550 2203 554 2202 554 4436 550 2202 554 2178 554 2198 554 2202 529 2202 554 2198 554 2178 554 2203 554 4482 505 4456 558 4457 529 30733 9092 2202 554 93000
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 1B E4 00 00
+#
+name: Guide
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 9038 4487 529 4458 580 2173 583 2170 533 2203 554 4432 554 2199 558 2199 554 2173 558 2219 562 2173 554 2174 584 2173 554 2174 558 4479 533 4454 533 4458 558 30733 9089 2178 554 93000
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 00 FF 00 00
+#
+name: --
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 1B E4 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 09 F6 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 08 F7 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 07 F8 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 06 F9 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 05 FA 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 04 FB 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 03 FC 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 02 FD 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 01 FE 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 17 E8 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 16 E9 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 26 D9 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 27 D8 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 31 CE 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 38 C7 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 30 CF 00 00
+#
+name: Menu
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 9064 4457 554 4432 558 2199 554 2203 554 4433 554 4458 559 2169 558 2198 558 2174 554 2203 554 2203 554 2170 558 2199 558 2199 529 4457 554 4457 534 2198 554 30733 9092 2174 558 87203 9063 2198 558 93000
+#
+name: Ok_select
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 9062 4457 554 4457 533 2199 554 2178 554 2202 554 4457 529 2198 558 2202 550 2178 554 2198 559 2198 554 2177 554 2199 558 2173 554 4482 533 4457 529 4458 554 30735 9092 2173 554 93000
+#
+name: FM_Stereo_Mono
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 3A C5 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 11 EE 00 00
+#
+name: Input_coax
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 18 E7 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 15 EA 00 00
+#
+name: Input_front
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 14 EB 00 00
+#
+name: Input_sat_cbl
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 13 EC 00 00
+#
+name: Input_toggle
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 16 E9 00 00
+#
+name: Input_Tuner
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 10 EF 00 00
+#
+name: Input_vcr_dvr
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 12 ED 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 39 C6 00 00
+#
+name: Movie_Mouse
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 41 BE 00 00
+#
+name: Night_Mode
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 3A C5 00 00
+#
+name: Open_Close
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 29 D6 00 00
+#
+name: RadioChDown
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 2D D2 00 00
+#
+name: RadioChUp
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 2C D3 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 3B C4 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 2B D4 00 00
+#
+name: Volume_front_down
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 35 CA 00 00
+#
+name: Volume_front_up
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 34 CB 00 00
+#
+name: Volume_rear_down
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 37 C8 00 00
+#
+name: Volume_rear_up
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 36 C9 00 00
+#
+name: Volume_sub_down
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 33 CC 00 00
+#
+name: Volume_sub_up
+type: parsed
+protocol: NECext
+address: 95 EE 00 00
+command: 32 CD 00 00

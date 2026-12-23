@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 8F 70 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: D2 19 00 00
+command: 5C A3 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: D2 02 00 00
+command: 90 6F 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 03 FC 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 05 FA 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 02 FD 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 53 AC 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: DB 24 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 54 AB 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 83 7C 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 85 7A 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 97 68 00 00
+#
+name: Navigate_left
+type: raw
+frequency: 35833
+duty_cycle: 0.330000
+data: 112 2170 101 3253 208 2042 293 1963 341 1909 373 784 53 39115 741 12741 554 603 186 2038 234 918 26 3355 181 944 1125 1104 234 2016 266 1984 314 3094 186 2038 208 3200 101 2149 133 5509 53 6715 80 2176 154 2070 320 3061 208 2042 213 2037 341 1909 394 763 53 200000
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 82 7D 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: CB 34 00 00
+#
+name: BD_DVD_4KBD_HDMI
+type: parsed
+protocol: NECext
+address: D2 6C 00 00
+command: 8C 73 00 00
+#
+name: CBL_SAT_Roku_HDMI_input
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0E F1 00 00
+#
+name: GAME_PC_HDMI
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0D F2 00 00
+#
+name: PC_Switch_HDMI_input
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 9C 63 00 00
+#
+name: STRM_BOX_Shield_HDMI_input
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 0C F3 00 00
+#
+name: TV_PC_SPDIF_input
+type: parsed
+protocol: NECext
+address: D2 6D 00 00
+command: 48 B7 00 00

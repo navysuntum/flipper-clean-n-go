@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: DC 00 00 00
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: D9 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: F1 00 00 00
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 50 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 4D 00 00 00
+#
+name: Volume_dowm
+type: raw
+frequency: 38602
+duty_cycle: 0.330000
+data: 106 2166 442 1798 544 1690 549 581 549 581 549 581 549 581 554 582 549 581 554 576 549 581 549 1691 549 1691 549 1691 549 40117 8986 2267 554 96331 8981 2267 549 200000
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 9C 00 00 00
+#
+name: Channel_up
+type: raw
+frequency: 39021
+duty_cycle: 0.330000
+data: 9008 4533 549 581 554 576 549 581 549 1691 549 1691 549 1691 549 1691 549 581 554 1686 549 1691 549 1691 549 581 554 576 549 581 549 581 554 1686 549 581 549 581 554 1686 554 1686 549 581 549 581 549 1685 549 576 261 200000
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: 1E 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 78 00 00 00
+command: CC 00 00 00

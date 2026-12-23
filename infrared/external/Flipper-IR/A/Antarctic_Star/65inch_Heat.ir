@@ -1,0 +1,80 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Blue
+type: raw
+frequency: 31321
+duty_cycle: 0.330000
+data: 677 533 1130 1152 592 1722 597 581 602 1718 602 1712 597 1717 602 39542
+#
+name: Yellow
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 13 00 00 00
+#
+name: Green
+type: raw
+frequency: 34549
+duty_cycle: 0.330000
+data: 2373 11936 544 586 592 586 592 586 592 1717 597 581 602 576 592 586 592 586 592 1717 597 1712 597 1712 592 581 597 1712 597 1712 597 1712 597 1712 602 1707 597 581 592 1717 592 581 592 1717 592 581 592 581 597 581 592 581 592 1712 592 581 597 1712 592 586 592 1712 592 1712 592 1712 597 39557 9781 2299 576 96213 5818 294 3642 2294 592 96154
+#
+name: Red
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 14 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0E 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0D 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 11 00 00 00
+#
+name: Color_A
+type: raw
+frequency: 31407
+duty_cycle: 0.330000
+data: 1162 235 26 1008 7477
+#
+name: Color_B
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0E 00 00 00
+#
+name: Dimmer
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 12 00 00 00
+#
+name: Heat_Level
+type: raw
+frequency: 28820
+duty_cycle: 0.330000
+data: 80 2240 2240 53 186 39915
+#
+name: Speed
+type: raw
+frequency: 31245
+duty_cycle: 0.330000
+data: 677 1675 2272 10 2282 37830 9738 2294 597 96117
+#
+name: Timer
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 13 00 00 00

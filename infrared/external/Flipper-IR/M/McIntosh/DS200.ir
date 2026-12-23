@@ -1,0 +1,20 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: CA 55 00 00
+command: 43 BC 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: CA 55 00 00
+command: 42 BD 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: CA 55 00 00
+command: 40 BF 00 00

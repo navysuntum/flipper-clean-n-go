@@ -1,0 +1,134 @@
+Filetype: IR signals file
+Version: 1
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 93 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 9C 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 9B 00 00 00
+#
+name: 7
+type: raw
+frequency: 38559
+duty_cycle: 0.330000
+data: 500 577 559 539 559 1659 559 571 559 1675 538 576 559 1659 559 1659 559 539 554 544 554 1659 554 1691 554 544 559 1659 559 539 554 544 559 1702 543 1691 554 507 554 40150 8735 2241 544 200000
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 99 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 98 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 97 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 96 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 95 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 94 00 00 00
+#
+name: Menu
+type: raw
+frequency: 38416
+duty_cycle: 0.330000
+data: 8847 4587 564 540 554 539 564 1654 564 1654 559 1622 559 1654 559 1654 564 534 559 1654 559 1654 564 534 564 550 548 534 559 507 564 534 559 1654 559 539 564 1654 559 502 564 566 559 1654 559 1654 559 571 368 200000
+#
+name: Back
+type: raw
+frequency: 39441
+duty_cycle: 0.330000
+data: 522 582 548 550 543 587 543 582 548 582 543 1670 543 1702 543 1718 532 1702 548 550 543 1702 543 1702 543 587 548 1670 548 582 543 587 543 582 548 1665 548 582 543 587 548 1702 548 550 533 200000
+#
+name: Navigate_down
+type: raw
+frequency: 38146
+duty_cycle: 0.330000
+data: 532 1654 564 1686 559 539 564 1670 543 539 564 566 559 1659 564 1654 564 534 559 571 559 1654 559 539 559 40150 8799 2187 554 200000
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B6 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B8 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B5 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: B4 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 80 00 00 00
+#
+name: Input2
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 95 00 00 00
+#
+name: LCDbacklight
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 80 00 00 00
+#
+name: profileload
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 9D 00 00 00
+#
+name: Ypbpr
+type: parsed
+protocol: NEC
+address: 7C 00 00 00
+command: 95 00 00 00

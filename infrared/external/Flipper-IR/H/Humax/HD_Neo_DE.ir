@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 64 9B 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 68 97 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 65 9A 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 0F F0 00 00
+#
+name: Volume_dowm
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 40 BF 00 00
+#
+name: Channel_up
+type: raw
+frequency: 40228
+duty_cycle: 0.330000
+data: 6495 6977 532 588 404 716 298 822 218 902 191 929 164 956 138 992 95 1009 111 1009 111 1009 111 1009 111 1009 111 2129 164 956 138 982 111 1009 111 1009 111 1009 90 1030 90 1030 90 2150 111 1009 90 1030 52 1057 74 2166 84 2150 84 2150 84 2150 84 1030 58 2176 58 2176 58 2176 48 200000
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 1F E0 00 00
+#
+name: Menu
+type: raw
+frequency: 21084
+duty_cycle: 0.330000
+data: 218 11014 42 204491 175 11067 100 96534 8954 2283 532 96118 3546 7707 404 96220 95 11142 11247 85393 106 11126 31 96609 4415 97 4522 2208 516 96102 756 10476 101 200000
+#
+name: Home
+type: raw
+frequency: 38155
+duty_cycle: 0.330000
+data: 8948 2284 532 96134 8975 2262 538 96128 8954 2299 516 96129 5 200000
+#
+name: Back
+type: raw
+frequency: 38094
+duty_cycle: 0.330000
+data: 15 2193 79 2150 164 950 164 2070 532 47974 8970 2262 532 96124 8970 2267 532 96129 8975 2262 522 200000
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 8F 70 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 12 ED 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 8F 70 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 14 EB 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 35402
+duty_cycle: 0.330000
+data: 196 11030 164 96492 8948 2284 532 96118 308 10929 58 204496 20 107884 388 10849 138 96518 1338 9899 346 96283 8959 2283 532 96108 8954 2283 532 96086 8959 2283 532 96097 2970 8267 532 96102 2991 8241 527 96102 4580 97 4687 1873 532 96108 676 10572 122 101995 516 12956 271 849 218 896 164 961 159 950 164 950 164 950 164 950 138 976 164 950 138 976 138 976 138 976 138 2096 218 902 191 929 164 956 164 2076 218 2022 239 1990 298 1936 298 816 244 870 218 896 191 2043 266 848 239 875 212 902 212 902 212 2022 324 1916 431 1809 500 609 394 200000
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 10 00 00
+command: 8F 70 00 00

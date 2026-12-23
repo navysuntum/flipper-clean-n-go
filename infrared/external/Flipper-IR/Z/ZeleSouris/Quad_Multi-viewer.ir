@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+name: In1
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: In2
+type: raw
+frequency: 37911
+duty_cycle: 0.330000
+data: 79 1019 58 1072 84 2182 324 1942 511 1755 559 39734 1204 10076 325 200000
+#
+name: In3
+type: raw
+frequency: 38097
+duty_cycle: 0.330000
+data: 8980 4529 564 572 559 571 559 571 564 572 559 571 559 571 559 571 559 571 559 1713 127 191569 8986 2288 559 96438 8986 2288 554 200000
+#
+name: In4
+type: raw
+frequency: 38169
+duty_cycle: 0.330000
+data: 532 1708 559 1707 564 572 559 1707 559 571 559 1707 559 571 559 571 559 571 564 572 559 1707 559 571 564 1702 559 582 548 1702 559 1707 564 1702 559 39745 8986 2283 559 96433 8986 2283 549 200000
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: Quad_view
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00

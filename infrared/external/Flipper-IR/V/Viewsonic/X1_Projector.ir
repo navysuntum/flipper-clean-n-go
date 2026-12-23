@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: A8 57 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 1A E5 00 00
+#
+name: Reverse
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: A7 58 00 00
+#
+name: Volume_down
+type: raw
+frequency: 39066
+duty_cycle: 0.330000
+data: 592 613 528 613 554 608 533 608 554 608 528 1722 528 608 554 608 528 1722 528 1722 549 1701 554 1712 533 1723 528 613 528 169205 8949 4533 554 1723 528 1722 528 608 549 613 533 608 549 619 528 608 549 1707 549 613 528 608 554 1696 554 608 528 1722 528 1722 528 1722 549 1701 554 1696 560 1722 528 608 522 635 528 613 528 608 554 608 528 1722 549 613 528 608 533 1723 554 1696 554 1702 554 1723 528 1722 506 608 554 179563 8970 4539 528 1728 528 1722 528 586 554 608 528 608 554 614 528 608 554 1723 528 608 544 592 560 1722 528 608 549 1701 554 1696 554 1696 549 1723 528 1728 528 1722 528 613 554 608 528 608 554 614 528 608 554 1696 554 614 528 608 554 1702 544 1722 533 1717 528 1722 528 1722 549 587 554 179547 8981 4528 528 1701 554 1696 554 608 528 613 554 608 528 608 554 614 528 1722 528 613 554 608 528 1728 506 614 554 1696 554 1728 528 1722 528 1728 528 1722 554 1702 554 608 533 608 554 614 528 608 544 613 528 1728 528 608 554 614 528 1722 528 1722 528 1722 549 1701 554 1696 554 614 528 169184 8976 4544 522
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 14 EB 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 82 7D 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 40 BF 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 16 E9 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 28 D7 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0C F3 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0F F0 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 15 EA 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0E F1 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 0B F4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 F4 00 00
+command: 17 E8 00 00

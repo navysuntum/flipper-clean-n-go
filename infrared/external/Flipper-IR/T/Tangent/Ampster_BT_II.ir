@@ -1,0 +1,122 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0C F3 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0D F2 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0D F2 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0D F2 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 06 F9 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 02 FD 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 00 FF 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 00 FF 00 00
+#
+name: Input_Aux
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0C F3 00 00
+#
+name: Input_Bluetooth
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 07 F8 00 00
+#
+name: Input_line_in
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0B F4 00 00
+#
+name: Input_optical
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0A F5 00 00
+#
+name: Preset1
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 12 ED 00 00
+#
+name: Preset2
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 13 EC 00 00
+#
+name: Preset3
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 14 EB 00 00
+#
+name: Preset4
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 15 EA 00 00
+#
+name: Preset5
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 16 E9 00 00
+#
+name: Preset6
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 17 E8 00 00
+#
+name: Skip_Back_Ward
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 0F F0 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 06 F8 00 00
+command: 11 EE 00 00

@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 18 80 00 00
+command: 82 BC 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 18 81 00 00
+command: 82 BC 00 00
+#
+name: 61_High
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 22 BC 00 00
+#
+name: 61_high_rotate
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 26 BC 00 00
+#
+name: 61_Low
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 82 BC 00 00
+#
+name: 61_Low_Rotate
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 86 BC 00 00
+#
+name: 61_Medium
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 42 BC 00 00
+#
+name: 67_High
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 22 C2 00 00
+#
+name: 67_Low
+type: parsed
+protocol: NECext
+address: 18 85 00 00
+command: 82 C2 00 00

@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 98 67 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 98 67 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 83 7C 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 81 7E 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 86 79 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 8A 75 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 82 7D 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 8B 74 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 81 7E 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 8C 73 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 8C 73 00 00
+#
+name: Am_Fm_Toggle
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 99 66 00 00
+#
+name: Equalizer_bass_up
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 80 7F 00 00
+#
+name: Input_toggle
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 8E 71 00 00
+#
+name: Next_track
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 89 76 00 00
+#
+name: Prev_track
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 88 77 00 00
+#
+name: Program
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 85 7A 00 00
+#
+name: Sleep
+type: parsed
+protocol: NECext
+address: 00 FD 00 00
+command: 8F 70 00 00

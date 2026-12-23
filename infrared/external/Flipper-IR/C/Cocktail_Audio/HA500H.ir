@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: raw
+frequency: 17135
+duty_cycle: 0.330000
+data: 416 13088 277 843 122 2112 229 2011 234 896 128 1002 101 1029 101 1029 101 1029 101 2139 197 2037 208 2037 208 922 101 2139 181 949 101 2139 181 949 101 2144 181 949 80 1050 74 2166 176 2058 176 2064 181 949 74 1056 48 1082 53 2192 160 2085 154 976 74 1056 48 1082 48 2192 154 2086 144 41728 165 11061 96 97072
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 3B C4 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 21 DE 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 3A C5 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 25 DA 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 24 DB 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 26 D9 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 23 DC 00 00
+#
+name: Navigate_up
+type: raw
+frequency: 37986
+duty_cycle: 0.330000
+data: 554 10720 309 96875 208 11008 117 97051
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 20 DF 00 00
+#
+name: Setup
+type: parsed
+protocol: NECext
+address: 06 57 00 00
+command: 38 C7 00 00

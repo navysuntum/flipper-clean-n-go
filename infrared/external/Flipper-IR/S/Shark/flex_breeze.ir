@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Forward
+type: raw
+frequency: 38706
+duty_cycle: 0.330000
+data: 629 2949 5301 4485 549 571 549 576 549 571 544 576 549 571 544 576 549 576 549 571 549 1701 549 1701 549 1701 549 1701 549 1701 549 1701 549 1696 549 1696 538 576 549 571 544 1701 544 576 549 1701 549 1701 549 571 544 576 549 1701 549 1696 544 576 549 1701 549 571 544 576 549 1701 549 1701 549 200000
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+name: Channel_down
+type: raw
+frequency: 38855
+duty_cycle: 0.330000
+data: 629 12779 506 576 544 576 549 576 544 576 549 576 544 576 544 576 549 571 544 1701 549 1701 549 1701 549 1701 544 1701 544 1701 549 1701 549 1701 549 571 544 576 549 571 544 1701 544 576 549 1696 544 1701 544 576 549 1701 549 1701 549 1701 544 576 549 1701 549 576 544 576 549 1701 549 200000
+#
+name: Volume_dowm
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4A 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 59 00 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 27 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 13 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 55 00 00 00

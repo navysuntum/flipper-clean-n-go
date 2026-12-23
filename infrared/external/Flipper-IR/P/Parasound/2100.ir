@@ -1,0 +1,98 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 3F C0 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 3E C1 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 41 BE 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 4C B3 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 40 BF 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 3E C1 00 00
+#
+name: Input_audio1
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 42 BD 00 00
+#
+name: Input_audio2
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 43 BC 00 00
+#
+name: Input_audio3
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 44 BB 00 00
+#
+name: Input_audio4
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 45 BA 00 00
+#
+name: Input_audio5
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 46 B9 00 00
+#
+name: Input_audio6
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 47 B8 00 00
+#
+name: Mp3
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 48 B7 00 00
+#
+name: Pass
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 49 B6 00 00
+#
+name: Tone_off
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 4B B4 00 00
+#
+name: Tone_on
+type: parsed
+protocol: NECext
+address: 07 75 00 00
+command: 4A B5 00 00

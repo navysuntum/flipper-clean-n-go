@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Record
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 15 00 00 00
+#
+name: Stop
+type: raw
+frequency: 38362
+duty_cycle: 0.330000
+data: 9008 4506 554 1712 528 576 549 581 528 602 522 1712 522 1712 554 582 522 608 528 602 522 1712 469 200000
+#
+name: Forward
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 13 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 14 00 00 00
+#
+name: Reverse
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 12 00 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 02 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 01 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 31 00 00 00
+command: 5B 00 00 00

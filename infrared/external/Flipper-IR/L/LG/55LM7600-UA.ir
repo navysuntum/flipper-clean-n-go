@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 01 00 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 03 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 09 00 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 00 00 00 00
+#
+name: Volume_up
+type: raw
+frequency: 38234
+duty_cycle: 0.330000
+data: 1664 11877 522 608 496 608 181 2080 522 582 288 133 26 683 261 843 181 949 154 976 133 2107 528 1712 522 582 528 1738 522 1712 522 1712 528 1712 522 1712 522 608 522 1712 522 608 522 582 528 602 522 582 522 608 528 602 522 1712 528 576 522 1712 528 1738 522 1712 522 1712 528 1712 522 1718 522 39643 6762 400 341 315 656 2794 528 200000
+#
+name: Menu
+type: raw
+frequency: 38571
+duty_cycle: 0.330000
+data: 1632 11904 517 608 394 710 208 2053 501 603 234 896 154 950 133 997 48 1082 21 2213 384 1845 528 602 181 2053 528 1712 522 1712 522 1712 528 1712 522 608 314 107 53 1765 448 682 341 763 154 976 74 1030 80 2186 341 763 106 2134 394 736 208 2032 496 1738 522 1712 528 1712 522 608 394 1846 522 39670 1210 10032 21 200000
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 7C 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 28 00 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 41 00 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 06 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 75 00 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 07 00 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 40 00 00 00
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00
+#
+name: 3d
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: DC 00 00 00

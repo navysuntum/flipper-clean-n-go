@@ -1,0 +1,380 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 34 C0 00 00
+#
+name: Info
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 13 E0 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 21 D0 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 23 D0 00 00
+#
+name: Record
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 20 D0 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 48 B0 00 00
+#
+name: Exit
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 45 B0 00 00
+#
+name: Guide
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 36 C0 00 00
+#
+name: E
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 33 C0 00 00
+#
+name: 0
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 31 C0 00 00
+#
+name: 9
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 30 C0 00 00
+#
+name: 8
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2F D0 00 00
+#
+name: 7
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2E D0 00 00
+#
+name: 6
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2D D0 00 00
+#
+name: 5
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2C D0 00 00
+#
+name: 4
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2B D0 00 00
+#
+name: 3
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 2A D0 00 00
+#
+name: 2
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 29 D0 00 00
+#
+name: 1
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 28 D0 00 00
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 3A C0 00 00
+#
+name: Power_on
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 01 F0 00 00
+#
+name: Blue
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 61 90 00 00
+#
+name: Yellow
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 60 90 00 00
+#
+name: Green
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 63 90 00 00
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 62 90 00 00
+#
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 24 D0 00 00
+#
+name: Rewind
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 22 D0 00 00
+#
+name: Skip_backward
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 26 D0 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 1F E0 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 1E E0 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 00 F0 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 47 B0 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 16 E0 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 15 E0 00 00
+#
+name: Ok_select
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 19 E0 00 00
+#
+name: Ok_select_1
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 19 E0 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 17 E0 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 14 E0 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 35 C0 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 35 C0 00 00
+#
+name: period
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 27 D0 00 00
+#
+name: 30secskip
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 27 D0 00 00
+#
+name: A
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 60 90 00 00
+#
+name: Aspect
+type: parsed
+protocol: NEC
+address: 04 00 00 00
+command: 79 00 00 00
+#
+name: B
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 61 90 00 00
+#
+name: C
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 62 90 00 00
+#
+name: Clear
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 32 C0 00 00
+#
+name: D
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 63 90 00 00
+#
+name: Dvd_menu
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 12 E0 00 00
+#
+name: Enter
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 33 C0 00 00
+#
+name: Input_ab
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 34 C0 00 00
+#
+name: Input_dvd
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 39 C0 00 00
+#
+name: Input_Ntl
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 38 C0 00 00
+#
+name: List
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 46 B0 00 00
+#
+name: Live
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 11 E0 00 00
+#
+name: On_demand
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 5D A0 00 00
+#
+name: Page_down
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 1F E0 00 00
+#
+name: Page_up
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 1E E0 00 00
+#
+name: Skip_forward
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 27 D0 00 00
+#
+name: Slow_forward
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 25 D0 00 00
+#
+name: Thumbs_Down
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 18 E0 00 00
+#
+name: Thumbs_up
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 1A E0 00 00
+#
+name: Window
+type: parsed
+protocol: NECext
+address: 85 30 00 00
+command: 44 B0 00 00

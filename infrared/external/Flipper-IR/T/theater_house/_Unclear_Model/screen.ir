@@ -1,0 +1,14 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Screen_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 10 00 00 00
+#
+name: Screen_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 11 00 00 00

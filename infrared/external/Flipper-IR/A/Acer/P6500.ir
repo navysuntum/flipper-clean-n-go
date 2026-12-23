@@ -1,0 +1,110 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Poweroff
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 87 78 00 00
+#
+name: PowerOn
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 87 78 00 00
+#
+name: Channel_down
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 89 76 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 64 9B 00 00
+#
+name: Channel_up
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 88 77 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 63 9C 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 84 7B 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 4C B3 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 85 7A 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 81 7E 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 4D B2 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 83 7C 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 82 7D 00 00
+#
+name: 3d
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 8A 75 00 00
+#
+name: Freeze
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 8E 71 00 00
+#
+name: Hide
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 8F 70 00 00
+#
+name: Mode
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 80 7F 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 08 13 00 00
+command: 8C 73 00 00

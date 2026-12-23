@@ -1,0 +1,146 @@
+Filetype: IR signals file
+Version: 1
+#
+name: LED_Blue
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 06 F9 00 00
+#
+name: LED_Dark_Teal
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 15 EA 00 00
+#
+name: LED_Dim_+
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 00 FF 00 00
+#
+name: LED_Dim_-
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 01 FE 00 00
+#
+name: LED_FADE
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 13 EC 00 00
+#
+name: LED_Flash
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0B F4 00 00
+#
+name: LED_Green
+type: raw
+frequency: 37893
+duty_cycle: 0.330000
+data: 8999 4506 528 594 528 594 528 594 528 594 527 592 527 594 527 593 527 200000
+#
+name: LED_Light_Green
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 09 F6 00 00
+#
+name: LED_Light_Orange
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 10 EF 00 00
+#
+name: LED_Light_Purple
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0E F1 00 00
+#
+name: LED_Light_Teal
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0D F2 00 00
+#
+name: LED_Magenta
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 12 ED 00 00
+#
+name: LED_Orange
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0C F3 00 00
+#
+name: LED_Pink
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 16 E9 00 00
+#
+name: LED_Power_off
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 02 FD 00 00
+#
+name: LED_Power_on
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 03 FC 00 00
+#
+name: LED_Purple
+type: raw
+frequency: 37897
+duty_cycle: 0.330000
+data: 8998 4539 528 595 528 595 527 595 527 595 528 595 528 595 528 595 527 595 528 1707 528 1707 527 1707 527 1707 528 595 528 1707 528 1706 529 1993 324 595 538 1697 525 596 528 24437 9016 4539 528 595 529 595 529 595 529 595 529 595 529 595 529 595 528 595 528 1707 529 1707 527 1707 529 1707 529 595 529 1707 529 1707 529 1707 528 595 529 1707 529 595 528 1707 528 595 528 595 528 595 528 595 528 1707 529 595 529 1707 529 595 529 1707 529 1707 528 1707 529 1707 528 41337 8936 2263 529 96647 9017 2262 529 30533 9011 4539 528 595 528 595 528 595 528 595 528 595 528 595 527 595 528 595 528 1707 528 1707 527 1707 528 1707 528 595 528 1707 528 1707 528 1707 528 595 528 1707 528 595 527 1707 528 595 528 595 528 595 528 595 528 1707 528 595 528 1707 528 595 528 1707 528 1707 528 1707 528 1707 528 200000
+#
+name: led_red
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 04 FB 00 00
+#
+name: LED_Red_Orange
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 08 F7 00 00
+#
+name: LED_Smooth
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 17 E8 00 00
+#
+name: LED_Strobe
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 0F F0 00 00
+#
+name: LED_Teal
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 11 EE 00 00
+#
+name: LED_White
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 07 F8 00 00
+#
+name: LED_Yellow
+type: parsed
+protocol: NECext
+address: 00 EF 00 00
+command: 14 EB 00 00

@@ -1,0 +1,182 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Input
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 10 EF 00 00
+#
+name: Volume_down
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 0F F0 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 04 FB 00 00
+#
+name: Volume_up
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 1B E4 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 12 ED 00 00
+#
+name: Power_toggle
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 12 ED 00 00
+#
+name: Balance
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 08 F7 00 00
+#
+name: Bass_Manager
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 18 E7 00 00
+#
+name: Cen
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 1A E5 00 00
+#
+name: D_Time
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 1F E0 00 00
+#
+name: D_Time_-
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 0B F4 00 00
+#
+name: Delay
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 09 F6 00 00
+#
+name: Drc
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 17 E8 00 00
+#
+name: EQ_On_Off
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 0D F2 00 00
+#
+name: EQ_Setup
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 0E F1 00 00
+#
+name: Field
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 0C F3 00 00
+#
+name: Input_1
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 10 EF 00 00
+#
+name: Input_2
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 11 EE 00 00
+#
+name: Input_3
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 0C F3 00 00
+#
+name: Input_4
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 1E F1 00 00
+#
+name: Input_toggle
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 03 FC 00 00
+#
+name: Load
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 16 E9 00 00
+#
+name: Preset_3
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 02 FD 00 00
+#
+name: Preset_4
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 15 EA 00 00
+#
+name: Prologic
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 0A F5 00 00
+#
+name: Reset
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 13 EC 00 00
+#
+name: Save
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 14 EB 00 00
+#
+name: SL_SR
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 1C E3 00 00
+#
+name: SW
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 1E E1 00 00
+#
+name: Test
+type: parsed
+protocol: NECext
+address: FC 08 00 00
+command: 06 F9 00 00

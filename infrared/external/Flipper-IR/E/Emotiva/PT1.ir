@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Red
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 81 7E 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 8E 71 00 00
+#
+name: Navigate_down
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 9D 62 00 00
+#
+name: Navigate_right
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DA 25 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: C3 3C 00 00
+#
+name: Navigate_left
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 98 67 00 00
+#
+name: Navigate_up
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: DB 24 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 80 7F 00 00
+#
+name: Trims
+type: parsed
+protocol: NECext
+address: 00 79 00 00
+command: 86 79 00 00
